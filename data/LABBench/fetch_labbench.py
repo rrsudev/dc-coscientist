@@ -54,16 +54,16 @@ def format_question_with_choices(question: str, choices: list[str]) -> str:
 
 
 def get_answer_letter(choices: list[str], ideal_answer: str) -> str:
-    """
+    '''
     Convert the ideal answer (which may be a letter, index, or text)
     to its corresponding letter.
-    """
+    '''
     # If ideal_answer is already a single letter like "A", "B", ...
     if isinstance(ideal_answer, str):
         s = ideal_answer.strip()
         if len(s) == 1 and s.upper() in "ABCDEFGHIJKLMNOPQRSTUVWXYZ":
             return s.upper()
-
+    
     # If ideal_answer is an integer index (0-based or 1-based)
     try:
         idx_int = int(ideal_answer)
@@ -74,7 +74,7 @@ def get_answer_letter(choices: list[str], ideal_answer: str) -> str:
             return chr(ord("A") + idx_int - 1)
     except (ValueError, TypeError):
         pass
-
+    
     # Original behavior: try exact/partial text match
     try:
         idx = choices.index(ideal_answer)
@@ -87,6 +87,7 @@ def get_answer_letter(choices: list[str], ideal_answer: str) -> str:
                 return chr(ord("A") + i)
         # If all else fails, still return "A" but this should be rare
         return "A"
+
 
 
 def fetch_labbench_task(task_name: str, output_dir: str = None) -> Dataset:
