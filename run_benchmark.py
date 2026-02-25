@@ -75,7 +75,8 @@ def main(args: Arguments):
     """
     Main function to run the benchmark.
     """
-    # Load the environment variables
+    # Load the environment variables (try .env first, then config.env)
+    load_dotenv(".env")
     load_dotenv("config.env")
 
     # Read the prompt files

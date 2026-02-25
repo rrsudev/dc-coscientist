@@ -48,6 +48,12 @@ class LanguageModel:
             "together_ai/Qwen/Qwen2.5-72B-Instruct-Turbo",
             "gemini/gemini-2.0-flash",
             "ollama/llama3:70b",
+            # Moonshot AI (Kimi)
+            "moonshot/moonshot-v1-8k",
+            "moonshot/moonshot-v1-32k",
+            "moonshot/moonshot-v1-128k",
+            "moonshot/kimi-k2-0711-preview",
+            "moonshot/kimi-k2-turbo-preview",
         ]:
             self.client = partial(completion, model=self.model_name)
         else:
