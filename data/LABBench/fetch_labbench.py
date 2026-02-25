@@ -55,24 +55,38 @@ def format_question_with_choices(question: str, choices: list[str]) -> str:
 
 def get_answer_letter(choices: list[str], ideal_answer: str) -> str:
     """
-    Convert the ideal answer text to its corresponding letter.
-    
-    Args:
-        choices: List of answer choices
-        ideal_answer: The correct answer text
-        
-    Returns:
-        Letter corresponding to the correct answer (A, B, C, etc.)
+    Convert the ideal answer (which may be a letter, index, or text)
+    to its corresponding letter.
     """
+    # If ideal_answer is already a single letter like "A", "B", ...
+    if isinstance(ideal_answer, str):
+        s = ideal_answer.strip()
+        if len(s) == 1 and s.upper() in "ABCDEFGHIJKLMNOPQRSTUVWXYZ":
+            return s.upper()
+
+    # If ideal_answer is an integer index (0-based or 1-based)
+    try:
+        idx_int = int(ideal_answer)
+        # Heuristic: if out of range, maybe it's 1-based
+        if 0 <= idx_int < len(choices):
+            return chr(ord("A") + idx_int)
+        if 1 <= idx_int <= len(choices):
+            return chr(ord("A") + idx_int - 1)
+    except (ValueError, TypeError):
+        pass
+
+    # Original behavior: try exact/partial text match
     try:
         idx = choices.index(ideal_answer)
-        return chr(ord('A') + idx)
+        return chr(ord("A") + idx)
     except ValueError:
-        # If exact match fails, try to find partial match
         for i, choice in enumerate(choices):
-            if ideal_answer in choice or choice in ideal_answer:
-                return chr(ord('A') + i)
-        return "A"  # Default fallback
+            if isinstance(ideal_answer, str) and (
+                ideal_answer in choice or choice in ideal_answer
+            ):
+                return chr(ord("A") + i)
+        # If all else fails, still return "A" but this should be rare
+        return "A"
 
 
 def fetch_labbench_task(task_name: str, output_dir: str = None) -> Dataset:
