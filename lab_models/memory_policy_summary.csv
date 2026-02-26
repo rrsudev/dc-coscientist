@@ -1,0 +1,17 @@
+config,model,condition,n_eval,n_correct,accuracy,avg_k
+CloningScenarios,moonshot/moonshot-v1-128k,naive,33,9,0.2727,0.0
+CloningScenarios,moonshot/moonshot-v1-128k,fixed_k3,33,12,0.3636,3.0
+CloningScenarios,moonshot/moonshot-v1-128k,sft,33,12,0.3636,1.06
+CloningScenarios,moonshot/kimi-k2-0711-preview,naive_oracle,33,10,0.303,0.0
+DbQA,moonshot/moonshot-v1-128k,naive,50,16,0.32,0.0
+DbQA,moonshot/moonshot-v1-128k,fixed_k3,50,17,0.34,3.0
+DbQA,moonshot/moonshot-v1-128k,sft,50,14,0.28,1.96
+DbQA,moonshot/kimi-k2-0711-preview,naive_oracle,50,19,0.38,0.0
+LitQA2,moonshot/moonshot-v1-128k,naive,50,19,0.38,0.0
+LitQA2,moonshot/moonshot-v1-128k,fixed_k3,50,21,0.42,3.0
+LitQA2,moonshot/moonshot-v1-128k,sft,50,22,0.44,1.64
+LitQA2,moonshot/kimi-k2-0711-preview,naive_oracle,50,12,0.24,0.0
+ProtocolQA,moonshot/moonshot-v1-128k,naive,50,22,0.44,0.0
+ProtocolQA,moonshot/moonshot-v1-128k,fixed_k3,50,28,0.56,3.0
+ProtocolQA,moonshot/moonshot-v1-128k,sft,50,24,0.48,1.28
+ProtocolQA,moonshot/kimi-k2-0711-preview,naive_oracle,50,31,0.62,0.0
