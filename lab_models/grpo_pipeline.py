@@ -6,9 +6,6 @@ This module provides:
  2. GAE (Generalized Advantage Estimation) for advantage calculation.
  3. A GRPO-style policy loss and optimizer step.
  4. Integration hooks with an episode data loader for training.
-
-The code is written with clarity and comments so it is easy to adapt
-to your own environments and data loaders.
 """
 
 from dataclasses import dataclass
