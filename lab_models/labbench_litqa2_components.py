@@ -65,6 +65,7 @@ class LitQA2EmbeddingMemory:
     texts: List[str]
     embeddings: np.ndarray  # shape [N, D]
     text_to_idx: dict
+    stem_to_idx: dict = None  # Maps question stem -> idx for fuzzy lookup
 
     @classmethod
     def from_csv(cls, csv_path: str) -> "LitQA2EmbeddingMemory":
@@ -92,8 +93,24 @@ class LitQA2EmbeddingMemory:
 
         embeddings = np.stack(emb_list, axis=0)
         text_to_idx = {t: i for i, t in enumerate(texts)}
+        
+        # Also build a question-stem-to-idx mapping for fuzzy lookup
+        # The stem is the part before choices (before "\n\n(" or just first line)
+        stem_to_idx = {}
+        for i, t in enumerate(texts):
+            # Extract question stem (before the choices block)
+            if "\n\n(" in t:
+                stem = t.split("\n\n(")[0].strip()
+            elif "\n(" in t:
+                stem = t.split("\n(")[0].strip()
+            else:
+                stem = t.strip()
+            # Only keep first occurrence to avoid collisions
+            if stem not in stem_to_idx:
+                stem_to_idx[stem] = i
 
-        return cls(texts=texts, embeddings=embeddings, text_to_idx=text_to_idx)
+        return cls(texts=texts, embeddings=embeddings, text_to_idx=text_to_idx, 
+                   stem_to_idx=stem_to_idx)
 
     @property
     def dim(self) -> int:
@@ -103,17 +120,34 @@ class LitQA2EmbeddingMemory:
         """
         Return the embedding for a given LAB-Bench input text.
 
-        Note: This assumes that the question text `text` matches one of the
-        rows in the embeddings CSV (which is true if you use the same
-        formatted questions from `fetch_labbench.py`).
+        Supports both exact match and fuzzy match by question stem.
         """
+        # Try exact match first
         idx = self.text_to_idx.get(text)
-        if idx is None:
-            raise KeyError(
-                "Text not found in LitQA2EmbeddingMemory. Make sure you are "
-                "using the same formatted 'input' strings as in the CSV."
-            )
-        return self.embeddings[idx]
+        if idx is not None:
+            return self.embeddings[idx]
+        
+        # Try fuzzy match by question stem (without choices)
+        if self.stem_to_idx:
+            # Clean the query text
+            query_stem = text.strip()
+            # Try direct stem match
+            idx = self.stem_to_idx.get(query_stem)
+            if idx is not None:
+                return self.embeddings[idx]
+            # Also try matching if query has choices appended
+            if "\n\n(" in query_stem:
+                query_stem = query_stem.split("\n\n(")[0].strip()
+            elif "\n(" in query_stem:
+                query_stem = query_stem.split("\n(")[0].strip()
+            idx = self.stem_to_idx.get(query_stem)
+            if idx is not None:
+                return self.embeddings[idx]
+        
+        raise KeyError(
+            "Text not found in LitQA2EmbeddingMemory. Make sure you are "
+            "using the same formatted 'input' strings as in the CSV."
+        )
 
     def retrieve_top_k(self, query_text: str, k: int) -> List[str]:
         """
@@ -132,8 +166,15 @@ class LitQA2EmbeddingMemory:
         q_norm = np.linalg.norm(query_emb) + 1e-8
         sims = (emb @ query_emb) / (emb_norm.squeeze(-1) * q_norm)  # [N]
 
-        # Optionally, we could exclude the query itself if present
+        # Exclude the query itself if present (check both exact and stem match)
         q_idx = self.text_to_idx.get(query_text, None)
+        if q_idx is None and self.stem_to_idx:
+            query_stem = query_text.strip()
+            if "\n\n(" in query_stem:
+                query_stem = query_stem.split("\n\n(")[0].strip()
+            elif "\n(" in query_stem:
+                query_stem = query_stem.split("\n(")[0].strip()
+            q_idx = self.stem_to_idx.get(query_stem, None)
         if q_idx is not None:
             sims[q_idx] = -1e9
 
@@ -173,8 +214,10 @@ def make_litqa2_state_encoder(
         # Memory embeddings
         mem_vecs: List[np.ndarray] = []
         for m in memory_entries:
-            if m in memory_bank.text_to_idx:
+            try:
                 mem_vecs.append(memory_bank.get_embedding(m))
+            except KeyError:
+                pass  # Skip entries not in memory bank
 
         if mem_vecs:
             mem_emb = np.mean(np.stack(mem_vecs, axis=0), axis=0)

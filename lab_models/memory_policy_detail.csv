@@ -1,0 +1,733 @@
+condition,question,n_choices,gold,pred,correct,k_selected,n_memory,config,split,model
+naive,I have a plasmid with the following sequence: GACGGATCGGGAGATCTCCCGATCCCCTATGGTCGACTCTCAGTACAATCTGCT,8,B,C,False,0,0,CloningScenarios,train,moonshot/moonshot-v1-128k
+naive,"I want to clone mScarlet into pAAV CAG GFP, in place of the GFP. I have obtained plasmids 131001 and",7,F,D,False,0,0,CloningScenarios,train,moonshot/moonshot-v1-128k
+naive,"I have four plasmids, with sequences pLAB050g: TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGA",4,B,B,True,0,0,CloningScenarios,train,moonshot/moonshot-v1-128k
+naive,I have a plasmid with the following sequence: TGGAAGGGCTAATTCACTCCCAAAGAAGACAAGATATCCTTGATCTGTGGATCT,5,C,D,False,0,0,CloningScenarios,train,moonshot/moonshot-v1-128k
+naive,I have a plasmid with the following sequence: CTTCCGCTTCCTCGCTCACTGACTCGCTGCGCTCGGTCGTTCGGCTGCGGCGAG,6,C,D,False,0,0,CloningScenarios,train,moonshot/moonshot-v1-128k
+naive,I have three plasmids with sequences pLAB-CTU: TACAGCGGCCGCGATTATCAAAAAGGATCTTCACCTAGATCCTTTTAAATTAA,4,B,D,False,0,0,CloningScenarios,train,moonshot/moonshot-v1-128k
+naive,I have a plasmid with the following sequence: GACGGATCGGGAGATCTCCCGATCCCCTATGGTCGACTCTCAGTACAATCTGCT,6,A,E,False,0,0,CloningScenarios,train,moonshot/moonshot-v1-128k
+naive,"I have four plasmids, with sequences pLAB050g: TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGA",4,A,B,False,0,0,CloningScenarios,train,moonshot/moonshot-v1-128k
+naive,I have a plasmid with the sequence CTTCCGCTTCCTCGCTCACTGACTCGCTGCGCTCGGTCGTTCGGCTGCGGCGAGCGGTATCAGCT,4,A,D,False,0,0,CloningScenarios,train,moonshot/moonshot-v1-128k
+naive,I have a plasmid pLAB050 with sequence TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGATTGTTCTA,4,A,A,True,0,0,CloningScenarios,train,moonshot/moonshot-v1-128k
+naive,I have a plasmid with the sequence CTTCCGCTTCCTCGCTCACTGACTCGCTGCGCTCGGTCGTTCGGCTGCGGCGAGCGGTATCAGCT,4,B,C,False,0,0,CloningScenarios,train,moonshot/moonshot-v1-128k
+naive,I have a plasmid pLAB050 with sequence TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGATTGTTCTA,4,B,A,False,0,0,CloningScenarios,train,moonshot/moonshot-v1-128k
+naive,I have three plasmids with sequences pLAB-CTU: TACAGCGGCCGCGATTATCAAAAAGGATCTTCACCTAGATCCTTTTAAATTAA,4,A,C,False,0,0,CloningScenarios,train,moonshot/moonshot-v1-128k
+naive,I have a plasmid pLAB050 with sequence TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGATTGTTCTA,4,C,C,True,0,0,CloningScenarios,train,moonshot/moonshot-v1-128k
+naive,I have three plasmids with sequences pLAB-CTU: TACAGCGGCCGCGATTATCAAAAAGGATCTTCACCTAGATCCTTTTAAATTAA,4,A,B,False,0,0,CloningScenarios,train,moonshot/moonshot-v1-128k
+naive,I have a plasmid with the following sequence: TGGAAGGGCTAATTCACTCCCAAAGAAGACAAGATATCCTTGATCTGTGGATCT,4,A,D,False,0,0,CloningScenarios,train,moonshot/moonshot-v1-128k
+naive,I have a plasmid with the following sequence: TGGAAGGGCTAATTCACTCCCAAAGAAGACAAGATATCCTTGATCTGTGGATCT,4,B,A,False,0,0,CloningScenarios,train,moonshot/moonshot-v1-128k
+naive,"I have four plasmids, with sequences pLAB050g: TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGA",4,C,C,True,0,0,CloningScenarios,train,moonshot/moonshot-v1-128k
+naive,I have a plasmid with the following sequence: GACGGATCGGGAGATCTCCCGATCCCCTATGGTCGACTCTCAGTACAATCTGCT,7,A,B,False,0,0,CloningScenarios,train,moonshot/moonshot-v1-128k
+naive,"I have four plasmids, with sequences pLAB050g: TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGA",4,C,B,False,0,0,CloningScenarios,train,moonshot/moonshot-v1-128k
+naive,I have three plasmids with sequences pLAB-CTU: TACAGCGGCCGCGATTATCAAAAAGGATCTTCACCTAGATCCTTTTAAATTAA,4,A,A,True,0,0,CloningScenarios,train,moonshot/moonshot-v1-128k
+naive,I have three plasmids with sequences pLAB-CTU: TACAGCGGCCGCGATTATCAAAAAGGATCTTCACCTAGATCCTTTTAAATTAA,4,D,B,False,0,0,CloningScenarios,train,moonshot/moonshot-v1-128k
+naive,I have the following two plasmids: pLAB001 with sequence TGGAAGGGCTAATTCACTCCCAAAGAAGACAAGATATCCTTGA,7,B,C,False,0,0,CloningScenarios,train,moonshot/moonshot-v1-128k
+naive,"I have four plasmids, with sequences pLAB050g: TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGA",4,A,D,False,0,0,CloningScenarios,train,moonshot/moonshot-v1-128k
+naive,I have a plasmid pLAB050 with sequence TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGATTGTTCTA,4,B,B,True,0,0,CloningScenarios,train,moonshot/moonshot-v1-128k
+naive,I have a plasmid with the sequence CTTCCGCTTCCTCGCTCACTGACTCGCTGCGCTCGGTCGTTCGGCTGCGGCGAGCGGTATCAGCT,4,B,B,True,0,0,CloningScenarios,train,moonshot/moonshot-v1-128k
+naive,I have a plasmid with the following sequence: CTTCCGCTTCCTCGCTCACTGACTCGCTGCGCTCGGTCGTTCGGCTGCGGCGAG,6,E,F,False,0,0,CloningScenarios,train,moonshot/moonshot-v1-128k
+naive,"I have four plasmids, with sequences pLAB050g: TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGA",4,C,A,False,0,0,CloningScenarios,train,moonshot/moonshot-v1-128k
+naive,I have the following two plasmids: pLAB001 with sequence TGGAAGGGCTAATTCACTCCCAAAGAAGACAAGATATCCTTGA,5,D,C,False,0,0,CloningScenarios,train,moonshot/moonshot-v1-128k
+naive,I have a plasmid pLAB050 with sequence TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGATTGTTCTA,4,B,D,False,0,0,CloningScenarios,train,moonshot/moonshot-v1-128k
+naive,I have three plasmids with sequences pLAB-CTU: TACAGCGGCCGCGATTATCAAAAAGGATCTTCACCTAGATCCTTTTAAATTAA,4,D,B,False,0,0,CloningScenarios,train,moonshot/moonshot-v1-128k
+naive,"I have four plasmids, with sequences pLAB050g: TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGA",4,D,D,True,0,0,CloningScenarios,train,moonshot/moonshot-v1-128k
+naive,I have a plasmid pLAB050 with sequence TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGATTGTTCTA,4,A,A,True,0,0,CloningScenarios,train,moonshot/moonshot-v1-128k
+fixed_k3,I have a plasmid with the following sequence: GACGGATCGGGAGATCTCCCGATCCCCTATGGTCGACTCTCAGTACAATCTGCT,8,B,B,True,3,3,CloningScenarios,train,moonshot/moonshot-v1-128k
+fixed_k3,"I want to clone mScarlet into pAAV CAG GFP, in place of the GFP. I have obtained plasmids 131001 and",7,F,D,False,3,3,CloningScenarios,train,moonshot/moonshot-v1-128k
+fixed_k3,"I have four plasmids, with sequences pLAB050g: TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGA",4,B,A,False,3,3,CloningScenarios,train,moonshot/moonshot-v1-128k
+fixed_k3,I have a plasmid with the following sequence: TGGAAGGGCTAATTCACTCCCAAAGAAGACAAGATATCCTTGATCTGTGGATCT,5,C,B,False,3,3,CloningScenarios,train,moonshot/moonshot-v1-128k
+fixed_k3,I have a plasmid with the following sequence: CTTCCGCTTCCTCGCTCACTGACTCGCTGCGCTCGGTCGTTCGGCTGCGGCGAG,6,C,D,False,3,3,CloningScenarios,train,moonshot/moonshot-v1-128k
+fixed_k3,I have three plasmids with sequences pLAB-CTU: TACAGCGGCCGCGATTATCAAAAAGGATCTTCACCTAGATCCTTTTAAATTAA,4,B,C,False,3,3,CloningScenarios,train,moonshot/moonshot-v1-128k
+fixed_k3,I have a plasmid with the following sequence: GACGGATCGGGAGATCTCCCGATCCCCTATGGTCGACTCTCAGTACAATCTGCT,6,A,A,True,3,3,CloningScenarios,train,moonshot/moonshot-v1-128k
+fixed_k3,"I have four plasmids, with sequences pLAB050g: TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGA",4,A,C,False,3,3,CloningScenarios,train,moonshot/moonshot-v1-128k
+fixed_k3,I have a plasmid with the sequence CTTCCGCTTCCTCGCTCACTGACTCGCTGCGCTCGGTCGTTCGGCTGCGGCGAGCGGTATCAGCT,4,A,C,False,3,3,CloningScenarios,train,moonshot/moonshot-v1-128k
+fixed_k3,I have a plasmid pLAB050 with sequence TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGATTGTTCTA,4,A,A,True,3,3,CloningScenarios,train,moonshot/moonshot-v1-128k
+fixed_k3,I have a plasmid with the sequence CTTCCGCTTCCTCGCTCACTGACTCGCTGCGCTCGGTCGTTCGGCTGCGGCGAGCGGTATCAGCT,4,B,B,True,3,3,CloningScenarios,train,moonshot/moonshot-v1-128k
+fixed_k3,I have a plasmid pLAB050 with sequence TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGATTGTTCTA,4,B,B,True,3,3,CloningScenarios,train,moonshot/moonshot-v1-128k
+fixed_k3,I have three plasmids with sequences pLAB-CTU: TACAGCGGCCGCGATTATCAAAAAGGATCTTCACCTAGATCCTTTTAAATTAA,4,A,C,False,3,3,CloningScenarios,train,moonshot/moonshot-v1-128k
+fixed_k3,I have a plasmid pLAB050 with sequence TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGATTGTTCTA,4,C,B,False,3,3,CloningScenarios,train,moonshot/moonshot-v1-128k
+fixed_k3,I have three plasmids with sequences pLAB-CTU: TACAGCGGCCGCGATTATCAAAAAGGATCTTCACCTAGATCCTTTTAAATTAA,4,A,A,True,3,3,CloningScenarios,train,moonshot/moonshot-v1-128k
+fixed_k3,I have a plasmid with the following sequence: TGGAAGGGCTAATTCACTCCCAAAGAAGACAAGATATCCTTGATCTGTGGATCT,4,A,D,False,3,3,CloningScenarios,train,moonshot/moonshot-v1-128k
+fixed_k3,I have a plasmid with the following sequence: TGGAAGGGCTAATTCACTCCCAAAGAAGACAAGATATCCTTGATCTGTGGATCT,4,B,A,False,3,3,CloningScenarios,train,moonshot/moonshot-v1-128k
+fixed_k3,"I have four plasmids, with sequences pLAB050g: TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGA",4,C,D,False,3,3,CloningScenarios,train,moonshot/moonshot-v1-128k
+fixed_k3,I have a plasmid with the following sequence: GACGGATCGGGAGATCTCCCGATCCCCTATGGTCGACTCTCAGTACAATCTGCT,7,A,E,False,3,3,CloningScenarios,train,moonshot/moonshot-v1-128k
+fixed_k3,"I have four plasmids, with sequences pLAB050g: TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGA",4,C,B,False,3,3,CloningScenarios,train,moonshot/moonshot-v1-128k
+fixed_k3,I have three plasmids with sequences pLAB-CTU: TACAGCGGCCGCGATTATCAAAAAGGATCTTCACCTAGATCCTTTTAAATTAA,4,A,B,False,3,3,CloningScenarios,train,moonshot/moonshot-v1-128k
+fixed_k3,I have three plasmids with sequences pLAB-CTU: TACAGCGGCCGCGATTATCAAAAAGGATCTTCACCTAGATCCTTTTAAATTAA,4,D,B,False,3,3,CloningScenarios,train,moonshot/moonshot-v1-128k
+fixed_k3,I have the following two plasmids: pLAB001 with sequence TGGAAGGGCTAATTCACTCCCAAAGAAGACAAGATATCCTTGA,7,B,C,False,3,3,CloningScenarios,train,moonshot/moonshot-v1-128k
+fixed_k3,"I have four plasmids, with sequences pLAB050g: TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGA",4,A,D,False,3,3,CloningScenarios,train,moonshot/moonshot-v1-128k
+fixed_k3,I have a plasmid pLAB050 with sequence TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGATTGTTCTA,4,B,A,False,3,3,CloningScenarios,train,moonshot/moonshot-v1-128k
+fixed_k3,I have a plasmid with the sequence CTTCCGCTTCCTCGCTCACTGACTCGCTGCGCTCGGTCGTTCGGCTGCGGCGAGCGGTATCAGCT,4,B,B,True,3,3,CloningScenarios,train,moonshot/moonshot-v1-128k
+fixed_k3,I have a plasmid with the following sequence: CTTCCGCTTCCTCGCTCACTGACTCGCTGCGCTCGGTCGTTCGGCTGCGGCGAG,6,E,E,True,3,3,CloningScenarios,train,moonshot/moonshot-v1-128k
+fixed_k3,"I have four plasmids, with sequences pLAB050g: TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGA",4,C,C,True,3,3,CloningScenarios,train,moonshot/moonshot-v1-128k
+fixed_k3,I have the following two plasmids: pLAB001 with sequence TGGAAGGGCTAATTCACTCCCAAAGAAGACAAGATATCCTTGA,5,D,D,True,3,3,CloningScenarios,train,moonshot/moonshot-v1-128k
+fixed_k3,I have a plasmid pLAB050 with sequence TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGATTGTTCTA,4,B,C,False,3,3,CloningScenarios,train,moonshot/moonshot-v1-128k
+fixed_k3,I have three plasmids with sequences pLAB-CTU: TACAGCGGCCGCGATTATCAAAAAGGATCTTCACCTAGATCCTTTTAAATTAA,4,D,D,True,3,3,CloningScenarios,train,moonshot/moonshot-v1-128k
+fixed_k3,"I have four plasmids, with sequences pLAB050g: TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGA",4,D,C,False,3,3,CloningScenarios,train,moonshot/moonshot-v1-128k
+fixed_k3,I have a plasmid pLAB050 with sequence TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGATTGTTCTA,4,A,A,True,3,3,CloningScenarios,train,moonshot/moonshot-v1-128k
+sft,I have a plasmid with the following sequence: GACGGATCGGGAGATCTCCCGATCCCCTATGGTCGACTCTCAGTACAATCTGCT,8,B,C,False,1,1,CloningScenarios,train,moonshot/moonshot-v1-128k
+sft,"I want to clone mScarlet into pAAV CAG GFP, in place of the GFP. I have obtained plasmids 131001 and",7,F,D,False,1,1,CloningScenarios,train,moonshot/moonshot-v1-128k
+sft,"I have four plasmids, with sequences pLAB050g: TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGA",4,B,B,True,1,1,CloningScenarios,train,moonshot/moonshot-v1-128k
+sft,I have a plasmid with the following sequence: TGGAAGGGCTAATTCACTCCCAAAGAAGACAAGATATCCTTGATCTGTGGATCT,5,C,D,False,1,1,CloningScenarios,train,moonshot/moonshot-v1-128k
+sft,I have a plasmid with the following sequence: CTTCCGCTTCCTCGCTCACTGACTCGCTGCGCTCGGTCGTTCGGCTGCGGCGAG,6,C,C,True,1,1,CloningScenarios,train,moonshot/moonshot-v1-128k
+sft,I have three plasmids with sequences pLAB-CTU: TACAGCGGCCGCGATTATCAAAAAGGATCTTCACCTAGATCCTTTTAAATTAA,4,B,D,False,1,1,CloningScenarios,train,moonshot/moonshot-v1-128k
+sft,I have a plasmid with the following sequence: GACGGATCGGGAGATCTCCCGATCCCCTATGGTCGACTCTCAGTACAATCTGCT,6,A,A,True,1,1,CloningScenarios,train,moonshot/moonshot-v1-128k
+sft,"I have four plasmids, with sequences pLAB050g: TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGA",4,A,C,False,1,1,CloningScenarios,train,moonshot/moonshot-v1-128k
+sft,I have a plasmid with the sequence CTTCCGCTTCCTCGCTCACTGACTCGCTGCGCTCGGTCGTTCGGCTGCGGCGAGCGGTATCAGCT,4,A,D,False,1,1,CloningScenarios,train,moonshot/moonshot-v1-128k
+sft,I have a plasmid pLAB050 with sequence TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGATTGTTCTA,4,A,A,True,1,1,CloningScenarios,train,moonshot/moonshot-v1-128k
+sft,I have a plasmid with the sequence CTTCCGCTTCCTCGCTCACTGACTCGCTGCGCTCGGTCGTTCGGCTGCGGCGAGCGGTATCAGCT,4,B,C,False,1,1,CloningScenarios,train,moonshot/moonshot-v1-128k
+sft,I have a plasmid pLAB050 with sequence TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGATTGTTCTA,4,B,B,True,1,1,CloningScenarios,train,moonshot/moonshot-v1-128k
+sft,I have three plasmids with sequences pLAB-CTU: TACAGCGGCCGCGATTATCAAAAAGGATCTTCACCTAGATCCTTTTAAATTAA,4,A,B,False,1,1,CloningScenarios,train,moonshot/moonshot-v1-128k
+sft,I have a plasmid pLAB050 with sequence TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGATTGTTCTA,4,C,B,False,1,1,CloningScenarios,train,moonshot/moonshot-v1-128k
+sft,I have three plasmids with sequences pLAB-CTU: TACAGCGGCCGCGATTATCAAAAAGGATCTTCACCTAGATCCTTTTAAATTAA,4,A,B,False,1,1,CloningScenarios,train,moonshot/moonshot-v1-128k
+sft,I have a plasmid with the following sequence: TGGAAGGGCTAATTCACTCCCAAAGAAGACAAGATATCCTTGATCTGTGGATCT,4,A,D,False,1,1,CloningScenarios,train,moonshot/moonshot-v1-128k
+sft,I have a plasmid with the following sequence: TGGAAGGGCTAATTCACTCCCAAAGAAGACAAGATATCCTTGATCTGTGGATCT,4,B,A,False,1,1,CloningScenarios,train,moonshot/moonshot-v1-128k
+sft,"I have four plasmids, with sequences pLAB050g: TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGA",4,C,C,True,1,1,CloningScenarios,train,moonshot/moonshot-v1-128k
+sft,I have a plasmid with the following sequence: GACGGATCGGGAGATCTCCCGATCCCCTATGGTCGACTCTCAGTACAATCTGCT,7,A,A,True,1,1,CloningScenarios,train,moonshot/moonshot-v1-128k
+sft,"I have four plasmids, with sequences pLAB050g: TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGA",4,C,B,False,1,1,CloningScenarios,train,moonshot/moonshot-v1-128k
+sft,I have three plasmids with sequences pLAB-CTU: TACAGCGGCCGCGATTATCAAAAAGGATCTTCACCTAGATCCTTTTAAATTAA,4,A,B,False,1,1,CloningScenarios,train,moonshot/moonshot-v1-128k
+sft,I have three plasmids with sequences pLAB-CTU: TACAGCGGCCGCGATTATCAAAAAGGATCTTCACCTAGATCCTTTTAAATTAA,4,D,B,False,1,1,CloningScenarios,train,moonshot/moonshot-v1-128k
+sft,I have the following two plasmids: pLAB001 with sequence TGGAAGGGCTAATTCACTCCCAAAGAAGACAAGATATCCTTGA,7,B,C,False,3,3,CloningScenarios,train,moonshot/moonshot-v1-128k
+sft,"I have four plasmids, with sequences pLAB050g: TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGA",4,A,D,False,1,1,CloningScenarios,train,moonshot/moonshot-v1-128k
+sft,I have a plasmid pLAB050 with sequence TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGATTGTTCTA,4,B,C,False,1,1,CloningScenarios,train,moonshot/moonshot-v1-128k
+sft,I have a plasmid with the sequence CTTCCGCTTCCTCGCTCACTGACTCGCTGCGCTCGGTCGTTCGGCTGCGGCGAGCGGTATCAGCT,4,B,B,True,1,1,CloningScenarios,train,moonshot/moonshot-v1-128k
+sft,I have a plasmid with the following sequence: CTTCCGCTTCCTCGCTCACTGACTCGCTGCGCTCGGTCGTTCGGCTGCGGCGAG,6,E,E,True,1,1,CloningScenarios,train,moonshot/moonshot-v1-128k
+sft,"I have four plasmids, with sequences pLAB050g: TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGA",4,C,C,True,1,1,CloningScenarios,train,moonshot/moonshot-v1-128k
+sft,I have the following two plasmids: pLAB001 with sequence TGGAAGGGCTAATTCACTCCCAAAGAAGACAAGATATCCTTGA,5,D,D,True,1,1,CloningScenarios,train,moonshot/moonshot-v1-128k
+sft,I have a plasmid pLAB050 with sequence TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGATTGTTCTA,4,B,D,False,1,1,CloningScenarios,train,moonshot/moonshot-v1-128k
+sft,I have three plasmids with sequences pLAB-CTU: TACAGCGGCCGCGATTATCAAAAAGGATCTTCACCTAGATCCTTTTAAATTAA,4,D,D,True,1,1,CloningScenarios,train,moonshot/moonshot-v1-128k
+sft,"I have four plasmids, with sequences pLAB050g: TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGA",4,D,B,False,1,1,CloningScenarios,train,moonshot/moonshot-v1-128k
+sft,I have a plasmid pLAB050 with sequence TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGATTGTTCTA,4,A,D,False,1,1,CloningScenarios,train,moonshot/moonshot-v1-128k
+naive_oracle,I have a plasmid with the following sequence: GACGGATCGGGAGATCTCCCGATCCCCTATGGTCGACTCTCAGTACAATCTGCT,8,B,C,False,0,0,CloningScenarios,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"I want to clone mScarlet into pAAV CAG GFP, in place of the GFP. I have obtained plasmids 131001 and",7,F,D,False,0,0,CloningScenarios,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"I have four plasmids, with sequences pLAB050g: TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGA",4,B,A,False,0,0,CloningScenarios,train,moonshot/kimi-k2-0711-preview
+naive_oracle,I have a plasmid with the following sequence: TGGAAGGGCTAATTCACTCCCAAAGAAGACAAGATATCCTTGATCTGTGGATCT,5,C,C,True,0,0,CloningScenarios,train,moonshot/kimi-k2-0711-preview
+naive_oracle,I have a plasmid with the following sequence: CTTCCGCTTCCTCGCTCACTGACTCGCTGCGCTCGGTCGTTCGGCTGCGGCGAG,6,C,A,False,0,0,CloningScenarios,train,moonshot/kimi-k2-0711-preview
+naive_oracle,I have three plasmids with sequences pLAB-CTU: TACAGCGGCCGCGATTATCAAAAAGGATCTTCACCTAGATCCTTTTAAATTAA,4,B,A,False,0,0,CloningScenarios,train,moonshot/kimi-k2-0711-preview
+naive_oracle,I have a plasmid with the following sequence: GACGGATCGGGAGATCTCCCGATCCCCTATGGTCGACTCTCAGTACAATCTGCT,6,A,B,False,0,0,CloningScenarios,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"I have four plasmids, with sequences pLAB050g: TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGA",4,A,A,True,0,0,CloningScenarios,train,moonshot/kimi-k2-0711-preview
+naive_oracle,I have a plasmid with the sequence CTTCCGCTTCCTCGCTCACTGACTCGCTGCGCTCGGTCGTTCGGCTGCGGCGAGCGGTATCAGCT,4,A,D,False,0,0,CloningScenarios,train,moonshot/kimi-k2-0711-preview
+naive_oracle,I have a plasmid pLAB050 with sequence TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGATTGTTCTA,4,A,A,True,0,0,CloningScenarios,train,moonshot/kimi-k2-0711-preview
+naive_oracle,I have a plasmid with the sequence CTTCCGCTTCCTCGCTCACTGACTCGCTGCGCTCGGTCGTTCGGCTGCGGCGAGCGGTATCAGCT,4,B,C,False,0,0,CloningScenarios,train,moonshot/kimi-k2-0711-preview
+naive_oracle,I have a plasmid pLAB050 with sequence TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGATTGTTCTA,4,B,B,True,0,0,CloningScenarios,train,moonshot/kimi-k2-0711-preview
+naive_oracle,I have three plasmids with sequences pLAB-CTU: TACAGCGGCCGCGATTATCAAAAAGGATCTTCACCTAGATCCTTTTAAATTAA,4,A,C,False,0,0,CloningScenarios,train,moonshot/kimi-k2-0711-preview
+naive_oracle,I have a plasmid pLAB050 with sequence TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGATTGTTCTA,4,C,B,False,0,0,CloningScenarios,train,moonshot/kimi-k2-0711-preview
+naive_oracle,I have three plasmids with sequences pLAB-CTU: TACAGCGGCCGCGATTATCAAAAAGGATCTTCACCTAGATCCTTTTAAATTAA,4,A,C,False,0,0,CloningScenarios,train,moonshot/kimi-k2-0711-preview
+naive_oracle,I have a plasmid with the following sequence: TGGAAGGGCTAATTCACTCCCAAAGAAGACAAGATATCCTTGATCTGTGGATCT,4,A,D,False,0,0,CloningScenarios,train,moonshot/kimi-k2-0711-preview
+naive_oracle,I have a plasmid with the following sequence: TGGAAGGGCTAATTCACTCCCAAAGAAGACAAGATATCCTTGATCTGTGGATCT,4,B,B,True,0,0,CloningScenarios,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"I have four plasmids, with sequences pLAB050g: TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGA",4,C,D,False,0,0,CloningScenarios,train,moonshot/kimi-k2-0711-preview
+naive_oracle,I have a plasmid with the following sequence: GACGGATCGGGAGATCTCCCGATCCCCTATGGTCGACTCTCAGTACAATCTGCT,7,A,B,False,0,0,CloningScenarios,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"I have four plasmids, with sequences pLAB050g: TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGA",4,C,B,False,0,0,CloningScenarios,train,moonshot/kimi-k2-0711-preview
+naive_oracle,I have three plasmids with sequences pLAB-CTU: TACAGCGGCCGCGATTATCAAAAAGGATCTTCACCTAGATCCTTTTAAATTAA,4,A,B,False,0,0,CloningScenarios,train,moonshot/kimi-k2-0711-preview
+naive_oracle,I have three plasmids with sequences pLAB-CTU: TACAGCGGCCGCGATTATCAAAAAGGATCTTCACCTAGATCCTTTTAAATTAA,4,D,B,False,0,0,CloningScenarios,train,moonshot/kimi-k2-0711-preview
+naive_oracle,I have the following two plasmids: pLAB001 with sequence TGGAAGGGCTAATTCACTCCCAAAGAAGACAAGATATCCTTGA,7,B,B,True,0,0,CloningScenarios,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"I have four plasmids, with sequences pLAB050g: TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGA",4,A,D,False,0,0,CloningScenarios,train,moonshot/kimi-k2-0711-preview
+naive_oracle,I have a plasmid pLAB050 with sequence TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGATTGTTCTA,4,B,B,True,0,0,CloningScenarios,train,moonshot/kimi-k2-0711-preview
+naive_oracle,I have a plasmid with the sequence CTTCCGCTTCCTCGCTCACTGACTCGCTGCGCTCGGTCGTTCGGCTGCGGCGAGCGGTATCAGCT,4,B,B,True,0,0,CloningScenarios,train,moonshot/kimi-k2-0711-preview
+naive_oracle,I have a plasmid with the following sequence: CTTCCGCTTCCTCGCTCACTGACTCGCTGCGCTCGGTCGTTCGGCTGCGGCGAG,6,E,B,False,0,0,CloningScenarios,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"I have four plasmids, with sequences pLAB050g: TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGA",4,C,B,False,0,0,CloningScenarios,train,moonshot/kimi-k2-0711-preview
+naive_oracle,I have the following two plasmids: pLAB001 with sequence TGGAAGGGCTAATTCACTCCCAAAGAAGACAAGATATCCTTGA,5,D,B,False,0,0,CloningScenarios,train,moonshot/kimi-k2-0711-preview
+naive_oracle,I have a plasmid pLAB050 with sequence TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGATTGTTCTA,4,B,B,True,0,0,CloningScenarios,train,moonshot/kimi-k2-0711-preview
+naive_oracle,I have three plasmids with sequences pLAB-CTU: TACAGCGGCCGCGATTATCAAAAAGGATCTTCACCTAGATCCTTTTAAATTAA,4,D,C,False,0,0,CloningScenarios,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"I have four plasmids, with sequences pLAB050g: TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGA",4,D,A,False,0,0,CloningScenarios,train,moonshot/kimi-k2-0711-preview
+naive_oracle,I have a plasmid pLAB050 with sequence TCGGTCTCCAACGATGTGCTTCAGTATTACATTTTTTGCCTTCAACGCCTTGATTGTTCTA,4,A,A,True,0,0,CloningScenarios,train,moonshot/kimi-k2-0711-preview
+naive,"According to ClinVar, which of the following variants to the following sequence (bracketed by xml ta",4,D,C,False,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,"Which of the following genes has a ZNF274 binding site located within its promoter region (-1000,+10",4,B,D,False,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,"According to ClinVar, which of the following variants to the following sequence (bracketed by xml ta",4,D,B,False,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,"According to ClinVar, which of the following sequences is most likely to contain a pathogenic varian",4,A,D,False,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,Which of the following genes is a computationally predicted human gene target of the miRNA MIR4521 a,4,D,C,False,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,"According to ClinVar, which of the following variants to the following sequence (bracketed by xml ta",4,C,C,True,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,"According to ClinVar, which of the following variants to the following sequence (bracketed by xml ta",4,A,C,False,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,Which of the following human genes is located at chr13q21 according to Ensembl Release 110?,4,A,C,False,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,Which of the following human genes encodes a protein that is predicted to interact with the viral pr,4,C,D,False,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,Which of the following genes is associated with otofaciocervical syndrome according to DisGeNet but ,4,A,B,False,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,"According to ClinVar, which of the following variants to the following sequence (bracketed by xml ta",4,A,C,False,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,Which of the following genes is most likely contained in the gene set MP_INCREASED_LUNG_ADENOMA_INCI,4,B,A,False,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,"According to ClinVar, which of the following sequences is most likely to be benign?",4,A,B,False,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,"Which of the following genes is most likely contained in the gene set RB_P130_DN.V1_UP, which contai",4,D,C,False,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,"According to ClinVar, which of the following variants to the following sequence (bracketed by xml ta",4,C,B,False,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,"According to ClinVar, which of the following variants to the following sequence (bracketed by xml ta",4,D,C,False,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,"According to ClinVar, which of the following variants to the following sequence (bracketed by xml ta",4,D,D,True,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,Which of the following human genes is located at chr6q21 according to Ensembl Release 110?,4,B,D,False,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,"Which of the following genes is most likely contained in the gene set GCNP_SHH_UP_EARLY.V1_DN, which",4,D,A,False,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,Which of the following genes is most likely contained in the gene set MP_DECREASED_TUMOR_NECROSIS_FA,4,C,C,True,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,"Which of the following genes is most likely contained in the gene set KRAS.DF.V1_DN, which contains ",4,A,C,False,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,"According to ClinVar, which of the following sequences is most likely to contain a pathogenic varian",4,A,D,False,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,Which of the following human genes is located at chr11q23 according to Ensembl Release 110?,4,C,C,True,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,Which of the following genes is associated with Distal renal tubular acidosis according to DisGeNet ,4,B,B,True,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,"According to ClinVar, which of the following sequences is most likely to be benign?",4,A,B,False,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,"Which of the following genes is most likely contained in the gene set MP_DECREASED_TUMOR_LATENCY, wh",4,C,C,True,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,Which of the following genes is most likely contained in the gene set MP_INCREASED_HISTIOCYTIC_SARCO,4,D,A,False,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,Which of the following human genes is located at chr13q34 according to Ensembl Release 110?,4,B,A,False,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,Which of the following genes is most likely contained in the gene set MP_INCREASED_OVARY_TUMOR_INCID,4,B,B,True,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,Which of the following genes is associated with achromatopsia according to DisGeNet but not accordin,4,D,D,True,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,"Which of the following genes is most likely contained in the gene set GLI1_UP.V1_UP, which contains ",4,C,C,True,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,Which of the following genes is most likely contained in the gene set ERWIN_COHEN_PBMC_TC_83_AGE_18_,4,D,D,True,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,"Which of the following genes is most likely contained in the gene set HINATA_NFKB_IMMU_INF, which co",4,A,A,True,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,"According to ClinVar, which of the following sequences is most likely to be benign?",4,D,D,True,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,Which of the following human genes is located at chr3p23 according to Ensembl Release 110?,4,A,C,False,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,Which of the following human genes encodes a protein that is predicted to interact with the viral pr,4,B,B,True,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,"Which of the following genes has a DIDO1 binding site located within its promoter region (-1000,+100",4,B,D,False,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,"According to ClinVar, which of the following variants to the following sequence (bracketed by xml ta",4,B,B,True,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,"According to ClinVar, which of the following variants to the following sequence (bracketed by xml ta",4,B,D,False,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,"According to ClinVar, which of the following sequences is most likely to contain a pathogenic varian",4,B,D,False,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,"According to ClinVar, which of the following sequences is most likely to contain a pathogenic varian",4,C,D,False,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,Which of the following genes is most likely contained in the gene set LI_PBMC_MENACTRA_AGE_18_45YO_A,4,D,A,False,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,"Which of the following genes is most likely contained in the gene set GLI1_UP.V1_DN, which contains ",4,A,D,False,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,Which of the following genes is a computationally predicted human gene target of the miRNA MIR29B_1_,4,C,A,False,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,"According to ClinVar, which of the following sequences is most likely to be benign?",4,D,B,False,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,"Which of the following genes is most likely contained in the gene set RB_DN.V1_DN, which contains ge",4,B,C,False,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,Which of the following genes is most likely contained in the gene set MP_INCREASED_B_CELL_DERIVED_LY,4,C,C,True,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,"According to ClinVar, which of the following sequences is most likely to be benign?",4,C,B,False,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,Which of the following human genes encodes a protein that is predicted to interact with the viral pr,4,B,B,True,0,0,DbQA,train,moonshot/moonshot-v1-128k
+naive,Which of the following genes is most likely contained in the gene set THAKAR_PBMC_INACTIVATED_INFLUE,4,A,D,False,0,0,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"According to ClinVar, which of the following variants to the following sequence (bracketed by xml ta",4,D,C,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"Which of the following genes has a ZNF274 binding site located within its promoter region (-1000,+10",4,B,D,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"According to ClinVar, which of the following variants to the following sequence (bracketed by xml ta",4,D,B,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"According to ClinVar, which of the following sequences is most likely to contain a pathogenic varian",4,A,D,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,Which of the following genes is a computationally predicted human gene target of the miRNA MIR4521 a,4,D,C,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"According to ClinVar, which of the following variants to the following sequence (bracketed by xml ta",4,C,B,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"According to ClinVar, which of the following variants to the following sequence (bracketed by xml ta",4,A,C,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,Which of the following human genes is located at chr13q21 according to Ensembl Release 110?,4,A,C,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,Which of the following human genes encodes a protein that is predicted to interact with the viral pr,4,C,D,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,Which of the following genes is associated with otofaciocervical syndrome according to DisGeNet but ,4,A,B,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"According to ClinVar, which of the following variants to the following sequence (bracketed by xml ta",4,A,C,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,Which of the following genes is most likely contained in the gene set MP_INCREASED_LUNG_ADENOMA_INCI,4,B,B,True,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"According to ClinVar, which of the following sequences is most likely to be benign?",4,A,A,True,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"Which of the following genes is most likely contained in the gene set RB_P130_DN.V1_UP, which contai",4,D,C,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"According to ClinVar, which of the following variants to the following sequence (bracketed by xml ta",4,C,C,True,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"According to ClinVar, which of the following variants to the following sequence (bracketed by xml ta",4,D,C,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"According to ClinVar, which of the following variants to the following sequence (bracketed by xml ta",4,D,D,True,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,Which of the following human genes is located at chr6q21 according to Ensembl Release 110?,4,B,D,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"Which of the following genes is most likely contained in the gene set GCNP_SHH_UP_EARLY.V1_DN, which",4,D,C,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,Which of the following genes is most likely contained in the gene set MP_DECREASED_TUMOR_NECROSIS_FA,4,C,B,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"Which of the following genes is most likely contained in the gene set KRAS.DF.V1_DN, which contains ",4,A,C,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"According to ClinVar, which of the following sequences is most likely to contain a pathogenic varian",4,A,D,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,Which of the following human genes is located at chr11q23 according to Ensembl Release 110?,4,C,C,True,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,Which of the following genes is associated with Distal renal tubular acidosis according to DisGeNet ,4,B,B,True,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"According to ClinVar, which of the following sequences is most likely to be benign?",4,A,A,True,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"Which of the following genes is most likely contained in the gene set MP_DECREASED_TUMOR_LATENCY, wh",4,C,C,True,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,Which of the following genes is most likely contained in the gene set MP_INCREASED_HISTIOCYTIC_SARCO,4,D,A,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,Which of the following human genes is located at chr13q34 according to Ensembl Release 110?,4,B,B,True,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,Which of the following genes is most likely contained in the gene set MP_INCREASED_OVARY_TUMOR_INCID,4,B,A,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,Which of the following genes is associated with achromatopsia according to DisGeNet but not accordin,4,D,B,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"Which of the following genes is most likely contained in the gene set GLI1_UP.V1_UP, which contains ",4,C,C,True,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,Which of the following genes is most likely contained in the gene set ERWIN_COHEN_PBMC_TC_83_AGE_18_,4,D,D,True,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"Which of the following genes is most likely contained in the gene set HINATA_NFKB_IMMU_INF, which co",4,A,A,True,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"According to ClinVar, which of the following sequences is most likely to be benign?",4,D,A,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,Which of the following human genes is located at chr3p23 according to Ensembl Release 110?,4,A,C,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,Which of the following human genes encodes a protein that is predicted to interact with the viral pr,4,B,B,True,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"Which of the following genes has a DIDO1 binding site located within its promoter region (-1000,+100",4,B,D,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"According to ClinVar, which of the following variants to the following sequence (bracketed by xml ta",4,B,B,True,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"According to ClinVar, which of the following variants to the following sequence (bracketed by xml ta",4,B,D,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"According to ClinVar, which of the following sequences is most likely to contain a pathogenic varian",4,B,D,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"According to ClinVar, which of the following sequences is most likely to contain a pathogenic varian",4,C,D,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,Which of the following genes is most likely contained in the gene set LI_PBMC_MENACTRA_AGE_18_45YO_A,4,D,B,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"Which of the following genes is most likely contained in the gene set GLI1_UP.V1_DN, which contains ",4,A,D,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,Which of the following genes is a computationally predicted human gene target of the miRNA MIR29B_1_,4,C,C,True,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"According to ClinVar, which of the following sequences is most likely to be benign?",4,D,A,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"Which of the following genes is most likely contained in the gene set RB_DN.V1_DN, which contains ge",4,B,B,True,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,Which of the following genes is most likely contained in the gene set MP_INCREASED_B_CELL_DERIVED_LY,4,C,B,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"According to ClinVar, which of the following sequences is most likely to be benign?",4,C,A,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,Which of the following human genes encodes a protein that is predicted to interact with the viral pr,4,B,B,True,3,3,DbQA,train,moonshot/moonshot-v1-128k
+fixed_k3,Which of the following genes is most likely contained in the gene set THAKAR_PBMC_INACTIVATED_INFLUE,4,A,D,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+sft,"According to ClinVar, which of the following variants to the following sequence (bracketed by xml ta",4,D,C,False,1,1,DbQA,train,moonshot/moonshot-v1-128k
+sft,"Which of the following genes has a ZNF274 binding site located within its promoter region (-1000,+10",4,B,C,False,1,1,DbQA,train,moonshot/moonshot-v1-128k
+sft,"According to ClinVar, which of the following variants to the following sequence (bracketed by xml ta",4,D,B,False,1,1,DbQA,train,moonshot/moonshot-v1-128k
+sft,"According to ClinVar, which of the following sequences is most likely to contain a pathogenic varian",4,A,D,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+sft,Which of the following genes is a computationally predicted human gene target of the miRNA MIR4521 a,4,D,C,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+sft,"According to ClinVar, which of the following variants to the following sequence (bracketed by xml ta",4,C,B,False,1,1,DbQA,train,moonshot/moonshot-v1-128k
+sft,"According to ClinVar, which of the following variants to the following sequence (bracketed by xml ta",4,A,C,False,1,1,DbQA,train,moonshot/moonshot-v1-128k
+sft,Which of the following human genes is located at chr13q21 according to Ensembl Release 110?,4,A,C,False,1,1,DbQA,train,moonshot/moonshot-v1-128k
+sft,Which of the following human genes encodes a protein that is predicted to interact with the viral pr,4,C,B,False,1,1,DbQA,train,moonshot/moonshot-v1-128k
+sft,Which of the following genes is associated with otofaciocervical syndrome according to DisGeNet but ,4,A,B,False,1,1,DbQA,train,moonshot/moonshot-v1-128k
+sft,"According to ClinVar, which of the following variants to the following sequence (bracketed by xml ta",4,A,C,False,1,1,DbQA,train,moonshot/moonshot-v1-128k
+sft,Which of the following genes is most likely contained in the gene set MP_INCREASED_LUNG_ADENOMA_INCI,4,B,B,True,3,3,DbQA,train,moonshot/moonshot-v1-128k
+sft,"According to ClinVar, which of the following sequences is most likely to be benign?",4,A,A,True,3,3,DbQA,train,moonshot/moonshot-v1-128k
+sft,"Which of the following genes is most likely contained in the gene set RB_P130_DN.V1_UP, which contai",4,D,C,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+sft,"According to ClinVar, which of the following variants to the following sequence (bracketed by xml ta",4,C,C,True,1,1,DbQA,train,moonshot/moonshot-v1-128k
+sft,"According to ClinVar, which of the following variants to the following sequence (bracketed by xml ta",4,D,C,False,1,1,DbQA,train,moonshot/moonshot-v1-128k
+sft,"According to ClinVar, which of the following variants to the following sequence (bracketed by xml ta",4,D,C,False,1,1,DbQA,train,moonshot/moonshot-v1-128k
+sft,Which of the following human genes is located at chr6q21 according to Ensembl Release 110?,4,B,D,False,1,1,DbQA,train,moonshot/moonshot-v1-128k
+sft,"Which of the following genes is most likely contained in the gene set GCNP_SHH_UP_EARLY.V1_DN, which",4,D,C,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+sft,Which of the following genes is most likely contained in the gene set MP_DECREASED_TUMOR_NECROSIS_FA,4,C,B,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+sft,"Which of the following genes is most likely contained in the gene set KRAS.DF.V1_DN, which contains ",4,A,C,False,1,1,DbQA,train,moonshot/moonshot-v1-128k
+sft,"According to ClinVar, which of the following sequences is most likely to contain a pathogenic varian",4,A,D,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+sft,Which of the following human genes is located at chr11q23 according to Ensembl Release 110?,4,C,C,True,1,1,DbQA,train,moonshot/moonshot-v1-128k
+sft,Which of the following genes is associated with Distal renal tubular acidosis according to DisGeNet ,4,B,B,True,1,1,DbQA,train,moonshot/moonshot-v1-128k
+sft,"According to ClinVar, which of the following sequences is most likely to be benign?",4,A,A,True,3,3,DbQA,train,moonshot/moonshot-v1-128k
+sft,"Which of the following genes is most likely contained in the gene set MP_DECREASED_TUMOR_LATENCY, wh",4,C,C,True,3,3,DbQA,train,moonshot/moonshot-v1-128k
+sft,Which of the following genes is most likely contained in the gene set MP_INCREASED_HISTIOCYTIC_SARCO,4,D,A,False,1,1,DbQA,train,moonshot/moonshot-v1-128k
+sft,Which of the following human genes is located at chr13q34 according to Ensembl Release 110?,4,B,A,False,1,1,DbQA,train,moonshot/moonshot-v1-128k
+sft,Which of the following genes is most likely contained in the gene set MP_INCREASED_OVARY_TUMOR_INCID,4,B,A,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+sft,Which of the following genes is associated with achromatopsia according to DisGeNet but not accordin,4,D,B,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+sft,"Which of the following genes is most likely contained in the gene set GLI1_UP.V1_UP, which contains ",4,C,C,True,1,1,DbQA,train,moonshot/moonshot-v1-128k
+sft,Which of the following genes is most likely contained in the gene set ERWIN_COHEN_PBMC_TC_83_AGE_18_,4,D,D,True,3,3,DbQA,train,moonshot/moonshot-v1-128k
+sft,"Which of the following genes is most likely contained in the gene set HINATA_NFKB_IMMU_INF, which co",4,A,A,True,3,3,DbQA,train,moonshot/moonshot-v1-128k
+sft,"According to ClinVar, which of the following sequences is most likely to be benign?",4,D,A,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+sft,Which of the following human genes is located at chr3p23 according to Ensembl Release 110?,4,A,C,False,1,1,DbQA,train,moonshot/moonshot-v1-128k
+sft,Which of the following human genes encodes a protein that is predicted to interact with the viral pr,4,B,B,True,1,1,DbQA,train,moonshot/moonshot-v1-128k
+sft,"Which of the following genes has a DIDO1 binding site located within its promoter region (-1000,+100",4,B,D,False,1,1,DbQA,train,moonshot/moonshot-v1-128k
+sft,"According to ClinVar, which of the following variants to the following sequence (bracketed by xml ta",4,B,B,True,1,1,DbQA,train,moonshot/moonshot-v1-128k
+sft,"According to ClinVar, which of the following variants to the following sequence (bracketed by xml ta",4,B,D,False,1,1,DbQA,train,moonshot/moonshot-v1-128k
+sft,"According to ClinVar, which of the following sequences is most likely to contain a pathogenic varian",4,B,D,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+sft,"According to ClinVar, which of the following sequences is most likely to contain a pathogenic varian",4,C,D,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+sft,Which of the following genes is most likely contained in the gene set LI_PBMC_MENACTRA_AGE_18_45YO_A,4,D,B,False,1,1,DbQA,train,moonshot/moonshot-v1-128k
+sft,"Which of the following genes is most likely contained in the gene set GLI1_UP.V1_DN, which contains ",4,A,D,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+sft,Which of the following genes is a computationally predicted human gene target of the miRNA MIR29B_1_,4,C,C,True,3,3,DbQA,train,moonshot/moonshot-v1-128k
+sft,"According to ClinVar, which of the following sequences is most likely to be benign?",4,D,A,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+sft,"Which of the following genes is most likely contained in the gene set RB_DN.V1_DN, which contains ge",4,B,C,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+sft,Which of the following genes is most likely contained in the gene set MP_INCREASED_B_CELL_DERIVED_LY,4,C,B,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+sft,"According to ClinVar, which of the following sequences is most likely to be benign?",4,C,A,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+sft,Which of the following human genes encodes a protein that is predicted to interact with the viral pr,4,B,B,True,1,1,DbQA,train,moonshot/moonshot-v1-128k
+sft,Which of the following genes is most likely contained in the gene set THAKAR_PBMC_INACTIVATED_INFLUE,4,A,D,False,3,3,DbQA,train,moonshot/moonshot-v1-128k
+naive_oracle,"According to ClinVar, which of the following variants to the following sequence (bracketed by xml ta",4,D,B,False,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"Which of the following genes has a ZNF274 binding site located within its promoter region (-1000,+10",4,B,A,False,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"According to ClinVar, which of the following variants to the following sequence (bracketed by xml ta",4,D,B,False,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"According to ClinVar, which of the following sequences is most likely to contain a pathogenic varian",4,A,C,False,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Which of the following genes is a computationally predicted human gene target of the miRNA MIR4521 a,4,D,A,False,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"According to ClinVar, which of the following variants to the following sequence (bracketed by xml ta",4,C,B,False,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"According to ClinVar, which of the following variants to the following sequence (bracketed by xml ta",4,A,B,False,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Which of the following human genes is located at chr13q21 according to Ensembl Release 110?,4,A,B,False,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Which of the following human genes encodes a protein that is predicted to interact with the viral pr,4,C,C,True,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Which of the following genes is associated with otofaciocervical syndrome according to DisGeNet but ,4,A,B,False,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"According to ClinVar, which of the following variants to the following sequence (bracketed by xml ta",4,A,D,False,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Which of the following genes is most likely contained in the gene set MP_INCREASED_LUNG_ADENOMA_INCI,4,B,B,True,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"According to ClinVar, which of the following sequences is most likely to be benign?",4,A,B,False,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"Which of the following genes is most likely contained in the gene set RB_P130_DN.V1_UP, which contai",4,D,C,False,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"According to ClinVar, which of the following variants to the following sequence (bracketed by xml ta",4,C,C,True,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"According to ClinVar, which of the following variants to the following sequence (bracketed by xml ta",4,D,A,False,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"According to ClinVar, which of the following variants to the following sequence (bracketed by xml ta",4,D,B,False,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Which of the following human genes is located at chr6q21 according to Ensembl Release 110?,4,B,D,False,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"Which of the following genes is most likely contained in the gene set GCNP_SHH_UP_EARLY.V1_DN, which",4,D,A,False,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Which of the following genes is most likely contained in the gene set MP_DECREASED_TUMOR_NECROSIS_FA,4,C,C,True,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"Which of the following genes is most likely contained in the gene set KRAS.DF.V1_DN, which contains ",4,A,A,True,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"According to ClinVar, which of the following sequences is most likely to contain a pathogenic varian",4,A,C,False,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Which of the following human genes is located at chr11q23 according to Ensembl Release 110?,4,C,C,True,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Which of the following genes is associated with Distal renal tubular acidosis according to DisGeNet ,4,B,B,True,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"According to ClinVar, which of the following sequences is most likely to be benign?",4,A,A,True,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"Which of the following genes is most likely contained in the gene set MP_DECREASED_TUMOR_LATENCY, wh",4,C,C,True,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Which of the following genes is most likely contained in the gene set MP_INCREASED_HISTIOCYTIC_SARCO,4,D,A,False,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Which of the following human genes is located at chr13q34 according to Ensembl Release 110?,4,B,B,True,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Which of the following genes is most likely contained in the gene set MP_INCREASED_OVARY_TUMOR_INCID,4,B,B,True,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Which of the following genes is associated with achromatopsia according to DisGeNet but not accordin,4,D,C,False,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"Which of the following genes is most likely contained in the gene set GLI1_UP.V1_UP, which contains ",4,C,C,True,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Which of the following genes is most likely contained in the gene set ERWIN_COHEN_PBMC_TC_83_AGE_18_,4,D,B,False,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"Which of the following genes is most likely contained in the gene set HINATA_NFKB_IMMU_INF, which co",4,A,A,True,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"According to ClinVar, which of the following sequences is most likely to be benign?",4,D,D,True,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Which of the following human genes is located at chr3p23 according to Ensembl Release 110?,4,A,C,False,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Which of the following human genes encodes a protein that is predicted to interact with the viral pr,4,B,B,True,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"Which of the following genes has a DIDO1 binding site located within its promoter region (-1000,+100",4,B,A,False,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"According to ClinVar, which of the following variants to the following sequence (bracketed by xml ta",4,B,B,True,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"According to ClinVar, which of the following variants to the following sequence (bracketed by xml ta",4,B,B,True,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"According to ClinVar, which of the following sequences is most likely to contain a pathogenic varian",4,B,A,False,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"According to ClinVar, which of the following sequences is most likely to contain a pathogenic varian",4,C,B,False,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Which of the following genes is most likely contained in the gene set LI_PBMC_MENACTRA_AGE_18_45YO_A,4,D,A,False,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"Which of the following genes is most likely contained in the gene set GLI1_UP.V1_DN, which contains ",4,A,B,False,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Which of the following genes is a computationally predicted human gene target of the miRNA MIR29B_1_,4,C,C,True,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"According to ClinVar, which of the following sequences is most likely to be benign?",4,D,B,False,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"Which of the following genes is most likely contained in the gene set RB_DN.V1_DN, which contains ge",4,B,B,True,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Which of the following genes is most likely contained in the gene set MP_INCREASED_B_CELL_DERIVED_LY,4,C,B,False,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"According to ClinVar, which of the following sequences is most likely to be benign?",4,C,B,False,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Which of the following human genes encodes a protein that is predicted to interact with the viral pr,4,B,A,False,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Which of the following genes is most likely contained in the gene set THAKAR_PBMC_INACTIVATED_INFLUE,4,A,D,False,0,0,DbQA,train,moonshot/kimi-k2-0711-preview
+naive,What is the source of the non-specific effect observed for jAspSnFR3.mRuby3?,4,A,D,False,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,What is the cytoplasm biovolume of 4.27-mm Ca. T. magnifica cell ?,4,A,C,False,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,Which bioconjugation system is used to attach the INT tag to AAVs in the Vault AAV delivery system?,6,F,A,False,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,Which of the following processes are impacted by the S118L mutation of the potassium channel Kir6.2 ,4,D,D,True,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,When a large excess of membrane protein substrate (Vamp2) is added to the wild-type Get3/4/5 chapero,5,C,D,False,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,Which pathway(s) is primarily responsible for translation initiation of multitail mRNAs?,5,C,E,False,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,When using protein language models to predict the effect of mutations in fitness of adeno-associated,5,C,E,False,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,Where does Rv2780 localize in macrophages derived from mice that are infected with Mycobacterium tub,5,D,D,True,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,What is the contact probability of active promoters with the nearest topologically associated domain,4,A,C,False,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,Grafting ECL3 region from adenosine A3 receptor A3AR onto A2AAR does what to the efficacy of binding,4,C,C,True,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,"In zebrafish embryos with homozygous leukolysin knockout, defects in angiogenesis can be rescued by ",5,A,E,False,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,How long do mouse neurons survive following CRISPR inactivation of HSPA5?,5,A,E,False,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,"In Arabidopsis, which of the following 20 S proteasome subunits has CWC15 not been shown to interact",4,D,D,True,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,"For the channelrhodopsin found in Hyphochytrium catenoides (HcKCR1), the homology based structure pr",4,A,B,False,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,How many putative G4-forming sequences are located within the human gene TMPRSS2?,8,C,B,False,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,Optogenetic inactivation of BNST AVP cells in mice leads to what kind of change in social communicat,4,B,A,False,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,How many clades of adenosine deaminases are there when grouped according to structure-based clusteri,5,C,E,False,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,Which three residues with evolutionary divergence in the G domains of RAS isoforms also impose selec,5,A,C,False,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,Does targeting sgRNAs to coding strands or template strands in gene bodies lead to higher effect siz,2,A,A,True,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,Which of these glycoRNAs does NOT show an increase in M0 macrophages upon stimulation with LPS?,4,D,D,True,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,What is the affinity constant of Medicago truncatula MtNCC1 binding to Cu+?,4,C,B,False,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,Which of the following training characteristics within the target brain region could explain inter i,4,A,D,False,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,Which over-the-counter antihistamine has been found to be as effective as anti-VISTA antibodies in p,4,D,D,True,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,"I am designing peptide-guided LNPs for delivery to the retina, and am using PEG-maleimide to attach ",4,A,B,False,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,"In pre-commitment myeloid progenitor cells, for how many hours can estrogen be withdrawn before the ",4,B,B,True,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,Which of the following genes has been shown to be localized to granule cells in the cerebellum that ,4,C,C,True,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,Which of the following viscoelastic properties is specific to the nuclei and cytoplasm of immortaliz,4,C,C,True,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,Which transcription factor has been found to be enriched in heart and skeletal muscle of Rattus norv,5,E,E,True,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,Which of the following ribosomal RNA modification enzymes have been found to promote large ribosomal,4,B,B,True,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,"Among Cas9-disrupted loci in human neural stem cells, what fraction of disruption phenotypes were ap",6,E,B,False,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,When HeLa cells that express galectin-3-GFP are infected with a T6SS-5-negative strain of B. thailan,3,C,A,False,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,Which of the following proteins can be used to identify Post-AIRE mTECs?,6,E,E,True,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,The human proteasome core subunit α6 can functionally replace a knockout of it's yeast ortholog when,4,B,B,True,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,Which of the following designed DNA editors has the highest homology directed repair (HDR) efficienc,4,C,C,True,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,What is the mechanism for expression of the EPRS1(N1) form of EPRS1 in humans?,3,B,A,False,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,What method was used to demonstrate that the enzyme PafA is stable after incubation with 4M urea for,4,B,B,True,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,Which of the following has enriched nuclear expression in TRAF3 loss of function diffuse large B cel,4,C,D,False,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,What cellular feature displays the greatest difference in morphology between apoptotic and control c,4,C,B,False,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,Which category of gene is most common in the genomes of Borgs?,4,B,D,False,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,What fraction of octopaminergic neurons in the mushroom body receive input from all sensory modaliti,6,A,B,False,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,"Relative to wild type zebrafish embryos, those with Kif9 knocked down display what ciliary phenotype",4,B,B,True,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,Disruption of MTF1 expression in Chlamydomonas has what effect on the photosynthetic machinery?,4,C,C,True,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,What is the effect of elevated Rpn14 levels on turnover of phophorylated αsyn in yeast?,3,C,B,False,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,Which symptoms of COVID-19 are associated with the highest levels of KIR+ CD8+ T cells?,4,A,C,False,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,Active olfactory receptor genes increase their contacts with greek island regions by what factor in ,5,D,A,False,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,Which poly(A) oligo(s) demonstrates highest resistance to RNA degredation?,6,D,D,True,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,Which of the following mutations in yeast Pbs2 increases its interaction with SH3?,6,B,D,False,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,Which of these ions had the strongest enhancing effect on the cleavage activity of endonuclease R.Dr,5,E,D,False,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,"Does the protein encoded by TDRD1 have symmetrical or asymmetrical dimethylarginine modifications, o",3,C,B,False,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+naive,How many phosphorylation sites see significant regulation in murine brown adipocytes when treated wi,5,A,B,False,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,What is the source of the non-specific effect observed for jAspSnFR3.mRuby3?,4,A,D,False,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,What is the cytoplasm biovolume of 4.27-mm Ca. T. magnifica cell ?,4,A,B,False,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,Which bioconjugation system is used to attach the INT tag to AAVs in the Vault AAV delivery system?,6,F,A,False,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,Which of the following processes are impacted by the S118L mutation of the potassium channel Kir6.2 ,4,D,D,True,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,When a large excess of membrane protein substrate (Vamp2) is added to the wild-type Get3/4/5 chapero,5,C,A,False,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,Which pathway(s) is primarily responsible for translation initiation of multitail mRNAs?,5,C,E,False,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,When using protein language models to predict the effect of mutations in fitness of adeno-associated,5,C,E,False,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,Where does Rv2780 localize in macrophages derived from mice that are infected with Mycobacterium tub,5,D,D,True,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,What is the contact probability of active promoters with the nearest topologically associated domain,4,A,C,False,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,Grafting ECL3 region from adenosine A3 receptor A3AR onto A2AAR does what to the efficacy of binding,4,C,C,True,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,"In zebrafish embryos with homozygous leukolysin knockout, defects in angiogenesis can be rescued by ",5,A,C,False,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,How long do mouse neurons survive following CRISPR inactivation of HSPA5?,5,A,E,False,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,"In Arabidopsis, which of the following 20 S proteasome subunits has CWC15 not been shown to interact",4,D,D,True,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,"For the channelrhodopsin found in Hyphochytrium catenoides (HcKCR1), the homology based structure pr",4,A,B,False,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,How many putative G4-forming sequences are located within the human gene TMPRSS2?,8,C,B,False,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,Optogenetic inactivation of BNST AVP cells in mice leads to what kind of change in social communicat,4,B,A,False,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,How many clades of adenosine deaminases are there when grouped according to structure-based clusteri,5,C,E,False,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,Which three residues with evolutionary divergence in the G domains of RAS isoforms also impose selec,5,A,C,False,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,Does targeting sgRNAs to coding strands or template strands in gene bodies lead to higher effect siz,2,A,A,True,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,Which of these glycoRNAs does NOT show an increase in M0 macrophages upon stimulation with LPS?,4,D,D,True,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,What is the affinity constant of Medicago truncatula MtNCC1 binding to Cu+?,4,C,B,False,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,Which of the following training characteristics within the target brain region could explain inter i,4,A,B,False,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,Which over-the-counter antihistamine has been found to be as effective as anti-VISTA antibodies in p,4,D,D,True,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,"I am designing peptide-guided LNPs for delivery to the retina, and am using PEG-maleimide to attach ",4,A,B,False,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,"In pre-commitment myeloid progenitor cells, for how many hours can estrogen be withdrawn before the ",4,B,B,True,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,Which of the following genes has been shown to be localized to granule cells in the cerebellum that ,4,C,C,True,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,Which of the following viscoelastic properties is specific to the nuclei and cytoplasm of immortaliz,4,C,C,True,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,Which transcription factor has been found to be enriched in heart and skeletal muscle of Rattus norv,5,E,E,True,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,Which of the following ribosomal RNA modification enzymes have been found to promote large ribosomal,4,B,B,True,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,"Among Cas9-disrupted loci in human neural stem cells, what fraction of disruption phenotypes were ap",6,E,B,False,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,When HeLa cells that express galectin-3-GFP are infected with a T6SS-5-negative strain of B. thailan,3,C,B,False,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,Which of the following proteins can be used to identify Post-AIRE mTECs?,6,E,E,True,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,The human proteasome core subunit α6 can functionally replace a knockout of it's yeast ortholog when,4,B,B,True,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,Which of the following designed DNA editors has the highest homology directed repair (HDR) efficienc,4,C,C,True,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,What is the mechanism for expression of the EPRS1(N1) form of EPRS1 in humans?,3,B,A,False,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,What method was used to demonstrate that the enzyme PafA is stable after incubation with 4M urea for,4,B,B,True,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,Which of the following has enriched nuclear expression in TRAF3 loss of function diffuse large B cel,4,C,D,False,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,What cellular feature displays the greatest difference in morphology between apoptotic and control c,4,C,B,False,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,Which category of gene is most common in the genomes of Borgs?,4,B,D,False,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,What fraction of octopaminergic neurons in the mushroom body receive input from all sensory modaliti,6,A,C,False,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,"Relative to wild type zebrafish embryos, those with Kif9 knocked down display what ciliary phenotype",4,B,B,True,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,Disruption of MTF1 expression in Chlamydomonas has what effect on the photosynthetic machinery?,4,C,C,True,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,What is the effect of elevated Rpn14 levels on turnover of phophorylated αsyn in yeast?,3,C,B,False,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,Which symptoms of COVID-19 are associated with the highest levels of KIR+ CD8+ T cells?,4,A,C,False,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,Active olfactory receptor genes increase their contacts with greek island regions by what factor in ,5,D,B,False,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,Which poly(A) oligo(s) demonstrates highest resistance to RNA degredation?,6,D,D,True,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,Which of the following mutations in yeast Pbs2 increases its interaction with SH3?,6,B,D,False,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,Which of these ions had the strongest enhancing effect on the cleavage activity of endonuclease R.Dr,5,E,E,True,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,"Does the protein encoded by TDRD1 have symmetrical or asymmetrical dimethylarginine modifications, o",3,C,C,True,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+fixed_k3,How many phosphorylation sites see significant regulation in murine brown adipocytes when treated wi,5,A,C,False,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+sft,What is the source of the non-specific effect observed for jAspSnFR3.mRuby3?,4,A,C,False,1,1,LitQA2,train,moonshot/moonshot-v1-128k
+sft,What is the cytoplasm biovolume of 4.27-mm Ca. T. magnifica cell ?,4,A,A,True,1,1,LitQA2,train,moonshot/moonshot-v1-128k
+sft,Which bioconjugation system is used to attach the INT tag to AAVs in the Vault AAV delivery system?,6,F,D,False,1,1,LitQA2,train,moonshot/moonshot-v1-128k
+sft,Which of the following processes are impacted by the S118L mutation of the potassium channel Kir6.2 ,4,D,D,True,1,1,LitQA2,train,moonshot/moonshot-v1-128k
+sft,When a large excess of membrane protein substrate (Vamp2) is added to the wild-type Get3/4/5 chapero,5,C,A,False,1,1,LitQA2,train,moonshot/moonshot-v1-128k
+sft,Which pathway(s) is primarily responsible for translation initiation of multitail mRNAs?,5,C,E,False,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+sft,When using protein language models to predict the effect of mutations in fitness of adeno-associated,5,C,E,False,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+sft,Where does Rv2780 localize in macrophages derived from mice that are infected with Mycobacterium tub,5,D,D,True,1,1,LitQA2,train,moonshot/moonshot-v1-128k
+sft,What is the contact probability of active promoters with the nearest topologically associated domain,4,A,C,False,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+sft,Grafting ECL3 region from adenosine A3 receptor A3AR onto A2AAR does what to the efficacy of binding,4,C,C,True,1,1,LitQA2,train,moonshot/moonshot-v1-128k
+sft,"In zebrafish embryos with homozygous leukolysin knockout, defects in angiogenesis can be rescued by ",5,A,E,False,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+sft,How long do mouse neurons survive following CRISPR inactivation of HSPA5?,5,A,E,False,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+sft,"In Arabidopsis, which of the following 20 S proteasome subunits has CWC15 not been shown to interact",4,D,D,True,1,1,LitQA2,train,moonshot/moonshot-v1-128k
+sft,"For the channelrhodopsin found in Hyphochytrium catenoides (HcKCR1), the homology based structure pr",4,A,D,False,1,1,LitQA2,train,moonshot/moonshot-v1-128k
+sft,How many putative G4-forming sequences are located within the human gene TMPRSS2?,8,C,B,False,1,1,LitQA2,train,moonshot/moonshot-v1-128k
+sft,Optogenetic inactivation of BNST AVP cells in mice leads to what kind of change in social communicat,4,B,A,False,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+sft,How many clades of adenosine deaminases are there when grouped according to structure-based clusteri,5,C,E,False,1,1,LitQA2,train,moonshot/moonshot-v1-128k
+sft,Which three residues with evolutionary divergence in the G domains of RAS isoforms also impose selec,5,A,C,False,1,1,LitQA2,train,moonshot/moonshot-v1-128k
+sft,Does targeting sgRNAs to coding strands or template strands in gene bodies lead to higher effect siz,2,A,A,True,1,1,LitQA2,train,moonshot/moonshot-v1-128k
+sft,Which of these glycoRNAs does NOT show an increase in M0 macrophages upon stimulation with LPS?,4,D,D,True,1,1,LitQA2,train,moonshot/moonshot-v1-128k
+sft,What is the affinity constant of Medicago truncatula MtNCC1 binding to Cu+?,4,C,B,False,1,1,LitQA2,train,moonshot/moonshot-v1-128k
+sft,Which of the following training characteristics within the target brain region could explain inter i,4,A,D,False,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+sft,Which over-the-counter antihistamine has been found to be as effective as anti-VISTA antibodies in p,4,D,D,True,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+sft,"I am designing peptide-guided LNPs for delivery to the retina, and am using PEG-maleimide to attach ",4,A,B,False,0,0,LitQA2,train,moonshot/moonshot-v1-128k
+sft,"In pre-commitment myeloid progenitor cells, for how many hours can estrogen be withdrawn before the ",4,B,B,True,1,1,LitQA2,train,moonshot/moonshot-v1-128k
+sft,Which of the following genes has been shown to be localized to granule cells in the cerebellum that ,4,C,C,True,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+sft,Which of the following viscoelastic properties is specific to the nuclei and cytoplasm of immortaliz,4,C,C,True,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+sft,Which transcription factor has been found to be enriched in heart and skeletal muscle of Rattus norv,5,E,E,True,1,1,LitQA2,train,moonshot/moonshot-v1-128k
+sft,Which of the following ribosomal RNA modification enzymes have been found to promote large ribosomal,4,B,B,True,1,1,LitQA2,train,moonshot/moonshot-v1-128k
+sft,"Among Cas9-disrupted loci in human neural stem cells, what fraction of disruption phenotypes were ap",6,E,B,False,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+sft,When HeLa cells that express galectin-3-GFP are infected with a T6SS-5-negative strain of B. thailan,3,C,B,False,1,1,LitQA2,train,moonshot/moonshot-v1-128k
+sft,Which of the following proteins can be used to identify Post-AIRE mTECs?,6,E,E,True,1,1,LitQA2,train,moonshot/moonshot-v1-128k
+sft,The human proteasome core subunit α6 can functionally replace a knockout of it's yeast ortholog when,4,B,B,True,1,1,LitQA2,train,moonshot/moonshot-v1-128k
+sft,Which of the following designed DNA editors has the highest homology directed repair (HDR) efficienc,4,C,C,True,1,1,LitQA2,train,moonshot/moonshot-v1-128k
+sft,What is the mechanism for expression of the EPRS1(N1) form of EPRS1 in humans?,3,B,A,False,1,1,LitQA2,train,moonshot/moonshot-v1-128k
+sft,What method was used to demonstrate that the enzyme PafA is stable after incubation with 4M urea for,4,B,B,True,1,1,LitQA2,train,moonshot/moonshot-v1-128k
+sft,Which of the following has enriched nuclear expression in TRAF3 loss of function diffuse large B cel,4,C,D,False,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+sft,What cellular feature displays the greatest difference in morphology between apoptotic and control c,4,C,B,False,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+sft,Which category of gene is most common in the genomes of Borgs?,4,B,B,True,1,1,LitQA2,train,moonshot/moonshot-v1-128k
+sft,What fraction of octopaminergic neurons in the mushroom body receive input from all sensory modaliti,6,A,C,False,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+sft,"Relative to wild type zebrafish embryos, those with Kif9 knocked down display what ciliary phenotype",4,B,B,True,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+sft,Disruption of MTF1 expression in Chlamydomonas has what effect on the photosynthetic machinery?,4,C,C,True,1,1,LitQA2,train,moonshot/moonshot-v1-128k
+sft,What is the effect of elevated Rpn14 levels on turnover of phophorylated αsyn in yeast?,3,C,B,False,1,1,LitQA2,train,moonshot/moonshot-v1-128k
+sft,Which symptoms of COVID-19 are associated with the highest levels of KIR+ CD8+ T cells?,4,A,C,False,1,1,LitQA2,train,moonshot/moonshot-v1-128k
+sft,Active olfactory receptor genes increase their contacts with greek island regions by what factor in ,5,D,B,False,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+sft,Which poly(A) oligo(s) demonstrates highest resistance to RNA degredation?,6,D,D,True,1,1,LitQA2,train,moonshot/moonshot-v1-128k
+sft,Which of the following mutations in yeast Pbs2 increases its interaction with SH3?,6,B,D,False,1,1,LitQA2,train,moonshot/moonshot-v1-128k
+sft,Which of these ions had the strongest enhancing effect on the cleavage activity of endonuclease R.Dr,5,E,D,False,1,1,LitQA2,train,moonshot/moonshot-v1-128k
+sft,"Does the protein encoded by TDRD1 have symmetrical or asymmetrical dimethylarginine modifications, o",3,C,C,True,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+sft,How many phosphorylation sites see significant regulation in murine brown adipocytes when treated wi,5,A,C,False,3,3,LitQA2,train,moonshot/moonshot-v1-128k
+naive_oracle,What is the source of the non-specific effect observed for jAspSnFR3.mRuby3?,4,A,D,False,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,What is the cytoplasm biovolume of 4.27-mm Ca. T. magnifica cell ?,4,A,D,False,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Which bioconjugation system is used to attach the INT tag to AAVs in the Vault AAV delivery system?,6,F,C,False,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Which of the following processes are impacted by the S118L mutation of the potassium channel Kir6.2 ,4,D,A,False,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,When a large excess of membrane protein substrate (Vamp2) is added to the wild-type Get3/4/5 chapero,5,C,C,True,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Which pathway(s) is primarily responsible for translation initiation of multitail mRNAs?,5,C,A,False,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,When using protein language models to predict the effect of mutations in fitness of adeno-associated,5,C,A,False,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Where does Rv2780 localize in macrophages derived from mice that are infected with Mycobacterium tub,5,D,D,True,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,What is the contact probability of active promoters with the nearest topologically associated domain,4,A,B,False,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Grafting ECL3 region from adenosine A3 receptor A3AR onto A2AAR does what to the efficacy of binding,4,C,A,False,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"In zebrafish embryos with homozygous leukolysin knockout, defects in angiogenesis can be rescued by ",5,A,D,False,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,How long do mouse neurons survive following CRISPR inactivation of HSPA5?,5,A,C,False,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"In Arabidopsis, which of the following 20 S proteasome subunits has CWC15 not been shown to interact",4,D,C,False,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"For the channelrhodopsin found in Hyphochytrium catenoides (HcKCR1), the homology based structure pr",4,A,B,False,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,How many putative G4-forming sequences are located within the human gene TMPRSS2?,8,C,B,False,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Optogenetic inactivation of BNST AVP cells in mice leads to what kind of change in social communicat,4,B,A,False,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,How many clades of adenosine deaminases are there when grouped according to structure-based clusteri,5,C,E,False,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Which three residues with evolutionary divergence in the G domains of RAS isoforms also impose selec,5,A,A,True,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Does targeting sgRNAs to coding strands or template strands in gene bodies lead to higher effect siz,2,A,B,False,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Which of these glycoRNAs does NOT show an increase in M0 macrophages upon stimulation with LPS?,4,D,B,False,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,What is the affinity constant of Medicago truncatula MtNCC1 binding to Cu+?,4,C,B,False,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Which of the following training characteristics within the target brain region could explain inter i,4,A,D,False,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Which over-the-counter antihistamine has been found to be as effective as anti-VISTA antibodies in p,4,D,A,False,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"I am designing peptide-guided LNPs for delivery to the retina, and am using PEG-maleimide to attach ",4,A,C,False,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"In pre-commitment myeloid progenitor cells, for how many hours can estrogen be withdrawn before the ",4,B,D,False,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Which of the following genes has been shown to be localized to granule cells in the cerebellum that ,4,C,B,False,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Which of the following viscoelastic properties is specific to the nuclei and cytoplasm of immortaliz,4,C,B,False,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Which transcription factor has been found to be enriched in heart and skeletal muscle of Rattus norv,5,E,E,True,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Which of the following ribosomal RNA modification enzymes have been found to promote large ribosomal,4,B,B,True,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"Among Cas9-disrupted loci in human neural stem cells, what fraction of disruption phenotypes were ap",6,E,C,False,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,When HeLa cells that express galectin-3-GFP are infected with a T6SS-5-negative strain of B. thailan,3,C,A,False,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Which of the following proteins can be used to identify Post-AIRE mTECs?,6,E,D,False,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,The human proteasome core subunit α6 can functionally replace a knockout of it's yeast ortholog when,4,B,B,True,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Which of the following designed DNA editors has the highest homology directed repair (HDR) efficienc,4,C,A,False,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,What is the mechanism for expression of the EPRS1(N1) form of EPRS1 in humans?,3,B,A,False,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,What method was used to demonstrate that the enzyme PafA is stable after incubation with 4M urea for,4,B,B,True,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Which of the following has enriched nuclear expression in TRAF3 loss of function diffuse large B cel,4,C,B,False,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,What cellular feature displays the greatest difference in morphology between apoptotic and control c,4,C,C,True,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Which category of gene is most common in the genomes of Borgs?,4,B,C,False,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,What fraction of octopaminergic neurons in the mushroom body receive input from all sensory modaliti,6,A,B,False,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"Relative to wild type zebrafish embryos, those with Kif9 knocked down display what ciliary phenotype",4,B,B,True,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Disruption of MTF1 expression in Chlamydomonas has what effect on the photosynthetic machinery?,4,C,C,True,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,What is the effect of elevated Rpn14 levels on turnover of phophorylated αsyn in yeast?,3,C,B,False,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Which symptoms of COVID-19 are associated with the highest levels of KIR+ CD8+ T cells?,4,A,C,False,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Active olfactory receptor genes increase their contacts with greek island regions by what factor in ,5,D,D,True,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Which poly(A) oligo(s) demonstrates highest resistance to RNA degredation?,6,D,D,True,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Which of the following mutations in yeast Pbs2 increases its interaction with SH3?,6,B,D,False,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Which of these ions had the strongest enhancing effect on the cleavage activity of endonuclease R.Dr,5,E,D,False,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"Does the protein encoded by TDRD1 have symmetrical or asymmetrical dimethylarginine modifications, o",3,C,B,False,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive_oracle,How many phosphorylation sites see significant regulation in murine brown adipocytes when treated wi,5,A,B,False,0,0,LitQA2,train,moonshot/kimi-k2-0711-preview
+naive,You complete the protocol as listed but notice low count numbers during FACS. Which of the following,4,A,D,False,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,"While performing the listed protocol, you obtain no colonies in step 9. Which of the following may r",4,D,D,True,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,"When looking at the crystals, you find that the crystals have a different shape to the described str",4,B,C,False,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,After culturing the iPSCs you notice you have very little yield of the cells. What could you do to i,4,B,D,False,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,You do phenotyping and realise that you do not grow many Bordetella species . What could you do to i,5,E,C,False,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,"After performing RNA fragmentation in Step 27, you notice that you have many fewer fragments than ex",4,C,D,False,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,You notice that amnions are not well disaggergated. What possible step could you do to improve the a,4,C,D,False,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,"While performing step 9 of the listed protocol, you notice low confluency. Which of the following st",4,B,B,True,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,I tried to generate cerebral organoids from human induced pluripotent stem cells following this prot,5,B,D,False,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,In Step 7 after collecting the bacteria in a centrifuge you notice you have a low yield of bacteria.,4,C,C,True,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,"I am attempting to isolate T-cells from a wider population of amnion cells using the CD45 marker, by",4,B,B,True,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,After completing the listed protocol you notice low PBMC counts. Which of the following may address ,4,C,C,True,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,"After completing the listed protocol, you notice low transfection efficiency. Which of the following",4,D,D,True,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,"After precipitating the RNA in step 16, you notice you have very little RNA. What could you do to im",5,E,B,False,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,There is a mistake in the protocol that led to no RNA being detected during the RNA quantification u,4,A,A,True,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,"When to taking pictures of the tissues of interest in step 17, you notice that there is large amount",5,A,C,False,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,You notice when looking at the organoids histologically that many are damaged and did not grow well.,5,E,E,True,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,Which of the following changes would result in an improved purification of the protein product?,4,A,A,True,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,"While performing step 17 of the listed protocol, you are unable to resuspend the pellet. Which of th",4,B,C,False,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,Detection of ubiquitylation would most directly be increased with the addition of this compound duri,4,C,C,True,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,"After completing the protocol as listed, low or no cDNA is eluted. Which of the following steps may ",4,B,D,False,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,"During step 75 of the listed protocol, you notice a low number of adherent cells. Which of the follo",5,B,B,True,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,After performing histochemistry you notice suboptimal staining. What you could you do to improve the,4,B,B,True,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,"I am following this protocol to lipid-mediated transfect my iPSCs. In the step 10, 24hr after transf",5,C,C,True,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,"While performing this protocol, you realize you have low RNA concentration at step 18. Which of the ",4,B,B,True,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,After completing the protocol and sending the plasmid for sequencing you notice many errors in the p,4,D,C,False,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,You notice low efficiency in downstream steps using RNA prepared with the listed protocol. Which of ,4,D,B,False,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,"Before completing Part 3, you look at the organoids and notice that the are very few organoids. What",5,D,D,True,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,You perform flow cytometry analysis and notice that you do not have many cells in the anion cell sus,4,B,C,False,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,"During RNA extraction of amnion cells with TRIzol, the upper aqueous phase didn't separate properly.",5,C,B,False,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,You test the induction and notice that the yield is suboptimal. What could you do to improve in Part,5,D,E,False,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,"During the incubation in step 3, logarithmic phase is rapidly achieved suggesting insufficient growt",4,B,B,True,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,The protocol contains several errors that generate bad quality tissue with non-reliable marker stain,6,A,C,False,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,I needed to obtain enough organoids to infect them with lentivirus mixture to deliver the Tet-activa,4,C,D,False,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,"When measuring RNA final concentration at 260/280, the outcome is a very low amount RNA. Which step ",6,F,E,False,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,"After performing the listed protocol, a positive control suggests additional or unclean reads. Which",4,D,C,False,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,"Following this protocol, Eosin staining is not accurate, different shades of pink cannot be detected",6,C,C,True,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,An error in this protocol has led to reduced signal in the western blot experiment. What could be ch,4,B,A,False,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,I notice that after looking at the tissue histologically that a large number of the cells have been ,5,B,E,False,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,"After completing the listed protocol, you notice a noisy absorbance reading. What steps could improv",4,D,C,False,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,"After completing the protocol as listed, colonies grow in patterns instead of isolated colonies. Whi",4,C,A,False,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,"While performing the listed protocol, you notice slower than expected cell growth. Which of the foll",4,A,A,True,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,"After performing RNA isolation, you notice that you have isolated very little RNA. What could to inc",4,D,D,True,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,You notice that the RNA is degraded and of poor quality. What could you do to improve the quality of,4,B,B,True,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,"While performing the listed protocol, you obtain low yields of RNA in step 20. Which of the followin",4,D,B,False,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,"After repeating the list protocol, you notice low yields. Which of the following will improve your y",4,A,D,False,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,Given the lack of a wash step between the block step and primary antibody incubation in the protocol,4,C,C,True,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,"While performing the listed protocol, you obtain no colonies. Which of the following may resolve thi",4,D,B,False,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,You find that there is high breakdown of the murine tissues when examining histologically. What step,4,A,B,False,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive,When looking at the monosodium crystals you find that they are too small in size. What step could yo,4,D,D,True,0,0,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,You complete the protocol as listed but notice low count numbers during FACS. Which of the following,4,A,D,False,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"While performing the listed protocol, you obtain no colonies in step 9. Which of the following may r",4,D,D,True,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"When looking at the crystals, you find that the crystals have a different shape to the described str",4,B,B,True,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,After culturing the iPSCs you notice you have very little yield of the cells. What could you do to i,4,B,B,True,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,You do phenotyping and realise that you do not grow many Bordetella species . What could you do to i,5,E,E,True,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"After performing RNA fragmentation in Step 27, you notice that you have many fewer fragments than ex",4,C,D,False,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,You notice that amnions are not well disaggergated. What possible step could you do to improve the a,4,C,D,False,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"While performing step 9 of the listed protocol, you notice low confluency. Which of the following st",4,B,B,True,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,I tried to generate cerebral organoids from human induced pluripotent stem cells following this prot,5,B,D,False,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,In Step 7 after collecting the bacteria in a centrifuge you notice you have a low yield of bacteria.,4,C,C,True,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"I am attempting to isolate T-cells from a wider population of amnion cells using the CD45 marker, by",4,B,B,True,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,After completing the listed protocol you notice low PBMC counts. Which of the following may address ,4,C,C,True,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"After completing the listed protocol, you notice low transfection efficiency. Which of the following",4,D,D,True,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"After precipitating the RNA in step 16, you notice you have very little RNA. What could you do to im",5,E,B,False,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,There is a mistake in the protocol that led to no RNA being detected during the RNA quantification u,4,A,A,True,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"When to taking pictures of the tissues of interest in step 17, you notice that there is large amount",5,A,C,False,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,You notice when looking at the organoids histologically that many are damaged and did not grow well.,5,E,E,True,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,Which of the following changes would result in an improved purification of the protein product?,4,A,A,True,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"While performing step 17 of the listed protocol, you are unable to resuspend the pellet. Which of th",4,B,B,True,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,Detection of ubiquitylation would most directly be increased with the addition of this compound duri,4,C,C,True,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"After completing the protocol as listed, low or no cDNA is eluted. Which of the following steps may ",4,B,D,False,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"During step 75 of the listed protocol, you notice a low number of adherent cells. Which of the follo",5,B,C,False,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,After performing histochemistry you notice suboptimal staining. What you could you do to improve the,4,B,B,True,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"I am following this protocol to lipid-mediated transfect my iPSCs. In the step 10, 24hr after transf",5,C,C,True,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"While performing this protocol, you realize you have low RNA concentration at step 18. Which of the ",4,B,D,False,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,After completing the protocol and sending the plasmid for sequencing you notice many errors in the p,4,D,C,False,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,You notice low efficiency in downstream steps using RNA prepared with the listed protocol. Which of ,4,D,B,False,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"Before completing Part 3, you look at the organoids and notice that the are very few organoids. What",5,D,D,True,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,You perform flow cytometry analysis and notice that you do not have many cells in the anion cell sus,4,B,D,False,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"During RNA extraction of amnion cells with TRIzol, the upper aqueous phase didn't separate properly.",5,C,B,False,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,You test the induction and notice that the yield is suboptimal. What could you do to improve in Part,5,D,D,True,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"During the incubation in step 3, logarithmic phase is rapidly achieved suggesting insufficient growt",4,B,B,True,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,The protocol contains several errors that generate bad quality tissue with non-reliable marker stain,6,A,C,False,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,I needed to obtain enough organoids to infect them with lentivirus mixture to deliver the Tet-activa,4,C,D,False,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"When measuring RNA final concentration at 260/280, the outcome is a very low amount RNA. Which step ",6,F,F,True,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"After performing the listed protocol, a positive control suggests additional or unclean reads. Which",4,D,D,True,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"Following this protocol, Eosin staining is not accurate, different shades of pink cannot be detected",6,C,C,True,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,An error in this protocol has led to reduced signal in the western blot experiment. What could be ch,4,B,D,False,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,I notice that after looking at the tissue histologically that a large number of the cells have been ,5,B,A,False,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"After completing the listed protocol, you notice a noisy absorbance reading. What steps could improv",4,D,C,False,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"After completing the protocol as listed, colonies grow in patterns instead of isolated colonies. Whi",4,C,C,True,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"While performing the listed protocol, you notice slower than expected cell growth. Which of the foll",4,A,A,True,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"After performing RNA isolation, you notice that you have isolated very little RNA. What could to inc",4,D,C,False,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,You notice that the RNA is degraded and of poor quality. What could you do to improve the quality of,4,B,C,False,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"While performing the listed protocol, you obtain low yields of RNA in step 20. Which of the followin",4,D,B,False,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"After repeating the list protocol, you notice low yields. Which of the following will improve your y",4,A,A,True,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,Given the lack of a wash step between the block step and primary antibody incubation in the protocol,4,C,C,True,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,"While performing the listed protocol, you obtain no colonies. Which of the following may resolve thi",4,D,C,False,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,You find that there is high breakdown of the murine tissues when examining histologically. What step,4,A,A,True,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+fixed_k3,When looking at the monosodium crystals you find that they are too small in size. What step could yo,4,D,D,True,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,You complete the protocol as listed but notice low count numbers during FACS. Which of the following,4,A,D,False,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,"While performing the listed protocol, you obtain no colonies in step 9. Which of the following may r",4,D,D,True,1,1,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,"When looking at the crystals, you find that the crystals have a different shape to the described str",4,B,C,False,1,1,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,After culturing the iPSCs you notice you have very little yield of the cells. What could you do to i,4,B,B,True,1,1,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,You do phenotyping and realise that you do not grow many Bordetella species . What could you do to i,5,E,C,False,1,1,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,"After performing RNA fragmentation in Step 27, you notice that you have many fewer fragments than ex",4,C,D,False,1,1,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,You notice that amnions are not well disaggergated. What possible step could you do to improve the a,4,C,D,False,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,"While performing step 9 of the listed protocol, you notice low confluency. Which of the following st",4,B,C,False,1,1,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,I tried to generate cerebral organoids from human induced pluripotent stem cells following this prot,5,B,D,False,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,In Step 7 after collecting the bacteria in a centrifuge you notice you have a low yield of bacteria.,4,C,C,True,1,1,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,"I am attempting to isolate T-cells from a wider population of amnion cells using the CD45 marker, by",4,B,B,True,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,After completing the listed protocol you notice low PBMC counts. Which of the following may address ,4,C,D,False,1,1,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,"After completing the listed protocol, you notice low transfection efficiency. Which of the following",4,D,D,True,1,1,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,"After precipitating the RNA in step 16, you notice you have very little RNA. What could you do to im",5,E,B,False,1,1,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,There is a mistake in the protocol that led to no RNA being detected during the RNA quantification u,4,A,A,True,1,1,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,"When to taking pictures of the tissues of interest in step 17, you notice that there is large amount",5,A,C,False,1,1,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,You notice when looking at the organoids histologically that many are damaged and did not grow well.,5,E,E,True,1,1,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,Which of the following changes would result in an improved purification of the protein product?,4,A,A,True,1,1,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,"While performing step 17 of the listed protocol, you are unable to resuspend the pellet. Which of th",4,B,D,False,1,1,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,Detection of ubiquitylation would most directly be increased with the addition of this compound duri,4,C,C,True,1,1,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,"After completing the protocol as listed, low or no cDNA is eluted. Which of the following steps may ",4,B,D,False,1,1,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,"During step 75 of the listed protocol, you notice a low number of adherent cells. Which of the follo",5,B,D,False,1,1,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,After performing histochemistry you notice suboptimal staining. What you could you do to improve the,4,B,B,True,1,1,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,"I am following this protocol to lipid-mediated transfect my iPSCs. In the step 10, 24hr after transf",5,C,C,True,1,1,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,"While performing this protocol, you realize you have low RNA concentration at step 18. Which of the ",4,B,B,True,1,1,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,After completing the protocol and sending the plasmid for sequencing you notice many errors in the p,4,D,B,False,1,1,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,You notice low efficiency in downstream steps using RNA prepared with the listed protocol. Which of ,4,D,D,True,1,1,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,"Before completing Part 3, you look at the organoids and notice that the are very few organoids. What",5,D,D,True,1,1,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,You perform flow cytometry analysis and notice that you do not have many cells in the anion cell sus,4,B,D,False,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,"During RNA extraction of amnion cells with TRIzol, the upper aqueous phase didn't separate properly.",5,C,B,False,1,1,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,You test the induction and notice that the yield is suboptimal. What could you do to improve in Part,5,D,E,False,1,1,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,"During the incubation in step 3, logarithmic phase is rapidly achieved suggesting insufficient growt",4,B,B,True,1,1,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,The protocol contains several errors that generate bad quality tissue with non-reliable marker stain,6,A,A,True,1,1,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,I needed to obtain enough organoids to infect them with lentivirus mixture to deliver the Tet-activa,4,C,D,False,1,1,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,"When measuring RNA final concentration at 260/280, the outcome is a very low amount RNA. Which step ",6,F,E,False,1,1,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,"After performing the listed protocol, a positive control suggests additional or unclean reads. Which",4,D,D,True,1,1,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,"Following this protocol, Eosin staining is not accurate, different shades of pink cannot be detected",6,C,C,True,1,1,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,An error in this protocol has led to reduced signal in the western blot experiment. What could be ch,4,B,A,False,1,1,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,I notice that after looking at the tissue histologically that a large number of the cells have been ,5,B,A,False,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,"After completing the listed protocol, you notice a noisy absorbance reading. What steps could improv",4,D,C,False,1,1,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,"After completing the protocol as listed, colonies grow in patterns instead of isolated colonies. Whi",4,C,D,False,1,1,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,"While performing the listed protocol, you notice slower than expected cell growth. Which of the foll",4,A,A,True,1,1,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,"After performing RNA isolation, you notice that you have isolated very little RNA. What could to inc",4,D,D,True,1,1,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,You notice that the RNA is degraded and of poor quality. What could you do to improve the quality of,4,B,C,False,1,1,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,"While performing the listed protocol, you obtain low yields of RNA in step 20. Which of the followin",4,D,B,False,1,1,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,"After repeating the list protocol, you notice low yields. Which of the following will improve your y",4,A,A,True,1,1,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,Given the lack of a wash step between the block step and primary antibody incubation in the protocol,4,C,C,True,1,1,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,"While performing the listed protocol, you obtain no colonies. Which of the following may resolve thi",4,D,B,False,1,1,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,You find that there is high breakdown of the murine tissues when examining histologically. What step,4,A,A,True,3,3,ProtocolQA,train,moonshot/moonshot-v1-128k
+sft,When looking at the monosodium crystals you find that they are too small in size. What step could yo,4,D,D,True,1,1,ProtocolQA,train,moonshot/moonshot-v1-128k
+naive_oracle,You complete the protocol as listed but notice low count numbers during FACS. Which of the following,4,A,A,True,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"While performing the listed protocol, you obtain no colonies in step 9. Which of the following may r",4,D,D,True,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"When looking at the crystals, you find that the crystals have a different shape to the described str",4,B,C,False,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,After culturing the iPSCs you notice you have very little yield of the cells. What could you do to i,4,B,D,False,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,You do phenotyping and realise that you do not grow many Bordetella species . What could you do to i,5,E,C,False,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"After performing RNA fragmentation in Step 27, you notice that you have many fewer fragments than ex",4,C,D,False,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,You notice that amnions are not well disaggergated. What possible step could you do to improve the a,4,C,D,False,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"While performing step 9 of the listed protocol, you notice low confluency. Which of the following st",4,B,B,True,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,I tried to generate cerebral organoids from human induced pluripotent stem cells following this prot,5,B,B,True,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,In Step 7 after collecting the bacteria in a centrifuge you notice you have a low yield of bacteria.,4,C,C,True,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"I am attempting to isolate T-cells from a wider population of amnion cells using the CD45 marker, by",4,B,B,True,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,After completing the listed protocol you notice low PBMC counts. Which of the following may address ,4,C,C,True,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"After completing the listed protocol, you notice low transfection efficiency. Which of the following",4,D,D,True,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"After precipitating the RNA in step 16, you notice you have very little RNA. What could you do to im",5,E,B,False,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,There is a mistake in the protocol that led to no RNA being detected during the RNA quantification u,4,A,C,False,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"When to taking pictures of the tissues of interest in step 17, you notice that there is large amount",5,A,A,True,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,You notice when looking at the organoids histologically that many are damaged and did not grow well.,5,E,C,False,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Which of the following changes would result in an improved purification of the protein product?,4,A,A,True,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"While performing step 17 of the listed protocol, you are unable to resuspend the pellet. Which of th",4,B,B,True,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Detection of ubiquitylation would most directly be increased with the addition of this compound duri,4,C,C,True,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"After completing the protocol as listed, low or no cDNA is eluted. Which of the following steps may ",4,B,B,True,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"During step 75 of the listed protocol, you notice a low number of adherent cells. Which of the follo",5,B,B,True,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,After performing histochemistry you notice suboptimal staining. What you could you do to improve the,4,B,B,True,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"I am following this protocol to lipid-mediated transfect my iPSCs. In the step 10, 24hr after transf",5,C,C,True,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"While performing this protocol, you realize you have low RNA concentration at step 18. Which of the ",4,B,B,True,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,After completing the protocol and sending the plasmid for sequencing you notice many errors in the p,4,D,D,True,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,You notice low efficiency in downstream steps using RNA prepared with the listed protocol. Which of ,4,D,D,True,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"Before completing Part 3, you look at the organoids and notice that the are very few organoids. What",5,D,D,True,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,You perform flow cytometry analysis and notice that you do not have many cells in the anion cell sus,4,B,A,False,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"During RNA extraction of amnion cells with TRIzol, the upper aqueous phase didn't separate properly.",5,C,C,True,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,You test the induction and notice that the yield is suboptimal. What could you do to improve in Part,5,D,D,True,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"During the incubation in step 3, logarithmic phase is rapidly achieved suggesting insufficient growt",4,B,A,False,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,The protocol contains several errors that generate bad quality tissue with non-reliable marker stain,6,A,D,False,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,I needed to obtain enough organoids to infect them with lentivirus mixture to deliver the Tet-activa,4,C,D,False,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"When measuring RNA final concentration at 260/280, the outcome is a very low amount RNA. Which step ",6,F,F,True,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"After performing the listed protocol, a positive control suggests additional or unclean reads. Which",4,D,C,False,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"Following this protocol, Eosin staining is not accurate, different shades of pink cannot be detected",6,C,C,True,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,An error in this protocol has led to reduced signal in the western blot experiment. What could be ch,4,B,A,False,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,I notice that after looking at the tissue histologically that a large number of the cells have been ,5,B,B,True,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"After completing the listed protocol, you notice a noisy absorbance reading. What steps could improv",4,D,C,False,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"After completing the protocol as listed, colonies grow in patterns instead of isolated colonies. Whi",4,C,C,True,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"While performing the listed protocol, you notice slower than expected cell growth. Which of the foll",4,A,A,True,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"After performing RNA isolation, you notice that you have isolated very little RNA. What could to inc",4,D,C,False,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,You notice that the RNA is degraded and of poor quality. What could you do to improve the quality of,4,B,B,True,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"While performing the listed protocol, you obtain low yields of RNA in step 20. Which of the followin",4,D,B,False,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"After repeating the list protocol, you notice low yields. Which of the following will improve your y",4,A,A,True,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,Given the lack of a wash step between the block step and primary antibody incubation in the protocol,4,C,C,True,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,"While performing the listed protocol, you obtain no colonies. Which of the following may resolve thi",4,D,B,False,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,You find that there is high breakdown of the murine tissues when examining histologically. What step,4,A,A,True,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
+naive_oracle,When looking at the monosodium crystals you find that they are too small in size. What step could yo,4,D,C,False,0,0,ProtocolQA,train,moonshot/kimi-k2-0711-preview
