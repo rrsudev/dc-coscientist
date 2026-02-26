@@ -1,0 +1,18 @@
+# Core dependencies
+numpy
+pandas
+scikit-learn
+tiktoken
+litellm
+python-dotenv
+datasets
+tap
+
+# For lab_models (GRPO/SFT training)
+torch
+
+# Optional: for sonnet evaluation
+joblib
+pyphen
+syllables
+pronouncing

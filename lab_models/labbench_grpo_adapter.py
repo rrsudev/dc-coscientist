@@ -3,7 +3,7 @@ GRPO adapter for LAB-Bench + Dynamic Cheatsheet style memory.
 
 Design goals
 ------------
-This module connects the generic GRPO pipeline in `grpo_pipeline.py` to your
+This module connects the generic GRPO pipeline in `grpo_pipeline.py` to the
 LAB-Bench episode format:
 
   * Environment:
@@ -29,6 +29,10 @@ Instead, it expects you to provide:
 Those components are plugged into a small environment wrapper that produces
 PyTorch tensors suitable for the GRPOAgent.
 """
+
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from dataclasses import dataclass
 from typing import Callable, List, Optional, Sequence, Tuple
