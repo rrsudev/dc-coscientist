@@ -1,0 +1,590 @@
+"""
+Modal integration for SFT pipeline with Qwen models.
+
+Models:
+    - Teacher: Qwen/Qwen2.5-32B-Instruct (for data generation)
+    - Student: Qwen/Qwen2.5-7B-Instruct (for training/inference)
+
+LAB-Bench Tasks:
+    Supported (text-only): LitQA2, DbQA, ProtocolQA, SeqQA, SuppQA, CloningScenarios
+    NOT supported (visual): FigQA, TableQA
+
+Setup:
+    1. pip install modal
+    2. modal setup (authenticate)
+    3. (Optional) Set HF_TOKEN in .env for faster downloads
+
+Usage:
+    # Test setup
+    modal run modal_inference.py::main
+
+    # Generate teacher data
+    modal run modal_inference.py::generate_teacher_data --num-examples 10
+
+    # Run student inference
+    modal run modal_inference.py::run_student_inference
+"""
+
+import modal
+from pathlib import Path
+
+# =============================================================================
+# Modal App Configuration
+# =============================================================================
+
+app = modal.App("sft-llama-pipeline")
+
+# Container image with all dependencies
+image = (
+    modal.Image.debian_slim(python_version="3.11")
+    .pip_install(
+        "torch",
+        "transformers>=4.40.0",
+        "accelerate",
+        "scipy",
+        "numpy",
+        "tqdm",
+        "datasets",
+        "huggingface_hub",
+        "sentencepiece",
+        "protobuf",
+    )
+    # Flash attention for faster inference (optional)
+    .run_commands("pip install flash-attn --no-build-isolation || true")
+)
+
+# Volume for caching model weights (persists between runs)
+model_cache = modal.Volume.from_name("llama-model-cache", create_if_missing=True)
+
+
+# =============================================================================
+# Model Configurations
+# =============================================================================
+
+TEACHER_MODEL = "Qwen/Qwen2.5-32B-Instruct"  # Fits fully on A100-80GB
+STUDENT_MODEL = "Qwen/Qwen2.5-7B-Instruct"
+
+# GPU configurations
+TEACHER_GPU = "A100-80GB"  # 32B fits fully, no CPU offload
+STUDENT_GPU = "A10G"       # 7B fits on A10G (24GB)
+
+
+# =============================================================================
+# Teacher Model (70B) - For Data Generation
+# =============================================================================
+
+@app.cls(
+    image=image,
+    gpu=TEACHER_GPU,
+    timeout=1800,
+    volumes={"/cache": model_cache},
+    secrets=[modal.Secret.from_dotenv()],
+)
+class TeacherModel:
+    """Qwen2.5-32B-Instruct for generating training data."""
+    
+    @modal.enter()
+    def load_model(self):
+        import os
+        import torch
+        from transformers import AutoModelForCausalLM, AutoTokenizer
+        
+        os.environ["HF_HOME"] = "/cache/huggingface"
+        os.environ["TRANSFORMERS_CACHE"] = "/cache/huggingface"
+        
+        # HF token for gated models
+        hf_token = os.environ.get("HF_TOKEN")
+        
+        print(f"Loading teacher model: {TEACHER_MODEL}")
+        
+        self.tokenizer = AutoTokenizer.from_pretrained(
+            TEACHER_MODEL,
+            cache_dir="/cache/huggingface",
+            token=hf_token,
+        )
+        if self.tokenizer.pad_token is None:
+            self.tokenizer.pad_token = self.tokenizer.eos_token
+        
+        self.model = AutoModelForCausalLM.from_pretrained(
+            TEACHER_MODEL,
+            cache_dir="/cache/huggingface",
+            torch_dtype=torch.bfloat16,
+            device_map="auto",
+            token=hf_token,
+        )
+        self.model.eval()
+        print("Teacher model loaded!")
+    
+    def _generate_impl(
+        self,
+        system_prompt: str,
+        user_prompt: str,
+        max_new_tokens: int = 1024,
+        temperature: float = 0.0,
+    ) -> str:
+        """Internal generation logic (not a Modal method)."""
+        import torch
+        
+        # Format as chat template
+        messages = [
+            {"role": "system", "content": system_prompt},
+            {"role": "user", "content": user_prompt},
+        ]
+        
+        prompt = self.tokenizer.apply_chat_template(
+            messages,
+            tokenize=False,
+            add_generation_prompt=True,
+        )
+        
+        inputs = self.tokenizer(
+            prompt,
+            return_tensors="pt",
+            truncation=True,
+            max_length=4096 - max_new_tokens,
+        ).to(self.model.device)
+        
+        with torch.no_grad():
+            outputs = self.model.generate(
+                **inputs,
+                max_new_tokens=max_new_tokens,
+                temperature=temperature if temperature > 0 else None,
+                do_sample=temperature > 0,
+                pad_token_id=self.tokenizer.pad_token_id,
+            )
+        
+        response = self.tokenizer.decode(
+            outputs[0][inputs["input_ids"].shape[1]:],
+            skip_special_tokens=True,
+        )
+        return response
+    
+    @modal.method()
+    def generate(
+        self,
+        system_prompt: str,
+        user_prompt: str,
+        max_new_tokens: int = 1024,
+        temperature: float = 0.0,
+    ) -> str:
+        """Generate response from teacher model."""
+        return self._generate_impl(system_prompt, user_prompt, max_new_tokens, temperature)
+    
+    @modal.method()
+    def generate_training_example(self, example_data: dict) -> dict:
+        """
+        Generate a single training example.
+        
+        Args:
+            example_data: Dict with question_text, answer_choices, retrieved_entries, gold_answer
+        
+        Returns:
+            Dict with teacher output (entries_used, reasoning, final_answer, etc.)
+        """
+        import json
+        import re
+        
+        system_prompt = (
+            "You are an expert biology research assistant helping to answer "
+            "multiple choice questions. You have access to a set of memory entries "
+            "retrieved from prior experimental knowledge. Use only the entries that "
+            "are directly relevant to the question. Ignore entries that introduce "
+            "unrelated information.\n\n"
+            "IMPORTANT: Output your response as a JSON block."
+        )
+        
+        choices_str = "\n".join(
+            f"{k}: {v}" for k, v in sorted(example_data["answer_choices"].items())
+        )
+        entries_str = "\n".join(
+            f"[{e['rank']}] {e['text']}" for e in example_data["retrieved_entries"]
+        )
+        
+        user_prompt = f"""Question: {example_data["question_text"]}
+
+Answer choices:
+{choices_str}
+
+Retrieved memory entries:
+{entries_str}
+
+Instructions:
+1. Assess each memory entry for relevance.
+2. Reason step by step using only relevant entries.
+3. Output a JSON block:
+
+{{
+  "entry_assessments": [
+    {{"rank": 1, "relevant": true, "reason": "<one sentence>"}},
+    {{"rank": 2, "relevant": false, "reason": "<one sentence>"}},
+    {{"rank": 3, "relevant": true, "reason": "<one sentence>"}}
+  ],
+  "entries_used": [1, 3],
+  "entries_ignored": [2],
+  "reasoning": "<your step-by-step reasoning>",
+  "final_answer": "B"
+}}"""
+
+        response = self._generate_impl(system_prompt, user_prompt)
+        
+        # Parse JSON from response
+        try:
+            json_match = re.search(r'\{[\s\S]*\}', response)
+            if json_match:
+                parsed = json.loads(json_match.group(0))
+                parsed["raw_response"] = response
+                parsed["is_correct"] = parsed.get("final_answer", "").upper() == example_data["gold_answer"].upper()
+                return parsed
+        except (json.JSONDecodeError, KeyError):
+            pass
+        
+        # Fallback
+        return {
+            "raw_response": response,
+            "parse_error": True,
+            "entries_used": [],
+            "entries_ignored": [1, 2, 3],
+            "reasoning": response,
+            "final_answer": "",
+            "is_correct": False,
+        }
+
+
+# =============================================================================
+# Student Model (8B) - For Inference
+# =============================================================================
+
+@app.cls(
+    image=image,
+    gpu=STUDENT_GPU,
+    timeout=600,
+    volumes={"/cache": model_cache},
+    secrets=[modal.Secret.from_dotenv()],
+)
+class StudentModel:
+    """Qwen2.5-7B-Instruct for student inference."""
+    
+    @modal.enter()
+    def load_model(self):
+        import os
+        import torch
+        from transformers import AutoModelForCausalLM, AutoTokenizer
+        
+        os.environ["HF_HOME"] = "/cache/huggingface"
+        os.environ["TRANSFORMERS_CACHE"] = "/cache/huggingface"
+        
+        hf_token = os.environ.get("HF_TOKEN")
+        
+        print(f"Loading student model: {STUDENT_MODEL}")
+        
+        self.tokenizer = AutoTokenizer.from_pretrained(
+            STUDENT_MODEL,
+            cache_dir="/cache/huggingface",
+            token=hf_token,
+        )
+        if self.tokenizer.pad_token is None:
+            self.tokenizer.pad_token = self.tokenizer.eos_token
+        
+        self.model = AutoModelForCausalLM.from_pretrained(
+            STUDENT_MODEL,
+            cache_dir="/cache/huggingface",
+            torch_dtype=torch.bfloat16,
+            device_map="auto",
+            token=hf_token,
+        )
+        self.model.eval()
+        print("Student model loaded!")
+    
+    def _generate_impl(
+        self,
+        prompt: str,
+        max_new_tokens: int = 512,
+        temperature: float = 0.0,
+    ) -> str:
+        """Internal generation logic (not a Modal method)."""
+        import torch
+        
+        inputs = self.tokenizer(
+            prompt,
+            return_tensors="pt",
+            truncation=True,
+            max_length=2048 - max_new_tokens,
+        ).to(self.model.device)
+        
+        with torch.no_grad():
+            outputs = self.model.generate(
+                **inputs,
+                max_new_tokens=max_new_tokens,
+                temperature=temperature if temperature > 0 else None,
+                do_sample=temperature > 0,
+                pad_token_id=self.tokenizer.pad_token_id,
+            )
+        
+        response = self.tokenizer.decode(
+            outputs[0][inputs["input_ids"].shape[1]:],
+            skip_special_tokens=True,
+        )
+        return response
+    
+    @modal.method()
+    def generate(
+        self,
+        prompt: str,
+        max_new_tokens: int = 512,
+        temperature: float = 0.0,
+    ) -> str:
+        """Generate response from student model."""
+        return self._generate_impl(prompt, max_new_tokens, temperature)
+    
+    @modal.method()
+    def evaluate_example(self, example_data: dict) -> dict:
+        """Evaluate a single example."""
+        import re
+        
+        system = "You are a biology research assistant. Given a question and retrieved memory entries, use only relevant entries to answer."
+        
+        choices_str = "\n".join(
+            f"{k}: {v}" for k, v in sorted(example_data["answer_choices"].items())
+        )
+        entries_str = "\n".join(
+            f"[{e['rank']}] {e['text']}" for e in example_data["retrieved_entries"]
+        )
+        
+        prompt = f"""<|system|>
+{system}
+
+<|user|>
+Question: {example_data["question_text"]}
+
+Answer choices:
+{choices_str}
+
+Memory entries:
+{entries_str}
+
+<|assistant|>
+"""
+        
+        response = self._generate_impl(prompt)
+        
+        # Extract answer
+        final_answer = ""
+        for line in reversed(response.strip().split("\n")):
+            line = line.strip()
+            if line.startswith("Answer:"):
+                ans = line.replace("Answer:", "").strip()
+                if ans and ans[0].upper() in "ABCDEFGH":
+                    final_answer = ans[0].upper()
+                    break
+            match = re.search(r'\b([A-H])\b', line)
+            if match:
+                final_answer = match.group(1).upper()
+                break
+        
+        return {
+            "response": response,
+            "predicted_answer": final_answer,
+            "gold_answer": example_data.get("gold_answer", ""),
+            "is_correct": final_answer == example_data.get("gold_answer", "").upper(),
+        }
+
+
+# =============================================================================
+# Data Generation Pipeline
+# =============================================================================
+
+@app.function(
+    image=image,
+    timeout=7200,
+    secrets=[modal.Secret.from_dotenv()],
+)
+def generate_teacher_data(
+    num_examples: int = 10,
+    output_path: str = "modal_teacher_output.json",
+) -> dict:
+    """
+    Generate training data using teacher model.
+    
+    This is a simplified version - in practice you'd load your actual dataset.
+    """
+    import json
+    
+    # Example data structure
+    examples = [
+        {
+            "example_id": f"example_{i}",
+            "question_text": "What buffer is commonly used for DNA extraction?",
+            "answer_choices": {
+                "A": "PBS buffer",
+                "B": "Tris-EDTA buffer",
+                "C": "Saline solution",
+                "D": "Distilled water",
+            },
+            "gold_answer": "B",
+            "retrieved_entries": [
+                {"rank": 1, "text": "TE buffer (Tris-EDTA) is standard for DNA storage.", "cosine_similarity": 0.85},
+                {"rank": 2, "text": "Cell lysis requires detergent treatment.", "cosine_similarity": 0.72},
+                {"rank": 3, "text": "DNA precipitates in ethanol.", "cosine_similarity": 0.68},
+            ],
+        }
+        for i in range(num_examples)
+    ]
+    
+    teacher = TeacherModel()
+    results = []
+    
+    for i, example in enumerate(examples):
+        print(f"Processing example {i+1}/{len(examples)}...")
+        result = teacher.generate_training_example.remote(example)
+        results.append({
+            **example,
+            "teacher_output": result,
+        })
+    
+    # Save results locally
+    print(f"Generated {len(results)} examples")
+    
+    # Print sample result
+    if results:
+        sample = results[0]
+        print("\n" + "=" * 60)
+        print("SAMPLE RESULT:")
+        print("=" * 60)
+        print(f"Question: {sample['question_text'][:100]}...")
+        print(f"Gold answer: {sample['gold_answer']}")
+        teacher_out = sample.get('teacher_output', {})
+        print(f"Teacher answer: {teacher_out.get('final_answer', 'N/A')}")
+        print(f"Entries used: {teacher_out.get('entries_used', [])}")
+        print(f"Correct: {teacher_out.get('is_correct', 'N/A')}")
+        print(f"Reasoning: {teacher_out.get('reasoning', 'N/A')[:200]}...")
+        print("=" * 60)
+    
+    return {
+        "num_examples": len(results),
+        "results": results,
+    }
+
+
+# =============================================================================
+# Evaluation Pipeline  
+# =============================================================================
+
+@app.function(
+    image=image,
+    timeout=3600,
+    secrets=[modal.Secret.from_dotenv()],
+)
+def run_student_evaluation(eval_data: list[dict]) -> dict:
+    """
+    Run student model evaluation on provided data.
+    
+    Args:
+        eval_data: List of example dicts
+    
+    Returns:
+        Evaluation metrics
+    """
+    student = StudentModel()
+    
+    results = []
+    correct = 0
+    
+    for i, example in enumerate(eval_data):
+        print(f"Evaluating {i+1}/{len(eval_data)}...")
+        result = student.evaluate_example.remote(example)
+        results.append(result)
+        if result["is_correct"]:
+            correct += 1
+    
+    accuracy = correct / len(eval_data) * 100 if eval_data else 0
+    
+    return {
+        "accuracy": accuracy,
+        "correct": correct,
+        "total": len(eval_data),
+        "results": results,
+    }
+
+
+# =============================================================================
+# Entry Points
+# =============================================================================
+
+@app.local_entrypoint()
+def main():
+    """Test both models."""
+    print("=" * 60)
+    print("Testing Modal Qwen Pipeline")
+    print("=" * 60)
+    
+    # Test teacher
+    print("\n1. Testing Teacher Model (Qwen2.5-32B-Instruct)...")
+    teacher = TeacherModel()
+    teacher_response = teacher.generate.remote(
+        system_prompt="You are a helpful assistant.",
+        user_prompt="What is the capital of France? Answer in one word.",
+    )
+    print(f"   Teacher response: {teacher_response}")
+    
+    # Test student
+    print("\n2. Testing Student Model (Qwen2.5-7B-Instruct)...")
+    student = StudentModel()
+    student_response = student.generate.remote(
+        prompt="<|system|>\nYou are a helpful assistant.\n\n<|user|>\nWhat is 2+2?\n\n<|assistant|>\n",
+    )
+    print(f"   Student response: {student_response}")
+    
+    print("\n" + "=" * 60)
+    print("Tests complete!")
+
+
+@app.local_entrypoint()
+def test_teacher():
+    """Test just the teacher model."""
+    print("Testing Teacher Model...")
+    teacher = TeacherModel()
+    
+    example = {
+        "question_text": "What enzyme is used for DNA amplification in PCR?",
+        "answer_choices": {
+            "A": "DNA ligase",
+            "B": "Taq polymerase",
+            "C": "Restriction endonuclease",
+            "D": "RNA polymerase",
+        },
+        "gold_answer": "B",
+        "retrieved_entries": [
+            {"rank": 1, "text": "PCR uses thermostable DNA polymerase from Thermus aquaticus.", "cosine_similarity": 0.90},
+            {"rank": 2, "text": "DNA ligase joins Okazaki fragments.", "cosine_similarity": 0.65},
+            {"rank": 3, "text": "Taq polymerase has 5' to 3' exonuclease activity.", "cosine_similarity": 0.82},
+        ],
+    }
+    
+    result = teacher.generate_training_example.remote(example)
+    print(f"Result: {result}")
+
+
+@app.local_entrypoint()
+def test_student():
+    """Test just the student model."""
+    print("Testing Student Model...")
+    student = StudentModel()
+    
+    example = {
+        "question_text": "What enzyme is used for DNA amplification in PCR?",
+        "answer_choices": {
+            "A": "DNA ligase",
+            "B": "Taq polymerase",
+            "C": "Restriction endonuclease",
+            "D": "RNA polymerase",
+        },
+        "gold_answer": "B",
+        "retrieved_entries": [
+            {"rank": 1, "text": "PCR uses thermostable DNA polymerase from Thermus aquaticus."},
+            {"rank": 2, "text": "DNA ligase joins Okazaki fragments."},
+            {"rank": 3, "text": "Taq polymerase has 5' to 3' exonuclease activity."},
+        ],
+    }
+    
+    result = student.evaluate_example.remote(example)
+    print(f"Result: {result}")
