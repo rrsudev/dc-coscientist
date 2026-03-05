@@ -55,9 +55,13 @@ from dynamic_cheatsheet.language_model import LanguageModel
 @dataclass
 class LitQA2EmbeddingMemory:
     """
-    Simple in-memory store over the LitQA2 embeddings CSV.
+    Simple in-memory store over embeddings CSV.
 
-    Each row corresponds to a LAB-Bench input (question with choices).
+    Supports two modes:
+    1. Questions mode: Stored texts are questions, retrieval finds similar questions
+    2. Passages mode: Stored texts are source literature passages, queries are embedded
+       dynamically to find relevant passages
+    
     We treat these as "memory entries" that the retriever can surface
     as prior examples or heuristics.
     """
@@ -66,24 +70,37 @@ class LitQA2EmbeddingMemory:
     embeddings: np.ndarray  # shape [N, D]
     text_to_idx: dict
     stem_to_idx: dict = None  # Maps question stem -> idx for fuzzy lookup
+    _embed_model: object = None  # Lazy-loaded sentence-transformers model for query embedding
 
     @classmethod
     def from_csv(cls, csv_path: str) -> "LitQA2EmbeddingMemory":
         """
-        Load `embeddings/LABBench_LitQA2.csv` (or compatible) into memory.
+        Load embeddings CSV into memory.
 
         The CSV is expected to have:
-            - column "input"    (str)
+            - column "input" or "text"  (str) - the passage content
             - column "embedding" (stringified list or JSON array)
+        
+        Supports both:
+            - LABBench_LitQA2.csv (questions, column "input")
+            - LABBench_LitQA2_passages.csv (key passages, column "text")
         """
         df = pd.read_csv(csv_path)
-        if "input" not in df.columns or "embedding" not in df.columns:
+        
+        # Accept either "input" (old format) or "text" (new passages format)
+        text_col = None
+        if "text" in df.columns:
+            text_col = "text"
+        elif "input" in df.columns:
+            text_col = "input"
+        
+        if text_col is None or "embedding" not in df.columns:
             raise ValueError(
-                f"Expected columns 'input' and 'embedding' in {csv_path}, "
+                f"Expected columns ('input' or 'text') and 'embedding' in {csv_path}, "
                 f"got {list(df.columns)}"
             )
 
-        texts: List[str] = df["input"].tolist()
+        texts: List[str] = df[text_col].tolist()
 
         emb_list: List[np.ndarray] = []
         for raw in df["embedding"]:
@@ -149,15 +166,37 @@ class LitQA2EmbeddingMemory:
             "using the same formatted 'input' strings as in the CSV."
         )
 
+    def _embed_query(self, query_text: str) -> np.ndarray:
+        """
+        Embed a query dynamically using sentence-transformers.
+        Used when the query is not in the stored texts (e.g., passages mode).
+        """
+        if self._embed_model is None:
+            from sentence_transformers import SentenceTransformer
+            # Use same model as create_litqa2_memory_bank.py
+            self._embed_model = SentenceTransformer("all-MiniLM-L6-v2")
+        
+        embedding = self._embed_model.encode([query_text], show_progress_bar=False)[0]
+        return np.array(embedding, dtype=np.float32)
+
     def retrieve_top_k(self, query_text: str, k: int) -> List[str]:
         """
         Retrieve top-k most similar memory entries to the query, based on
         cosine similarity in embedding space.
+        
+        If the query is not in stored texts, it will be embedded dynamically.
         """
         if k <= 0:
             return []
 
-        query_emb = self.get_embedding(query_text)  # shape [D]
+        # Try to get pre-computed embedding, otherwise embed dynamically
+        try:
+            query_emb = self.get_embedding(query_text)  # shape [D]
+            q_idx = self.text_to_idx.get(query_text, None)
+        except KeyError:
+            # Query not in stored texts - embed dynamically (passages mode)
+            query_emb = self._embed_query(query_text)
+            q_idx = None
 
         # Cosine similarity
         emb = self.embeddings  # [N, D]
@@ -167,7 +206,6 @@ class LitQA2EmbeddingMemory:
         sims = (emb @ query_emb) / (emb_norm.squeeze(-1) * q_norm)  # [N]
 
         # Exclude the query itself if present (check both exact and stem match)
-        q_idx = self.text_to_idx.get(query_text, None)
         if q_idx is None and self.stem_to_idx:
             query_stem = query_text.strip()
             if "\n\n(" in query_stem:
