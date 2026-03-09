@@ -32,7 +32,7 @@ from pathlib import Path
 # Modal App Configuration
 # =============================================================================
 
-app = modal.App("sft-llama-pipeline")
+app = modal.App("sft-qwen-pipeline")
 
 # Container image with all dependencies
 image = (
@@ -54,7 +54,9 @@ image = (
 )
 
 # Volume for caching model weights (persists between runs)
-model_cache = modal.Volume.from_name("llama-model-cache", create_if_missing=True)
+model_cache = modal.Volume.from_name("qwen-model-cache", create_if_missing=True)
+# Volume for SFT training checkpoints (persists between runs)
+training_output = modal.Volume.from_name("sft-training-output", create_if_missing=True)
 
 
 # =============================================================================
@@ -66,7 +68,8 @@ STUDENT_MODEL = "Qwen/Qwen2.5-7B-Instruct"
 
 # GPU configurations
 TEACHER_GPU = "A100-80GB"  # 32B fits fully, no CPU offload
-STUDENT_GPU = "A10G"       # 7B fits on A10G (24GB)
+STUDENT_GPU = "A10G"       # 7B for inference
+TRAINING_GPU = "A100-80GB"  # Use A100 for SFT training (avoids OOM vs A10G 24GB)
 
 
 # =============================================================================
@@ -367,13 +370,28 @@ Memory entries:
         
         response = self._generate_impl(prompt)
         
-        # Extract answer
+        # Extract answer letter (handles both "Answer: A" and "Answer: eliminates function")
+        answer_choices = example_data.get("answer_choices", {})
         final_answer = ""
         for line in reversed(response.strip().split("\n")):
             line = line.strip()
             if line.startswith("Answer:"):
                 ans = line.replace("Answer:", "").strip()
-                if ans and ans[0].upper() in "ABCDEFGH":
+                if not ans:
+                    continue
+                # Single letter: "Answer: A"
+                if len(ans) == 1 and ans.upper() in "ABCDEFGH":
+                    final_answer = ans.upper()
+                    break
+                # Full text: "Answer: eliminates function" - map to letter via answer_choices
+                if answer_choices:
+                    for letter, text in answer_choices.items():
+                        if text.strip() == ans.strip():
+                            final_answer = letter.upper()
+                            break
+                    if final_answer:
+                        break
+                if len(ans) <= 2 and ans[0].upper() in "ABCDEFGH":
                     final_answer = ans[0].upper()
                     break
             match = re.search(r'\b([A-H])\b', line)
@@ -381,12 +399,114 @@ Memory entries:
                 final_answer = match.group(1).upper()
                 break
         
+        # gold_answer is full text; map to letter for comparison
+        ga = example_data.get("gold_answer", "").strip()
+        gold_letter = ""
+        if len(ga) == 1 and ga.upper() in "ABCDEFGH" and ga.upper() in answer_choices:
+            gold_letter = ga.upper()
+        else:
+            for letter, text in answer_choices.items():
+                if text.strip() == ga:
+                    gold_letter = letter.upper()
+                    break
+        
         return {
             "response": response,
             "predicted_answer": final_answer,
-            "gold_answer": example_data.get("gold_answer", ""),
-            "is_correct": final_answer == example_data.get("gold_answer", "").upper(),
+            "gold_answer": ga,
+            "is_correct": final_answer == gold_letter,
         }
+
+
+# =============================================================================
+# SFT Training - Runs on Modal GPU
+# =============================================================================
+
+# Training image includes lab_models source
+_training_image = image.add_local_dir(
+    str(Path(__file__).parent),
+    remote_path="/lab_models",
+)
+
+@app.function(
+    image=_training_image,
+    gpu=TRAINING_GPU,
+    timeout=7200,  # 2 hours
+    volumes={"/cache": model_cache, "/output": training_output},
+    secrets=[modal.Secret.from_dotenv()],
+)
+def run_sft_training(
+    config_dict: dict,
+    train_data: str,
+    eval_data: str,
+    output_subdir: str,
+) -> dict:
+    """
+    Run SFT training on Modal GPU.
+
+    Args:
+        config_dict: SFTConfig fields as dict (model_name, variant, batch_size, etc.)
+        train_data: Train JSON file content as string
+        eval_data: Eval JSON file content as string
+        output_subdir: Subdir in /output for checkpoint (e.g. checkpoints_sft_base)
+
+    Returns:
+        Results dict with metrics. Checkpoint saved to Modal volume.
+        Download with: modal volume get sft-training-output /output/<output_subdir> ./local_checkpoints
+    """
+    import json
+    import os
+    import sys
+
+    sys.path.insert(0, "/lab_models")
+
+    # Write data to /tmp
+    train_path = "/tmp/sft_train.json"
+    eval_path = "/tmp/sft_eval.json"
+    with open(train_path, "w") as f:
+        f.write(train_data)
+    with open(eval_path, "w") as f:
+        f.write(eval_data)
+
+    from labbench_sft import SFTConfig, SFTVariant, train_sft
+
+    # Reconstruct SFTConfig
+    variant_name = config_dict.get("variant", "SFT-Base")
+    if isinstance(variant_name, str):
+        v = variant_name.lower().replace("sft-", "").replace("sft_", "")
+        variant_map = {"base": SFTVariant.BASE, "rationale": SFTVariant.RATIONALE, "oracle": SFTVariant.ORACLE, "shuffle": SFTVariant.SHUFFLE}
+        variant = variant_map.get(v, SFTVariant.BASE)
+    else:
+        variant = variant_name
+
+    output_dir = f"/output/{output_subdir}"
+    os.makedirs(output_dir, exist_ok=True)
+    results_dir = "/output/results"
+    os.makedirs(results_dir, exist_ok=True)
+    results_path = f"{results_dir}/sft_{output_subdir.replace('checkpoints_', '')}.json"
+
+    config = SFTConfig(
+        train_data_path=train_path,
+        eval_data_path=eval_path,
+        model_name=config_dict.get("model_name", STUDENT_MODEL),
+        variant=variant,
+        batch_size=config_dict.get("batch_size", 4),
+        gradient_accumulation_steps=config_dict.get("gradient_accumulation_steps", 8),
+        num_epochs=config_dict.get("num_epochs", 3),
+        learning_rate=config_dict.get("learning_rate", 2e-5),
+        weight_decay=config_dict.get("weight_decay", 0.01),
+        warmup_ratio=config_dict.get("warmup_ratio", 0.1),
+        max_seq_length=config_dict.get("max_seq_length", 2048),
+        output_dir=output_dir,
+        results_path=results_path,
+    )
+
+    os.environ["HF_HOME"] = "/cache/huggingface"
+    os.environ["TRANSFORMERS_CACHE"] = "/cache/huggingface"
+    os.environ["PYTORCH_CUDA_ALLOC_CONF"] = "expandable_segments:True"
+
+    results = train_sft(config)
+    return results
 
 
 # =============================================================================

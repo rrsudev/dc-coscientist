@@ -275,7 +275,7 @@ class SFTConfig:
     eval_data_path: str = "data/sft_eval.json"
 
     # Model
-    model_name: str = "meta-llama/Llama-2-7b-hf"
+    model_name: str = "Qwen/Qwen2.5-7B-Instruct"
     
     # Backend for inference: "api", "local", or "mock"
     # Note: Training always uses local (requires gradient access)
@@ -705,14 +705,34 @@ def compute_per_example_k_used(
 # ============================================================
 
 
-def extract_answer(output: str) -> str:
-    """Extract final answer letter from model output."""
+def extract_answer(
+    output: str,
+    answer_choices: Optional[Dict[str, str]] = None,
+) -> str:
+    """
+    Extract final answer letter from model output.
+
+    If answer_choices is provided and the model outputs full answer text
+    (e.g. "Answer: eliminates function"), maps that text to the correct letter.
+    Otherwise treats single-letter answers and standalone A-H as the answer.
+    """
     lines = output.strip().split("\n")
     for line in reversed(lines):
         line = line.strip()
         if line.startswith("Answer:"):
             ans = line.replace("Answer:", "").strip()
-            if ans and ans[0].upper() in "ABCDEFGH":
+            if not ans:
+                continue
+            # Single letter: "Answer: A" or "Answer: B"
+            if len(ans) == 1 and ans.upper() in "ABCDEFGH":
+                return ans.upper()
+            # Full text: "Answer: eliminates function" - map to letter if we have choices
+            if answer_choices:
+                for letter, text in answer_choices.items():
+                    if text.strip() == ans.strip():
+                        return letter.upper()
+            # Fallback: first char only if single-letter context (e.g. "Answer: A.")
+            if len(ans) <= 2 and ans[0].upper() in "ABCDEFGH":
                 return ans[0].upper()
         if len(line) == 1 and line.upper() in "ABCDEFGH":
             return line.upper()
@@ -903,8 +923,18 @@ def evaluate_model(
 
         correct_list = []
         for ex, out in pairs:
-            pred = extract_answer(out)
-            correct_list.append(pred == ex.gold_answer)
+            pred = extract_answer(out, ex.answer_choices)
+            # gold_answer is usually full text; find its letter from answer_choices
+            gold_letter = ""
+            ga = ex.gold_answer.strip()
+            if len(ga) == 1 and ga.upper() in "ABCDEFGH" and ga.upper() in ex.answer_choices:
+                gold_letter = ga.upper()  # v1 data: gold_answer is already a letter
+            else:
+                for letter, text in ex.answer_choices.items():
+                    if text.strip() == ga:
+                        gold_letter = letter.upper()
+                        break
+            correct_list.append(pred == gold_letter)
 
         accuracy = np.mean(correct_list) * 100.0
         avg_k = compute_avg_k(
@@ -969,7 +999,10 @@ def train_sft(config: SFTConfig) -> Dict[str, Any]:
         torch_dtype=torch.bfloat16 if torch.cuda.is_available() else torch.float32,
         device_map="auto" if torch.cuda.is_available() else None,
     )
-    
+    # Gradient checkpointing trades compute for memory (~30-50% VRAM savings)
+    if torch.cuda.is_available():
+        model.gradient_checkpointing_enable()
+
     print("Step 3: Preparing datasets...")
     train_dataset = SFTDataset(config.train_data_path, tokenizer, config)
     eval_dataset = SFTDataset(config.eval_data_path, tokenizer, config, filter_correct_only=False)
@@ -979,16 +1012,15 @@ def train_sft(config: SFTConfig) -> Dict[str, Any]:
         output_dir=config.output_dir,
         num_train_epochs=config.num_epochs,
         per_device_train_batch_size=config.batch_size,
+        per_device_eval_batch_size=1,
         gradient_accumulation_steps=config.gradient_accumulation_steps,
         learning_rate=config.learning_rate,
         weight_decay=config.weight_decay,
         warmup_ratio=config.warmup_ratio,
         logging_steps=10,
         save_strategy="epoch",
-        evaluation_strategy="epoch",
-        load_best_model_at_end=True,
-        metric_for_best_model="eval_loss",
-        greater_is_better=False,
+        eval_strategy="no",  # Skip eval during training to avoid OOM (eval runs at end via evaluate_model)
+        load_best_model_at_end=False,
         bf16=torch.cuda.is_available(),
         report_to="none",
     )
@@ -1064,25 +1096,131 @@ def train_sft(config: SFTConfig) -> Dict[str, Any]:
     return results
 
 
+def train_sft_modal(config: SFTConfig) -> Dict[str, Any]:
+    """
+    Run SFT training on Modal GPU (remote).
+
+    Use this when local machine lacks GPU/RAM. Training runs on Modal A10G.
+    Checkpoint is saved to Modal volume. Download with:
+      cd lab_models && modal volume get sft-training-output /output/checkpoints_<variant> ./local_checkpoints
+
+    Args:
+        config: SFTConfig for training
+
+    Returns:
+        Results dict with metrics
+    """
+    try:
+        import modal
+    except ImportError:
+        raise ImportError("Modal not installed. Install with: pip install modal") from None
+
+    # Resolve paths and read file contents
+    train_path = Path(config.train_data_path).resolve()
+    eval_path = Path(config.eval_data_path).resolve()
+    if not train_path.exists():
+        raise FileNotFoundError(f"Train data not found: {train_path}")
+    if not eval_path.exists():
+        raise FileNotFoundError(f"Eval data not found: {eval_path}")
+
+    with open(train_path) as f:
+        train_data = f.read()
+    with open(eval_path) as f:
+        eval_data = f.read()
+
+    variant_slug = config.variant.value.lower().replace("-", "_").replace("sft_", "")
+    output_subdir = f"checkpoints_{variant_slug}"
+
+    config_dict = {
+        "model_name": config.model_name,
+        "variant": config.variant.value,
+        "batch_size": config.batch_size,
+        "gradient_accumulation_steps": config.gradient_accumulation_steps,
+        "num_epochs": config.num_epochs,
+        "learning_rate": config.learning_rate,
+        "weight_decay": config.weight_decay,
+        "warmup_ratio": config.warmup_ratio,
+        "max_seq_length": config.max_seq_length,
+    }
+
+    print(f"Running SFT training on Modal (variant={config.variant.value})")
+    print(f"  Train: {train_path}")
+    print(f"  Eval:  {eval_path}")
+    print(f"  Checkpoint will be in Modal volume: /output/{output_subdir}")
+    print()
+
+    run_fn = modal.Function.from_name("sft-qwen-pipeline", "run_sft_training")
+    results = run_fn.remote(
+        config_dict=config_dict,
+        train_data=train_data,
+        eval_data=eval_data,
+        output_subdir=output_subdir,
+    )
+
+    print("\nTraining complete. To download checkpoint:")
+    print(f"  modal volume get sft-training-output /output/{output_subdir} ./checkpoints/{variant_slug}")
+
+    return results
+
+
 # ============================================================
 # 10. Run All Ablations
 # ============================================================
 
 
-def run_all_ablations(base_config: SFTConfig) -> Dict[str, Dict[str, Any]]:
+def _oracle_paths_from_natural(train_natural: str, eval_natural: str) -> Tuple[str, str]:
+    """Derive oracle data paths from natural paths (replace natural -> oracle)."""
+    train_oracle = train_natural.replace("_natural.", "_oracle.").replace("natural.json", "oracle.json")
+    eval_oracle = eval_natural.replace("_natural.", "_oracle.").replace("natural.json", "oracle.json")
+    return train_oracle, eval_oracle
+
+
+def run_all_ablations(
+    base_config: SFTConfig,
+    train_fn: str = "local",
+    train_data_oracle: Optional[str] = None,
+    eval_data_oracle: Optional[str] = None,
+) -> Dict[str, Dict[str, Any]]:
     """
     Run all four ablation variants and compare results.
+
+    Args:
+        base_config: Config with train/eval paths (natural track for non-oracle).
+        train_fn: "local" (train_sft) or "modal" (train_sft_modal).
+        train_data_oracle: Oracle track train path. If None, derived from base_config.
+        eval_data_oracle: Oracle track eval path. If None, derived from base_config.
     """
+    derived_train, derived_eval = _oracle_paths_from_natural(
+        base_config.train_data_path, base_config.eval_data_path
+    )
+    train_oracle = train_data_oracle or derived_train
+    eval_oracle = eval_data_oracle or derived_eval
+
+    use_modal = train_fn == "modal"
+    _train = train_sft_modal if use_modal else train_sft
+    if use_modal:
+        try:
+            import modal
+        except ImportError:
+            raise ImportError("Modal not installed. Install with: pip install modal")
+
     all_results = {}
-    
+
     for variant in SFTVariant:
         print(f"\n{'=' * 70}")
-        print(f"RUNNING ABLATION: {variant.value}")
+        print(f"RUNNING ABLATION: {variant.value} {'(Modal)' if use_modal else '(local)'}")
         print(f"{'=' * 70}\n")
-        
+
+        train_path = base_config.train_data_path
+        eval_path = base_config.eval_data_path
+        if variant == SFTVariant.ORACLE:
+            train_path = train_oracle
+            eval_path = eval_oracle
+            print(f"  Using oracle track: {train_path}")
+
         variant_config = SFTConfig(
-            train_data_path=base_config.train_data_path,
-            eval_data_path=base_config.eval_data_path,
+            train_data_path=train_path,
+            eval_data_path=eval_path,
             model_name=base_config.model_name,
             variant=variant,
             batch_size=base_config.batch_size,
@@ -1099,12 +1237,11 @@ def run_all_ablations(base_config: SFTConfig) -> Dict[str, Dict[str, Any]]:
             device=base_config.device,
             avg_k_min_overlap_tokens=base_config.avg_k_min_overlap_tokens,
         )
-        
-        results = train_sft(variant_config)
+
+        results = _train(variant_config)
         all_results[variant.value] = results
-    
+
     print_ablation_comparison(all_results)
-    
     return all_results
 
 
@@ -1330,7 +1467,7 @@ if __name__ == "__main__":
         help="Path to evaluation JSON data"
     )
     parser.add_argument(
-        "--model", type=str, default="meta-llama/Llama-2-7b-hf",
+        "--model", type=str, default="Qwen/Qwen2.5-7B-Instruct",
         help="Model name (local: HF path, API: moonshot-v1-8k/32k/128k)"
     )
     parser.add_argument(
@@ -1358,6 +1495,10 @@ if __name__ == "__main__":
     parser.add_argument(
         "--output_dir", type=str, default="checkpoints/sft",
         help="Output directory for checkpoints"
+    )
+    parser.add_argument(
+        "--modal", action="store_true",
+        help="Run training on Modal GPU (requires: modal deploy modal_inference.py)"
     )
     parser.add_argument(
         "--validate_only", action="store_true",
@@ -1430,9 +1571,14 @@ if __name__ == "__main__":
         learning_rate=args.lr,
         output_dir=args.output_dir,
     )
-    
+
+    train_fn = "modal" if args.modal else "local"
+    if args.modal:
+        print("Training will run on Modal GPU. Ensure: modal deploy modal_inference.py")
+        print()
+
     if args.variant == "all":
-        run_all_ablations(base_config)
+        run_all_ablations(base_config, train_fn=train_fn)
     else:
         variant_map = {
             "base": SFTVariant.BASE,
@@ -1441,4 +1587,7 @@ if __name__ == "__main__":
             "shuffle": SFTVariant.SHUFFLE,
         }
         base_config.variant = variant_map[args.variant]
-        train_sft(base_config)
+        if args.modal:
+            train_sft_modal(base_config)
+        else:
+            train_sft(base_config)
