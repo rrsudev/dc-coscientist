@@ -544,12 +544,12 @@ def _call_modal_teacher(
         print("Connecting to Modal TeacherModel...")
         try:
             # Get the deployed class, then we can call methods on it
-            TeacherModelCls = modal.Cls.from_name("sft-llama-pipeline", "TeacherModel")
+            TeacherModelCls = modal.Cls.from_name("sft-qwen-pipeline", "TeacherModel")
             _modal_teacher = TeacherModelCls()
             print("Connected to Modal app!")
         except modal.exception.NotFoundError:
             raise RuntimeError(
-                "Modal app 'sft-llama-pipeline' not found. "
+                "Modal app 'sft-qwen-pipeline' not found. "
                 "First deploy it by running:\n"
                 "  cd lab_models\n"
                 "  modal deploy modal_inference.py\n"

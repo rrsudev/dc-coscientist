@@ -168,7 +168,7 @@ def main():
     )
     
     parser.add_argument(
-        "--model", type=str, default="meta-llama/Llama-2-7b-hf",
+        "--model", type=str, default="Qwen/Qwen2.5-7B-Instruct",
         help="Base model for SFT"
     )
     parser.add_argument(

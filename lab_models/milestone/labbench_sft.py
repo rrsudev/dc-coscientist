@@ -153,7 +153,7 @@ class SFTConfig:
     eval_data_path: str = "data/sft_eval.json"
     
     # Model
-    model_name: str = "meta-llama/Llama-2-7b-hf"
+    model_name: str = "Qwen/Qwen2.5-7B-Instruct"
     
     # Training variant
     variant: SFTVariant = SFTVariant.BASE
@@ -1116,7 +1116,7 @@ if __name__ == "__main__":
         help="Path to evaluation JSON data"
     )
     parser.add_argument(
-        "--model", type=str, default="meta-llama/Llama-2-7b-hf",
+        "--model", type=str, default="Qwen/Qwen2.5-7B-Instruct",
         help="Base model name or path"
     )
     parser.add_argument(
