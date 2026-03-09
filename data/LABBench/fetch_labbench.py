@@ -26,6 +26,7 @@ Usage:
 
 import argparse
 import os
+import random
 from datasets import load_dataset, Dataset, DatasetDict
 
 
@@ -54,25 +55,40 @@ def format_question_with_choices(question: str, choices: list[str]) -> str:
 
 
 def get_answer_letter(choices: list[str], ideal_answer: str) -> str:
-    """
-    Convert the ideal answer text to its corresponding letter.
+    '''
+    Convert the ideal answer (which may be a letter, index, or text)
+    to its corresponding letter.
+    '''
+    # If ideal_answer is already a single letter like "A", "B", ...
+    if isinstance(ideal_answer, str):
+        s = ideal_answer.strip()
+        if len(s) == 1 and s.upper() in "ABCDEFGHIJKLMNOPQRSTUVWXYZ":
+            return s.upper()
     
-    Args:
-        choices: List of answer choices
-        ideal_answer: The correct answer text
-        
-    Returns:
-        Letter corresponding to the correct answer (A, B, C, etc.)
-    """
+    # If ideal_answer is an integer index (0-based or 1-based)
+    try:
+        idx_int = int(ideal_answer)
+        # Heuristic: if out of range, maybe it's 1-based
+        if 0 <= idx_int < len(choices):
+            return chr(ord("A") + idx_int)
+        if 1 <= idx_int <= len(choices):
+            return chr(ord("A") + idx_int - 1)
+    except (ValueError, TypeError):
+        pass
+    
+    # Original behavior: try exact/partial text match
     try:
         idx = choices.index(ideal_answer)
-        return chr(ord('A') + idx)
+        return chr(ord("A") + idx)
     except ValueError:
-        # If exact match fails, try to find partial match
         for i, choice in enumerate(choices):
-            if ideal_answer in choice or choice in ideal_answer:
-                return chr(ord('A') + i)
-        return "A"  # Default fallback
+            if isinstance(ideal_answer, str) and (
+                ideal_answer in choice or choice in ideal_answer
+            ):
+                return chr(ord("A") + i)
+        # If all else fails, still return "A" but this should be rare
+        return "B"
+
 
 
 def fetch_labbench_task(task_name: str, output_dir: str = None) -> Dataset:
@@ -105,22 +121,47 @@ def fetch_labbench_task(task_name: str, output_dir: str = None) -> Dataset:
     print(f"  Loaded {len(data)} examples")
     
     # Convert to Dynamic Cheatsheet format
+    #
+    # NOTE: The raw LAB-Bench schema (for LitQA2, etc.) provides:
+    #   - "question": question text
+    #   - "ideal":    correct answer text
+    #   - "distractors": list of incorrect answer texts
+    #
+    # We must construct the multiple-choice options ourselves and
+    # *randomize* the position of the correct answer so that the
+    # label distribution is not degenerate (all 'A').
     formatted_data = []
+    rng = random.Random(0)  # deterministic shuffling for reproducibility
+
     for example in data:
         question = example.get("question", "")
-        choices = example.get("choices", [])
         ideal = example.get("ideal", "")
-        
+        distractors = example.get("distractors", [])
+
+        # Build list of all options (correct + distractors)
+        raw_choices = [ideal] + list(distractors)
+        if len(raw_choices) == 0:
+            # Fallback: no choices; skip this example
+            continue
+
+        # Create a random permutation so the correct answer is not always first
+        idxs = list(range(len(raw_choices)))
+        rng.shuffle(idxs)
+        shuffled_choices = [raw_choices[i] for i in idxs]
+
+        # Find where the correct answer (original index 0) ended up
+        correct_pos = idxs.index(0)
+        target_letter = chr(ord("A") + correct_pos)
+
         # Format input as question with choices
-        input_text = format_question_with_choices(question, choices)
-        
-        # Get target as letter
-        target = get_answer_letter(choices, ideal)
-        
-        formatted_data.append({
-            "input": input_text,
-            "target": target,
-        })
+        input_text = format_question_with_choices(question, shuffled_choices)
+
+        formatted_data.append(
+            {
+                "input": input_text,
+                "target": target_letter,
+            }
+        )
     
     # Create new dataset
     formatted_dataset = Dataset.from_list(formatted_data)

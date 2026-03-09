@@ -48,12 +48,22 @@ class LanguageModel:
             "together_ai/Qwen/Qwen2.5-72B-Instruct-Turbo",
             "gemini/gemini-2.0-flash",
             "ollama/llama3:70b",
-            # Moonshot AI (Kimi)
+            "ollama/deepseek-r1:7b",
+            "ollama/deepseek-r1:8b",
+            "ollama/deepseek-r1:14b",
+            "ollama/deepseek-r1:32b",
+            # Moonshot AI (Kimi) - Direct API
             "moonshot/moonshot-v1-8k",
             "moonshot/moonshot-v1-32k",
             "moonshot/moonshot-v1-128k",
             "moonshot/kimi-k2-0711-preview",
             "moonshot/kimi-k2-turbo-preview",
+            "moonshot/kimi-latest",
+            "moonshot/kimi-latest-128k",
+            "moonshot/kimi-thinking-preview",
+            # OpenRouter (for vision models like Kimi-VL)
+            "openrouter/moonshotai/kimi-vl-a3b-thinking",
+            "openrouter/moonshotai/kimi-vl-a3b-thinking:free",
         ]:
             self.client = partial(completion, model=self.model_name)
         else:
