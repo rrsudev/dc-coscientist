@@ -1,8 +1,11 @@
 """
 Embed curriculum texts into a CSV for use as the SFT memory bank.
 
-Processes all .txt and .pdf files in curriculum_texts/ into overlapping
-chunks and embeds them with sentence-transformers all-MiniLM-L6-v2.
+Processes all .txt, .pdf, and .json files in curriculum_texts/ into
+overlapping chunks and embeds them with sentence-transformers all-MiniLM-L6-v2.
+
+Supported .json format: {"papers": {"<doi>": {"full_text": "<str|null>", ...}}}
+Papers without full_text are skipped.
 
 Output: embeddings/curriculum_embeddings.csv
   columns: text, embedding
@@ -30,6 +33,27 @@ def extract_text(path: Path) -> str:
     return ""
 
 
+def extract_json_records(path: Path) -> list:
+    """
+    Extract (source_label, text) pairs from a litqa2 full-text JSON file.
+    Format: {"papers": {"<doi>": {"full_text": "<str|null>", ...}}}
+    Returns one record per paper that has non-null full_text.
+    """
+    with open(path) as f:
+        data = json.load(f)
+    papers = data.get("papers", {})
+    records = []
+    skipped = 0
+    for doi, paper in papers.items():
+        full_text = paper.get("full_text")
+        if not full_text or not full_text.strip():
+            skipped += 1
+            continue
+        records.append({"source": f"{path.name}::{doi}", "text": full_text})
+    print(f"  → {len(records)} papers with text, {skipped} skipped (no full text)")
+    return records
+
+
 def chunk_text(text: str) -> list:
     words = text.split()
     if not words:
@@ -48,7 +72,7 @@ def main():
     all_records = []
     files = [
         f for f in sorted(CURRICULUM_DIR.iterdir())
-        if f.suffix in (".txt", ".pdf") and not f.name.startswith(".")
+        if f.suffix in (".txt", ".pdf", ".json") and not f.name.startswith(".")
     ]
 
     print(f"Found {len(files)} curriculum files:")
@@ -57,6 +81,18 @@ def main():
 
     for f in files:
         print(f"\nProcessing: {f.name}")
+
+        if f.suffix == ".json":
+            json_records = extract_json_records(f)
+            for rec in json_records:
+                chunks = chunk_text(rec["text"])
+                for chunk in chunks:
+                    if chunk.strip():
+                        all_records.append({"source": rec["source"], "text": chunk})
+            total_chunks = sum(len(chunk_text(r["text"])) for r in json_records)
+            print(f"  → {total_chunks} total chunks from {len(json_records)} papers")
+            continue
+
         raw = extract_text(f)
         if not raw.strip():
             print(f"  WARNING: no text extracted from {f.name}")
