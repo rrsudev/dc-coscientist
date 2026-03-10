@@ -77,6 +77,7 @@ class TeacherConfig:
     embeddings_csv: str = "embeddings/LABBench_LitQA2.csv"
     output_path: str = "data/sft_train.json"
     eval_output_path: str = "data/sft_eval.json"
+    domain: str = "LitQA2"  # Used as record label and example_id prefix
     
     # Model settings
     teacher_model: str = "moonshot-v1-8k"  # API: moonshot-v1-8k/32k/128k, Local: model path
@@ -133,11 +134,12 @@ def save_cache(cache: Dict[str, Any], cache_path: str) -> None:
 def get_cache_key(example_id: str, config: TeacherConfig) -> str:
     """
     Generate a cache key for an example.
-    
-    Key includes example_id, backend, and model to ensure cache invalidation
-    when these change.
+
+    Key includes only example_id and backend — not the model name — so that
+    cached responses are reused when switching between context-size variants
+    of the same model (e.g. moonshot-v1-8k → moonshot-v1-128k).
     """
-    return f"{example_id}|{config.backend}|{config.teacher_model}"
+    return f"{example_id}|{config.backend}"
 
 
 # ============================================================
@@ -701,7 +703,7 @@ def generate_sft_dataset(config: TeacherConfig) -> Tuple[List[Dict[str, Any]], D
     
     for idx, (input_text, target) in enumerate(tqdm(zip(inputs, targets), total=len(inputs))):
         stats["total"] += 1
-        example_id = f"litqa2_{idx:04d}"
+        example_id = f"{config.domain.lower()}_{idx:04d}"
         cache_key = get_cache_key(example_id, config)
         
         question_text, answer_choices = parse_labbench_input(input_text)
@@ -821,7 +823,7 @@ def generate_sft_dataset(config: TeacherConfig) -> Tuple[List[Dict[str, Any]], D
         
         record = {
             "example_id": example_id,
-            "domain": "LitQA2",
+            "domain": config.domain,
             "question_text": question_text,
             "answer_choices": answer_choices,
             "gold_answer": gold_answer,
@@ -1014,9 +1016,17 @@ if __name__ == "__main__":
         "--verbose", action="store_true",
         help="Enable verbose logging for all examples"
     )
-    
+    parser.add_argument(
+        "--domain", type=str, default="LitQA2",
+        help="Task domain name used as record label and example_id prefix (e.g. LitQA2, SeqQA, ProtocolQA)"
+    )
+    parser.add_argument(
+        "--cache_path", type=str, default="data/teacher_cache.json",
+        help="Path to teacher output cache file"
+    )
+
     args = parser.parse_args()
-    
+
     config = TeacherConfig(
         dataset_path=args.dataset_path,
         embeddings_csv=args.embeddings_csv,
@@ -1031,6 +1041,8 @@ if __name__ == "__main__":
         dry_run=args.dry_run,
         dry_run_count=args.dry_run_count,
         verbose=args.verbose,
+        domain=args.domain,
+        cache_path=args.cache_path,
     )
     
     print("=" * 60)

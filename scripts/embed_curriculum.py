@@ -1,24 +1,39 @@
 """
 Embed curriculum texts into a CSV for use as the SFT memory bank.
 
-Processes all .txt, .pdf, and .json files in curriculum_texts/ into
-overlapping chunks and embeds them with sentence-transformers all-MiniLM-L6-v2.
+Processes specified .txt, .pdf, and/or .json files from curriculum_texts/
+into overlapping chunks and embeds them with sentence-transformers all-MiniLM-L6-v2.
 
 Supported .json format: {"papers": {"<doi>": {"full_text": "<str|null>", ...}}}
 Papers without full_text are skipped.
 
-Output: embeddings/curriculum_embeddings.csv
-  columns: text, embedding
+Usage:
+    # All files in curriculum_texts/ (default behaviour)
+    python scripts/embed_curriculum.py --output embeddings/curriculum_embeddings.csv
+
+    # Specific files only
+    python scripts/embed_curriculum.py \
+        --files LitQA2_Source_Papers.json \
+        --output embeddings/curriculum_LitQA2.csv
+
+    python scripts/embed_curriculum.py \
+        --files SeqQA_Molecular_Biology.txt \
+        --output embeddings/curriculum_SeqQA.csv
+
+    python scripts/embed_curriculum.py \
+        --files CloningScenarios_Addgene_CRISPR_Guide.pdf CloningScenarios_Enzymatic_Assembly.pdf CloningScenarios_PloS_ONE.pdf \
+        --output embeddings/curriculum_CloningScenarios.csv
+
+Output CSV columns: text, embedding
 """
 
+import argparse
 import json
 from pathlib import Path
 
 import pandas as pd
-from tqdm import tqdm
 
 CURRICULUM_DIR = Path("curriculum_texts")
-OUTPUT_CSV = Path("embeddings/curriculum_embeddings.csv")
 CHUNK_SIZE = 400  # words per chunk
 OVERLAP = 50      # word overlap between chunks
 
@@ -35,7 +50,7 @@ def extract_text(path: Path) -> str:
 
 def extract_json_records(path: Path) -> list:
     """
-    Extract (source_label, text) pairs from a litqa2 full-text JSON file.
+    Extract (source_label, text) pairs from a full-text JSON file.
     Format: {"papers": {"<doi>": {"full_text": "<str|null>", ...}}}
     Returns one record per paper that has non-null full_text.
     """
@@ -69,24 +84,44 @@ def chunk_text(text: str) -> list:
 
 
 def main():
-    all_records = []
-    files = [
-        f for f in sorted(CURRICULUM_DIR.iterdir())
-        if f.suffix in (".txt", ".pdf", ".json") and not f.name.startswith(".")
-    ]
+    parser = argparse.ArgumentParser(description="Embed curriculum files into a retrieval CSV")
+    parser.add_argument(
+        "--files", nargs="+", default=None,
+        help="Specific filenames from curriculum_texts/ to embed (default: all .txt/.pdf/.json files)"
+    )
+    parser.add_argument(
+        "--output", type=str, default="embeddings/curriculum_embeddings.csv",
+        help="Output CSV path (default: embeddings/curriculum_embeddings.csv)"
+    )
+    args = parser.parse_args()
 
-    print(f"Found {len(files)} curriculum files:")
+    output_csv = Path(args.output)
+
+    if args.files:
+        files = [CURRICULUM_DIR / f for f in args.files]
+        missing = [f for f in files if not f.exists()]
+        if missing:
+            for m in missing:
+                print(f"ERROR: file not found: {m}")
+            raise SystemExit(1)
+    else:
+        files = sorted(
+            f for f in CURRICULUM_DIR.iterdir()
+            if f.suffix in (".txt", ".pdf", ".json") and not f.name.startswith(".")
+        )
+
+    print(f"Processing {len(files)} file(s) → {output_csv}")
     for f in files:
         print(f"  {f.name}")
 
+    all_records = []
     for f in files:
         print(f"\nProcessing: {f.name}")
 
         if f.suffix == ".json":
             json_records = extract_json_records(f)
             for rec in json_records:
-                chunks = chunk_text(rec["text"])
-                for chunk in chunks:
+                for chunk in chunk_text(rec["text"]):
                     if chunk.strip():
                         all_records.append({"source": rec["source"], "text": chunk})
             total_chunks = sum(len(chunk_text(r["text"])) for r in json_records)
@@ -111,14 +146,14 @@ def main():
     texts = [r["text"] for r in all_records]
     embeddings = model.encode(texts, show_progress_bar=True, batch_size=64)
 
-    OUTPUT_CSV.parent.mkdir(exist_ok=True)
+    output_csv.parent.mkdir(exist_ok=True)
     df = pd.DataFrame({
         "text": texts,
         "embedding": [json.dumps(e.tolist()) for e in embeddings],
     })
-    df.to_csv(OUTPUT_CSV, index=False)
+    df.to_csv(output_csv, index=False)
 
-    print(f"\nSaved {len(df)} embeddings → {OUTPUT_CSV}")
+    print(f"\nSaved {len(df)} embeddings → {output_csv}")
     print(f"Embedding dim: {len(embeddings[0])}")
     print("\nPer-source breakdown:")
     sources = [r["source"] for r in all_records]
