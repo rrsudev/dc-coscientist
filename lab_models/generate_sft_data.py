@@ -464,7 +464,7 @@ def _call_kimi_api(
     if not api_key:
         raise ValueError(
             "MOONSHOT_API_KEY environment variable not set.\n"
-            "Get your API key from: https://platform.moonshot.cn/\n"
+            "Get your API key from: https://platform.moonshot.ai/console/api-keys\n"
             "Set it with: export MOONSHOT_API_KEY='your-key-here'"
         )
     
@@ -478,7 +478,7 @@ def _call_kimi_api(
     
     client = OpenAI(
         api_key=api_key,
-        base_url="https://api.moonshot.cn/v1",
+        base_url="https://api.moonshot.ai/v1",
     )
     
     response = client.chat.completions.create(
@@ -714,7 +714,11 @@ def generate_sft_dataset(config: TeacherConfig) -> Tuple[List[Dict[str, Any]], D
         top_k_texts = memory_bank.retrieve_top_k(input_text, config.top_k)
         
         retrieved_entries = []
-        query_emb = memory_bank.get_embedding(input_text)
+        try:
+            query_emb = memory_bank.get_embedding(input_text)
+        except KeyError:
+            # Query not in memory bank (e.g. passage-based curriculum embeddings)
+            query_emb = memory_bank._embed_query(input_text)
         
         for rank, entry_text in enumerate(top_k_texts, start=1):
             entry_idx = memory_bank.text_to_idx.get(entry_text)
