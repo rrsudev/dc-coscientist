@@ -535,15 +535,25 @@ def _call_claude_api(
 
     client = anthropic.Anthropic(api_key=api_key)
 
-    message = client.messages.create(
-        model=model_name,
-        max_tokens=1024,
-        temperature=temperature,
-        system=system_prompt,
-        messages=[{"role": "user", "content": user_prompt}],
-    )
-
-    return message.content[0].text
+    import time
+    max_retries = 5
+    for attempt in range(max_retries):
+        try:
+            message = client.messages.create(
+                model=model_name,
+                max_tokens=4096,
+                temperature=temperature,
+                system=system_prompt,
+                messages=[{"role": "user", "content": user_prompt}],
+            )
+            return message.content[0].text
+        except (anthropic.APIConnectionError, anthropic.APITimeoutError) as e:
+            if attempt < max_retries - 1:
+                wait = 2 ** attempt
+                print(f"Network error (attempt {attempt+1}/{max_retries}): {e}. Retrying in {wait}s...")
+                time.sleep(wait)
+            else:
+                raise
 
 
 def _call_local_model(
