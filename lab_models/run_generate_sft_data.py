@@ -18,14 +18,18 @@ from pathlib import Path
 
 def main():
     parser = argparse.ArgumentParser(
-        description="Generate SFT teacher data (baseline or DC-RS)",
+        description="Generate SFT teacher data (baseline, DC-RS, or VMG)",
     )
     parser.add_argument(
         "--mode",
         type=str,
-        choices=["baseline", "dc_rs"],
+        choices=["baseline", "dc_rs", "vmg"],
         default="baseline",
-        help="baseline = single-turn teacher; dc_rs = Dynamic Cheatsheet Retrieval-Synthesis",
+        help=(
+            "baseline = single-turn teacher; "
+            "dc_rs = Dynamic Cheatsheet Retrieval-Synthesis; "
+            "vmg = Verification-Gated Memory"
+        ),
     )
     parsed, extra = parser.parse_known_args()
 
@@ -33,8 +37,10 @@ def main():
 
     if parsed.mode == "baseline":
         script = lab_models / "generate_sft_data.py"
-    else:
+    elif parsed.mode == "dc_rs":
         script = lab_models / "generate_sft_data_dc_rs.py"
+    else:  # vmg
+        script = lab_models / "generate_sft_data_vmg.py"
 
     cmd = [sys.executable, str(script)] + extra
     subprocess.run(cmd, check=True)
