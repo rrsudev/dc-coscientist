@@ -386,6 +386,7 @@ def _parse_teacher_output_fallback(
 class ModelBackend:
     """Enum-like class for model backend selection."""
     API = "api"           # Use API (Kimi Moonshot, OpenAI, etc.)
+    CLAUDE = "claude"     # Use Anthropic Claude API
     LOCAL = "local"       # Use local model via dynamic_cheatsheet
     MOCK = "mock"         # Use mock responses for testing
     MODAL = "modal"       # Use Modal for remote GPU inference
@@ -431,16 +432,19 @@ def call_teacher_model(
     
     if backend == ModelBackend.MOCK:
         return _mock_teacher_response()
-    
+
     if backend == ModelBackend.API:
         return _call_kimi_api(system_prompt, user_prompt, model_name, temperature)
-    
+
+    if backend == ModelBackend.CLAUDE:
+        return _call_claude_api(system_prompt, user_prompt, model_name, temperature)
+
     if backend == ModelBackend.LOCAL:
         return _call_local_model(system_prompt, user_prompt, model_name, temperature)
-    
+
     if backend == ModelBackend.MODAL:
         return _call_modal_teacher(system_prompt, user_prompt, temperature)
-    
+
     raise ValueError(f"Unknown backend: {backend}")
 
 
@@ -494,6 +498,52 @@ def _call_kimi_api(
     )
     
     return response.choices[0].message.content
+
+
+def _call_claude_api(
+    system_prompt: str,
+    user_prompt: str,
+    model_name: str = "claude-sonnet-4-6",
+    temperature: float = 0.0,
+) -> str:
+    """
+    Call Anthropic Claude API.
+
+    Requires ANTHROPIC_API_KEY environment variable.
+
+    Models available:
+        - claude-haiku-4-5-20251001: fastest, cheapest
+        - claude-sonnet-4-6: best balance of quality and speed (recommended)
+        - claude-opus-4-6: most capable
+    """
+    import os
+
+    api_key = os.environ.get("ANTHROPIC_API_KEY")
+    if not api_key:
+        raise ValueError(
+            "ANTHROPIC_API_KEY environment variable not set.\n"
+            "Set it with: export ANTHROPIC_API_KEY='your-key-here'"
+        )
+
+    try:
+        import anthropic
+    except ImportError:
+        raise ImportError(
+            "anthropic package required for Claude API. Install with:\n"
+            "  pip install anthropic"
+        )
+
+    client = anthropic.Anthropic(api_key=api_key)
+
+    message = client.messages.create(
+        model=model_name,
+        max_tokens=1024,
+        temperature=temperature,
+        system=system_prompt,
+        messages=[{"role": "user", "content": user_prompt}],
+    )
+
+    return message.content[0].text
 
 
 def _call_local_model(
@@ -987,8 +1037,8 @@ if __name__ == "__main__":
     )
     parser.add_argument(
         "--backend", type=str, default="api",
-        choices=["api", "local", "mock"],
-        help="Model backend: 'api' (Kimi Moonshot), 'local' (transformers), 'mock' (testing)"
+        choices=["api", "claude", "local", "mock"],
+        help="Model backend: 'api' (Kimi Moonshot), 'claude' (Anthropic), 'local' (transformers), 'mock' (testing)"
     )
     parser.add_argument(
         "--top_k", type=int, default=3,
