@@ -536,7 +536,7 @@ def _call_claude_api(
     client = anthropic.Anthropic(api_key=api_key)
 
     import time
-    max_retries = 5
+    max_retries = 8
     for attempt in range(max_retries):
         try:
             message = client.messages.create(
@@ -546,11 +546,37 @@ def _call_claude_api(
                 system=system_prompt,
                 messages=[{"role": "user", "content": user_prompt}],
             )
+            if not message.content:
+                if message.stop_reason == "refusal":
+                    print(f"\nWarning: Claude refused this question (stop_reason='refusal'). Skipping as parse failure.")
+                    return ""  # Treated as parse failure downstream; pipeline continues
+                raise ValueError(
+                    f"Empty content in Claude response "
+                    f"(stop_reason={message.stop_reason!r})"
+                )
             return message.content[0].text
-        except (anthropic.APIConnectionError, anthropic.APITimeoutError) as e:
+        except (
+            anthropic.APIConnectionError,
+            anthropic.APITimeoutError,
+            anthropic.InternalServerError,
+        ) as e:
             if attempt < max_retries - 1:
                 wait = 2 ** attempt
                 print(f"Network error (attempt {attempt+1}/{max_retries}): {e}. Retrying in {wait}s...")
+                time.sleep(wait)
+            else:
+                raise
+        except anthropic.RateLimitError as e:
+            if attempt < max_retries - 1:
+                wait = 60 * (attempt + 1)
+                print(f"Rate limited (attempt {attempt+1}/{max_retries}): retrying in {wait}s...")
+                time.sleep(wait)
+            else:
+                raise
+        except ValueError as e:
+            if attempt < max_retries - 1:
+                wait = 5 * (attempt + 1)
+                print(f"Empty response (attempt {attempt+1}/{max_retries}): {e}. Retrying in {wait}s...")
                 time.sleep(wait)
             else:
                 raise
