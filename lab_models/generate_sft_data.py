@@ -28,6 +28,13 @@ from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
 import numpy as np
+
+try:
+    from dotenv import load_dotenv
+    _env_path = Path(__file__).resolve().parent.parent / ".env"
+    load_dotenv(_env_path)
+except ImportError:
+    pass
 from tqdm import tqdm
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
@@ -573,6 +580,33 @@ def _call_claude_api(
                 time.sleep(wait)
             else:
                 raise
+        except anthropic.BadRequestError as e:
+            if "content filtering" in str(e).lower() or "output blocked" in str(e).lower():
+                content_filter_max_retries = 2
+                for cf_attempt in range(content_filter_max_retries):
+                    wait = 2 * (cf_attempt + 1)
+                    print(f"Content filtering blocked (retry {cf_attempt + 1}/{content_filter_max_retries}): retrying in {wait}s...")
+                    time.sleep(wait)
+                    try:
+                        message = client.messages.create(
+                            model=model_name,
+                            max_tokens=4096,
+                            temperature=temperature,
+                            system=system_prompt,
+                            messages=[{"role": "user", "content": user_prompt}],
+                        )
+                        if message.content:
+                            return message.content[0].text
+                        if message.stop_reason == "refusal":
+                            print(f"\nWarning: Claude refused. Skipping as parse failure.")
+                            return ""
+                        raise ValueError(f"Empty content (stop_reason={message.stop_reason!r})")
+                    except anthropic.BadRequestError:
+                        if cf_attempt == content_filter_max_retries - 1:
+                            print(f"Content filtering blocked after {content_filter_max_retries} retries. Skipping example.")
+                            return ""
+                        continue
+            raise
         except ValueError as e:
             if attempt < max_retries - 1:
                 wait = 5 * (attempt + 1)
