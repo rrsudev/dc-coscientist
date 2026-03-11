@@ -709,6 +709,8 @@ def generate_sft_dataset(config: TeacherConfig) -> Tuple[List[Dict[str, Any]], D
         question_text, answer_choices = parse_labbench_input(input_text)
         
         gold_answer = target.strip().upper()
+        if gold_answer.startswith("'") and gold_answer.endswith("'"):
+            gold_answer = gold_answer[1:-1]
         if gold_answer.startswith("(") and gold_answer.endswith(")"):
             gold_answer = gold_answer[1:-1]
         gold_answer = gold_answer[0] if gold_answer else "A"
