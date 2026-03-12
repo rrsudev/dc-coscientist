@@ -83,8 +83,8 @@ class TeacherConfigDC:
     eval_output_path: str = "data/sft_eval.json"
     domain: str = "LitQA2"
 
-    teacher_model: str = "moonshot-v1-8k"
-    backend: str = "api"  # api, claude, local, mock, modal
+    teacher_model: str = "Qwen/Qwen2.5-32B-Instruct"
+    backend: str = "modal"  # api, claude, local, mock, modal
     temperature: float = 0.0
     top_k: int = 3
     dc_retrieve_top_k: int = 3  # top-k similar previous (input, output) pairs for DC-RS
@@ -564,8 +564,8 @@ if __name__ == "__main__":
     parser.add_argument("--embeddings_csv", type=str, default="embeddings/LABBench_LitQA2.csv")
     parser.add_argument("--output", type=str, default="data/sft_train_dc_rs.json")
     parser.add_argument("--eval_output", type=str, default="data/sft_eval_dc_rs.json")
-    parser.add_argument("--teacher_model", type=str, default="moonshot-v1-8k")
-    parser.add_argument("--backend", type=str, default="api", choices=["api", "claude", "local", "mock", "modal"])
+    parser.add_argument("--teacher_model", type=str, default="Qwen/Qwen2.5-32B-Instruct")
+    parser.add_argument("--backend", type=str, default="modal", choices=["api", "claude", "local", "mock", "modal"])
     parser.add_argument("--top_k", type=int, default=3)
     parser.add_argument("--dc_retrieve_top_k", type=int, default=3,
         help="Top-k similar previous (input, output) pairs for DC-RS")

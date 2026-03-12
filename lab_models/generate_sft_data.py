@@ -87,8 +87,8 @@ class TeacherConfig:
     domain: str = "LitQA2"  # Used as record label and example_id prefix
     
     # Model settings
-    teacher_model: str = "moonshot-v1-8k"  # API: moonshot-v1-8k/32k/128k, Local: model path
-    backend: str = "api"  # "api", "local", "mock", or "modal"
+    teacher_model: str = "Qwen/Qwen2.5-32B-Instruct"  # Default HF model; override for API (e.g. moonshot-v1-8k)
+    backend: str = "modal"  # "api", "local", "mock", or "modal"
     temperature: float = 0.0
     top_k: int = 3
     
@@ -400,7 +400,7 @@ class ModelBackend:
 
 
 # Default backend - change this or set via TeacherConfig
-DEFAULT_BACKEND = ModelBackend.API
+DEFAULT_BACKEND = ModelBackend.MODAL
 
 # Global Modal teacher instance (lazy loaded)
 _modal_teacher = None
@@ -791,20 +791,30 @@ def generate_sft_dataset(config: TeacherConfig) -> Tuple[List[Dict[str, Any]], D
     print(f"Loading embeddings from {config.embeddings_csv}...")
     memory_bank = LitQA2EmbeddingMemory.from_csv(config.embeddings_csv)
     
-    inputs = dataset["input"]
-    targets = dataset["target"]
+    inputs = list(dataset["input"])
+    targets = list(dataset["target"])
     
-    n_examples = len(inputs)
+    total_examples = len(inputs)
+    n_examples = total_examples
     if config.dry_run:
-        n_examples = min(config.dry_run_count, n_examples)
+        n_examples = min(config.dry_run_count, total_examples)
+        inputs = inputs[:n_examples]
+        targets = targets[:n_examples]
         print(f"\n*** DRY RUN MODE: Processing only {n_examples} examples ***\n")
     elif config.max_examples:
-        n_examples = min(config.max_examples, n_examples)
+        n_examples = min(config.max_examples, total_examples)
+        inputs = inputs[:n_examples]
+        targets = targets[:n_examples]
+    else:
+        if total_examples > 100:
+            rng = np.random.RandomState(42)
+            selected_idx = sorted(rng.choice(total_examples, size=100, replace=False))
+            inputs = [inputs[i] for i in selected_idx]
+            targets = [targets[i] for i in selected_idx]
+            n_examples = len(inputs)
+            print(f"Dataset has {total_examples} examples; sampling {n_examples} examples with seed 42.")
     
-    inputs = inputs[:n_examples]
-    targets = targets[:n_examples]
-    
-    print(f"Generating teacher outputs for {len(inputs)} examples...")
+    print(f"Generating teacher outputs for {n_examples} examples...")
     
     # Load cache if enabled
     cache: Dict[str, Any] = {}
@@ -1103,12 +1113,12 @@ if __name__ == "__main__":
     )
     parser.add_argument(
         "--teacher_model", type=str, default="moonshot-v1-8k",
-        help="Teacher model (API: moonshot-v1-8k/32k/128k, Local: model path)"
+        help="Teacher model (API: moonshot-v1-8k/32k/128k, Local/Modal: HF model path, e.g. Qwen/Qwen2.5-32B-Instruct)"
     )
     parser.add_argument(
-        "--backend", type=str, default="api",
-        choices=["api", "claude", "local", "mock"],
-        help="Model backend: 'api' (Kimi Moonshot), 'claude' (Anthropic), 'local' (transformers), 'mock' (testing)"
+        "--backend", type=str, default="modal",
+        choices=["api", "claude", "local", "mock", "modal"],
+        help="Model backend: 'api' (Kimi Moonshot), 'claude' (Anthropic), 'local' (transformers), 'mock' (testing), 'modal' (Modal GPU)"
     )
     parser.add_argument(
         "--top_k", type=int, default=3,

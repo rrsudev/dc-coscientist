@@ -83,7 +83,7 @@ class TeacherConfigVMG:
     eval_output_path: str = "data/sft_eval_vmg.json"
     domain: str = "LitQA2"
 
-    teacher_model: str = "moonshot-v1-8k"
+    teacher_model: str = "Qwen/Qwen2.5-32B-Instruct"
     backend: str = "api"  # "api", "claude", "local", "mock", "modal"
     temperature: float = 0.0
     top_k: int = 3
@@ -106,6 +106,9 @@ class TeacherConfigVMG:
     verification_threshold: float = 1.0  # fraction of claims that must be grounded
     allow_revision: bool = True         # whether to allow a second generate+verify
     drop_on_fail: bool = True           # if True, examples failing gate are dropped
+    # Verifier scope: \"retrieval\" = check grounding in retrieved passages only;
+    # \"global\" = check broader factual correctness (optionally using passages).
+    verifier_scope: str = "retrieval"
 
 
 def get_cache_key(example_id: str, config: TeacherConfigVMG) -> str:
@@ -128,7 +131,7 @@ def build_verifier_user_prompt(
     final_answer: str,
 ) -> str:
     """
-    Build a structured verifier prompt.
+    Build a structured verifier prompt that checks grounding in the retrieved passages.
 
     The verifier should:
       - Extract atomic factual claims from the reasoning.
@@ -178,6 +181,70 @@ Instructions:
 3. If supported, copy the minimal supporting span verbatim and record the passage rank.
 4. If not supported, set supporting_span = null and source_entry_rank = null, and grounded = false.
 5. Decide passes_gate based on whether the reasoning is sufficiently grounded in the passages.
+
+Output your analysis as a single JSON object in EXACTLY this format (no markdown fences, no extra text):
+{json_format}
+"""
+
+
+def build_verifier_user_prompt_global(
+    question_text: str,
+    answer_choices: Dict[str, str],
+    retrieved_entries: List[Dict[str, Any]],
+    reasoning: str,
+    final_answer: str,
+) -> str:
+    """
+    Build a verifier prompt that checks broader factual correctness, not just curriculum grounding.
+
+    The verifier should:
+      - Extract atomic factual claims from the reasoning.
+      - Judge whether each claim is scientifically correct based on general biology knowledge
+        (you may optionally use the retrieved passages as additional context).
+      - Emit JSON with fields: passes_gate, claims, verifier_notes.
+    """
+    choices_str = "\n".join(f"{k}: {v}" for k, v in sorted(answer_choices.items()))
+    passages_str = "\n\n".join(
+        f"[{e['rank']}] {e['text']}" for e in retrieved_entries
+    )
+
+    json_format = """{
+  "passes_gate": true,
+  "claims": [
+    {
+      "claim": "<short atomic factual claim>",
+      "supporting_span": "<short justification or null>",
+      "source_entry_rank": null,
+      "grounded": true
+    }
+  ],
+  "verifier_notes": "<free-form comments about any limitations or uncertainties>"
+}"""
+
+    return f"""You are a verification assistant.
+Your job is to check whether the model's reasoning is scientifically correct using your broader biology knowledge.
+
+Question:
+{question_text}
+
+Answer choices:
+{choices_str}
+
+Optional retrieved passages (you may use these as supporting evidence, but you are not limited to them):
+{passages_str}
+
+Candidate reasoning and answer from the model:
+Reasoning:
+{reasoning}
+
+Final answer: {final_answer}
+
+Instructions:
+1. Break the reasoning into a list of short, atomic factual claims.
+2. For each claim, decide whether it is scientifically correct based on your general knowledge (and the passages if helpful).
+3. If correct, provide a brief supporting_span (your justification) and set grounded = true.
+4. If incorrect or highly speculative, set supporting_span = null and grounded = false.
+5. Decide passes_gate based on whether the overall reasoning is sufficiently correct and reliable.
 
 Output your analysis as a single JSON object in EXACTLY this format (no markdown fences, no extra text):
 {json_format}
@@ -381,13 +448,22 @@ def generate_sft_dataset_vmg(
         revision_attempted = False
 
         def _run_verifier(reasoning: str, final_answer: str) -> Dict[str, Any]:
-            v_user = build_verifier_user_prompt(
-                question_text,
-                answer_choices,
-                retrieved_entries,
-                reasoning,
-                final_answer,
-            )
+            if config.verifier_scope == "global":
+                v_user = build_verifier_user_prompt_global(
+                    question_text,
+                    answer_choices,
+                    retrieved_entries,
+                    reasoning,
+                    final_answer,
+                )
+            else:
+                v_user = build_verifier_user_prompt(
+                    question_text,
+                    answer_choices,
+                    retrieved_entries,
+                    reasoning,
+                    final_answer,
+                )
             v_raw = call_teacher_model(
                 "You are a strict verifier. Follow the instructions exactly and emit JSON only.",
                 v_user,
@@ -601,7 +677,7 @@ if __name__ == "__main__":
         help="Output path for eval data",
     )
     parser.add_argument(
-        "--teacher_model", type=str, default="moonshot-v1-8k",
+        "--teacher_model", type=str, default="Qwen/Qwen2.5-32B-Instruct",
         help="Teacher model identifier",
     )
     parser.add_argument(
@@ -653,6 +729,13 @@ if __name__ == "__main__":
         "--no_drop_on_fail", action="store_true",
         help="If set, keep records even when verification fails (drop_on_fail=False)",
     )
+    parser.add_argument(
+        "--verifier_scope",
+        type=str,
+        default="retrieval",
+        choices=["retrieval", "global"],
+        help="Verification scope: 'retrieval' = check grounding in retrieved passages; 'global' = check broader factual correctness",
+    )
 
     args = parser.parse_args()
 
@@ -674,6 +757,7 @@ if __name__ == "__main__":
         verification_threshold=args.verification_threshold,
         allow_revision=args.allow_revision,
         drop_on_fail=not args.no_drop_on_fail,
+        verifier_scope=args.verifier_scope,
     )
 
     print("=" * 60)
