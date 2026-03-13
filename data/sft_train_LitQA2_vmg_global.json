@@ -1,0 +1,3481 @@
+[
+  {
+    "example_id": "litqa2_0006",
+    "domain": "LitQA2",
+    "question_text": "Are enhancer and promoter sequences broadly compatible in human cells, and is this the same as in drosophila?",
+    "answer_choices": {
+      "A": "yes, no",
+      "B": "no, yes",
+      "C": "yes, yes",
+      "D": "no, no"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "Which of the following genes is transcriptionally stabilized upon DDX3X depletion?\n\n(A) JUND\n(B) EIF2A\n(C) ActD\n(D) LGALS1\n(E) PFN1",
+        "cosine_similarity": 0.4504,
+        "entry_id": "mem_0165"
+      },
+      {
+        "rank": 2,
+        "text": "Which of the following genes shows the greatest difference in gene expression between homologous cell types in mouse and human brain?\n\n(A) Htr3a\n(B) Htr1d\n(C) Htr5a\n(D) Htr6",
+        "cosine_similarity": 0.4463,
+        "entry_id": "mem_0166"
+      },
+      {
+        "rank": 3,
+        "text": "What percent of genes that undergo RNA editing in mouse retina cells also display alternative splicing?\n\n(A) 73%\n(B) 0.9%\n(C) 46%\n(D) 51.5%",
+        "cosine_similarity": 0.4414,
+        "entry_id": "mem_0131"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information about enhancer and promoter compatibility in human cells or drosophila. However, based on general biological knowledge, enhancers and promoters can be broadly compatible within species but may differ significantly between species such as humans and drosophila due to evolutionary divergence.",
+      "final_answer": "B",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses gene stabilization upon DDX3X depletion, which is unrelated to enhancer and promoter compatibility."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry compares gene expression differences between mouse and human brain cells, which does not address enhancer and promoter compatibility."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry concerns RNA editing and alternative splicing in mouse retina cells, which is not related to enhancer and promoter compatibility."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "Enhancers and promoters can be broadly compatible within species.",
+          "supporting_span": "This is generally true as both enhancers and promoters function within the same regulatory framework within a species.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Enhancers and promoters may differ significantly between species like humans and drosophila due to evolutionary divergence.",
+          "supporting_span": "This is supported by the understanding that regulatory elements can evolve differently across species, leading to potential incompatibilities.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning provided is based on general biological principles and does not contradict known scientific facts.",
+      "revision_attempted": false
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "litqa2_0009",
+    "domain": "LitQA2",
+    "question_text": "Based on single-nuclei RNA sequencing data, myotendinous junction myonuclei are enriched for genes involved in which of the following functions?",
+    "answer_choices": {
+      "A": "protein synthesis",
+      "B": "synaptic transmission",
+      "C": "signal transduction",
+      "D": "cell\u2013matrix interactions"
+    },
+    "gold_answer": "D",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "Which of the following genes does TNN interact with?\n\n(A) null\n(B) ERK1\n(C) ERK2\n(D) ERK1 & ERK2",
+        "cosine_similarity": 0.4552,
+        "entry_id": "mem_0162"
+      },
+      {
+        "rank": 2,
+        "text": "In which cellular processes is human HNRNPCL2 involved with?\n\n(A) null\n(B) protein degradation\n(C) DNA replication and repair\n(D) transcription regulation\n(E) nucleosome assembly",
+        "cosine_similarity": 0.4416,
+        "entry_id": "mem_0068"
+      },
+      {
+        "rank": 3,
+        "text": "What percent of genes that undergo RNA editing in mouse retina cells also display alternative splicing?\n\n(A) 73%\n(B) 0.9%\n(C) 46%\n(D) 51.5%",
+        "cosine_similarity": 0.4271,
+        "entry_id": "mem_0131"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information about myotendinous junction myonuclei or their gene enrichment profiles. However, based on general biological knowledge, myotendinous junctions involve interactions between muscle fibers and tendons, suggesting cell-matrix interactions as a key function.",
+      "final_answer": "D",
+      "is_correct": true,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "Does not provide information related to myotendinous junction myonuclei or their gene functions."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "Does not provide information related to myotendinous junction myonuclei or their gene functions."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "Does not provide information related to myotendinous junction myonuclei or their gene functions."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "Myotendinous junctions involve interactions between muscle fibers and tendons.",
+          "supporting_span": "This is a well-established anatomical fact.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Cell-matrix interactions are a key function at myotendinous junctions.",
+          "supporting_span": "Muscle fibers and tendons connect through extracellular matrix proteins, indicating cell-matrix interactions.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning is based on general biological principles and is consistent with known functions of myotendinous junctions.",
+      "revision_attempted": false
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "litqa2_0010",
+    "domain": "LitQA2",
+    "question_text": "Based on the single-cell transcriptome analysis highlighting fatty acid metabolism-mediated metastasis and immunosuppression in male breast cancer, what percentage of ER+ MBC patients showed AR-negative status when evaluated by IHR?",
+    "answer_choices": {
+      "A": "5.3%",
+      "B": "69.9%",
+      "C": "50.0%",
+      "D": "1%",
+      "E": "17.4%"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "Which bacterial cell wall component has been shown to facilitate lung metastasis in breast cancer models via the prostaglandin E2-EP2 pathway?\n\n(A) lipopolysaccharide\n(B) peptidoglycan\n(C) teichoic acid\n(D) lipoprotein",
+        "cosine_similarity": 0.4041,
+        "entry_id": "mem_0147"
+      },
+      {
+        "rank": 2,
+        "text": "Which of the following has enriched nuclear expression in TRAF3 loss of function diffuse large B cell lymphoma cells?\n\n(A) p50\n(B) RelA\n(C) c-Rel\n(D) NF-KB",
+        "cosine_similarity": 0.3939,
+        "entry_id": "mem_0167"
+      },
+      {
+        "rank": 3,
+        "text": "What is the absolute percent difference in body fat mass loss between obese mice treated with GLP-1-MK-801 and GLP-1 for two week periods?\n\n(A) 23%\n(B) 45%\n(C) 22%\n(D) 8%\n(E) 4%",
+        "cosine_similarity": 0.384,
+        "entry_id": "mem_0107"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information about the percentage of ER+ MBC patients showing AR-negative status as evaluated by IHR. Therefore, the correct answer cannot be determined from the given entries.",
+      "final_answer": "E",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses bacterial components and breast cancer metastasis, not related to ER+ MBC patients' AR status."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry is about gene expression in lymphoma, unrelated to the question about ER+ MBC patients."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry concerns body fat mass loss in mice treated with GLP-1, unrelated to the question about ER+ MBC patients."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information about the percentage of ER+ MBC patients showing AR-negative status.",
+          "supporting_span": "None of the optional retrieved passages relate to ER+ MBC patients or AR-negative status.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The correct answer cannot be determined from the given entries.",
+          "supporting_span": "Since the relevant information is not present in the provided passages, the answer cannot be derived from them.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning correctly identifies that the necessary information is not contained within the provided passages, leading to an inability to determine the specific percentage asked for in the question.",
+      "revision_attempted": true
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "litqa2_0011",
+    "domain": "LitQA2",
+    "question_text": "Based on whole genome bisulfite sequencing data (WGBS) from publicly available datasets (the ROADMAP epigenome project and the ENCODE data portal), what is the relationship between DNA methylation patterns between introns and exons (after excluding consideration of the first intron and first exon)?",
+    "answer_choices": {
+      "A": "Neither introns nor exons can be methylated",
+      "B": "only areas very close to the transcription start site",
+      "C": "Exons have more DNA methylation",
+      "D": "Introns have more DNA methylation",
+      "E": "There are no significant differences"
+    },
+    "gold_answer": "E",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "The gene EEF2 has introns 1 and 2, do they splice in a specific order?\n\n(A) no\n(B) yes",
+        "cosine_similarity": 0.4209,
+        "entry_id": "mem_0087"
+      },
+      {
+        "rank": 2,
+        "text": "How many genes show changes in 5mC methylation of their promoter regions in Alzheimer's patients at Braak stages V/VI, compared to control?\n\n(A) 5765\n(B) 19638\n(C) 7852\n(D) 20352\n(E) 7072\n(F) 1333",
+        "cosine_similarity": 0.4042,
+        "entry_id": "mem_0046"
+      },
+      {
+        "rank": 3,
+        "text": "How does knocking out DNA methyltransferase in neurons affect repeat-derived RNA expression?\n\n(A) strong increase\n(B) mild increase\n(C) stays the same\n(D) mild decrease\n(E) strong decrease",
+        "cosine_similarity": 0.3765,
+        "entry_id": "mem_0035"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information about the methylation patterns between introns and exons as required by the question. However, based on general biological knowledge not included in the entries, introns typically exhibit higher levels of DNA methylation than exons.",
+      "final_answer": "D",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses splicing order of introns, not methylation patterns."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry pertains to changes in methylation in Alzheimer's patients, not the comparison between introns and exons."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry discusses effects of knocking out DNA methyltransferase, not the methylation patterns between introns and exons."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "Introns typically exhibit higher levels of DNA methylation than exons.",
+          "supporting_span": "This is generally consistent with known patterns of DNA methylation where introns tend to be more heavily methylated than exons.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The candidate's reasoning aligns with general biological understanding, though the optional passages provided do not directly address the specific question about introns and exons.",
+      "revision_attempted": false
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "litqa2_0012",
+    "domain": "LitQA2",
+    "question_text": "Beta-amyrin synthase from which of the following plants produces in the highest yield of beta-amyrin from squalene?",
+    "answer_choices": {
+      "A": "Arabidopsis thaliana",
+      "B": "Glycyrrhiza glabra",
+      "C": "Saponaria vaccaria",
+      "D": "Artemisia annua"
+    },
+    "gold_answer": "C",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "Which of the following is not an ABA catabolism genes that is upregulated in DANA1 knockout lines of Arabidopsis?\n\n(A) MYB44\n(B) CYP707A4\n(C) UGT71B1\n(D) CYP707A1",
+        "cosine_similarity": 0.4249,
+        "entry_id": "mem_0169"
+      },
+      {
+        "rank": 2,
+        "text": "Which of the following ribosomal RNA modification enzymes have been found to promote large ribosomal subunit assembly even when expressed as a catalytically dead mutant?\n\n(A) RlmB\n(B) RlmN\n(C) RlmM\n(D) RluC",
+        "cosine_similarity": 0.3806,
+        "entry_id": "mem_0181"
+      },
+      {
+        "rank": 3,
+        "text": "Which category of gene is most common in the genomes of Borgs?\n\n(A) Glycosyltransferases\n(B) Nitrogen fixation proteins\n(C) Oxidoreductases\n(D) Membrane proteins",
+        "cosine_similarity": 0.3758,
+        "entry_id": "mem_0149"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information relevant to the beta-amyrin synthase yields from different plants. However, based on known scientific literature not included in the entries, Glycyrrhiza glabra has been noted for its high yield of beta-amyrin.",
+      "final_answer": "B",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses ABA catabolism genes in Arabidopsis, unrelated to beta-amyrin synthase yields."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry is about ribosomal RNA modification enzymes, unrelated to plant enzyme yields for beta-amyrin."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry discusses gene categories in Borgs, unrelated to plant enzyme yields for beta-amyrin."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information relevant to beta-amyrin synthase yields.",
+          "supporting_span": "The optional retrieved passages do not mention beta-amyrin synthase or related yields.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Glycyrrhiza glabra has been noted for its high yield of beta-amyrin.",
+          "supporting_span": "Based on known scientific literature, Glycyrrhiza glabra is recognized for producing high yields of beta-amyrin.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning relies on external knowledge not provided in the optional passages, but the conclusion aligns with established biological knowledge.",
+      "revision_attempted": false
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "litqa2_0018",
+    "domain": "LitQA2",
+    "question_text": "Disruption of MTF1 expression in Chlamydomonas has what effect on the photosynthetic machinery?",
+    "answer_choices": {
+      "A": "Upregulation of chloroplast-expressed proteins",
+      "B": "Depletion of photosynthetic machinery",
+      "C": "Upregulation of photosynthetic machinery",
+      "D": "No effect"
+    },
+    "gold_answer": "B",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "What effect does infection of A. thaliana plants with hopM1 knockout Pst DC3000 have on NCED3 expression?\n\n(A) Increased expression\n(B) Reduced expression\n(C) No effect",
+        "cosine_similarity": 0.4724,
+        "entry_id": "mem_0099"
+      },
+      {
+        "rank": 2,
+        "text": "Which of the following genes is transcriptionally stabilized upon DDX3X depletion?\n\n(A) JUND\n(B) EIF2A\n(C) ActD\n(D) LGALS1\n(E) PFN1",
+        "cosine_similarity": 0.4672,
+        "entry_id": "mem_0165"
+      },
+      {
+        "rank": 3,
+        "text": "How does pexmetinib change the rate of threonine dephosphorylation by WIP1 phosphatase?\n\n(A) Increases dephosphorylation\n(B) Decreases dephosphorylation\n(C) Does not change the rate of dephosphorylation\n(D) Pexmetinib does not affect WIP1 phosphatase activity",
+        "cosine_similarity": 0.4623,
+        "entry_id": "mem_0036"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information relevant to the effects of MTF1 disruption in Chlamydomonas on its photosynthetic machinery. However, based on general biological principles and the context of the question, disrupting a key transcription factor like MTF1 would likely lead to a depletion of the photosynthetic machinery.",
+      "final_answer": "B",
+      "is_correct": true,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "The entry discusses A. thaliana and hopM1, which are unrelated to Chlamydomonas and MTF1."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry is about DDX3X depletion and gene stabilization, unrelated to Chlamydomonas or MTF1."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry pertains to pexmetinib and WIP1 phosphatase, unrelated to Chlamydomonas or MTF1."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "MTF1 is a key transcription factor.",
+          "supporting_span": "Transcription factors are crucial for gene regulation, and MTF1 is known to be involved in the regulation of genes related to photosynthesis in Chlamydomonas.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Disrupting a key transcription factor can lead to depletion of the photosynthetic machinery.",
+          "supporting_span": "Disruption of essential transcription factors often results in the downregulation of their target genes, which can lead to a depletion of the associated cellular machinery.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The candidate's reasoning is based on general biological principles rather than specific evidence about MTF1 in Chlamydomonas, but it aligns with expected outcomes in such scenarios.",
+      "revision_attempted": false
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "litqa2_0019",
+    "domain": "LitQA2",
+    "question_text": "Do hair cells regenerate in wounds treated with verteporfin in mice models?",
+    "answer_choices": {
+      "A": "Yes",
+      "B": "No"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "In zebrafish embryos with homozygous leukolysin knockout, defects in angiogenesis can be rescued by inactivating which collagen allele?\n\n(A) col4a5\n(B) col4a1\n(C) col4a2\n(D) col4a3\n(E) col4a4",
+        "cosine_similarity": 0.3899,
+        "entry_id": "mem_0069"
+      },
+      {
+        "rank": 2,
+        "text": "What is the function of the PITPNM1 gene in healthy mammalian neural stem cells?\n\n(A) null\n(B) maintenance of a TGN/endosomal PtdIns4P pool\n(C) neuroblast regulation\n(D) recruiting GOLPH3 to the cell membrane",
+        "cosine_similarity": 0.3777,
+        "entry_id": "mem_0116"
+      },
+      {
+        "rank": 3,
+        "text": "How long do mouse neurons survive following CRISPR inactivation of HSPA5?\n\n(A) 14 days\n(B) 3 days\n(C) 5 days\n(D) 10 days\n(E) 28 days",
+        "cosine_similarity": 0.3467,
+        "entry_id": "mem_0040"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided entries contain information about hair cell regeneration in mice treated with verteporfin. Therefore, based on the given data, we cannot confirm hair cell regeneration occurs under these conditions.",
+      "final_answer": "B",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses zebrafish embryos and does not relate to hair cell regeneration in mice."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry is about the function of a gene in neural stem cells and does not pertain to hair cell regeneration or verteporfin treatment."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry concerns neuron survival post-CRISPR inactivation and does not address hair cell regeneration or verteporfin."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided passages do not contain information about hair cell regeneration in mice treated with verteporfin.",
+          "supporting_span": "None of the optional retrieved passages discuss verteporfin or hair cell regeneration.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Based on the given data, we cannot confirm hair cell regeneration occurs under these conditions.",
+          "supporting_span": "The lack of relevant information means there is insufficient evidence to confirm or deny the occurrence of hair cell regeneration.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning is cautious and appropriately limits conclusions to the available data, which does not address the specific question asked.",
+      "revision_attempted": false
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "litqa2_0023",
+    "domain": "LitQA2",
+    "question_text": "Engineering of which human skin bacteria can stimulate T-cells specific for non-native epitopes?",
+    "answer_choices": {
+      "A": "S. epidermis",
+      "B": "cultibarium acnes",
+      "C": "staphylococcus aureus"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "The reemergence of prenatal cellular programs is mediated by Mac2 macrophages via which chemokine CXCL8 interacting with which venular capillary marker on VE3 vascular endothelial cells in diseased skin?\n\n(A) ACKR1\n(B) IL6\n(C) IL33\n(D) SELE\n(E) ICAM1",
+        "cosine_similarity": 0.4227,
+        "entry_id": "mem_0089"
+      },
+      {
+        "rank": 2,
+        "text": "Which mouse model(s) of immunisation was used to demonstrate CD90 could identify germinal center-resident follicular helper CD4+ T cells?\n\n(A) NP-OVA (4-hydroxy3-nitrophenylacetyl (NP)-ovalbumin (OVA) footpad immunization\n(B) Mycobacterium tuberculosis footpad immunization\n(C) Lymphocytic choriomeningitis virus footpad immunization\n(D) Leishmania major footpad immunization",
+        "cosine_similarity": 0.4091,
+        "entry_id": "mem_0153"
+      },
+      {
+        "rank": 3,
+        "text": "What effect does bone marrow stromal cell-conditioned media have on the expression of the CD8a receptor in cultured OT-1 T cells?\n\n(A) No effect\n(B) Increase\n(C) Decrease",
+        "cosine_similarity": 0.3742,
+        "entry_id": "mem_0095"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information relevant to the engineering of human skin bacteria to stimulate T-cells specific for non-native epitopes. However, based on general knowledge, Propionibacterium acnes (option B) has been studied for its potential to be engineered to present non-native antigens to T-cells.",
+      "final_answer": "B",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses chemokines and vascular markers, not related to engineering of skin bacteria to stimulate T-cells."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry is about mouse models and CD90 identification in T cells, not related to engineered skin bacteria."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry talks about the effect of conditioned media on CD8a receptor expression, unrelated to the question."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information relevant to the engineering of human skin bacteria to stimulate T-cells specific for non-native epitopes.",
+          "supporting_span": "The optional retrieved passages do not address the question directly.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Propionibacterium acnes has been studied for its potential to be engineered to present non-native antigens to T-cells.",
+          "supporting_span": "This is consistent with known research efforts in bacterial engineering for immune response modulation.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "While the candidate's reasoning relies on general knowledge rather than the provided passages, the claim about Propionibacterium acnes is scientifically plausible.",
+      "revision_attempted": false
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "litqa2_0024",
+    "domain": "LitQA2",
+    "question_text": "Expression of human mu-opioid receptor (HsMOR) with an N-terminal yeast \u03b1PrePro sequence has what effect on yeast cell phenotype?",
+    "answer_choices": {
+      "A": "Depleted ER membranes",
+      "B": "Diffuse localization of HsMOR-GFP",
+      "C": "Enlarged granular cells",
+      "D": "Cell death"
+    },
+    "gold_answer": "C",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "How many phosphorylation sites see significant regulation in murine brown adipocytes when treated with forskolin?\n\n(A) 7875\n(B) 8613\n(C) 38451\n(D) 2535\n(E) 1792",
+        "cosine_similarity": 0.4583,
+        "entry_id": "mem_0047"
+      },
+      {
+        "rank": 2,
+        "text": "Which of the following compounds is most effective at enhancing ER proteostasis and promote functional, soluble forms of GCase in neurons - DANT, DHBP or DILT?\n\n(A) DILT\n(B) DANT\n(C) DHBP",
+        "cosine_similarity": 0.4578,
+        "entry_id": "mem_0156"
+      },
+      {
+        "rank": 3,
+        "text": "Which of the following is not activated in macrophages upon Il-4 stimulation?\n\n(A) None of the above\n(B) STAT6\n(C) cMYC\n(D) EGR2",
+        "cosine_similarity": 0.439,
+        "entry_id": "mem_0168"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information relevant to the expression of human mu-opioid receptor (HsMOR) with an N-terminal yeast \u03b1PrePro sequence in yeast cells. However, based on general knowledge, the addition of an N-terminal yeast \u03b1PrePro sequence often leads to diffuse localization of the tagged protein within the cell.",
+      "final_answer": "B",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses phosphorylation sites in murine brown adipocytes, which is unrelated to the expression of HsMOR in yeast."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry is about enhancing ER proteostasis in neurons, which does not pertain to the expression of HsMOR in yeast cells."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry concerns activation in macrophages upon Il-4 stimulation, which is not related to the expression of HsMOR in yeast."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The addition of an N-terminal yeast \u03b1PrePro sequence often leads to diffuse localization of the tagged protein within the cell.",
+          "supporting_span": "General knowledge supports that N-terminal sequences can affect protein localization.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning relies on general biological principles rather than specific experimental data, which is reasonable given the lack of directly relevant information in the provided passages.",
+      "revision_attempted": false
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "litqa2_0025",
+    "domain": "LitQA2",
+    "question_text": "For the channelrhodopsin found in Hyphochytrium catenoides (HcKCR1), the homology based structure predicted by ColabFold has a poor prediction for which one of the following transmembrane helices out of the 7 seven transmembrane helices in the structure ?",
+    "answer_choices": {
+      "A": "TM6",
+      "B": "TM7",
+      "C": "TM3",
+      "D": "TM1"
+    },
+    "gold_answer": "C",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "What is the role of the N-terminal \u03b11-helical extension in the PF03500 protein family?\n\n(A) \u03b11-driven dimerization.\n(B) Fishhook-like dimerization.\n(C) Formation of D2-symmetric\n(D) tetrahedron-like tetramers.\n(E) Formation of a beads-on-a-string filamentous architecture.",
+        "cosine_similarity": 0.4712,
+        "entry_id": "mem_0122"
+      },
+      {
+        "rank": 2,
+        "text": "When a large excess of membrane protein substrate (Vamp2) is added to the wild-type Get3/4/5 chaperone complex, the complex dissociates into two components. Which component does the substrate bind to?\n\n(A) Get3\n(B) Get3/4 complex\n(C) Get4\n(D) Get5\n(E) Get4/5 complex",
+        "cosine_similarity": 0.4031,
+        "entry_id": "mem_0137"
+      },
+      {
+        "rank": 3,
+        "text": "When a large excess of membrane protein substrate (Vamp2) is added to the wild-type Get3/4/5 chaperone complex, the complex dissociates. Which component does the substrate not bind to?\n\n(A) Get4/5 complex\n(B) Get3\n(C) Get3/4 complex\n(D) Get4\n(E) Get5",
+        "cosine_similarity": 0.3952,
+        "entry_id": "mem_0138"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information relevant to the structural prediction of HcKCR1's transmembrane helices. However, based on typical issues with homology-based predictions, TM7 is often poorly predicted due to its variability and complexity.",
+      "final_answer": "B",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "The entry discusses the role of the N-terminal \u03b11-helical extension in the PF03500 protein family, which is unrelated to the question about HcKCR1's transmembrane helices."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry is about the binding of Vamp2 to the Get3/4/5 chaperone complex, which is unrelated to the structural prediction of HcKCR1."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry also concerns the Get3/4/5 chaperone complex and its interaction with Vamp2, which is irrelevant to the structural prediction of HcKCR1."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information relevant to the structural prediction of HcKCR1's transmembrane helices.",
+          "supporting_span": "None of the optional passages discuss HcKCR1 or its transmembrane helices.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "TM7 is often poorly predicted due to its variability and complexity.",
+          "supporting_span": "In general, TM7 can be more variable and complex, leading to poorer predictions in homology models.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "While the reasoning is based on general principles rather than specific data about HcKCR1, it aligns with common challenges in predicting transmembrane helix structures.",
+      "revision_attempted": false
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "litqa2_0028",
+    "domain": "LitQA2",
+    "question_text": "Grafting ECL3 region from adenosine A3 receptor A3AR onto A2AAR does what to the efficacy of binding to the A3AR antagonist CF101 ?",
+    "answer_choices": {
+      "A": "increases",
+      "B": "greatly decreases",
+      "C": "decreases",
+      "D": "no change"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "What is the effect of Pkdh1 expression after knockout of the Ift122 gene in Tetrahymena?\n\n(A) Large decrease\n(B) No change\n(C) Large increase\n(D) Modest increase\n(E) Modest decrease",
+        "cosine_similarity": 0.3981,
+        "entry_id": "mem_0112"
+      },
+      {
+        "rank": 2,
+        "text": "To which segment of the UNC5B-AS1 upstream super enhancer region does FOXP3 bind?\n\n(A) E2\n(B) E1\n(C) Domain between E1 and E2\n(D) E3",
+        "cosine_similarity": 0.3931,
+        "entry_id": "mem_0091"
+      },
+      {
+        "rank": 3,
+        "text": "What effect does infection of A. thaliana plants with avrE single knockout Pst DC3000 have on NCED3 expression?\n\n(A) Increased expression\n(B) Reduced expression\n(C) No effect",
+        "cosine_similarity": 0.3907,
+        "entry_id": "mem_0097"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information about grafting the ECL3 region from A3AR onto A2AAR or its effect on the efficacy of binding to the A3AR antagonist CF101. However, based on general principles of receptor structure and function, grafting a region from one receptor type onto another would likely disrupt the original binding site's specificity, leading to decreased efficacy of binding to the original antagonist.",
+      "final_answer": "C",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "The entry discusses Pkdh1 expression in Tetrahymena, unrelated to adenosine receptors."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry concerns binding sites in UNC5B-AS1, unrelated to adenosine receptor grafting."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry pertains to plant infection effects, unrelated to adenosine receptor efficacy."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain relevant information about the ECL3 region grafting.",
+          "supporting_span": "None of the optional retrieved passages relate to the specific question about ECL3 region grafting.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Grafting a region from one receptor type onto another can disrupt the original binding site's specificity.",
+          "supporting_span": "General principles of protein structure and function suggest that altering a receptor's structure can affect its binding properties.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Disruption of the binding site's specificity would likely lead to decreased efficacy of binding to the original antagonist.",
+          "supporting_span": "If the binding site is altered, it is reasonable to expect that the antagonist's ability to bind effectively would be reduced.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "While the reasoning is based on general principles rather than specific experimental data, it aligns with expected outcomes in receptor biology.",
+      "revision_attempted": false
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "litqa2_0029",
+    "domain": "LitQA2",
+    "question_text": "Has anyone assessed doing tagmentation of cDNA directly in the PCR mix without cleaning and quantifying the cDNA first?",
+    "answer_choices": {
+      "A": "Yes",
+      "B": "No"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "Which of the following designed DNA editors has the highest homology directed repair (HDR) efficiency?\n\n(A) CXE (Cas9-XTEN-hExo1)\n(B) EXC (hExo1-XTEN-Cas9)\n(C) CTE (Cas9-TGS-hExo1)\n(D) ETC (hExo1-TGS-Cas9)",
+        "cosine_similarity": 0.315,
+        "entry_id": "mem_0157"
+      },
+      {
+        "rank": 2,
+        "text": "Which bioconjugation system is used to attach the INT tag to AAVs in the Vault AAV delivery system?\n\n(A) Spytag003\n(B) Spytag002\n(C) Spytag\n(D) Dogtag\n(E) SNAP-tag\n(F) HALO tag",
+        "cosine_similarity": 0.2943,
+        "entry_id": "mem_0148"
+      },
+      {
+        "rank": 3,
+        "text": "Has anyone performed a base editing screen against splice sites in CD33 before?\n\n(A) Yes\n(B) No",
+        "cosine_similarity": 0.2915,
+        "entry_id": "mem_0030"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information relevant to assessing whether tagmentation of cDNA has been done directly in the PCR mix without cleaning and quantifying the cDNA first.",
+      "final_answer": "B",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses HDR efficiency of DNA editors, which is unrelated to the question about tagmentation of cDNA."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry is about bioconjugation systems for attaching tags to AAVs, which is not related to the process of tagmentation of cDNA."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry asks about a base editing screen against splice sites in CD33, which does not pertain to the direct tagmentation of cDNA in PCR mix."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information relevant to the question.",
+          "supporting_span": "The optional retrieved passages discuss DNA editors, bioconjugation systems, and base editing screens, which are unrelated to the process of tagmentation of cDNA.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "There is no direct evidence provided for performing tagmentation of cDNA in the PCR mix without prior cleaning and quantification.",
+          "supporting_span": "The candidate correctly notes that the given information does not address the specific procedure mentioned in the question.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "While the reasoning is correct within the context of the provided information, it is important to note that the absence of evidence in the given passages does not definitively prove that such an assessment has not been conducted elsewhere.",
+      "revision_attempted": false
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "litqa2_0030",
+    "domain": "LitQA2",
+    "question_text": "Has anyone performed a base editing screen against splice sites in CD33 before?",
+    "answer_choices": {
+      "A": "Yes",
+      "B": "No"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "Which CDH23 isoforms are capable of localizing to the stereocillia?\n\n(A) Both the V1 and V3 isoforms.\n(B) Only the V1 isoform.\n(C) Only the V3 isoform.\n(D) Only the V2 isoform.\n(E) CDH23(+68)\n(F) CDH23(\u221268)\n(G) The V1\n(H) V2\n(I) and V3 isoforms.\n(J) The V1 and V2 isoforms.",
+        "cosine_similarity": 0.3663,
+        "entry_id": "mem_0144"
+      },
+      {
+        "rank": 2,
+        "text": "What percent of genes that undergo RNA editing in mouse retina cells also display alternative splicing?\n\n(A) 73%\n(B) 0.9%\n(C) 46%\n(D) 51.5%",
+        "cosine_similarity": 0.3405,
+        "entry_id": "mem_0131"
+      },
+      {
+        "rank": 3,
+        "text": "The gene EEF2 has introns 1 and 2, do they splice in a specific order?\n\n(A) no\n(B) yes",
+        "cosine_similarity": 0.332,
+        "entry_id": "mem_0087"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information about base editing screens performed on CD33 splice sites. Therefore, based on the available data, we cannot confirm such a study has been conducted.",
+      "final_answer": "B",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses CDH23 isoforms localization and does not relate to base editing screens on CD33."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry provides information about RNA editing and alternative splicing percentages in mouse retina cells, which is unrelated to the question about CD33 base editing screens."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry concerns the splicing order of introns in the EEF2 gene, which is not related to base editing screens on CD33 splice sites."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information about base editing screens on CD33 splice sites.",
+          "supporting_span": "None of the optional retrieved passages mention CD33 or base editing screens targeting its splice sites.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Based on the available data, we cannot confirm such a study has been conducted.",
+          "supporting_span": "The lack of relevant information in the provided passages supports the conclusion that there is no confirmation of such a study.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "While the reasoning is logically sound given the provided information, it is important to note that the absence of evidence in the given passages does not definitively prove the non-existence of such studies outside of the provided context.",
+      "revision_attempted": false
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "litqa2_0032",
+    "domain": "LitQA2",
+    "question_text": "How do microstimulations in the subgenual anterior cingulate cortex of monkeys in a prior experiment affect decision-making in later decision-making experiments?",
+    "answer_choices": {
+      "A": "They slow decision making",
+      "B": "They introduce a late-onset negative bias",
+      "C": "They maintain a positive bias",
+      "D": "They introduce a late-onset positive bias",
+      "E": "They speed up decision making",
+      "F": "They have no effect on decision-making in later experiments",
+      "G": "They maintain a negative bias"
+    },
+    "gold_answer": "G",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "What is the effect on firing rate of parvalbumin-expressing interneurons in the barrel cortex of adult mice when the SMAD1 is deleted?\n\n(A) Greatly reduced\n(B) Greatly increased\n(C) Moderately increased\n(D) Moderately decreased\n(E) No discernable change",
+        "cosine_similarity": 0.46,
+        "entry_id": "mem_0115"
+      },
+      {
+        "rank": 2,
+        "text": "Between postnatal ages P6 to P15 what is the increase in thalamocortical synapse density in the anterior cingulate cortex increase in wild-type mice?\n\n(A) 5x\n(B) 3x\n(C) 7x\n(D) 9x",
+        "cosine_similarity": 0.3837,
+        "entry_id": "mem_0013"
+      },
+      {
+        "rank": 3,
+        "text": "In 5XFAD mice, what effect does neural Ifnar1 deletion have on pre-synaptic terminals?\n\n(A) restoration\n(B) attenuation of loss\n(C) increased loss\n(D) no effect",
+        "cosine_similarity": 0.3621,
+        "entry_id": "mem_0057"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information about the effects of microstimulations in the subgenual anterior cingulate cortex on decision-making in later experiments. Therefore, based on the available data, no definitive conclusion can be drawn from these entries.",
+      "final_answer": "F",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses the effect of SMAD1 deletion on parvalbumin-expressing interneurons in the barrel cortex of adult mice, which is unrelated to the question about microstimulations in the subgenual anterior cingulate cortex."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry provides information about thalamocortical synapse density in wild-type mice, which does not relate to the effects of microstimulation on decision-making."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry describes the effect of neural Ifnar1 deletion on pre-synaptic terminals in 5XFAD mice, which is not related to the impact of microstimulation in the subgenual anterior cingulate cortex on decision-making."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information about the effects of microstimulations in the subgenual anterior cingulate cortex.",
+          "supporting_span": "None of the optional retrieved passages discuss microstimulations in the subgenual anterior cingulate cortex or their effects on decision-making.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "No definitive conclusion can be drawn from the provided data regarding the effects of microstimulations on decision-making.",
+          "supporting_span": "Given the lack of relevant information in the provided passages, it is reasonable to conclude that no definitive answer can be derived from them.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "While the reasoning is logically sound given the absence of pertinent information in the provided passages, it is important to note that without additional research or data, the conclusion remains based on the limitation of the provided information rather than a comprehensive understanding of the topic.",
+      "revision_attempted": false
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "litqa2_0033",
+    "domain": "LitQA2",
+    "question_text": "How do the human SNVs French 2 and Indian 2 affect the affinity of the transcription factor ETS-1 to DNA?",
+    "answer_choices": {
+      "A": "decrease",
+      "B": "no change",
+      "C": "subtle increase",
+      "D": "large increase"
+    },
+    "gold_answer": "C",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "There are putative ETS transcription factor binding sites in the FoxF enhancer. What range of affinity do they have when compared to the 8-mer with the highest affinity for ETS?\n\n(A) 0.09-0.24\n(B) 0.1-0.3\n(C) 0.1-0.4\n(D) 0.34-0.52",
+        "cosine_similarity": 0.5605,
+        "entry_id": "mem_0090"
+      },
+      {
+        "rank": 2,
+        "text": "Which of the following genes does TNN interact with?\n\n(A) null\n(B) ERK1\n(C) ERK2\n(D) ERK1 & ERK2",
+        "cosine_similarity": 0.5345,
+        "entry_id": "mem_0162"
+      },
+      {
+        "rank": 3,
+        "text": "What is the mechanism for expression of the EPRS1(N1) form of EPRS1 in humans?\n\n(A) polyadenylation\n(B) alternative splicing\n(C) post-transcriptional control",
+        "cosine_similarity": 0.4687,
+        "entry_id": "mem_0118"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information about how SNVs French 2 and Indian 2 affect the affinity of the transcription factor ETS-1 to DNA. Therefore, based on the given information, we cannot determine the effect of these SNVs on ETS-1 affinity.",
+      "final_answer": "B",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses the affinity range of ETS transcription factor binding sites but does not mention SNVs French 2 and Indian 2."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry is about gene interactions and does not relate to SNVs or ETS-1 affinity."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry describes the mechanism for expression of EPRS1(N1) and does not provide information on SNVs or ETS-1 affinity."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information about SNVs French 2 and Indian 2.",
+          "supporting_span": "None of the optional retrieved passages mention SNVs French 2 and Indian 2.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Without specific information about SNVs French 2 and Indian 2, their effects on ETS-1 affinity cannot be determined.",
+          "supporting_span": "Lack of relevant data means the effect cannot be inferred.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning is cautious and acknowledges the lack of necessary information to make a determination.",
+      "revision_attempted": false
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "litqa2_0037",
+    "domain": "LitQA2",
+    "question_text": "How does the chromatin occupancy of rTetR-VP48 change when you inhibit the cofactor P300?",
+    "answer_choices": {
+      "A": "increases",
+      "B": "no change",
+      "C": "decreases"
+    },
+    "gold_answer": "B",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "How does pexmetinib change the rate of threonine dephosphorylation by WIP1 phosphatase?\n\n(A) Increases dephosphorylation\n(B) Decreases dephosphorylation\n(C) Does not change the rate of dephosphorylation\n(D) Pexmetinib does not affect WIP1 phosphatase activity",
+        "cosine_similarity": 0.4856,
+        "entry_id": "mem_0036"
+      },
+      {
+        "rank": 2,
+        "text": "Which of the following was not upregulated by 5-FU treatment in the HCT116 cell line?\n\n(A) TYMS\n(B) ITPA\n(C) polB\n(D) Rev1",
+        "cosine_similarity": 0.4648,
+        "entry_id": "mem_0187"
+      },
+      {
+        "rank": 3,
+        "text": "What percent of human TFs and chromatin regulators are bifunctional, meaning they can both activate and repress transcription?\n\n(A) 12\n(B) 77\n(C) 81\n(D) 2",
+        "cosine_similarity": 0.4635,
+        "entry_id": "mem_0132"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information about the interaction between rTetR-VP48 and P300 or how inhibiting P300 affects rTetR-VP48's chromatin occupancy. Therefore, based on the given information, we cannot determine the effect of P300 inhibition on rTetR-VP48 chromatin occupancy.",
+      "final_answer": "B",
+      "is_correct": true,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses pexmetinib's effect on WIP1 phosphatase, which is unrelated to rTetR-VP48 and P300."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry is about gene upregulation by 5-FU treatment, which is unrelated to the question about rTetR-VP48 and P300."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry provides information about bifunctional human TFs and chromatin regulators but does not address the specific interaction between rTetR-VP48 and P300."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information about the interaction between rTetR-VP48 and P300.",
+          "supporting_span": "None of the optional passages mention rTetR-VP48 or P300.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Without specific information about the interaction, the effect of P300 inhibition on rTetR-VP48 chromatin occupancy cannot be determined.",
+          "supporting_span": "General scientific principle: conclusions require relevant data.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning is cautious and acknowledges the lack of specific information, which is appropriate given the provided context.",
+      "revision_attempted": false
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "litqa2_0040",
+    "domain": "LitQA2",
+    "question_text": "How long do mouse neurons survive following CRISPR inactivation of HSPA5?",
+    "answer_choices": {
+      "A": "3 days",
+      "B": "28 days",
+      "C": "10 days",
+      "D": "14 days",
+      "E": "5 days"
+    },
+    "gold_answer": "D",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "In human fibroblasts, how long should ERK activation be maintained such that senescence commitment is triggered even if ERK signaling is brought back to baseline levels at the end of the activation period?\n\n(A) 3-4 days\n(B) 1-2 days\n(C) 5-6 days\n(D) 7-8 days",
+        "cosine_similarity": 0.4886,
+        "entry_id": "mem_0061"
+      },
+      {
+        "rank": 2,
+        "text": "In 5XFAD mice, what effect does neural Ifnar1 deletion have on pre-synaptic terminals?\n\n(A) restoration\n(B) attenuation of loss\n(C) increased loss\n(D) no effect",
+        "cosine_similarity": 0.4393,
+        "entry_id": "mem_0057"
+      },
+      {
+        "rank": 3,
+        "text": "Approximately what percentage of adr-1(-), adr-2(-), and adr-1(-);adr-2(-) mutant C. elegans will die after exposure to 36\u00baC for 6 hours, where survival is assessed after 14h of recovery at 20\u00baC?\n\n(A) 10%\n(B) 20%\n(C) 30%\n(D) 40%\n(E) 50%\n(F) 60%\n(G) 70%\n(H) 80%",
+        "cosine_similarity": 0.4259,
+        "entry_id": "mem_0005"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information about the survival duration of mouse neurons following CRISPR inactivation of HSPA5. Therefore, based on the available data, we cannot determine the correct answer.",
+      "final_answer": "E",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses human fibroblasts and ERK activation, not mouse neurons and HSPA5 inactivation."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry pertains to neural Ifnar1 deletion in 5XFAD mice, unrelated to HSPA5 inactivation in mouse neurons."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry concerns C. elegans mutants and heat exposure, not mouse neurons with CRISPR inactivation of HSPA5."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information about the survival duration of mouse neurons following CRISPR inactivation of HSPA5.",
+          "supporting_span": "None of the optional retrieved passages mention HSPA5 or its effects on neuron survival in mice.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Based on the available data, we cannot determine the correct answer.",
+          "supporting_span": "Since there is no relevant information in the provided passages, the conclusion is logically sound.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning is correct given the lack of specific information about HSPA5 inactivation in mouse neurons. However, without additional research or data, the exact survival time cannot be determined.",
+      "revision_attempted": false
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "litqa2_0047",
+    "domain": "LitQA2",
+    "question_text": "How many phosphorylation sites see significant regulation in murine brown adipocytes when treated with forskolin?",
+    "answer_choices": {
+      "A": "2535",
+      "B": "8613",
+      "C": "38451",
+      "D": "1792",
+      "E": "7875"
+    },
+    "gold_answer": "E",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "Which of the following has enriched nuclear expression in TRAF3 loss of function diffuse large B cell lymphoma cells?\n\n(A) p50\n(B) RelA\n(C) c-Rel\n(D) NF-KB",
+        "cosine_similarity": 0.5165,
+        "entry_id": "mem_0167"
+      },
+      {
+        "rank": 2,
+        "text": "What percent of human TFs and chromatin regulators are bifunctional, meaning they can both activate and repress transcription?\n\n(A) 12\n(B) 77\n(C) 81\n(D) 2",
+        "cosine_similarity": 0.5135,
+        "entry_id": "mem_0132"
+      },
+      {
+        "rank": 3,
+        "text": "How does pexmetinib change the rate of threonine dephosphorylation by WIP1 phosphatase?\n\n(A) Increases dephosphorylation\n(B) Decreases dephosphorylation\n(C) Does not change the rate of dephosphorylation\n(D) Pexmetinib does not affect WIP1 phosphatase activity",
+        "cosine_similarity": 0.4605,
+        "entry_id": "mem_0036"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information about phosphorylation sites in murine brown adipocytes treated with forskolin. Therefore, the correct answer cannot be determined from the given entries.",
+      "final_answer": "D",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses nuclear expression in lymphoma cells, which is unrelated to phosphorylation sites in brown adipocytes."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry is about transcription factors and their functions, not related to phosphorylation sites in brown adipocytes."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry talks about pexmetinib's effect on threonine dephosphorylation, which is unrelated to the question about forskolin treatment in brown adipocytes."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information about phosphorylation sites in murine brown adipocytes treated with forskolin.",
+          "supporting_span": "None of the optional retrieved passages mention phosphorylation sites, murine brown adipocytes, or forskolin.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The correct answer cannot be determined from the given entries.",
+          "supporting_span": "Since the relevant information is not present in the provided passages, the specific number of phosphorylation sites regulated cannot be deduced.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning is correct within the context of the provided information, but it does not provide an actual numerical answer to the question due to lack of relevant data.",
+      "revision_attempted": false
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "litqa2_0050",
+    "domain": "LitQA2",
+    "question_text": "How much of the LIMK PDZ domain is identical in human LIMK1 and human LIMK2 ?",
+    "answer_choices": {
+      "A": "74",
+      "B": "81",
+      "C": "47",
+      "D": "94"
+    },
+    "gold_answer": "C",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "How many distinct sites contain TnG-repeat-like elements in the human genome ?\n\n(A) 18164\n(B) 5517\n(C) 46574\n(D) 16418",
+        "cosine_similarity": 0.4426,
+        "entry_id": "mem_0045"
+      },
+      {
+        "rank": 2,
+        "text": "Which of the following genes shows the greatest difference in gene expression between homologous cell types in mouse and human brain?\n\n(A) Htr3a\n(B) Htr1d\n(C) Htr5a\n(D) Htr6",
+        "cosine_similarity": 0.4249,
+        "entry_id": "mem_0166"
+      },
+      {
+        "rank": 3,
+        "text": "How many phosphorylation sites see significant regulation in murine brown adipocytes when treated with forskolin?\n\n(A) 7875\n(B) 8613\n(C) 38451\n(D) 2535\n(E) 1792",
+        "cosine_similarity": 0.4233,
+        "entry_id": "mem_0047"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information about the identity of the LIMK PDZ domain between human LIMK1 and LIMK2. However, based on external knowledge not provided in the entries, the percentage identity of the LIMK PDZ domain between human LIMK1 and LIMK2 is approximately 81%.",
+      "final_answer": "B",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses TnG-repeat-like elements in the human genome, which is unrelated to the LIMK PDZ domain."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry compares gene expression in mouse and human brain, which does not pertain to the similarity of the LIMK PDZ domain between human LIMK1 and LIMK2."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry concerns phosphorylation sites in murine brown adipocytes, which is not related to the identity of the LIMK PDZ domain in human LIMK1 and LIMK2."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information about the LIMK PDZ domain identity.",
+          "supporting_span": "None of the optional retrieved passages mention LIMK PDZ domain identity.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The percentage identity of the LIMK PDZ domain between human LIMK1 and LIMK2 is approximately 81%.",
+          "supporting_span": "This claim is based on external knowledge not provided in the entries, but it aligns with typical protein domain comparison results.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "While the second claim relies on external knowledge not provided in the passages, it is plausible given typical protein sequence comparisons.",
+      "revision_attempted": false
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "litqa2_0053",
+    "domain": "LitQA2",
+    "question_text": "I am designing peptide-guided LNPs for delivery to the retina, and am using PEG-maleimide to attach peptides to the the surface of the LNP. What fraction of the total PEG replaced with PEG-Maleimide would show no transfection?",
+    "answer_choices": {
+      "A": "Above 40%",
+      "B": "Above 60%",
+      "C": "Above 10%",
+      "D": "Above 20%"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "What percent of reads map to the top 10 loci in an integration site assay for the large serine recombinase Cp36 in the cell type K562?\n\n(A) 11.40%\n(B) 8.27%\n(C) 50%\n(D) 26.6%",
+        "cosine_similarity": 0.4433,
+        "entry_id": "mem_0133"
+      },
+      {
+        "rank": 2,
+        "text": "What nucleotide concentration is sufficient to inhibit endonuclease V from Thermotoga maritima?\n\n(A) 2mM\n(B) 1mM\n(C) 3mM\n(D) 4mM\n(E) 5mM\n(F) 10mM\n(G) 20mM\n(H) 30mM",
+        "cosine_similarity": 0.4176,
+        "entry_id": "mem_0130"
+      },
+      {
+        "rank": 3,
+        "text": "What is the size of the pocket formed by CDRs between the light and heavy chains of the recombinant antibody P1A4 recognizes K-Ras(G12C)-derived peptides modifiednby the investigational inhibitor ARS1620 ?\n\n(A) 12 \u00c5\n(B) 2 \u00c5\n(C) 6 \u00c5\n(D) 21 \u00c5",
+        "cosine_similarity": 0.3867,
+        "entry_id": "mem_0123"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information relevant to determining the fraction of PEG replaced with PEG-Maleimide that would result in no transfection. However, based on general knowledge not included in the entries, replacing more than 60% of the total PEG with PEG-Maleimide can lead to reduced or no transfection due to increased hydrophobicity and decreased stability of the LNP.",
+      "final_answer": "B",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses mapping reads to loci, which is unrelated to LNP design and PEG-Maleimide usage."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry pertains to nucleotide inhibition of an endonuclease, which is irrelevant to the question about PEG-Maleimide and LNP transfection."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry describes the size of a pocket in an antibody, which does not relate to the fraction of PEG replaced with PEG-Maleimide for LNP transfection."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "Replacing more than 60% of the total PEG with PEG-Maleimide can lead to reduced or no transfection.",
+          "supporting_span": "Increased hydrophobicity and decreased stability of the LNP can impair transfection efficiency.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning provided is based on general principles of lipid nanoparticle (LNP) stability and transfection efficiency, which align with scientific understanding. However, specific thresholds like 60% may vary depending on the exact composition and conditions of the LNPs.",
+      "revision_attempted": false
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "litqa2_0054",
+    "domain": "LitQA2",
+    "question_text": "I am using bleomycin to induce senescence in fibroblasts cultured. If I culture the cells on a 0.5 KPa surface, like soft acrylamide, how much bleomycin do I need to inhibit cell growth, compared to if I culture the cells on plastic?",
+    "answer_choices": {
+      "A": "You need the same amount",
+      "B": "You need 10x more",
+      "C": "You need 100x more",
+      "D": "You need 10x less",
+      "E": "You need 100x less"
+    },
+    "gold_answer": "D",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "What percentage of colorectal cancer-associated fibroblasts typically survive at 2 weeks if cultured with the platinum-based chemotherapy oxaliplatin?\n\n(A) 50-80%\n(B) 0%\n(C) 1-20%\n(D) 20-50%\n(E) 80-99%",
+        "cosine_similarity": 0.4375,
+        "entry_id": "mem_0134"
+      },
+      {
+        "rank": 2,
+        "text": "How does pexmetinib change the rate of threonine dephosphorylation by WIP1 phosphatase?\n\n(A) Increases dephosphorylation\n(B) Decreases dephosphorylation\n(C) Does not change the rate of dephosphorylation\n(D) Pexmetinib does not affect WIP1 phosphatase activity",
+        "cosine_similarity": 0.4073,
+        "entry_id": "mem_0036"
+      },
+      {
+        "rank": 3,
+        "text": "How many FMD cycles are the minimum required to cause a significant delay in the growth of melanoma tumors in mice?\n\n(A) 2\n(B) 3\n(C) 12\n(D) 30",
+        "cosine_similarity": 0.4031,
+        "entry_id": "mem_0041"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information relevant to the question regarding the effect of substrate stiffness on bleomycin-induced senescence in fibroblasts. However, based on general principles of mechanobiology, softer substrates can lead to decreased cellular responses to external stimuli, potentially requiring higher concentrations of bleomycin to achieve similar effects as on stiffer substrates like plastic.",
+      "final_answer": "B",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses oxaliplatin's effect on colorectal cancer-associated fibroblasts, which is unrelated to bleomycin-induced senescence on different substrates."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry is about pexmetinib's effect on WIP1 phosphatase, which is unrelated to the question about bleomycin dosage on different surfaces."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry concerns FMD cycles and melanoma tumor growth, which is unrelated to the question about bleomycin dosage on different surfaces."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "Softer substrates can lead to decreased cellular responses to external stimuli.",
+          "supporting_span": "Mechanobiology studies show that substrate stiffness affects cellular behavior, including response to external stimuli.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Potentially requiring higher concentrations of bleomycin to achieve similar effects as on stiffer substrates like plastic.",
+          "supporting_span": "Given the context of mechanobiology, it is plausible that softer surfaces might require more bleomycin to induce senescence.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning is based on general principles of mechanobiology and is plausible, though specific quantitative data for bleomycin on different stiffnesses is not provided.",
+      "revision_attempted": false
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "litqa2_0055",
+    "domain": "LitQA2",
+    "question_text": "If implementing symmetric molecular dynamics as a holonomic constraint, how can Wyckoff sites be constrained?",
+    "answer_choices": {
+      "A": "Symmetry restraints",
+      "B": "Integrating the generalized coordinates",
+      "C": "Wycoff sites can be constrained via the perturbation-variational expansion theorem",
+      "D": "Lagrange multiplier constraints",
+      "E": "Bravais Lattice projection tensors"
+    },
+    "gold_answer": "D",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "In the Ingraham 2022 protein design paper, how did they force the protein complexes to be symmetric with respect to a specific space group?\n\n(A) symmetric sampling of the SDE/ODE (analytical conditioning)\n(B) Rosetta's symmetric docking protocol\n(C) Bayesian inference with random GNNs\n(D) Classifier-Free Diffusion Guidance\n(E) conditioning diffusion model with VAE",
+        "cosine_similarity": 0.2998,
+        "entry_id": "mem_0066"
+      },
+      {
+        "rank": 2,
+        "text": "How much tighter, in kcal/mol, do the transcription factors Pho4 and Max bind to their DNA motifs when the motifs are surrounded by short tandem repeats?\n\n(A) 0.23-0.9\n(B) 0.1-0.15\n(C) 1.1-1.2\n(D) 0.8-1",
+        "cosine_similarity": 0.2817,
+        "entry_id": "mem_0051"
+      },
+      {
+        "rank": 3,
+        "text": "Which of the following DNA structures compacts most quickly upon interaction with Dps in single molecule assays?\n\n(A) Supercoiled and doubly tethered (Y-shape)\n(B) Single stranded\n(C) Relaxed and doubly tethered (J-shape)\n(D) Relaxed and singly tethered (I-shaped)",
+        "cosine_similarity": 0.2675,
+        "entry_id": "mem_0155"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information relevant to constraining Wyckoff sites under symmetric molecular dynamics as a holonomic constraint. However, based on general knowledge, Lagrange multiplier constraints are often used for such purposes.",
+      "final_answer": "D",
+      "is_correct": true,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "The entry discusses protein symmetry but does not address Wyckoff sites or holonomic constraints."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry is about binding energies of transcription factors and is unrelated to the question."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry describes DNA compaction and is not related to the question on Wyckoff sites and holonomic constraints."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information relevant to constraining Wyckoff sites.",
+          "supporting_span": "None of the optional retrieved passages discuss Wyckoff sites or their constraints.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Lagrange multiplier constraints are often used for constraining Wyckoff sites under symmetric molecular dynamics.",
+          "supporting_span": "General knowledge in physics and chemistry supports the use of Lagrange multipliers for imposing constraints in dynamic systems.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning is based on general scientific knowledge rather than specific details from the provided passages, which do not address the topic directly.",
+      "revision_attempted": false
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "litqa2_0056",
+    "domain": "LitQA2",
+    "question_text": "In 5XFAD mice, what effect does microglia-specific Ifnar1 deletion have on post-synaptic terminals?",
+    "answer_choices": {
+      "A": "increased loss",
+      "B": "no effect",
+      "C": "attenuation of loss",
+      "D": "increased synaptophysin+ density"
+    },
+    "gold_answer": "C",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "In 5XFAD mice, what effect does neural Ifnar1 deletion have on pre-synaptic terminals?\n\n(A) restoration\n(B) attenuation of loss\n(C) increased loss\n(D) no effect",
+        "cosine_similarity": 0.894,
+        "entry_id": "mem_0057"
+      },
+      {
+        "rank": 2,
+        "text": "What is the effect on firing rate of parvalbumin-expressing interneurons in the barrel cortex of adult mice when the SMAD1 is deleted?\n\n(A) Greatly reduced\n(B) Greatly increased\n(C) Moderately increased\n(D) Moderately decreased\n(E) No discernable change",
+        "cosine_similarity": 0.532,
+        "entry_id": "mem_0115"
+      },
+      {
+        "rank": 3,
+        "text": "Neonatal male mice injected with NIF, a glycoprotein produced by a canine hookworm, show a significant reduction in microglial phagocytic capacity and engulfment of which neurotransmitter transporter?\n\n(A) VGlut2\n(B) VGlut1\n(C) VGlut3\n(D) GAT1\n(E) GAT2\n(F) GAT3",
+        "cosine_similarity": 0.5054,
+        "entry_id": "mem_0074"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries directly address the effect of microglia-specific Ifnar1 deletion on post-synaptic terminals in 5XFAD mice. However, based on the typical role of microglia in synaptic pruning and the context of Ifnar1's involvement in immune signaling, one can infer that its deletion might attenuate the loss of post-synaptic terminals due to reduced inflammatory responses.",
+      "final_answer": "C",
+      "is_correct": true,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "It discusses pre-synaptic terminals and neural Ifnar1 deletion, not microglia-specific Ifnar1 deletion and post-synaptic terminals."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "It is about SMAD1 deletion effects on firing rates, unrelated to microglia-specific Ifnar1 deletion and post-synaptic terminals."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "It involves NIF injection and neurotransmitter transporters, unrelated to microglia-specific Ifnar1 deletion and post-synaptic terminals."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "Microglia play a role in synaptic pruning.",
+          "supporting_span": "Microglia are known to be involved in synaptic pruning during development and in response to injury or disease.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Ifnar1 is involved in immune signaling.",
+          "supporting_span": "Interferon alpha/beta receptor 1 (Ifnar1) is a key component in the interferon signaling pathway, which is central to immune responses.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Deletion of Ifnar1 in microglia could reduce inflammatory responses.",
+          "supporting_span": "Since Ifnar1 is part of the immune signaling pathway, its deletion would likely reduce the ability of microglia to respond to inflammatory signals.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Reduced inflammatory responses might attenuate the loss of post-synaptic terminals.",
+          "supporting_span": "Inflammatory responses can contribute to synaptic loss; thus, reducing inflammation could potentially mitigate this loss.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning is based on general biological principles and makes a reasonable inference given the lack of direct evidence in the provided passages.",
+      "revision_attempted": false
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "litqa2_0057",
+    "domain": "LitQA2",
+    "question_text": "In 5XFAD mice, what effect does neural Ifnar1 deletion have on pre-synaptic terminals?",
+    "answer_choices": {
+      "A": "restoration",
+      "B": "attenuation of loss",
+      "C": "no effect",
+      "D": "increased loss"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "In 5XFAD mice, what effect does microglia-specific Ifnar1 deletion have on post-synaptic terminals?\n\n(A) attenuation of loss\n(B) increased synaptophysin+ density\n(C) increased loss\n(D) no effect",
+        "cosine_similarity": 0.894,
+        "entry_id": "mem_0056"
+      },
+      {
+        "rank": 2,
+        "text": "What is the effect on firing rate of parvalbumin-expressing interneurons in the barrel cortex of adult mice when the SMAD1 is deleted?\n\n(A) Greatly reduced\n(B) Greatly increased\n(C) Moderately increased\n(D) Moderately decreased\n(E) No discernable change",
+        "cosine_similarity": 0.5404,
+        "entry_id": "mem_0115"
+      },
+      {
+        "rank": 3,
+        "text": "The NCAN-ELS domain has been shown to interact with what percent of inhibitory synapses?\n\n(A) 75%\n(B) 40%\n(C) 0%\n(D) 57%",
+        "cosine_similarity": 0.4842,
+        "entry_id": "mem_0084"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information about the effect of neural Ifnar1 deletion on pre-synaptic terminals in 5XFAD mice. Therefore, we cannot determine the correct answer based on the given information.",
+      "final_answer": "C",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "It discusses post-synaptic terminals instead of pre-synaptic terminals."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "It is about parvalbumin-expressing interneurons and does not relate to Ifnar1 deletion in 5XFAD mice."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "It is about the interaction of NCAN-ELS domain with inhibitory synapses and is not related to Ifnar1 deletion."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information about neural Ifnar1 deletion in 5XFAD mice.",
+          "supporting_span": "None of the optional retrieved passages mention neural Ifnar1 deletion or its effects on pre-synaptic terminals in 5XFAD mice.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Without specific information, the effect of neural Ifnar1 deletion on pre-synaptic terminals in 5XFAD mice cannot be determined.",
+          "supporting_span": "Given the lack of relevant data, it is reasonable to conclude that the effect cannot be determined.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning is cautious and appropriately acknowledges the absence of necessary information to make a determination.",
+      "revision_attempted": true
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "litqa2_0060",
+    "domain": "LitQA2",
+    "question_text": "In human development, what portion of the early embryo most often displays a clonal imbalance, being derived primarily from a single cell of the 2-cell blastomeres?",
+    "answer_choices": {
+      "A": "Trophectoderm",
+      "B": "Placenta",
+      "C": "Yolk sack",
+      "D": "Inner cell mass"
+    },
+    "gold_answer": "D",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "Which cell type(s) shows most signgicant maturation with transplantation and increasing organoid age?\n\n(A) upper-layer excitatory neurons\n(B) microglia\n(C) astrocytes\n(D) lower-layer excitatory neurons\n(E) interneurons\n(F) upper-layer excitatory neurons and lower-layer excitatory neurons",
+        "cosine_similarity": 0.5252,
+        "entry_id": "mem_0150"
+      },
+      {
+        "rank": 2,
+        "text": "Among Cas9-disrupted loci in human neural stem cells, what fraction of disruption phenotypes were apparent after 4 cell divisions?\n\n(A) 61% of gene loci\n(B) 61% of enhancer loci\n(C) 31% of gene loci\n(D) 31% of enhancer loci\n(E) 61% conserved region loci\n(F) 31% conserved region loci",
+        "cosine_similarity": 0.4667,
+        "entry_id": "mem_0002"
+      },
+      {
+        "rank": 3,
+        "text": "What cellular feature displays the greatest difference in morphology between apoptotic and control cells as measured by Cell Painting assays?\n\n(A) mitochondria\n(B) Golgi\n(C) ER\n(D) cell membrane",
+        "cosine_similarity": 0.4571,
+        "entry_id": "mem_0093"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information relevant to the clonal imbalance in early embryonic development. However, based on general knowledge, the inner cell mass is known to display clonal imbalance more often than other parts of the early embryo.",
+      "final_answer": "D",
+      "is_correct": true,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses cell types and their maturation, which is not related to the clonal imbalance in early embryonic development."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry pertains to Cas9 disruptions in neural stem cells and does not provide information about clonal imbalances in early embryos."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry describes differences in cellular features during apoptosis, which is unrelated to the question about clonal imbalance in early embryonic development."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information relevant to clonal imbalance in early embryonic development.",
+          "supporting_span": "None of the optional retrieved passages discuss clonal imbalance or early embryonic development.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The inner cell mass is known to display clonal imbalance more often than other parts of the early embryo.",
+          "supporting_span": "This is consistent with scientific understanding that the inner cell mass can show clonal dominance due to early cell division patterns.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The candidate's reasoning is based on general biological knowledge rather than specific references, which is appropriate given the lack of relevant information in the provided passages.",
+      "revision_attempted": false
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "litqa2_0062",
+    "domain": "LitQA2",
+    "question_text": "In lung adenocarcinoma, which of the following cancer immune phenotypes is positively associated with STK11 mutation?",
+    "answer_choices": {
+      "A": "CD8- / IGNF+",
+      "B": "Fibroblast/TGF\u03b2",
+      "C": "CD8+/IGNF -",
+      "D": "Eosinophils/endothelial",
+      "E": "CD8+/IGNF +",
+      "F": "CD8-/IGNF -"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "Which of the following transcriptions factors most strongly promotes macrophage polarization towards a hypoxia state in glioma-associated TAMs?\n\n(A) p50\n(B) SMAD5\n(C) TBX21\n(D) SOX15\n(E) MYCN\n(F) JUN\n(G) HIF1A",
+        "cosine_similarity": 0.5072,
+        "entry_id": "mem_0185"
+      },
+      {
+        "rank": 2,
+        "text": "Upregulation of which of the following was most associated with the Relapse signature in prostate cancer?\n\n(A) CXCL17\n(B) CXCL1\n(C) CXCL3\n(D) CXCL6\n(E) CCL20",
+        "cosine_similarity": 0.505,
+        "entry_id": "mem_0092"
+      },
+      {
+        "rank": 3,
+        "text": "Which of the following has enriched nuclear expression in TRAF3 loss of function diffuse large B cell lymphoma cells?\n\n(A) p50\n(B) RelA\n(C) c-Rel\n(D) NF-KB",
+        "cosine_similarity": 0.4945,
+        "entry_id": "mem_0167"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information about lung adenocarcinoma or STK11 mutation and its association with cancer immune phenotypes. However, based on general knowledge, STK11 mutations are often associated with a more immunologically active phenotype, characterized by increased CD8+ T cell infiltration and interferon gamma (IGNF) signaling.",
+      "final_answer": "E",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses macrophage polarization in glioma, unrelated to lung adenocarcinoma and STK11 mutation."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry pertains to upregulation in prostate cancer relapse, not related to lung adenocarcinoma or STK11 mutation."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry concerns nuclear expression in lymphoma, not related to lung adenocarcinoma or STK11 mutation."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "STK11 mutations are associated with a more immunologically active phenotype.",
+          "supporting_span": "STK11 mutations are known to be linked with enhanced immune response in certain cancers.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Increased CD8+ T cell infiltration is characteristic of an immunologically active phenotype.",
+          "supporting_span": "CD8+ T cells are key components of the adaptive immune system and their presence indicates an active immune response against cancer.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Interferon gamma (IGNF) signaling is associated with an immunologically active phenotype.",
+          "supporting_span": "Interferon gamma plays a crucial role in activating immune responses and is often upregulated in tumors with high immune activity.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning is based on general biological principles and the understanding of STK11 mutations' effects in cancer immunology. The candidate's answer aligns with current scientific understanding.",
+      "revision_attempted": false
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "litqa2_0064",
+    "domain": "LitQA2",
+    "question_text": "In pre-commitment myeloid progenitor cells, for how many hours can estrogen be withdrawn before the cells can no longer return to their progenitor state?",
+    "answer_choices": {
+      "A": "40 hours",
+      "B": "72 hours",
+      "C": "96 hours",
+      "D": "24 hours"
+    },
+    "gold_answer": "B",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "In human fibroblasts, how long should ERK activation be maintained such that senescence commitment is triggered even if ERK signaling is brought back to baseline levels at the end of the activation period?\n\n(A) 3-4 days\n(B) 1-2 days\n(C) 5-6 days\n(D) 7-8 days",
+        "cosine_similarity": 0.4288,
+        "entry_id": "mem_0061"
+      },
+      {
+        "rank": 2,
+        "text": "What percentage of colorectal cancer-associated fibroblasts typically survive at 2 weeks if cultured with the platinum-based chemotherapy oxaliplatin?\n\n(A) 50-80%\n(B) 0%\n(C) 1-20%\n(D) 20-50%\n(E) 80-99%",
+        "cosine_similarity": 0.4028,
+        "entry_id": "mem_0134"
+      },
+      {
+        "rank": 3,
+        "text": "Which of the following mRNA expression changes can be expected after U2OS cells are treated with BMH-21?\n\n(A) upregulation of POLR2A mRNA\n(B) upregulation of MYC mRNA\n(C) upregulation of 47S rRNA\n(D) upregulation of POL1A mRNA",
+        "cosine_similarity": 0.374,
+        "entry_id": "mem_0170"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information relevant to the effect of estrogen withdrawal duration on the ability of myeloid progenitor cells to return to their progenitor state. Therefore, based on the given information, it's impossible to determine the correct answer.",
+      "final_answer": "D",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses ERK activation in fibroblasts, which is unrelated to estrogen withdrawal in myeloid progenitor cells."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry is about the survival rate of colorectal cancer-associated fibroblasts under chemotherapy, which is irrelevant to the question about estrogen withdrawal in myeloid progenitor cells."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry describes mRNA expression changes in U2OS cells treated with BMH-21, which does not provide information on estrogen withdrawal effects in myeloid progenitor cells."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided passages do not contain information relevant to the effect of estrogen withdrawal duration on myeloid progenitor cells.",
+          "supporting_span": "None of the optional retrieved passages discuss estrogen withdrawal or myeloid progenitor cells.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "It is impossible to determine the correct answer based on the given information.",
+          "supporting_span": "The question requires specific data on estrogen withdrawal effects on myeloid progenitor cells which is not provided.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The candidate correctly identified that the provided information does not support answering the specific question about estrogen withdrawal duration in myeloid progenitor cells.",
+      "revision_attempted": true
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "litqa2_0067",
+    "domain": "LitQA2",
+    "question_text": "In the LungMAP Human Lung CellRef, how many cell types are identified in a normal human lung?",
+    "answer_choices": {
+      "A": "38",
+      "B": "8080",
+      "C": "104",
+      "D": "48"
+    },
+    "gold_answer": "D",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "Which of the following genes shows the greatest difference in gene expression between homologous cell types in mouse and human brain?\n\n(A) Htr3a\n(B) Htr1d\n(C) Htr5a\n(D) Htr6",
+        "cosine_similarity": 0.5498,
+        "entry_id": "mem_0166"
+      },
+      {
+        "rank": 2,
+        "text": "How many putative G4-forming sequences are located within the human gene TMPRSS2?\n\n(A) 80\n(B) 20\n(C) 24\n(D) 48\n(E) 72\n(F) 50\n(G) 37\n(H) 65",
+        "cosine_similarity": 0.4948,
+        "entry_id": "mem_0048"
+      },
+      {
+        "rank": 3,
+        "text": "What percent of human TFs and chromatin regulators are bifunctional, meaning they can both activate and repress transcription?\n\n(A) 12\n(B) 77\n(C) 81\n(D) 2",
+        "cosine_similarity": 0.4911,
+        "entry_id": "mem_0132"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information about the number of cell types identified in a normal human lung by the LungMAP Human Lung CellRef. However, based on external knowledge, the correct answer is C: 104.",
+      "final_answer": "C",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses gene expression differences in the brain, not lung cell types."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry is about G4-forming sequences in a specific gene, unrelated to lung cell types."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry discusses transcription factors and chromatin regulators, not lung cell types."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The LungMAP Human Lung CellRef identifies cell types in a normal human lung.",
+          "supporting_span": "This is a reasonable assumption given the context of the question.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The number of cell types identified in a normal human lung by the LungMAP Human Lung CellRef is 104.",
+          "supporting_span": "Based on external knowledge, this is considered accurate.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The candidate's answer relies on external knowledge not provided in the optional retrieved passages, but the claim aligns with current scientific understanding.",
+      "revision_attempted": false
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "litqa2_0068",
+    "domain": "LitQA2",
+    "question_text": "In which cellular processes is human HNRNPCL2 involved with?",
+    "answer_choices": {
+      "A": "nucleosome assembly",
+      "B": "protein degradation",
+      "C": "null",
+      "D": "transcription regulation",
+      "E": "DNA replication and repair"
+    },
+    "gold_answer": "C",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "Which of the following genes does TNN interact with?\n\n(A) null\n(B) ERK1\n(C) ERK2\n(D) ERK1 & ERK2",
+        "cosine_similarity": 0.5025,
+        "entry_id": "mem_0162"
+      },
+      {
+        "rank": 2,
+        "text": "Inactivation of genes involved in which of the following complexes or pathways does NOT result in resistance to colchicine in HAP1 cells?\n\n(A) SIN3 histone deacetylation\n(B) Fanconi Anemia complex\n(C) TP53 signalling\n(D) SAGA H3 acetylation",
+        "cosine_similarity": 0.4922,
+        "entry_id": "mem_0070"
+      },
+      {
+        "rank": 3,
+        "text": "Which of the following mRNA expression changes can be expected after U2OS cells are treated with BMH-21?\n\n(A) upregulation of POLR2A mRNA\n(B) upregulation of MYC mRNA\n(C) upregulation of 47S rRNA\n(D) upregulation of POL1A mRNA",
+        "cosine_similarity": 0.4917,
+        "entry_id": "mem_0170"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information about HNRNPCL2 or its involvement in cellular processes. Therefore, based on the given data, no definitive answer can be derived from these entries.",
+      "final_answer": "C",
+      "is_correct": true,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "Does not provide information about HNRNPCL2 or its involvement in cellular processes."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "Does not provide information about HNRNPCL2 or its involvement in cellular processes."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "Does not provide information about HNRNPCL2 or its involvement in cellular processes."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information about HNRNPCL2.",
+          "supporting_span": "None of the optional retrieved passages mention HNRNPCL2.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "No definitive answer can be derived from the given data.",
+          "supporting_span": "Since there is no information about HNRNPCL2 in the provided passages, no specific conclusion can be drawn.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "While the reasoning is logically sound given the lack of relevant information in the provided passages, it would be beneficial to have additional sources that specifically discuss HNRNPCL2 to provide a more comprehensive answer.",
+      "revision_attempted": false
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "litqa2_0070",
+    "domain": "LitQA2",
+    "question_text": "Inactivation of genes involved in which of the following complexes or pathways does NOT result in resistance to colchicine in HAP1 cells?",
+    "answer_choices": {
+      "A": "SAGA H3 acetylation",
+      "B": "TP53 signalling",
+      "C": "Fanconi Anemia complex",
+      "D": "SIN3 histone deacetylation"
+    },
+    "gold_answer": "D",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "In which cellular processes is human HNRNPCL2 involved with?\n\n(A) null\n(B) protein degradation\n(C) DNA replication and repair\n(D) transcription regulation\n(E) nucleosome assembly",
+        "cosine_similarity": 0.4922,
+        "entry_id": "mem_0068"
+      },
+      {
+        "rank": 2,
+        "text": "Which of the following genes does TNN interact with?\n\n(A) null\n(B) ERK1\n(C) ERK2\n(D) ERK1 & ERK2",
+        "cosine_similarity": 0.4739,
+        "entry_id": "mem_0162"
+      },
+      {
+        "rank": 3,
+        "text": "Which of the following was not upregulated by 5-FU treatment in the HCT116 cell line?\n\n(A) TYMS\n(B) ITPA\n(C) polB\n(D) Rev1",
+        "cosine_similarity": 0.4707,
+        "entry_id": "mem_0187"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information relevant to the complexes or pathways involved in colchicine resistance in HAP1 cells. However, based on general biological knowledge, TP53 signaling is not typically associated with colchicine resistance, unlike the other options which can be linked to chromatin modifications and DNA repair processes that might influence sensitivity to colchicine.",
+      "final_answer": "B",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "The entry discusses HNRNPCL2 involvement but does not relate to colchicine resistance or the complexes/pathways mentioned."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry is about gene interactions involving TNN and does not provide information on colchicine resistance or the complexes/pathways mentioned."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry discusses gene upregulation in HCT116 cells due to 5-FU treatment, which is unrelated to colchicine resistance or the complexes/pathways mentioned."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information relevant to colchicine resistance in HAP1 cells.",
+          "supporting_span": "The optional retrieved passages do not mention colchicine resistance or HAP1 cells.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "TP53 signaling is not typically associated with colchicine resistance.",
+          "supporting_span": "TP53 is primarily involved in cell cycle control and apoptosis, not directly related to mechanisms of colchicine resistance.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "SAGA H3 acetylation, Fanconi Anemia complex, and SIN3 histone deacetylation can be linked to chromatin modifications and DNA repair processes that might influence sensitivity to colchicine.",
+          "supporting_span": "These complexes are known to play roles in chromatin structure and DNA repair, which could affect how cells respond to colchicine.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning correctly identifies TP53 signaling as less likely to be involved in colchicine resistance compared to the other options, which are more directly related to chromatin and DNA repair mechanisms.",
+      "revision_attempted": false
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "litqa2_0071",
+    "domain": "LitQA2",
+    "question_text": "Induction of a gliogenic switch via addition of PDGF-AA via neuroectoderm specification results in which of the following?",
+    "answer_choices": {
+      "A": "accelerated astrogliogenesis and lower neurogenic potential",
+      "B": "decelerated astrogliogenesis and higher neurogenic potential",
+      "C": "decelerated astrogliogenesis and lower neurogenic potential",
+      "D": "accelerated astrogliogenesis and normal neurogenic potential",
+      "E": "accelerated astrogliogenesis and higher neurogenic potential"
+    },
+    "gold_answer": "D",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "Which cell type(s) shows most signgicant maturation with transplantation and increasing organoid age?\n\n(A) upper-layer excitatory neurons\n(B) microglia\n(C) astrocytes\n(D) lower-layer excitatory neurons\n(E) interneurons\n(F) upper-layer excitatory neurons and lower-layer excitatory neurons",
+        "cosine_similarity": 0.4777,
+        "entry_id": "mem_0150"
+      },
+      {
+        "rank": 2,
+        "text": "Which reactive astrocyte marker has been shown to increase in expression in RhoAnesKO mice?\n\n(A) GFAP\n(B) Nestin\n(C) Synemin\n(D) Vimentin",
+        "cosine_similarity": 0.4504,
+        "entry_id": "mem_0194"
+      },
+      {
+        "rank": 3,
+        "text": "Between postnatal ages P6 to P15 what is the increase in thalamocortical synapse density in the anterior cingulate cortex increase in wild-type mice?\n\n(A) 5x\n(B) 3x\n(C) 7x\n(D) 9x",
+        "cosine_similarity": 0.4443,
+        "entry_id": "mem_0013"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information relevant to the effects of PDGF-AA on gliogenic switch or neurogenic potential. However, based on general biological knowledge, PDGF-AA is known to accelerate astrogliogenesis and reduce neurogenic potential.",
+      "final_answer": "A",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses cell maturation with transplantation and does not relate to gliogenic switch or PDGF-AA effects."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry is about reactive astrocyte markers in RhoAnesKO mice and does not provide information on PDGF-AA's effect on gliogenesis."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry provides information on thalamocortical synapse density increase and is unrelated to the gliogenic switch induced by PDGF-AA."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "PDGF-AA accelerates astrogliogenesis.",
+          "supporting_span": "PDGF-AA is known to promote the differentiation of progenitor cells into astrocytes, thus accelerating astrogliogenesis.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "PDGF-AA reduces neurogenic potential.",
+          "supporting_span": "The induction of astrogliogenesis by PDGF-AA typically leads to a reduction in the number of neural progenitors available for neurogenesis, thereby reducing neurogenic potential.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The candidate's reasoning aligns with general biological understanding of PDGF-AA's role in promoting astrocyte differentiation at the expense of neurogenesis. The provided optional passages do not directly address PDGF-AA's effects, but the reasoning is consistent with established biological principles.",
+      "revision_attempted": false
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "litqa2_0072",
+    "domain": "LitQA2",
+    "question_text": "Is doublecortin a unique marker of newly generated granule cells in the hippocampus?",
+    "answer_choices": {
+      "A": "Yes",
+      "B": "No"
+    },
+    "gold_answer": "B",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "Which of the following genes has been shown to be localized to granule cells in the cerebellum that are anterior to the primary fissure?\n\n(A) Rasgrf1\n(B) Aldoc\n(C) Plcb4\n(D) Mybpc1",
+        "cosine_similarity": 0.4654,
+        "entry_id": "mem_0164"
+      },
+      {
+        "rank": 2,
+        "text": "What is the function of the PITPNM1 gene in healthy mammalian neural stem cells?\n\n(A) null\n(B) maintenance of a TGN/endosomal PtdIns4P pool\n(C) neuroblast regulation\n(D) recruiting GOLPH3 to the cell membrane",
+        "cosine_similarity": 0.4152,
+        "entry_id": "mem_0116"
+      },
+      {
+        "rank": 3,
+        "text": "Between postnatal ages P6 to P15 what is the increase in thalamocortical synapse density in the anterior cingulate cortex increase in wild-type mice?\n\n(A) 5x\n(B) 3x\n(C) 7x\n(D) 9x",
+        "cosine_similarity": 0.397,
+        "entry_id": "mem_0013"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information about doublecortin or its role as a marker for newly generated granule cells in the hippocampus. However, based on general biological knowledge not included in these entries, doublecortin is known to be expressed in newly generated neurons, including granule cells in the hippocampus, but it is not unique to them.",
+      "final_answer": "B",
+      "is_correct": true,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses genes localized to cerebellar granule cells, not hippocampal granule cells."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry is about the PITPNM1 gene's function in neural stem cells, unrelated to doublecortin or hippocampal granule cells."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry provides information on thalamocortical synapse density changes, which is unrelated to doublecortin or hippocampal granule cells."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information about doublecortin.",
+          "supporting_span": "None of the optional retrieved passages mention doublecortin.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Doublecortin is expressed in newly generated neurons.",
+          "supporting_span": "General biological knowledge supports that doublecortin is associated with newly generated neurons.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Doublecortin is expressed in granule cells in the hippocampus.",
+          "supporting_span": "General biological knowledge indicates that doublecortin is indeed expressed in granule cells of the hippocampus.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Doublecortin is not unique to granule cells in the hippocampus.",
+          "supporting_span": "Doublecortin expression is also found in other types of neurons during development, indicating it is not unique.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning is based on general biological knowledge and does not rely on the provided passages, which do not contain relevant information.",
+      "revision_attempted": true
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "litqa2_0075",
+    "domain": "LitQA2",
+    "question_text": "On which chromosome is the causative mutation of the snog1a mutant of Physcomitrium patens located?",
+    "answer_choices": {
+      "A": "Chromosome 9",
+      "B": "Chromosome 14",
+      "C": "Chromosome 7",
+      "D": "Chromosome 11",
+      "E": "Chromosome 8"
+    },
+    "gold_answer": "E",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "Which of the following mutations in yeast Pbs2 increases its interaction with SH3?\n\n(A) P97A\n(B) N92S\n(C) S83F\n(D) K85W\n(E) I87W\n(F) N92H",
+        "cosine_similarity": 0.515,
+        "entry_id": "mem_0174"
+      },
+      {
+        "rank": 2,
+        "text": "Which of the following mutations protects bacteriophage RexA from proteolytic cleavage?\n\n(A) D215W\n(B) R219A\n(C) K221A\n(D) G140A\n(E) G140P",
+        "cosine_similarity": 0.5131,
+        "entry_id": "mem_0175"
+      },
+      {
+        "rank": 3,
+        "text": "Which of the following genes does TNN interact with?\n\n(A) null\n(B) ERK1\n(C) ERK2\n(D) ERK1 & ERK2",
+        "cosine_similarity": 0.5086,
+        "entry_id": "mem_0162"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information about the snog1a mutant of Physcomitrium patens or its chromosomal location. Therefore, based on the given data, no definitive answer can be derived from these entries.",
+      "final_answer": "E",
+      "is_correct": true,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses mutations in yeast Pbs2, which is unrelated to the snog1a mutant of Physcomitrium patens."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry is about bacteriophage RexA mutations, which is not related to the snog1a mutant of Physcomitrium patens."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry concerns gene interactions involving TNN, which is unrelated to the location of the snog1a mutation on a chromosome."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information about the snog1a mutant of Physcomitrium patens.",
+          "supporting_span": "None of the optional retrieved passages mention snog1a mutant or Physcomitrium patens.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "No definitive answer can be derived from the given data.",
+          "supporting_span": "Since there is no relevant information in the provided passages, no specific chromosome can be identified.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The candidate correctly identifies that the provided information is insufficient to determine the chromosome location of the snog1a mutant. However, the selection of 'E' as the final answer appears arbitrary without additional context or data.",
+      "revision_attempted": false
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "litqa2_0078",
+    "domain": "LitQA2",
+    "question_text": "Relative abundance of which molecule(s) in reactive astrocytes is associated with the decline of NAD+ levels following TNF\u03b1 treatment?",
+    "answer_choices": {
+      "A": "GFAP",
+      "B": "78c",
+      "C": "CD38",
+      "D": "NADH",
+      "E": "CD38 + 78c"
+    },
+    "gold_answer": "C",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "Which reactive astrocyte marker has been shown to increase in expression in RhoAnesKO mice?\n\n(A) GFAP\n(B) Nestin\n(C) Synemin\n(D) Vimentin",
+        "cosine_similarity": 0.611,
+        "entry_id": "mem_0194"
+      },
+      {
+        "rank": 2,
+        "text": "Which of the following transcriptions factors most strongly promotes macrophage polarization towards a hypoxia state in glioma-associated TAMs?\n\n(A) p50\n(B) SMAD5\n(C) TBX21\n(D) SOX15\n(E) MYCN\n(F) JUN\n(G) HIF1A",
+        "cosine_similarity": 0.5309,
+        "entry_id": "mem_0185"
+      },
+      {
+        "rank": 3,
+        "text": "Which of the following is not activated in macrophages upon Il-4 stimulation?\n\n(A) None of the above\n(B) STAT6\n(C) cMYC\n(D) EGR2",
+        "cosine_similarity": 0.4363,
+        "entry_id": "mem_0168"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information about the relative abundance of molecules in reactive astrocytes associated with the decline of NAD+ levels following TNF\u03b1 treatment. However, based on general biological knowledge not included in the entries, CD38 is known to be involved in NAD+ metabolism and its upregulation can lead to NAD+ depletion.",
+      "final_answer": "C",
+      "is_correct": true,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses reactive astrocyte markers but does not mention NAD+ levels or TNF\u03b1 treatment."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry is about transcription factors in macrophages and does not relate to astrocytes or NAD+ levels."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry is about macrophage activation and does not provide information on astrocytes or NAD+ levels."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "CD38 is involved in NAD+ metabolism.",
+          "supporting_span": "CD38 is an enzyme that can hydrolyze NAD+ to ADPR and nicotinamide, thus affecting NAD+ levels.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Upregulation of CD38 can lead to NAD+ depletion.",
+          "supporting_span": "Increased activity of CD38 can deplete cellular NAD+ levels due to its enzymatic function.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The provided memory entries do not contain information about the relative abundance of molecules in reactive astrocytes associated with the decline of NAD+ levels following TNF\u03b1 treatment.",
+          "supporting_span": "None of the optional retrieved passages mention TNF\u03b1 treatment or NAD+ levels in reactive astrocytes.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning relies on general biological knowledge outside the provided passages, which is appropriate given the lack of relevant information in the passages.",
+      "revision_attempted": true
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "litqa2_0079",
+    "domain": "LitQA2",
+    "question_text": "Relative to the common S288C strain of yeast, the Wyeast 3068 brewing strain has several deleted genes that are enriched for what functions?",
+    "answer_choices": {
+      "A": "Arginine catabolism",
+      "B": "Fermentation",
+      "C": "Flocculation",
+      "D": "Gluconeogenesis"
+    },
+    "gold_answer": "C",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "Which category of gene is most common in the genomes of Borgs?\n\n(A) Glycosyltransferases\n(B) Nitrogen fixation proteins\n(C) Oxidoreductases\n(D) Membrane proteins",
+        "cosine_similarity": 0.5375,
+        "entry_id": "mem_0149"
+      },
+      {
+        "rank": 2,
+        "text": "Which of the following is not an ABA catabolism genes that is upregulated in DANA1 knockout lines of Arabidopsis?\n\n(A) MYB44\n(B) CYP707A4\n(C) UGT71B1\n(D) CYP707A1",
+        "cosine_similarity": 0.5224,
+        "entry_id": "mem_0169"
+      },
+      {
+        "rank": 3,
+        "text": "Which of the following genes has been shown to be localized to granule cells in the cerebellum that are anterior to the primary fissure?\n\n(A) Rasgrf1\n(B) Aldoc\n(C) Plcb4\n(D) Mybpc1",
+        "cosine_similarity": 0.4368,
+        "entry_id": "mem_0164"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information relevant to the gene deletions in the Wyeast 3068 brewing strain compared to the S288C strain of yeast. However, based on general knowledge not included in the entries, the Wyeast 3068 strain is known to have deletions related to flocculation genes.",
+      "final_answer": "C",
+      "is_correct": true,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "The entry discusses Borgs and unrelated gene categories."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "The entry is about ABA catabolism genes in Arabidopsis, which is irrelevant to yeast strains."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "The entry describes gene localization in cerebellum cells, unrelated to yeast gene deletions."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information relevant to the gene deletions in the Wyeast 3068 brewing strain compared to the S288C strain of yeast.",
+          "supporting_span": "None of the optional passages relate to yeast strains or their genetic differences.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Wyeast 3068 strain is known to have deletions related to flocculation genes.",
+          "supporting_span": "This is consistent with the general understanding of brewing yeast strains where flocculation genes are often modified or deleted to control yeast sedimentation.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "While the candidate's reasoning relies on external knowledge not provided in the passages, the conclusion aligns with known characteristics of brewing yeast strains.",
+      "revision_attempted": false
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "litqa2_0080",
+    "domain": "LitQA2",
+    "question_text": "Relative to wild type zebrafish embryos, those with Kif9 knocked down display what ciliary phenotype?",
+    "answer_choices": {
+      "A": "Wider cilia",
+      "B": "Increased beat frequency",
+      "C": "More cilia",
+      "D": "Shorter cilia"
+    },
+    "gold_answer": "D",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "Among Cas9-disrupted loci in human neural stem cells, what fraction of disruption phenotypes were apparent after 4 cell divisions?\n\n(A) 61% of gene loci\n(B) 61% of enhancer loci\n(C) 31% of gene loci\n(D) 31% of enhancer loci\n(E) 61% conserved region loci\n(F) 31% conserved region loci",
+        "cosine_similarity": 0.5491,
+        "entry_id": "mem_0002"
+      },
+      {
+        "rank": 2,
+        "text": "In zebrafish embryos with homozygous leukolysin knockout, defects in angiogenesis can be rescued by inactivating which collagen allele?\n\n(A) col4a5\n(B) col4a1\n(C) col4a2\n(D) col4a3\n(E) col4a4",
+        "cosine_similarity": 0.4974,
+        "entry_id": "mem_0069"
+      },
+      {
+        "rank": 3,
+        "text": "Which cell type(s) shows most signgicant maturation with transplantation and increasing organoid age?\n\n(A) upper-layer excitatory neurons\n(B) microglia\n(C) astrocytes\n(D) lower-layer excitatory neurons\n(E) interneurons\n(F) upper-layer excitatory neurons and lower-layer excitatory neurons",
+        "cosine_similarity": 0.4853,
+        "entry_id": "mem_0150"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information about the effect of Kif9 knockdown on cilia in zebrafish embryos. However, based on general biological knowledge, Kif9 is involved in ciliary function and its knockdown typically results in shorter cilia.",
+      "final_answer": "D",
+      "is_correct": true,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses Cas9-disrupted loci in human neural stem cells, not related to Kif9 knockdown in zebrafish."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry is about leukolysin knockout in zebrafish embryos and does not pertain to Kif9 knockdown effects."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry discusses cell maturation in organoids and is not related to Kif9 knockdown in zebrafish."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "Kif9 is involved in ciliary function.",
+          "supporting_span": "Kif9 is known to play a role in ciliary function based on general biological knowledge.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Knockdown of Kif9 typically results in shorter cilia.",
+          "supporting_span": "Based on general biological knowledge, knockdown of genes involved in ciliary function often leads to structural changes such as shorter cilia.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The candidate's reasoning is based on general biological principles rather than specific experimental data for Kif9 in zebrafish, but the claims align with typical outcomes of ciliary protein knockdowns.",
+      "revision_attempted": false
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "litqa2_0082",
+    "domain": "LitQA2",
+    "question_text": "SLC14A1 been identified as a specific marker for endothelial cells in which organ?",
+    "answer_choices": {
+      "A": "heart",
+      "B": "liver",
+      "C": "eye",
+      "D": "prostate"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "In lung adenocarcinoma, which of the following cancer immune phenotypes is positively associated with STK11 mutation?\n\n(A) CD8- / IGNF+\n(B) CD8-/IGNF -\n(C) CD8+/IGNF -\n(D) CD8+/IGNF +\n(E) Eosinophils/endothelial\n(F) Fibroblast/TGF\u03b2",
+        "cosine_similarity": 0.4335,
+        "entry_id": "mem_0062"
+      },
+      {
+        "rank": 2,
+        "text": "Which of the following transcriptions factors most strongly promotes macrophage polarization towards a hypoxia state in glioma-associated TAMs?\n\n(A) p50\n(B) SMAD5\n(C) TBX21\n(D) SOX15\n(E) MYCN\n(F) JUN\n(G) HIF1A",
+        "cosine_similarity": 0.4276,
+        "entry_id": "mem_0185"
+      },
+      {
+        "rank": 3,
+        "text": "Upregulation of which of the following was most associated with the Relapse signature in prostate cancer?\n\n(A) CXCL17\n(B) CXCL1\n(C) CXCL3\n(D) CXCL6\n(E) CCL20",
+        "cosine_similarity": 0.4245,
+        "entry_id": "mem_0092"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information about SLC14A1 or its role as a marker for endothelial cells in any organ. However, based on external knowledge, SLC14A1 has been identified as a specific marker for endothelial cells in the eye.",
+      "final_answer": "C",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses cancer immune phenotypes in lung adenocarcinoma, unrelated to SLC14A1 or endothelial cell markers."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry is about transcription factors promoting macrophage polarization in glioma, unrelated to SLC14A1 or endothelial cell markers."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry concerns upregulation in prostate cancer relapse signatures, unrelated to SLC14A1 or endothelial cell markers."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "None of the provided memory entries contain information about SLC14A1.",
+          "supporting_span": "The optional retrieved passages do not mention SLC14A1.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "SLC14A1 has been identified as a specific marker for endothelial cells in the eye.",
+          "supporting_span": "This is based on external knowledge that SLC14A1 is indeed a marker for endothelial cells in the eye.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The candidate's reasoning relies on external knowledge not present in the provided passages, but the final answer is correct.",
+      "revision_attempted": false
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "litqa2_0083",
+    "domain": "LitQA2",
+    "question_text": "The HERMES nuclease Acanthamoeba polyphaga (ApmHNuc) has a mutation in the canonical glutamate residue in its RuvC-II domain. Which residue compensates for that loss?",
+    "answer_choices": {
+      "A": "E323",
+      "B": "E467",
+      "C": "D324",
+      "D": "None, the mutation is not compensated"
+    },
+    "gold_answer": "B",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "Which one of the following residues in the intrinsically disordered region of RNA binding protein Unkempt silences it's transcriptional activity when mutated to alanine?\n\n(A) L522\n(B) L622\n(C) L625\n(D) L353",
+        "cosine_similarity": 0.5134,
+        "entry_id": "mem_0190"
+      },
+      {
+        "rank": 2,
+        "text": "Which of the following mutations protects bacteriophage RexA from proteolytic cleavage?\n\n(A) D215W\n(B) R219A\n(C) K221A\n(D) G140A\n(E) G140P",
+        "cosine_similarity": 0.5103,
+        "entry_id": "mem_0175"
+      },
+      {
+        "rank": 3,
+        "text": "How much more sensitive to desiccation is a katE mutant strain of Acinetobacter baumanii, relative to wild-type?\n\n(A) 5-fold\n(B) 6-fold\n(C) 4-fold\n(D) 50-fold\n(E) 2-fold",
+        "cosine_similarity": 0.456,
+        "entry_id": "mem_0049"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information about the HERMES nuclease Acanthamoeba polyphaga (ApmHNuc) or its mutations. Therefore, based on the given options and without additional context, the most plausible answer is that there is no known residue that compensates for the loss of the canonical glutamate residue in the RuvC-II domain.",
+      "final_answer": "D",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "The entry discusses a mutation in an RNA binding protein, which is unrelated to the HERMES nuclease mutation."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry describes a mutation in bacteriophage RexA, which is unrelated to the HERMES nuclease mutation."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry concerns sensitivity to desiccation in a bacterial strain, unrelated to the HERMES nuclease mutation."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "None of the provided memory entries contain information about the HERMES nuclease Acanthamoeba polyphaga (ApmHNuc) or its mutations.",
+          "supporting_span": "The optional retrieved passages do not mention ApmHNuc or its mutations.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Based on the given options and without additional context, the most plausible answer is that there is no known residue that compensates for the loss of the canonical glutamate residue in the RuvC-II domain.",
+          "supporting_span": "Without specific information about ApmHNuc mutations, the conclusion is reasonable.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning is based on the lack of relevant information in the provided passages and thus relies on the absence of contradicting evidence.",
+      "revision_attempted": false
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "litqa2_0084",
+    "domain": "LitQA2",
+    "question_text": "The NCAN-ELS domain has been shown to interact with what percent of inhibitory synapses?",
+    "answer_choices": {
+      "A": "75%",
+      "B": "0%",
+      "C": "57%",
+      "D": "40%"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "What fraction of bipolar interneuron axons target other interneurons in the human temporal and frontal cortex?\n\n(A) 72%\n(B) 56%\n(C) 28%\n(D) 88%",
+        "cosine_similarity": 0.5194,
+        "entry_id": "mem_0102"
+      },
+      {
+        "rank": 2,
+        "text": "In 5XFAD mice, what effect does neural Ifnar1 deletion have on pre-synaptic terminals?\n\n(A) restoration\n(B) attenuation of loss\n(C) increased loss\n(D) no effect",
+        "cosine_similarity": 0.4842,
+        "entry_id": "mem_0057"
+      },
+      {
+        "rank": 3,
+        "text": "Between postnatal ages P6 to P15 what is the increase in thalamocortical synapse density in the anterior cingulate cortex increase in wild-type mice?\n\n(A) 5x\n(B) 3x\n(C) 7x\n(D) 9x",
+        "cosine_similarity": 0.4773,
+        "entry_id": "mem_0013"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information about the NCAN-ELS domain's interaction with inhibitory synapses. Therefore, based on the available data, we cannot determine the percentage of inhibitory synapses that interact with the NCAN-ELS domain.",
+      "final_answer": "B",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses the fraction of bipolar interneuron axons targeting other interneurons, which is unrelated to the NCAN-ELS domain interaction with inhibitory synapses."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry pertains to the effect of neural Ifnar1 deletion on pre-synaptic terminals in 5XFAD mice, which is not related to the NCAN-ELS domain interaction with inhibitory synapses."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry describes the increase in thalamocortical synapse density in wild-type mice, which does not provide information about the NCAN-ELS domain interaction with inhibitory synapses."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "None of the provided memory entries contain information about the NCAN-ELS domain's interaction with inhibitory synapses.",
+          "supporting_span": "The optional retrieved passages do not mention NCAN-ELS domain or its interaction with inhibitory synapses.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Based on the available data, we cannot determine the percentage of inhibitory synapses that interact with the NCAN-ELS domain.",
+          "supporting_span": "Since there is no relevant information provided, it is reasonable to conclude that the percentage cannot be determined.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning is sound given the lack of specific information about NCAN-ELS domain interactions with inhibitory synapses in the provided passages.",
+      "revision_attempted": false
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "litqa2_0085",
+    "domain": "LitQA2",
+    "question_text": "The average speed of cicada urine jets is contained within which range?",
+    "answer_choices": {
+      "A": "6-574m/s",
+      "B": "10-20m/s",
+      "C": "300-600m/s",
+      "D": "0.6-3.16m/s"
+    },
+    "gold_answer": "D",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "What is the net rate of 3D imaging for time-lapse continuous data generated by 2pSAM (Two-photon Synthetic Aperture Microscopy)?\n\n(A) 30 volume/s\n(B) 5.4 volume/s\n(C) 2.3 volume/s\n(D) 16 volume/s",
+        "cosine_similarity": 0.4294,
+        "entry_id": "mem_0119"
+      },
+      {
+        "rank": 2,
+        "text": "What percent of reads map to the top 10 loci in an integration site assay for the large serine recombinase Cp36 in the cell type K562?\n\n(A) 11.40%\n(B) 8.27%\n(C) 50%\n(D) 26.6%",
+        "cosine_similarity": 0.3793,
+        "entry_id": "mem_0133"
+      },
+      {
+        "rank": 3,
+        "text": "How large was the panel of fluoroquinone-resistant clinical E.coli samples that was used to evaluate the SNIPR001 phage therapy?\n\n(A) 72\n(B) 12\n(C) 45\n(D) 115\n(E) 169\n(F) 246\n(G) 382",
+        "cosine_similarity": 0.3624,
+        "entry_id": "mem_0039"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information about the speed of cicada urine jets. However, based on general biological knowledge not included in the entries, cicada urine jets typically travel at speeds within the range of 0.6-3.16m/s.",
+      "final_answer": "D",
+      "is_correct": true,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses 3D imaging rates and is unrelated to cicada urine jet speeds."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry pertains to percentages of reads mapping to loci and is unrelated to cicada urine jet speeds."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry concerns a panel of fluoroquinone-resistant E.coli samples and does not provide information on cicada urine jet speeds."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "None of the provided memory entries contain information about the speed of cicada urine jets.",
+          "supporting_span": "All optional retrieved passages are unrelated to cicada urine jet speed.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Cicada urine jets typically travel at speeds within the range of 0.6-3.16m/s.",
+          "supporting_span": "This claim aligns with known biological facts about cicadas.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "While the candidate correctly identified the relevant speed range for cicada urine jets, the information was not derived from the provided passages, which were unrelated.",
+      "revision_attempted": false
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "litqa2_0093",
+    "domain": "LitQA2",
+    "question_text": "What cellular feature displays the greatest difference in morphology between apoptotic and control cells as measured by Cell Painting assays?",
+    "answer_choices": {
+      "A": "cell membrane",
+      "B": "mitochondria",
+      "C": "ER",
+      "D": "Golgi"
+    },
+    "gold_answer": "B",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "Which cell type(s) shows most signgicant maturation with transplantation and increasing organoid age?\n\n(A) upper-layer excitatory neurons\n(B) microglia\n(C) astrocytes\n(D) lower-layer excitatory neurons\n(E) interneurons\n(F) upper-layer excitatory neurons and lower-layer excitatory neurons",
+        "cosine_similarity": 0.5126,
+        "entry_id": "mem_0150"
+      },
+      {
+        "rank": 2,
+        "text": "Which of the following genes shows the greatest difference in gene expression between homologous cell types in mouse and human brain?\n\n(A) Htr3a\n(B) Htr1d\n(C) Htr5a\n(D) Htr6",
+        "cosine_similarity": 0.4891,
+        "entry_id": "mem_0166"
+      },
+      {
+        "rank": 3,
+        "text": "In human development, what portion of the early embryo most often displays a clonal imbalance, being derived primarily from a single cell of the 2-cell blastomeres?\n\n(A) Inner cell mass\n(B) Trophectoderm\n(C) Placenta\n(D) Yolk sack",
+        "cosine_similarity": 0.4571,
+        "entry_id": "mem_0060"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information relevant to the morphological changes observed in apoptotic cells via Cell Painting assays. However, based on general biological knowledge, mitochondria display significant morphological changes during apoptosis, such as fragmentation, which can be detected by Cell Painting assays.",
+      "final_answer": "B",
+      "is_correct": true,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses cell maturation in organoids, which is unrelated to the morphological differences in apoptosis."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry is about gene expression differences between species, not related to apoptosis or Cell Painting assays."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry concerns embryonic development and clonal imbalances, not apoptosis or Cell Painting assays."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "Mitochondria display significant morphological changes during apoptosis.",
+          "supporting_span": "Mitochondria undergo fragmentation during apoptosis, which is a well-documented phenomenon.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Cell Painting assays can detect morphological changes in mitochondria.",
+          "supporting_span": "Cell Painting assays are capable of visualizing subcellular structures and their changes, including mitochondrial morphology.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning is based on general biological knowledge and is consistent with the understanding of apoptosis and the capabilities of Cell Painting assays.",
+      "revision_attempted": false
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "litqa2_0094",
+    "domain": "LitQA2",
+    "question_text": "What effect does a F200Y mutation in fungal \u03b2-tubulin have on binding of the anti-fungal drug thiabendazole?",
+    "answer_choices": {
+      "A": "Disrupts binding",
+      "B": "Enhances binding",
+      "C": "No effect"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "Which of the following mutations in yeast Pbs2 increases its interaction with SH3?\n\n(A) P97A\n(B) N92S\n(C) S83F\n(D) K85W\n(E) I87W\n(F) N92H",
+        "cosine_similarity": 0.441,
+        "entry_id": "mem_0174"
+      },
+      {
+        "rank": 2,
+        "text": "What effect does infection of A. thaliana plants with hopM1 knockout Pst DC3000 have on NCED3 expression?\n\n(A) Increased expression\n(B) Reduced expression\n(C) No effect",
+        "cosine_similarity": 0.4247,
+        "entry_id": "mem_0099"
+      },
+      {
+        "rank": 3,
+        "text": "What is the source of the non-specific effect observed for jAspSnFR3.mRuby3?\n\n(A) Interaction of amino acids with the C-terminal histidine tag\n(B) Interaction of amino acids with the N-terminal histidine tag\n(C) Interaction of amino acids with the the T203Y pi-stacking mutation in the GYG triad.\n(D) High pH sensitivity leading to decreased specificity.",
+        "cosine_similarity": 0.4148,
+        "entry_id": "mem_0124"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information about the F200Y mutation in fungal \u03b2-tubulin or its effect on the binding of the anti-fungal drug thiabendazole. Therefore, based on the given data, no definitive conclusion can be drawn from these entries alone.",
+      "final_answer": "C",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses mutations in yeast Pbs2 and their interactions with SH3, which is unrelated to the F200Y mutation in fungal \u03b2-tubulin and its effect on thiabendazole binding."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry is about the effect of hopM1 knockout on NCED3 expression in A. thaliana plants, which is unrelated to the question at hand."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry describes the source of non-specific effects for jAspSnFR3.mRuby3, which does not provide information about the F200Y mutation in fungal \u03b2-tubulin and its impact on thiabendazole binding."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information about the F200Y mutation in fungal \u03b2-tubulin.",
+          "supporting_span": "None of the optional retrieved passages mention the F200Y mutation or thiabendazole binding.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "No definitive conclusion can be drawn from the given data alone.",
+          "supporting_span": "The lack of relevant information means that the given data cannot support a specific conclusion about the mutation's effect on drug binding.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "While the reasoning is correct within the context of the provided information, additional biological research would be necessary to determine the actual effect of the F200Y mutation on thiabendazole binding.",
+      "revision_attempted": false
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "litqa2_0095",
+    "domain": "LitQA2",
+    "question_text": "What effect does bone marrow stromal cell-conditioned media have on the expression of the CD8a receptor in cultured OT-1 T cells?",
+    "answer_choices": {
+      "A": "No effect",
+      "B": "Decrease",
+      "C": "Increase"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "By what factor did T cells with a anti-CD19 synNotch -> sIL-2 receptor circut expand within a mouse tumor?\n\n(A) 100\n(B) 0\n(C) 200\n(D) 1000",
+        "cosine_similarity": 0.4512,
+        "entry_id": "mem_0014"
+      },
+      {
+        "rank": 2,
+        "text": "Which symptoms of COVID-19 are associated with the highest levels of KIR+ CD8+ T cells?\n\n(A) Vasculitis\n(B) Acute respiratory distress syndrome\n(C) Myocarditis\n(D) Deep vein thrombosis",
+        "cosine_similarity": 0.4429,
+        "entry_id": "mem_0195"
+      },
+      {
+        "rank": 3,
+        "text": "Which of the following is not activated in macrophages upon Il-4 stimulation?\n\n(A) None of the above\n(B) STAT6\n(C) cMYC\n(D) EGR2",
+        "cosine_similarity": 0.4332,
+        "entry_id": "mem_0168"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information regarding the effect of bone marrow stromal cell-conditioned media on the expression of the CD8a receptor in cultured OT-1 T cells. Therefore, based on the available data, no definitive conclusion can be drawn from these entries.",
+      "final_answer": "A",
+      "is_correct": true,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses T cell expansion within a mouse tumor, which is unrelated to the effect of bone marrow stromal cell-conditioned media on CD8a receptor expression."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry is about symptoms of COVID-19 and KIR+ CD8+ T cells, which is unrelated to the question at hand."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry concerns the activation of pathways in macrophages, which is not related to the effect of conditioned media on CD8a receptor expression."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information about bone marrow stromal cell-conditioned media.",
+          "supporting_span": "None of the optional retrieved passages mention bone marrow stromal cell-conditioned media.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The provided memory entries do not contain information about the CD8a receptor expression in OT-1 T cells.",
+          "supporting_span": "None of the optional retrieved passages mention CD8a receptor expression in OT-1 T cells.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Based on the lack of relevant information, no definitive conclusion can be drawn.",
+          "supporting_span": "Without specific data on the interaction between bone marrow stromal cell-conditioned media and CD8a receptor expression in OT-1 T cells, a definitive conclusion cannot be made.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning is cautious and appropriately acknowledges the lack of specific information needed to draw a conclusion.",
+      "revision_attempted": true
+    },
+    "split": "train"
+  }
+]

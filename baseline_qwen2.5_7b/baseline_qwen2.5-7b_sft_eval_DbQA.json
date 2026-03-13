@@ -1,0 +1,137 @@
+[
+  {
+    "id": "dbqa_0002",
+    "question": null,
+    "question_text": "Which of the following genes is associated with Currarino syndrome (Currarino triad) according to DisGeNet but not according to OMIM?",
+    "context": null,
+    "model_answer": "",
+    "gold_answer": "A",
+    "ideal": null
+  },
+  {
+    "id": "dbqa_0014",
+    "question": null,
+    "question_text": "Which of the following human genes is located at chr5q13 according to Ensembl Release 110?",
+    "context": null,
+    "model_answer": "",
+    "gold_answer": "A",
+    "ideal": null
+  },
+  {
+    "id": "dbqa_0020",
+    "question": null,
+    "question_text": "Which of the following human genes is located at chr9p21 according to Ensembl Release 110?",
+    "context": null,
+    "model_answer": "",
+    "gold_answer": "A",
+    "ideal": null
+  },
+  {
+    "id": "dbqa_0021",
+    "question": null,
+    "question_text": "Which of the following human genes is located at chr9p23 according to Ensembl Release 110?",
+    "context": null,
+    "model_answer": "",
+    "gold_answer": "A",
+    "ideal": null
+  },
+  {
+    "id": "dbqa_0023",
+    "question": null,
+    "question_text": "Which of the following genes is a computationally predicted human gene target of the miRNA MIR186_3P according to miRDB v6.0?",
+    "context": null,
+    "model_answer": "t prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data Target prediction data",
+    "gold_answer": "A",
+    "ideal": null
+  },
+  {
+    "id": "dbqa_0051",
+    "question": null,
+    "question_text": "Which of the following genes is most likely contained in the gene set MEK_UP.V1_DN, which contains genes down-regulated in MCF-7 cells (breast cancer) positive for ESR1 [GeneID=2099] MCF-7 cells (breast cancer) stably over-expressing constitutively active MAP2K1 [GeneID=5604] gene. This gene set is a part of the C6 collection: oncogenic signature gene sets.",
+    "context": null,
+    "model_answer": "",
+    "gold_answer": "A",
+    "ideal": null
+  },
+  {
+    "id": "dbqa_0052",
+    "question": null,
+    "question_text": "Which of the following genes has a DNMT3A binding site located within its promoter region (-1000,+100 bp around its TSS) according to the Gene Transcription Regulation Database?",
+    "context": null,
+    "model_answer": "",
+    "gold_answer": "A",
+    "ideal": null
+  },
+  {
+    "id": "dbqa_0060",
+    "question": null,
+    "question_text": "According to ClinVar, which of the following variants to the following sequence (bracketed by xml tags) is most likely to be benign? <sequence>MPTAESEAKVKTKVRFEELLKTHSDLMREKKKLKKKLVRSEENISPDTIRSNLHYMKETTSDDPDTIRSNLPHIKETTSDDVSAANTNNLKKSTRVTKNKLRNTQLATENPNGDASVEEDKQGKPNKKVIKTVPQLTTQDLKPETPENKVDSTHQKTHTKPQPGVDHQKSEKANEGREETDLEEDEELMQAYQCHVTEEMAKEIKRKIRKKLKEQLTYFPSDTLFHDDKLSSEKRKKKKEVPVFSKAETSTLTISGDTVEGEQKKESSVRSVSSDSHQDDEISSMEQSTEDSMQDDTKPKPKKTKKKTKAVADNNEDVDGDGVHEITSRDSPVYPKCLLDDDLVLGVYIHRTDRLKSDFMISHPMVKIHVVDEHTGQYVKKDDSGRPVSSYYEKENVDYILPIMTQPYDFKQLKSRLPEWEEQIVFNENFPYLLRGSDESPKVILFFEILDFLSVDEIKNNSEVQNQECGFRKIAWAFLKLLGANGNANINSKLRLQLYYPPTKPRSPLSVVEAFEWWSKCPRNHYPSTLYVTVRGLKVPDCIKPSYRSMMALQEEKGKPVHCERHHESSSVDTEPGLEESKEVIKWKRLPGQACRIPNKHLFSLNAGERGCFCLDFSHNGRILAAACASRDGYPIILYEIPSGRFMRELCGHLNIIYDLSWSKDDHYILTSSSDGTARIWKNEINNTNTFRVLPHPSFVYTAKFHPAVRELVVTGCYDSMIRIWKVEMREDSAILVRQFDVHKSFINSLCFDTEGHHMYSGDCTGVIVVWNTYVKINDLEHSVHHWTINKEIKETEFKGIPISYLEIHPNGKRLLIHTKDSTLRIMDLRILVARKFVGAANYREKIHSTLTPCGTFLFAGSEDGIVYVWNPETGEQVAMYSDLPFKSPIRDISYHPFENMVAFCAFGQNEPILLYIYDFHVAQQEAEMFKRYNGTFPLPGIHQSQDALCTCPKLPHQGSFQIDEFVHTESSSTKMQLVKQRLETVTEVIRSCAAKVNKNLSFTSPPAVSSQQSKLKQSNMLTAQEILHQFGFTQTGIISIERKPCNHQVDTAPTVVALYDYTANRSDELTIHRGDIIRVFFKDNEDWWYGSIGKGQEGYFPANHVASETLYQELPPEIKERSPPLSPEEKTKIEKSPAPQKQSINKNKSQDFRLGSESMTHSEMRKEQSHEDQGHIMDTRMRKNKQAGRKVTLIE</sequence>",
+    "context": null,
+    "model_answer": "",
+    "gold_answer": "A",
+    "ideal": null
+  },
+  {
+    "id": "dbqa_0071",
+    "question": null,
+    "question_text": "According to ClinVar, which of the following variants to the following sequence (bracketed by xml tags) is most likely to be pathogenic? <sequence>MSSESKEQHNVSPRDSAEGNDSYPSGIHLELQRESSTDFKQFETNDQCRPYHRILIERQEKSDTNFKEFVIKKLQKNCQCSPAKAKNMILGFLPVLQWLPKYDLKKNILGDVMSGLIVGILLVPQSIAYSLLAGQEPVYGLYTSFFASIIYFLLGTSRHISVGIFGVLCLMIGETVDRELQKAGYDNAHSAPSLGMVSNGSTLLNHTSDRICDKSCYAIMVGSTVTFIAGVYQVAMGFFQVGFVSVYLSDALLSGFVTGASFTILTSQAKYLLGLNLPRTNGVGSLITTWIHVFRNIHKTNLCDLITSLLCLLVLLPTKELNEHFKSKLKAPIPIELVVVVAATLASHFGKLHENYNSSIAGHIPTGFMPPKVPEWNLIPSVAVDAIAISIIGFAITVSLSEMFAKKHGYTVKANQEMYAIGFCNIIPSFFHCFTTSAALAKTLVKESTGCHTQLSGVVTALVLLLVLLVIAPLFYSLQKSVLGVITIVNLRGALRKFRDLPKMWSISRMDTVIWFVTMLSSALLSTEIGLLVGVCFSIFCVILRTQKPKSSLLGLVEESEVFESVSAYKNLQIKPGIKIFRFVAPLYYINKECFKSALYKQTVNPILIKVAWKKAAKRKIKEKVVTLGGIQDEMSVQLSHDPLELHTIVIDCSAIQFLDTAGIHTLKEVRRDYEAIGIQVLLAQCNPTVRDSLTNGEYCKKEEENLLFYSVYEAMAFAEVSKNQKGVCVPNGLSLSSD</sequence>",
+    "context": null,
+    "model_answer": "",
+    "gold_answer": "A",
+    "ideal": null
+  },
+  {
+    "id": "dbqa_0074",
+    "question": null,
+    "question_text": "According to ClinVar, which of the following sequences is most likely to be benign?",
+    "context": null,
+    "model_answer": "to find the list of unique identifiers that return records of interest. The esummary function is used to retrieve a summary of the records. The efetch function is used to retrieve the full record. The esearch function is used to find the list of unique identifiers that return records of interest. The esummary function is used to retrieve a summary of the records. The efetch function is used to retrieve the full record. The esearch function is used to find the list of unique identifiers that return records of interest. The esummary function is used to retrieve a summary of the records. The efetch function is used to retrieve the full record. The esearch function is used to find the list of unique identifiers that return records of interest. The esummary function is used to retrieve a summary of the records. The efetch function is used to retrieve the full record. The esearch function is used to find the list of unique identifiers that return records of interest. The esummary function is used to retrieve a summary of the records. The efetch function is used to retrieve the full record. The esearch function is used to find the list of unique identifiers that return records of interest. The esummary function is used to retrieve a summary of the records. The e",
+    "gold_answer": "A",
+    "ideal": null
+  },
+  {
+    "id": "dbqa_0082",
+    "question": null,
+    "question_text": "Which of the following genes is most likely contained in the gene set GAUCHER_PBMC_YF_VAX_STAMARIL_UNKNOWN_AGE_14DY_DN, which contains genes down-regulated in peripheral blood mononuclear cell 14d vs 0d in unknown after exposure to YF-Vax/Stamaril , time point 14D. This gene set is a part of the C7 subcollection VAX: vaccine response gene sets.",
+    "context": null,
+    "model_answer": "",
+    "gold_answer": "A",
+    "ideal": null
+  },
+  {
+    "id": "dbqa_0086",
+    "question": null,
+    "question_text": "Which of the following genes is most likely contained in the gene set HOEK_T_CELL_2011_2012_TIV_ADULT_3DY_DN, which contains genes down-regulated in T cell 3d vs 0d in adults after exposure to 2011-2012 trivalent inactivated vaccine (A/California/7/09 (H1N1), A/Perth /16/2009 (H3N2), B/Brisbane/60/2008) , time point 3D. Comment: Down-regulated DE RNA transcripts (down >= 1.5x) shared between both TIV-vaccinated donors. This gene set is a part of the C7 subcollection VAX: vaccine response gene sets.",
+    "context": null,
+    "model_answer": "",
+    "gold_answer": "A",
+    "ideal": null
+  },
+  {
+    "id": "dbqa_0087",
+    "question": null,
+    "question_text": "Which of the following genes is most likely contained in the gene set RICHERT_PBMC_HIV_LIPO_5_AGE_37_48YO_STIMULATED_VS_UNSTIMULATED_0W_14W_METALLOTHIONEIN_SUBSET_UP, which contains genes up-regulated in peripheral blood mononuclear cell stimulated vs unstimulated in adults (37-48) after exposure to HIV-LIPO-5 , time point 0W and 14 W. Comment: metallothionein genes, 0W and 14W combined (identical signatures). This gene set is a part of the C7 subcollection VAX: vaccine response gene sets.",
+    "context": null,
+    "model_answer": "",
+    "gold_answer": "A",
+    "ideal": null
+  },
+  {
+    "id": "dbqa_0091",
+    "question": null,
+    "question_text": "Which of the following human genes encodes a protein that is predicted to interact with the viral protein Dengue virus 2 RNA-dependent RNA polymerase NS5 (gene: flavivirus polyprotein) according to the P-HIPSter database?",
+    "context": null,
+    "model_answer": "",
+    "gold_answer": "A",
+    "ideal": null
+  },
+  {
+    "id": "dbqa_0092",
+    "question": null,
+    "question_text": "Which of the following human genes encodes a protein that is predicted to interact with the viral protein Dengue virus 2 membrane glycoprotein precursor M (gene: flavivirus polyprotein) according to the P-HIPSter database?",
+    "context": null,
+    "model_answer": "le the PPls of the herpesvirus family are most similar to those of the adenovirus family. This suggests that viruses from different families can share similar strategies to co-opt cellular functions. To further explore the functional and evolutionary relationships between viruses, we used the PPls predicted by P-HIPSTer to construct a network of human viruses (Figure 4B). This network was then used to identify groups of viruses that share similar PPls (Figure 4C). This analysis revealed that viruses from the same family tend to cluster together, but also that viruses from different families can share similar PPls.",
+    "gold_answer": "A",
+    "ideal": null
+  }
+]

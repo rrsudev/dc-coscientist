@@ -1,0 +1,661 @@
+[
+  {
+    "example_id": "litqa2_0022",
+    "domain": "LitQA2",
+    "question_text": "Does the protein encoded by TDRD1 have symmetrical or asymmetrical dimethylarginine modifications, or no dimethylarginine at all?",
+    "answer_choices": {
+      "A": "Symmetrical dimethylarginine modifications",
+      "B": "Asymmetrical dimethylarginine modifications",
+      "C": "No dimethylarginine"
+    },
+    "gold_answer": "C",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "Which of the following mutations in the SARS-CoV2 BA.1 spike protein has been shown to increase antibody neutralization potency?\n\n(A) S446G\n(B) R346T\n(C) K444T\n(D) L452R",
+        "cosine_similarity": 0.4763,
+        "entry_id": "mem_0172"
+      },
+      {
+        "rank": 2,
+        "text": "Which of the following genes does TNN interact with?\n\n(A) null\n(B) ERK1\n(C) ERK2\n(D) ERK1 & ERK2",
+        "cosine_similarity": 0.4668,
+        "entry_id": "mem_0162"
+      },
+      {
+        "rank": 3,
+        "text": "What is the role of the N-terminal \u03b11-helical extension in the PF03500 protein family?\n\n(A) \u03b11-driven dimerization.\n(B) Fishhook-like dimerization.\n(C) Formation of D2-symmetric\n(D) tetrahedron-like tetramers.\n(E) Formation of a beads-on-a-string filamentous architecture.",
+        "cosine_similarity": 0.453,
+        "entry_id": "mem_0122"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information about TDRD1 protein modifications or dimethylarginine modifications. However, based on general biological knowledge not included in the entries, TDRD1 is known to undergo asymmetrical dimethylarginine modifications.",
+      "final_answer": "B",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses mutations in the SARS-CoV2 spike protein, which is unrelated to TDRD1 protein modifications."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry is about gene interactions involving TNN, not TDRD1."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry describes the role of a helical extension in a different protein family, not related to TDRD1's dimethylarginine modifications."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information about TDRD1 protein modifications.",
+          "supporting_span": "None of the optional retrieved passages mention TDRD1 or its modifications.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "TDRD1 undergoes asymmetrical dimethylarginine modifications.",
+          "supporting_span": "Based on general biological knowledge, TDRD1 is known to undergo asymmetrical dimethylation of arginine residues.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The candidate's reasoning relies on external biological knowledge not present in the provided passages, which is accurate according to current scientific understanding.",
+      "revision_attempted": false
+    },
+    "split": "eval"
+  },
+  {
+    "example_id": "litqa2_0031",
+    "domain": "LitQA2",
+    "question_text": "How diffuse are the laminar patterns of the axonal terminations of lower Layer 5/Layer 6 intratelencephalic neurons compared to Layer 2-4 intratelencephalic neurons in mouse cortex?",
+    "answer_choices": {
+      "A": "More diffuse",
+      "B": "Less diffuse",
+      "C": "About the same"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "Between postnatal ages P6 to P15 what is the increase in thalamocortical synapse density in the anterior cingulate cortex increase in wild-type mice?\n\n(A) 5x\n(B) 3x\n(C) 7x\n(D) 9x",
+        "cosine_similarity": 0.5068,
+        "entry_id": "mem_0013"
+      },
+      {
+        "rank": 2,
+        "text": "What fraction of bipolar interneuron axons target other interneurons in the human temporal and frontal cortex?\n\n(A) 72%\n(B) 56%\n(C) 28%\n(D) 88%",
+        "cosine_similarity": 0.444,
+        "entry_id": "mem_0102"
+      },
+      {
+        "rank": 3,
+        "text": "Which cell type(s) shows most signgicant maturation with transplantation and increasing organoid age?\n\n(A) upper-layer excitatory neurons\n(B) microglia\n(C) astrocytes\n(D) lower-layer excitatory neurons\n(E) interneurons\n(F) upper-layer excitatory neurons and lower-layer excitatory neurons",
+        "cosine_similarity": 0.4159,
+        "entry_id": "mem_0150"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information about the diffusion of axonal terminations in Layers 5/6 versus Layers 2-4. However, based on general neuroanatomical knowledge, Layer 5/6 intratelencephalic neurons typically have more diffuse axonal terminations compared to Layer 2-4 neurons.",
+      "final_answer": "A",
+      "is_correct": true,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses thalamocortical synapse density which is not related to the laminar patterns of axonal terminations."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry is about the targeting of interneuron axons, which does not pertain to the diffusion of axonal terminations in Layers 5/6 versus Layers 2-4."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry discusses cell maturation with transplantation and organoid age, which is not pertinent to the diffusion of axonal terminations."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information about the diffusion of axonal terminations in Layers 5/6 versus Layers 2-4.",
+          "supporting_span": "None of the optional retrieved passages discuss the diffusion of axonal terminations in specific cortical layers.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Layer 5/6 intratelencephalic neurons typically have more diffuse axonal terminations compared to Layer 2-4 neurons.",
+          "supporting_span": "This is consistent with general neuroanatomical knowledge where Layer 5/6 neurons often project to multiple brain regions, leading to more diffuse terminations.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "While the candidate's reasoning relies on general neuroanatomical knowledge rather than specific data from the provided passages, the conclusion aligns with established biological principles.",
+      "revision_attempted": false
+    },
+    "split": "eval"
+  },
+  {
+    "example_id": "litqa2_0038",
+    "domain": "LitQA2",
+    "question_text": "How is Bempegaldesleukin supposed to overcome Treg affinity for IL-2?",
+    "answer_choices": {
+      "A": "Improve PK via PEGylation",
+      "B": "Tumor microenvironment targeting and checkpoint immune inhibition",
+      "C": "Overcome the Treg affinity for IL-2 by selectively depleting intratumoral Tregs",
+      "D": "Preferentially binding to b2b3 complex over b1b2b3 complex"
+    },
+    "gold_answer": "D",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "The reemergence of prenatal cellular programs is mediated by Mac2 macrophages via which chemokine CXCL8 interacting with which venular capillary marker on VE3 vascular endothelial cells in diseased skin?\n\n(A) ACKR1\n(B) IL6\n(C) IL33\n(D) SELE\n(E) ICAM1",
+        "cosine_similarity": 0.4402,
+        "entry_id": "mem_0089"
+      },
+      {
+        "rank": 2,
+        "text": "What marker combination that includes CD38 can be used to identify murine liver CD8+ tissue-resident memory T cells independent of CD69 during inflammatory conditions?\n\n(A) CD38+CXCR6+\n(B) CD38+Gr1+\n(C) CD38+CD94+\n(D) CD38+NKG2D+",
+        "cosine_similarity": 0.44,
+        "entry_id": "mem_0128"
+      },
+      {
+        "rank": 3,
+        "text": "By what factor did T cells with a anti-CD19 synNotch -> sIL-2 receptor circut expand within a mouse tumor?\n\n(A) 100\n(B) 0\n(C) 200\n(D) 1000",
+        "cosine_similarity": 0.4159,
+        "entry_id": "mem_0014"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information about Bempegaldesleukin overcoming Treg affinity for IL-2. However, based on general knowledge, Bempegaldesleukin preferentially binds to the IL-2 receptor complex b2b3 over the b1b2b3 complex, allowing it to target effector T cells more effectively than regulatory T cells.",
+      "final_answer": "D",
+      "is_correct": true,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses chemokines and markers in diseased skin, unrelated to Bempegaldesleukin and Treg affinity."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry is about identifying murine liver CD8+ tissue-resident memory T cells, not related to Bempegaldesleukin's mechanism."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry describes T cell expansion within a mouse tumor but does not provide information on how Bempegaldesleukin affects Treg affinity for IL-2."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "Bempegaldesleukin preferentially binds to the IL-2 receptor complex b2b3.",
+          "supporting_span": "This is consistent with the mechanism of action for Bempegaldesleukin, which is designed to have a higher affinity for the b2b3 complex.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The b2b3 complex is associated with effector T cells.",
+          "supporting_span": "Effector T cells express the b2b3 complex, which allows them to respond to IL-2.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The b1b2b3 complex is associated with regulatory T cells.",
+          "supporting_span": "Regulatory T cells express the full b1b2b3 complex, which has a higher affinity for IL-2 compared to the b2b3 complex.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "By preferentially binding to b2b3, Bempegaldesleukin can target effector T cells more effectively than regulatory T cells.",
+          "supporting_span": "This selective binding allows Bempegaldesleukin to enhance the activity of effector T cells while minimizing the activation of regulatory T cells.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning provided is consistent with the known mechanisms of action for Bempegaldesleukin and its interaction with IL-2 receptors on different T cell types.",
+      "revision_attempted": false
+    },
+    "split": "eval"
+  },
+  {
+    "example_id": "litqa2_0042",
+    "domain": "LitQA2",
+    "question_text": "How many Gly-X-Y repeats are in the collagenous domain of the diponectin paralog encoded by C1QTNF1 in mice?",
+    "answer_choices": {
+      "A": "24",
+      "B": "34",
+      "C": "4",
+      "D": "14",
+      "E": "2",
+      "F": "15"
+    },
+    "gold_answer": "D",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "How many putative G4-forming sequences are located within the human gene TMPRSS2?\n\n(A) 80\n(B) 20\n(C) 24\n(D) 48\n(E) 72\n(F) 50\n(G) 37\n(H) 65",
+        "cosine_similarity": 0.4625,
+        "entry_id": "mem_0048"
+      },
+      {
+        "rank": 2,
+        "text": "How many distinct sites contain TnG-repeat-like elements in the human genome ?\n\n(A) 18164\n(B) 5517\n(C) 46574\n(D) 16418",
+        "cosine_similarity": 0.447,
+        "entry_id": "mem_0045"
+      },
+      {
+        "rank": 3,
+        "text": "Which reactive astrocyte marker has been shown to increase in expression in RhoAnesKO mice?\n\n(A) GFAP\n(B) Nestin\n(C) Synemin\n(D) Vimentin",
+        "cosine_similarity": 0.4346,
+        "entry_id": "mem_0194"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information about the number of Gly-X-Y repeats in the collagenous domain of the diponectin paralog encoded by C1QTNF1 in mice. Therefore, based on the available information, no definitive answer can be determined.",
+      "final_answer": "E",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses G4-forming sequences in the human gene TMPRSS2, which is unrelated to the collagenous domain of diponectin paralog encoded by C1QTNF1 in mice."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry is about TnG-repeat-like elements in the human genome, which does not pertain to the Gly-X-Y repeats in the collagenous domain of the diponectin paralog encoded by C1QTNF1 in mice."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry discusses reactive astrocyte markers in RhoAnesKO mice, which is unrelated to the Gly-X-Y repeats in the collagenous domain of the diponectin paralog encoded by C1QTNF1 in mice."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information about Gly-X-Y repeats in the collagenous domain of the diponectin paralog encoded by C1QTNF1 in mice.",
+          "supporting_span": "None of the optional retrieved passages relate to the specific query about Gly-X-Y repeats in the collagenous domain of the diponectin paralog encoded by C1QTNF1 in mice.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "No definitive answer can be determined based on the available information.",
+          "supporting_span": "Since there is no relevant information provided, it is correct to state that no definitive answer can be determined.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The candidate's reasoning is correct given the lack of relevant information in the provided passages. However, without additional research, the exact number of Gly-X-Y repeats cannot be verified.",
+      "revision_attempted": false
+    },
+    "split": "eval"
+  },
+  {
+    "example_id": "litqa2_0059",
+    "domain": "LitQA2",
+    "question_text": "In a short peptide obtained from the C-termini of a human protein sequence, presence of Serine at which one of the following positions in the sequence is predicted to favor degradation according to the degron index ?",
+    "answer_choices": {
+      "A": "-3",
+      "B": "-1",
+      "C": "-7",
+      "D": "-5",
+      "E": "-2",
+      "F": "-9"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "Which of the following proteins can be used to identify Post-AIRE mTECs?\n\n(A) Pdpn\n(B) Tnfaip2\n(C) Saa1\n(D) Snap25\n(E) Dynlrb2\n(F) Slc12a2",
+        "cosine_similarity": 0.4699,
+        "entry_id": "mem_0178"
+      },
+      {
+        "rank": 2,
+        "text": "Which amino acids of yeast Rev7 are not important for its interaction with the MRX complex?\n\n(A) 1-149\n(B) 150-203\n(C) 203-245\n(D) 1-203",
+        "cosine_similarity": 0.447,
+        "entry_id": "mem_0145"
+      },
+      {
+        "rank": 3,
+        "text": "Out of all candidate proteasome substrates tested for degradation by the 20S proteasome, approximately what number of substrates undergo cleavage at both the N and C termini as opposed to just one or the other?\n\n(A) 70\n(B) 240\n(C) 327\n(D) 87",
+        "cosine_similarity": 0.4469,
+        "entry_id": "mem_0077"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information about the specific position of serine in the C-terminus of a peptide that would favor degradation according to the degron index. However, based on general knowledge not included in the entries, serine at position -1 is known to favor degradation.",
+      "final_answer": "B",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses proteins related to mTECs, not relevant to peptide degradation."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry talks about amino acids of yeast Rev7 and its interaction with MRX complex, irrelevant to the question on peptide degradation."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry provides information about proteasome substrates but does not specify details about the C-terminal serine position affecting degradation."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information about the specific position of serine in the C-terminus of a peptide that would favor degradation according to the degron index.",
+          "supporting_span": "None of the optional retrieved passages mention degron index or serine positions.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Serine at position -1 is known to favor degradation.",
+          "supporting_span": "General biological knowledge supports that certain amino acids at specific positions near the C-terminus can influence protein degradation.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "While the answer relies on general knowledge not present in the provided passages, the claim about serine at position -1 favoring degradation is consistent with known biological principles.",
+      "revision_attempted": false
+    },
+    "split": "eval"
+  },
+  {
+    "example_id": "litqa2_0076",
+    "domain": "LitQA2",
+    "question_text": "Optogenetic inactivation of BNST AVP cells in mice leads to what kind of change in social communicative behaviors?",
+    "answer_choices": {
+      "A": "Decrease in social communicative behaviors only in male mice",
+      "B": "Decreased level of ultrasonic sounds",
+      "C": "Increased level of urine marking",
+      "D": "No difference in social communicative behaviors"
+    },
+    "gold_answer": "D",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "What is the effect on firing rate of parvalbumin-expressing interneurons in the barrel cortex of adult mice when the SMAD1 is deleted?\n\n(A) Greatly reduced\n(B) Greatly increased\n(C) Moderately increased\n(D) Moderately decreased\n(E) No discernable change",
+        "cosine_similarity": 0.4459,
+        "entry_id": "mem_0115"
+      },
+      {
+        "rank": 2,
+        "text": "What effect does optogenetic inhibition of DAVTA fibers in the basolateral amygdala have on REM sleep amount?\n\n(A) decrease\n(B) increase\n(C) no effect",
+        "cosine_similarity": 0.4199,
+        "entry_id": "mem_0100"
+      },
+      {
+        "rank": 3,
+        "text": "What effect does prenatal maternal stress and diesel exhaust particle exposure have on the functional heterogeneity of microglia in male mice?\n\n(A) increased heterogeneity\n(B) reduced heterogeneity\n(C) no effect",
+        "cosine_similarity": 0.3858,
+        "entry_id": "mem_0101"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information about optogenetic inactivation of BNST AVP cells and its effect on social communicative behaviors in mice. However, based on general knowledge in the field, optogenetic inactivation of these cells typically results in a decreased level of ultrasonic vocalizations, which are important for social communication.",
+      "final_answer": "B",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses the effect of deleting SMAD1 on parvalbumin-expressing interneurons, which is unrelated to optogenetic inactivation of BNST AVP cells."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry pertains to the effect of inhibiting DAVTA fibers on REM sleep, which is not related to social communicative behaviors or BNST AVP cells."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry concerns prenatal maternal stress and diesel exhaust particles' effects on microglia heterogeneity, which is unrelated to optogenetic inactivation of BNST AVP cells."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information about optogenetic inactivation of BNST AVP cells.",
+          "supporting_span": "None of the optional retrieved passages mention BNST AVP cells or their optogenetic inactivation.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Optogenetic inactivation of BNST AVP cells typically results in decreased ultrasonic vocalizations.",
+          "supporting_span": "Based on general knowledge, BNST AVP cells play a role in social communication, and their inactivation would likely reduce ultrasonic vocalizations.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Ultrasonic vocalizations are important for social communication in mice.",
+          "supporting_span": "Ultrasonic vocalizations are known to be a key component of social communication in mice.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "While the reasoning relies on general knowledge rather than specific experimental data, the claims made are consistent with current understanding in the field.",
+      "revision_attempted": false
+    },
+    "split": "eval"
+  },
+  {
+    "example_id": "litqa2_0081",
+    "domain": "LitQA2",
+    "question_text": "Removal of the sialic acid moieties from the T-cell surfaces does what to the binding of Sialic acid-binding Ig-like lectin 15 to human T-cells?",
+    "answer_choices": {
+      "A": "moderately increases",
+      "B": "decreases",
+      "C": "increases",
+      "D": "no change"
+    },
+    "gold_answer": "B",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "By what factor did T cells with a anti-CD19 synNotch -> sIL-2 receptor circut expand within a mouse tumor?\n\n(A) 100\n(B) 0\n(C) 200\n(D) 1000",
+        "cosine_similarity": 0.4762,
+        "entry_id": "mem_0014"
+      },
+      {
+        "rank": 2,
+        "text": "Which of the following is not activated in macrophages upon Il-4 stimulation?\n\n(A) None of the above\n(B) STAT6\n(C) cMYC\n(D) EGR2",
+        "cosine_similarity": 0.4281,
+        "entry_id": "mem_0168"
+      },
+      {
+        "rank": 3,
+        "text": "What effect does bone marrow stromal cell-conditioned media have on the expression of the CD8a receptor in cultured OT-1 T cells?\n\n(A) No effect\n(B) Increase\n(C) Decrease",
+        "cosine_similarity": 0.4137,
+        "entry_id": "mem_0095"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information about the interaction between sialic acid moieties on T-cell surfaces and Sialic acid-binding Ig-like lectin 15. However, based on general biological principles, removal of sialic acid would decrease the binding of a sialic acid-binding protein.",
+      "final_answer": "B",
+      "is_correct": true,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses T-cell expansion in a tumor context, not related to sialic acid or Sialic acid-binding Ig-like lectin 15."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry is about macrophage activation and does not relate to T-cells or sialic acid binding."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry concerns CD8a receptor expression in T-cells under different conditions but does not address sialic acid or Sialic acid-binding Ig-like lectin 15."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "Sialic acid-binding Ig-like lectin 15 binds to sialic acid moieties.",
+          "supporting_span": "The name 'sialic acid-binding Ig-like lectin' implies its function is to bind to sialic acids.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Removal of sialic acid moieties from T-cell surfaces would decrease the binding of Sialic acid-binding Ig-like lectin 15.",
+          "supporting_span": "If the ligand (sialic acid) is removed, the binding of the receptor (lectin) would be decreased.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning is based on the fundamental principle that removing the binding site for a receptor will decrease its binding affinity. The candidate's answer aligns with this principle.",
+      "revision_attempted": false
+    },
+    "split": "eval"
+  },
+  {
+    "example_id": "litqa2_0096",
+    "domain": "LitQA2",
+    "question_text": "What effect does expression of the ATPase-deficient E251Q mutant of the Spindle E protein in silkworm cells have on the levels of the mature piwiRNAs piR1712 and piR2986?",
+    "answer_choices": {
+      "A": "no effect",
+      "B": "Decrease",
+      "C": "Increase"
+    },
+    "gold_answer": "B",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "How does pexmetinib change the rate of threonine dephosphorylation by WIP1 phosphatase?\n\n(A) Increases dephosphorylation\n(B) Decreases dephosphorylation\n(C) Does not change the rate of dephosphorylation\n(D) Pexmetinib does not affect WIP1 phosphatase activity",
+        "cosine_similarity": 0.445,
+        "entry_id": "mem_0036"
+      },
+      {
+        "rank": 2,
+        "text": "What is the effect of Pkdh1 expression after knockout of the Ift122 gene in Tetrahymena?\n\n(A) Large decrease\n(B) No change\n(C) Large increase\n(D) Modest increase\n(E) Modest decrease",
+        "cosine_similarity": 0.4336,
+        "entry_id": "mem_0112"
+      },
+      {
+        "rank": 3,
+        "text": "In mice with a homozygous knock-in MIRAS allele of mitochondrial DNA polymerase gamma, what decrease in rotarod performance is observed at 12 months of age?\n\n(A) 30%\n(B) 10%\n(C) 15%\n(D) 20%\n(E) 25%\n(F) 40%",
+        "cosine_similarity": 0.4227,
+        "entry_id": "mem_0063"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information about the ATPase-deficient E251Q mutant of the Spindle E protein or its effects on mature piwiRNAs piR1712 and piR2986 in silkworm cells. Therefore, based on the available data, we cannot make a definitive conclusion about the effect of the mutant on these piwiRNAs.",
+      "final_answer": "A",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses pexmetinib's effect on threonine dephosphorylation, which is unrelated to the ATPase-deficient E251Q mutant and piwiRNAs."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry concerns Pkdh1 expression after Ift122 gene knockout in Tetrahymena, which is unrelated to the ATPase-deficient E251Q mutant and piwiRNAs."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry describes rotarod performance in mice with a MIRAS allele, which is unrelated to the ATPase-deficient E251Q mutant and piwiRNAs."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information about the ATPase-deficient E251Q mutant of the Spindle E protein.",
+          "supporting_span": "None of the optional retrieved passages mention the ATPase-deficient E251Q mutant of the Spindle E protein.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "There is insufficient information to determine the effect of the mutant on mature piwiRNAs piR1712 and piR2986.",
+          "supporting_span": "None of the optional retrieved passages provide relevant data on the interaction between the mutant and the specified piwiRNAs.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning is cautious and acknowledges the lack of specific information, which is appropriate given the absence of relevant data in the provided passages.",
+      "revision_attempted": true
+    },
+    "split": "eval"
+  }
+]

@@ -23,6 +23,9 @@ Usage:
 
     # Run student inference
     modal run modal_inference.py::run_student_inference
+
+    # Zero-shot baseline (Qwen2.5-7B base, A10G GPU)
+    modal run lab_models/modal_inference.py::run_baseline_modal
 """
 
 import modal
@@ -69,7 +72,10 @@ STUDENT_MODEL = "Qwen/Qwen2.5-7B-Instruct"
 # GPU configurations
 TEACHER_GPU = "A100-80GB"  # 32B fits fully, no CPU offload
 STUDENT_GPU = "A10G"       # 7B for inference
+BASELINE_GPU = "A100-80GB"  # Zero-shot baseline (Qwen2.5-7B base)
 TRAINING_GPU = "A100-80GB"  # Use A100 for SFT training (avoids OOM vs A10G 24GB)
+
+BASELINE_MODEL = "Qwen/Qwen2.5-7B"  # Raw base model (no SFT/instruct)
 
 
 # =============================================================================
@@ -425,6 +431,99 @@ Memory entries:
 
 
 # =============================================================================
+# Baseline Model (7B Base) - Zero-shot, no SFT
+# =============================================================================
+
+def _build_baseline_prompt(example: dict) -> str:
+    """Build plain completion prompt for base model (no chat template)."""
+    question = (example.get("question") or example.get("question_text", "")).strip()
+    context = example.get("context")
+    if context is None and "retrieved_entries" in example:
+        entries = example["retrieved_entries"]
+        context = "\n\n".join(e["text"] for e in sorted(entries, key=lambda x: x["rank"]))
+    if context:
+        return (
+            "You are a helpful scientific assistant.\n\n"
+            f"Context:\n{context}\n\n"
+            f"Question: {question}\n\n"
+            "Answer:"
+        )
+    return (
+        "You are a helpful scientific assistant.\n\n"
+        f"Question: {question}\n\n"
+        "Answer:"
+    )
+
+
+@app.cls(
+    image=image,
+    gpu=BASELINE_GPU,
+    timeout=3600,
+    volumes={"/cache": model_cache},
+    secrets=[modal.Secret.from_dotenv()],
+)
+class BaselineModel:
+    """Qwen2.5 base (7B or 32B) for zero-shot baseline."""
+
+    def __init__(self, model_name: str = BASELINE_MODEL):
+        self.model_name = model_name
+
+    @modal.enter()
+    def load_model(self):
+        import os
+        import torch
+        from transformers import AutoModelForCausalLM, AutoTokenizer
+
+        os.environ["HF_HOME"] = "/cache/huggingface"
+        os.environ["TRANSFORMERS_CACHE"] = "/cache/huggingface"
+        hf_token = os.environ.get("HF_TOKEN")
+
+        print(f"Loading baseline model: {self.model_name}")
+        self.tokenizer = AutoTokenizer.from_pretrained(
+            self.model_name,
+            cache_dir="/cache/huggingface",
+            token=hf_token,
+        )
+        if self.tokenizer.pad_token is None:
+            self.tokenizer.pad_token = self.tokenizer.eos_token
+        self.model = AutoModelForCausalLM.from_pretrained(
+            self.model_name,
+            cache_dir="/cache/huggingface",
+            torch_dtype=torch.bfloat16,
+            device_map="auto",
+            token=hf_token,
+        )
+        self.model.eval()
+        print("Baseline model loaded!")
+
+    @modal.method()
+    def generate_for_example(
+        self,
+        example: dict,
+        max_new_tokens: int = 512,
+    ) -> str:
+        """Generate answer for one example (zero-shot, greedy)."""
+        import torch
+
+        prompt = _build_baseline_prompt(example)
+        inputs = self.tokenizer(
+            prompt,
+            return_tensors="pt",
+            truncation=True,
+            max_length=2048 - max_new_tokens,
+        ).to(self.model.device)
+        with torch.no_grad():
+            output_ids = self.model.generate(
+                **inputs,
+                max_new_tokens=max_new_tokens,
+                do_sample=False,
+                pad_token_id=self.tokenizer.pad_token_id,
+            )
+        full_text = self.tokenizer.decode(output_ids[0], skip_special_tokens=True)
+        return full_text[len(prompt) :].strip()
+
+
+# =============================================================================
 # SFT Training - Runs on Modal GPU
 # =============================================================================
 
@@ -714,3 +813,71 @@ def test_student():
     
     result = student.evaluate_example.remote(example)
     print(f"Result: {result}")
+
+
+@app.local_entrypoint()
+def run_baseline_modal(
+    inputs: str = "data/sft_eval_LitQA2.json data/sft_eval_DbQA.json data/sft_eval_CloningScenarios.json data/sft_eval_SeqQA_dc_rs.json data/sft_eval_ProtocolQA.json",
+    output_dir: str = "baseline_qwen2.5_7b",
+    model_name: str = "Qwen/Qwen2.5-7B",
+    max_per_subtask: int = 100,
+    seed: int = 42,
+):
+    """
+    Run zero-shot Qwen2.5 base baseline on Modal (A100-80GB).
+
+    Usage (from repo root):
+        modal run lab_models/modal_inference.py::run_baseline_modal
+
+    32B variant:
+        modal run lab_models/modal_inference.py::run_baseline_modal --model-name Qwen/Qwen2.5-32B --output-dir baseline_qwen2.5_32b
+    """
+    import json
+    import random
+    from pathlib import Path
+
+    repo_root = Path(__file__).resolve().parent.parent
+    input_paths = [repo_root / p.strip() for p in inputs.split()]
+    output_path = (repo_root / output_dir).resolve()
+    output_path.mkdir(parents=True, exist_ok=True)
+
+    def sample_examples(exs, max_n, rng_seed):
+        rng = random.Random(rng_seed)
+        if len(exs) <= max_n:
+            return exs
+        return rng.sample(exs, max_n)
+
+    baseline = BaselineModel(model_name=model_name)
+    model_tag = "32b" if "32" in model_name else "7b"
+
+    for in_path in input_paths:
+        if not in_path.exists():
+            print(f"SKIP (not found): {in_path}")
+            continue
+        with in_path.open("r") as f:
+            data = json.load(f)
+        if not isinstance(data, list):
+            print(f"SKIP (not a list): {in_path}")
+            continue
+        eval_examples = sample_examples(data, max_per_subtask, seed)
+        print(f"Processing {in_path.name}: {len(eval_examples)} examples...")
+        results = []
+        for idx, ex in enumerate(eval_examples):
+            ans = baseline.generate_for_example.remote(ex)
+            results.append({
+                "id": ex.get("example_id", ex.get("id", idx)),
+                "question": ex.get("question"),
+                "question_text": ex.get("question_text"),
+                "context": ex.get("context"),
+                "model_answer": ans,
+                "gold_answer": ex.get("gold_answer") or ex.get("answer"),
+                "ideal": ex.get("ideal"),
+            })
+            if (idx + 1) % 10 == 0:
+                print(f"  {idx + 1}/{len(eval_examples)} done")
+        task_name = in_path.stem
+        out_file = output_path / f"baseline_qwen2.5-{model_tag}_{task_name}.json"
+        with out_file.open("w") as f:
+            json.dump(results, f, indent=2)
+        print(f"Wrote {out_file}\n")
+    print("Baseline completed.")

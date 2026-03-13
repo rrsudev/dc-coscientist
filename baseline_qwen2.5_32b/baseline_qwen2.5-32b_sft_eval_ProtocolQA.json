@@ -1,0 +1,137 @@
+[
+  {
+    "id": "protocolqa_0002",
+    "question": null,
+    "question_text": "After completing the listed protocol, you notice low transfection efficiency. Which of the following steps may address this?",
+    "context": null,
+    "model_answer": "",
+    "gold_answer": "A",
+    "ideal": null
+  },
+  {
+    "id": "protocolqa_0014",
+    "question": null,
+    "question_text": "After expressing and purifying the PI3KC3-C1 complex using the protocol given, you notice low levels of the complex. Which of the following changes would best increase the yield of the complex?",
+    "context": null,
+    "model_answer": "",
+    "gold_answer": "A",
+    "ideal": null
+  },
+  {
+    "id": "protocolqa_0020",
+    "question": null,
+    "question_text": "After performing Step 28 you notice that you have very little RNA fragments to suspend in RNA-ase free water. What could you do to improve the yield?",
+    "context": null,
+    "model_answer": "",
+    "gold_answer": "A",
+    "ideal": null
+  },
+  {
+    "id": "protocolqa_0021",
+    "question": null,
+    "question_text": "After performing fluorescent microscopy, you notice that you struggle to differentiate the stem cells and neuron bodies. What could you do to perform to aid your visualisation?",
+    "context": null,
+    "model_answer": "quences in a mixture of DNA fragments (e.g., a restriction map) e detection of specific DNA sequences in a mixture of RNA fragments (e.g., a cDNA library) e detection of specific DNA sequences in a mixture of DNA fragments (e.g., a restriction map) e detection of specific DNA sequences in a mixture of RNA fragments (e.g., a cDNA library) e detection of specific DNA sequences in a mixture of DNA fragments (e.g., a restriction map) e detection of specific DNA sequences",
+    "gold_answer": "A",
+    "ideal": null
+  },
+  {
+    "id": "protocolqa_0023",
+    "question": null,
+    "question_text": "After performing the listed protocol, a positive control suggests additional or unclean reads. Which of the following may address this?",
+    "context": null,
+    "model_answer": "roducts are to be used in subsequent sequencing experiments, store the samples at 4\u00b0C. 10. If the PCR products are to be used in subsequent cloning experiments, store the samples at -20\u00b0C. If the PCR products are to be used in subsequent sequencing experiments, store the samples at 4\u00b0C. 11. If the PCR products are to be used in subsequent cloning experiments, store the samples at -20\u00b0C. If the PCR products are to be used in subsequent sequencing experiments, store the samples at 4\u00b0C. 12. If the PCR products are to be used in subsequent cloning experiments, store the samples at -20\u00b0C. If the PCR products are to be used in subsequent sequencing experiments, store the samples at 4\u00b0C. 13. If the PCR products are to be used in subsequent cloning experiments, store the samples at -20\u00b0C. If the PCR products are to be used in subsequent sequencing experiments, store the samples at 4\u00b0C. 14. If the PCR products are to be used in subsequent cloning experiments, store the samples at -20\u00b0C. If the PCR products are to be",
+    "gold_answer": "A",
+    "ideal": null
+  },
+  {
+    "id": "protocolqa_0051",
+    "question": null,
+    "question_text": "I need to extract RNA to test inflammatory gene expression using this protocol. However, in the step 20, measuring RNA concentration with NanoDrop, I obtain nearly 0 ng/ul of RNA in my sample. What is the problem of this protocol and how you can solve it?",
+    "context": null,
+    "model_answer": "",
+    "gold_answer": "A",
+    "ideal": null
+  },
+  {
+    "id": "protocolqa_0052",
+    "question": null,
+    "question_text": "I needed to obtain enough organoids to infect them with lentivirus mixture to deliver the Tet-activator and he pTREG3-mutant gene of interest into the genome and perform my experiments. However, following this protocol, appropriately-sized organoids are not generated. What is the error that led to this unwanted result?",
+    "context": null,
+    "model_answer": "",
+    "gold_answer": "A",
+    "ideal": null
+  },
+  {
+    "id": "protocolqa_0060",
+    "question": null,
+    "question_text": "In downstream steps of this protocol, it become apparent that the urate crystals do not have the ideal structure. Which of the following may address this?",
+    "context": null,
+    "model_answer": "drolysis can be employed. This method involves exposing the DNA in the gel to weak acid, which causes partial depurination, followed by strong base, which hydrolyzes the phosphodiester backbone at the sites of depurination. This results in DNA fragments of approximately 1 kilobase in length, which can be transferred more rapidly and efficiently from the gel to the solid support. It is crucial to control the extent of depurination and base hydrolysis to prevent the DNA from being cleaved into fragments that are too short to bind efficiently to the solid support or from being completely degraded.",
+    "gold_answer": "A",
+    "ideal": null
+  },
+  {
+    "id": "protocolqa_0071",
+    "question": null,
+    "question_text": "Which of the following changes would result in an improved purification of the protein product?",
+    "context": null,
+    "model_answer": "curring by chance in a 0.001-bp genome is 1000000. The probability of a 20-mer occurring by chance in a 0.0001-bp genome is 10000000. The probability of a 20-mer occurring by chance in a 0.00001-bp genome is 100000000. The probability of a 20-mer occurring by chance in a 0.000001-bp genome is 1000000000. The probability of a 20-mer occurring by chance in a 0.0000001-bp genome is 10000000000. The probability of a",
+    "gold_answer": "A",
+    "ideal": null
+  },
+  {
+    "id": "protocolqa_0074",
+    "question": null,
+    "question_text": "While performing step 29, you obtain noisy results for a positive control. Which of the following may address this?",
+    "context": null,
+    "model_answer": "t signal exceeds the background. The Ct value is determined by the software of the machine, which is programmed to detect the point at which the fluorescent signal exceeds the background. The Ct value is determined by the software of the machine, which is programmed to detect the point at which the fluorescent signal exceeds the background. The Ct value is determined by the software of the machine, which is programmed to detect the point at which the fluorescent signal exceeds the background. The Ct value is determined by the software of the machine, which is programmed to detect the point at which the fluorescent signal exceeds the background. The Ct value is determined by the software of the machine, which is programmed to detect the point at which the fluorescent signal exceeds the background. The Ct value is determined by the software of the machine, which is programmed to detect the point at which the fluorescent signal exceeds the background. The Ct value is determined by the software of the machine, which is programmed to detect the point at which the fluorescent signal exceeds the background. The Ct value is determined by the software of the machine, which is programmed to detect the point at which the fluorescent signal exceeds the background. The Ct value is determined by the software of the machine, which is programmed to detect the point at which the fluorescent signal exceeds the background.",
+    "gold_answer": "A",
+    "ideal": null
+  },
+  {
+    "id": "protocolqa_0082",
+    "question": null,
+    "question_text": "While performing the listed protocol, you obtain low yields of RNA in step 20. Which of the following may address your issues?",
+    "context": null,
+    "model_answer": "separate set of pipettors and pipette tips for handling other items. W Use a separate set of pipettors and pipette tips for handling other objects. X Use a separate set of pipettors and pipette tips for handling other things. Y Use a separate set of pipettors and pipette tips for handling other stuff. Z Use a separate set of pipettors and pipette tips for handling other material. AA Use a separate set of pipettors and pipette tips for handling other equipment. BB Use a separate set of pipettors and pipette tips for handling other supplies. CC Use a separate set of pipettors and pipette",
+    "gold_answer": "A",
+    "ideal": null
+  },
+  {
+    "id": "protocolqa_0086",
+    "question": null,
+    "question_text": "You complete the listed protocol but obtain no or very few crystals visible by the eye in step 10. Which of the following will improve your yield of visible crystals?",
+    "context": null,
+    "model_answer": "",
+    "gold_answer": "A",
+    "ideal": null
+  },
+  {
+    "id": "protocolqa_0087",
+    "question": null,
+    "question_text": "You complete the protocol as listed but notice low count numbers during FACS. Which of the following may increase your count numbers?",
+    "context": null,
+    "model_answer": "",
+    "gold_answer": "A",
+    "ideal": null
+  },
+  {
+    "id": "protocolqa_0091",
+    "question": null,
+    "question_text": "You notice after taking the tissues out of preservation that some of the tissues are degraded. What could you do to improve the quality of preservation?",
+    "context": null,
+    "model_answer": "",
+    "gold_answer": "A",
+    "ideal": null
+  },
+  {
+    "id": "protocolqa_0092",
+    "question": null,
+    "question_text": "You notice low efficiency in downstream steps using RNA prepared with the listed protocol. Which of the following changes would improve the quality of the recovered RNA?",
+    "context": null,
+    "model_answer": "",
+    "gold_answer": "A",
+    "ideal": null
+  }
+]

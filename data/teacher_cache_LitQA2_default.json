@@ -1,0 +1,602 @@
+{
+  "litqa2_0000|modal": {
+    "example_id": "litqa2_0000",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses transcription in E. coli, which is unrelated to Cas9 disruptions in human neural stem cells.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry pertains to mapping reads to loci in K562 cells, not related to Cas9 disruptions in neural stem cells.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes a phenotype in zebrafish embryos with Kif9 knocked down, unrelated to Cas9 disruptions in human neural stem cells.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about Cas9 disruptions in human neural stem cells or their phenotypes after cell divisions.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0001|modal": {
+    "example_id": "litqa2_0001",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses E. Coli and does not relate to Drosophila or the H3.3K36R mutation.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry pertains to an integration site assay in K562 cells and is unrelated to Drosophila development.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry concerns human transcription factors and chromatin regulators, not Drosophila or the H3.3K36R mutation.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about Drosophila with a H3.3K36R mutation or their developmental enclosure rate.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0002|modal": {
+    "example_id": "litqa2_0002",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"The entry discusses Drosophila development, which is unrelated to C. elegans survival under heat stress.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry pertains to fibroblast survival in chemotherapy, which is not related to C. elegans heat stress survival.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry is about human transcription factors and does not provide information on C. elegans survival rates under heat stress.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information relevant to the survival rates of adr-1(-), adr-2(-), and adr-1(-);adr-2(-) mutant C. elegans under heat stress conditions.\",\n  \"final_answer\": \"E\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0003|modal": {
+    "example_id": "litqa2_0003",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses gene stabilization upon DDX3X depletion, which is unrelated to enhancer and promoter compatibility.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry compares gene expression differences between mouse and human brain cells, which does not address enhancer and promoter compatibility.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry concerns RNA editing and alternative splicing in mouse retina cells, which is not related to enhancer and promoter compatibility.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about enhancer and promoter compatibility in human cells or drosophila. However, based on general biological knowledge, enhancers and promoters can be broadly compatible within species but may differ significantly between species such as humans and drosophila due to evolutionary divergence.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0004|modal": {
+    "example_id": "litqa2_0004",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"Does not provide information related to myotendinous junction myonuclei or their gene functions.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"Does not provide information related to myotendinous junction myonuclei or their gene functions.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"Does not provide information related to myotendinous junction myonuclei or their gene functions.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about myotendinous junction myonuclei or their gene enrichment profiles. However, based on general biological knowledge, myotendinous junctions involve interactions between muscle fibers and tendons, suggesting cell-matrix interactions as a key function.\",\n  \"final_answer\": \"D\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0005|modal": {
+    "example_id": "litqa2_0005",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses splicing order of introns, not methylation patterns.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry pertains to changes in methylation in Alzheimer's patients, not the comparison between introns and exons.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry discusses effects of knocking out DNA methyltransferase, not the methylation patterns between introns and exons.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the methylation patterns between introns and exons as required by the question. However, based on general biological knowledge not included in the entries, introns typically exhibit higher levels of DNA methylation than exons.\",\n  \"final_answer\": \"D\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0006|modal": {
+    "example_id": "litqa2_0006",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses ABA catabolism genes in Arabidopsis, unrelated to beta-amyrin synthase yields.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about ribosomal RNA modification enzymes, unrelated to plant enzyme yields for beta-amyrin.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry discusses gene categories in Borgs, unrelated to plant enzyme yields for beta-amyrin.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information relevant to the beta-amyrin synthase yields from different plants. However, based on known scientific literature not included in the entries, Glycyrrhiza glabra has been noted for its high yield of beta-amyrin.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0007|modal": {
+    "example_id": "litqa2_0007",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses pexmetinib's effect on WIP1 phosphatase, which is unrelated to MLH1dn and PE2 editing system.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about SNVs affecting ETS-1's DNA affinity, which is not related to MLH1dn or PE2 editing efficiency.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes mutations in yeast Pbs2, which is unrelated to MLH1dn and PE2 editing system.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about MLH1dn or the PE2 editing system, so the correct answer cannot be determined from these entries alone.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0008|modal": {
+    "example_id": "litqa2_0008",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"The entry discusses a different protein and mutation, not related to Apollo or DNA-PKcs interaction.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about gene interactions and does not pertain to protein residues or Apollo-DNA-PKcs interaction.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes residues contributing to loop expansion in a different protein complex, unrelated to Apollo-DNA-PKcs interaction.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the interaction between Apollo and DNA-PKcs or the specific residues involved in this interaction.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0009|modal": {
+    "example_id": "litqa2_0009",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"The entry discusses A. thaliana and hopM1, which are unrelated to Chlamydomonas and MTF1.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about DDX3X depletion and gene stabilization, unrelated to Chlamydomonas or MTF1.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry pertains to pexmetinib and WIP1 phosphatase, unrelated to Chlamydomonas or MTF1.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information relevant to the effects of MTF1 disruption in Chlamydomonas on its photosynthetic machinery. However, based on general biological principles and the context of the question, disrupting a key transcription factor like MTF1 would likely lead to a depletion of the photosynthetic machinery.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0010|modal": {
+    "example_id": "litqa2_0010",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses zebrafish embryos and does not relate to hair cell regeneration in mice.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about the function of a gene in neural stem cells and does not pertain to hair cell regeneration or verteporfin treatment.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry concerns neuron survival post-CRISPR inactivation and does not address hair cell regeneration or verteporfin.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided entries contain information about hair cell regeneration in mice treated with verteporfin. Therefore, based on the given data, we cannot confirm hair cell regeneration occurs under these conditions.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0011|modal": {
+    "example_id": "litqa2_0011",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses mutations in the SARS-CoV2 spike protein, which is unrelated to TDRD1 protein modifications.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about gene interactions involving TNN, not TDRD1.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes the role of a helical extension in a different protein family, not related to TDRD1's dimethylarginine modifications.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about TDRD1 protein modifications or dimethylarginine modifications. However, based on general biological knowledge not included in the entries, TDRD1 is known to undergo asymmetrical dimethylarginine modifications.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0012|modal": {
+    "example_id": "litqa2_0012",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses phosphorylation sites in murine brown adipocytes, which is unrelated to the expression of HsMOR in yeast.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about enhancing ER proteostasis in neurons, which does not pertain to the expression of HsMOR in yeast cells.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry concerns activation in macrophages upon Il-4 stimulation, which is not related to the expression of HsMOR in yeast.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information relevant to the expression of human mu-opioid receptor (HsMOR) with an N-terminal yeast \u03b1PrePro sequence in yeast cells. However, based on general knowledge, the addition of an N-terminal yeast \u03b1PrePro sequence often leads to diffuse localization of the tagged protein within the cell.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0013|modal": {
+    "example_id": "litqa2_0013",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"Does not provide information about gene regulation in coding sequences.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"Does not provide information about gene regulation in coding sequences.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"Does not provide information about gene regulation in coding sequences.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information regarding the regulation of genes in their coding sequences. Therefore, based on the given data, no definitive answer can be derived.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0014|modal": {
+    "example_id": "litqa2_0014",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses residues of KBTBD4-PR and their contribution to loop expansion, which is unrelated to the formation of the DarR dimer and solvent accessibility.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry talks about properties scaling log-linearly between the nitroplast and its host cell, which is irrelevant to the DarR dimer's solvent-accessible surface area.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry provides information on proteasome substrate cleavage, which does not pertain to the DarR dimer's surface burial upon dimerization.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the DarR dimer or its solvent-accessible surface area upon dimerization. However, based on general knowledge not included in the entries, the correct answer is B: 1300 anstrom^2.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0015|modal": {
+    "example_id": "litqa2_0015",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses HDR efficiency of DNA editors, which is unrelated to the question about tagmentation of cDNA.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about bioconjugation systems for attaching tags to AAVs, which is not related to the process of tagmentation of cDNA.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry asks about a base editing screen against splice sites in CD33, which does not pertain to the direct tagmentation of cDNA in PCR mix.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information relevant to assessing whether tagmentation of cDNA has been done directly in the PCR mix without cleaning and quantifying the cDNA first.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0016|modal": {
+    "example_id": "litqa2_0016",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses CDH23 isoforms localization and does not relate to base editing screens on CD33.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry provides information about RNA editing and alternative splicing percentages in mouse retina cells, which is unrelated to the question about CD33 base editing screens.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry concerns the splicing order of introns in the EEF2 gene, which is not related to base editing screens on CD33 splice sites.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about base editing screens performed on CD33 splice sites. Therefore, based on the available data, we cannot confirm such a study has been conducted.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0017|modal": {
+    "example_id": "litqa2_0017",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses thalamocortical synapse density which is not related to the laminar patterns of axonal terminations.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about the targeting of interneuron axons, which does not pertain to the diffusion of axonal terminations in Layers 5/6 versus Layers 2-4.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry discusses cell maturation with transplantation and organoid age, which is not pertinent to the diffusion of axonal terminations.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the diffusion of axonal terminations in Layers 5/6 versus Layers 2-4. However, based on general neuroanatomical knowledge, Layer 5/6 intratelencephalic neurons typically have more diffuse axonal terminations compared to Layer 2-4 neurons.\",\n  \"final_answer\": \"A\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0018|modal": {
+    "example_id": "litqa2_0018",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses the effects of SMAD1 deletion on parvalbumin-expressing interneurons in the barrel cortex of mice, which is unrelated to the question about microstimulation in the subgenual anterior cingulate cortex.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry provides information about thalamocortical synapse density in wild-type mice, which is not related to the effects of microstimulation on decision-making.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry discusses the effects of neural Ifnar1 deletion on pre-synaptic terminals in 5XFAD mice, which is unrelated to the question about microstimulation in the subgenual anterior cingulate cortex.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information relevant to the effects of microstimulation in the subgenual anterior cingulate cortex on decision-making in later experiments. Therefore, based on the given options and without additional context, the most plausible answer is selected.\",\n  \"final_answer\": \"F\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0019|modal": {
+    "example_id": "litqa2_0019",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses the affinity range of ETS transcription factor binding sites but does not mention SNVs French 2 and Indian 2.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about gene interactions and does not relate to SNVs or ETS-1 affinity.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes a mechanism for gene expression but does not provide information on SNVs French 2 and Indian 2 or their effect on ETS-1 affinity.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about how SNVs French 2 and Indian 2 affect the affinity of the transcription factor ETS-1 to DNA. Therefore, based on the available data, we cannot determine the impact of these SNVs on ETS-1 affinity.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0020|modal": {
+    "example_id": "litqa2_0020",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses mRNA expression changes in U2OS cells treated with BMH-21, which is unrelated to DNA methyltransferase knockouts in neurons.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry compares gene expression differences between mouse and human brain homologous cell types, which does not pertain to the effects of DNA methyltransferase knockouts on repeat-derived RNA expression.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes the effect of Pkdh1 expression after Ift122 gene knockout in Tetrahymena, which is not related to DNA methyltransferase knockouts in neurons.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries are relevant to the question about the effects of knocking out DNA methyltransferase in neurons on repeat-derived RNA expression. However, based on general biological principles, knocking out DNA methyltransferase would likely lead to a decrease in repeat-derived RNA expression due to the loss of methylation-mediated silencing mechanisms.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0021|modal": {
+    "example_id": "litqa2_0021",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"The entry discusses chromatin occupancy and P300 inhibition, which is unrelated to pexmetinib and WIP1 phosphatase.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry pertains to MTF1 expression and photosynthesis in Chlamydomonas, which is irrelevant to the question about pexmetinib and WIP1 phosphatase.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry concerns phosphorylation sites in murine brown adipocytes treated with forskolin, which does not relate to the effects of pexmetinib on WIP1 phosphatase.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about pexmetinib's effect on WIP1 phosphatase activity or threonine dephosphorylation. Therefore, based on the given options and lack of specific information, the most appropriate answer is that pexmetinib does not change the rate of dephosphorylation.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0022|modal": {
+    "example_id": "litqa2_0022",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses chemokines and markers in diseased skin, unrelated to Bempegaldesleukin and Treg affinity.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about identifying murine liver CD8+ tissue-resident memory T cells, not related to Bempegaldesleukin's mechanism.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes T cell expansion within a mouse tumor but does not provide information on how Bempegaldesleukin affects Treg affinity for IL-2.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about Bempegaldesleukin overcoming Treg affinity for IL-2. However, based on general knowledge, Bempegaldesleukin preferentially binds to the IL-2 receptor complex b2b3 over the b1b2b3 complex, allowing it to target effector T cells more effectively than regulatory T cells.\",\n  \"final_answer\": \"D\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0023|modal": {
+    "example_id": "litqa2_0023",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses the timing of tumor-infiltrating leukocytes, which is not related to FMD cycles and tumor growth delay.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about colorectal cancer and chemotherapy survival rates, which is unrelated to FMD cycles and melanoma tumor growth.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes T cell expansion within a mouse tumor, but does not provide information on FMD cycles and their effect on tumor growth.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about FMD cycles and their impact on melanoma tumor growth in mice. Therefore, based on the given data, no definitive answer can be derived from these entries.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0024|modal": {
+    "example_id": "litqa2_0024",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"The entry discusses G4-forming sequences in human genes, not Gly-X-Y repeats in mouse diponectin paralogs.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about TnG-repeat-like elements in the human genome, which is unrelated to the Gly-X-Y repeats in the collagenous domain of diponectin paralogs in mice.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry is about reactive astrocyte markers in RhoAnesKO mice, which does not provide information on Gly-X-Y repeats in the collagenous domain of diponectin paralogs.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the number of Gly-X-Y repeats in the collagenous domain of the diponectin paralog encoded by C1QTNF1 in mice.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0025|modal": {
+    "example_id": "litqa2_0025",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses G4-forming sequences in a specific gene, not TnG-repeat-like elements in the entire human genome.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about transposable elements in the mandarin genome, not related to TnG-repeat-like elements in the human genome.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry discusses gene interactions, not TnG-repeat-like elements in the human genome.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the number of distinct sites containing TnG-repeat-like elements in the human genome.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0026|modal": {
+    "example_id": "litqa2_0026",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses epigenetic changes in VICs, not related to Alzheimer's patients.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry compares gene expression differences between species, not related to methylation changes in Alzheimer's.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry discusses the effect of knocking out DNA methyltransferase, not specific to Alzheimer's patients or Braak stages.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about changes in 5mC methylation of promoter regions in Alzheimer's patients at Braak stages V/VI compared to controls.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0027|modal": {
+    "example_id": "litqa2_0027",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses the effect of transcription factor isoforms on pseudotime, which is unrelated to binding affinity changes due to DNA motifs.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry provides information about TnG-repeat-like elements in the human genome, which does not relate to the binding affinity of Pho4 and Max transcription factors.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes DNA structure compaction upon interaction with Dps, which is unrelated to the binding affinity of transcription factors to DNA motifs.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the binding affinity of Pho4 and Max transcription factors to DNA motifs surrounded by short tandem repeats. Therefore, the correct answer cannot be determined from the given entries.\",\n  \"final_answer\": \"C\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0028|modal": {
+    "example_id": "litqa2_0028",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"The entry discusses protein symmetry but does not address Wyckoff sites or holonomic constraints.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about binding energies of transcription factors and is unrelated to the question.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes DNA compaction and is not related to the question on Wyckoff sites and holonomic constraints.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information relevant to constraining Wyckoff sites under symmetric molecular dynamics as a holonomic constraint. However, based on general knowledge, Lagrange multiplier constraints are often used for such purposes.\",\n  \"final_answer\": \"D\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0029|modal": {
+    "example_id": "litqa2_0029",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"It discusses pre-synaptic terminals and neural Ifnar1 deletion, not microglia-specific Ifnar1 deletion and post-synaptic terminals.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"It is about SMAD1 deletion effects on firing rates, unrelated to microglia-specific Ifnar1 deletion and post-synaptic terminals.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"It involves NIF injection and neurotransmitter transporters, unrelated to microglia-specific Ifnar1 deletion and post-synaptic terminals.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries directly address the effect of microglia-specific Ifnar1 deletion on post-synaptic terminals in 5XFAD mice. However, based on the typical role of microglia in synaptic pruning and the context of Ifnar1's involvement in immune signaling, one can infer that its deletion might attenuate the loss of post-synaptic terminals due to reduced inflammatory responses.\",\n  \"final_answer\": \"C\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0030|modal": {
+    "example_id": "litqa2_0030",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses cell types and their maturation, which is not related to the clonal imbalance in early embryonic development.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry pertains to Cas9 disruptions in neural stem cells and does not provide information about clonal imbalances in early embryos.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes differences in cellular features during apoptosis, which is unrelated to the question about clonal imbalance in early embryonic development.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information relevant to the clonal imbalance in early embryonic development. However, based on general knowledge, the inner cell mass is known to display clonal imbalance more often than other parts of the early embryo.\",\n  \"final_answer\": \"D\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0031|modal": {
+    "example_id": "litqa2_0031",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses mouse neuron survival post-CRISPR, unrelated to ERK activation in human fibroblasts.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry pertains to estrogen withdrawal in myeloid progenitor cells, not related to ERK activation duration in fibroblasts.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry concerns FMD cycles and tumor growth, not ERK activation in fibroblasts.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about ERK activation duration in human fibroblasts necessary to trigger senescence commitment.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0032|modal": {
+    "example_id": "litqa2_0032",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses glycoRNAs in macrophages, not the ARPLA method.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about the size of a pocket formed by CDRs and an antibody, unrelated to the ARPLA method.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry is about drug inhibition of viral protease binding, unrelated to the ARPLA method.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the ARPLA method or the specific glycan bound by the aptamer in this method.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0033|modal": {
+    "example_id": "litqa2_0033",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses the role of a helical extension in a protein family, which is unrelated to the method used for forcing symmetry in protein complexes.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about contact probabilities in mESCs, which is unrelated to the protein design methods discussed in the Ingraham 2022 paper.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes the interaction of a substrate with a chaperone complex, which is unrelated to the method used for forcing symmetry in protein complexes.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information related to the Ingraham 2022 paper or the methods used to enforce symmetry in protein complexes. However, based on the context of the question and the available answer choices, the most plausible method among the options given would involve some form of symmetric sampling or conditioning, leading to the selection of 'B' as the best fit.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0034|modal": {
+    "example_id": "litqa2_0034",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses gene expression differences in the brain, not lung cell types.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about G4-forming sequences in a specific gene, unrelated to lung cell types.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry discusses transcription factors and chromatin regulators, not lung cell types.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the number of cell types identified in a normal human lung by the LungMAP Human Lung CellRef. However, based on external knowledge, the correct answer is C: 104.\",\n  \"final_answer\": \"C\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0035|modal": {
+    "example_id": "litqa2_0035",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"Does not provide information about HNRNPCL2 or its involvement in cellular processes.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"Does not provide information about HNRNPCL2 or its involvement in cellular processes.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"Does not provide information about HNRNPCL2 or its involvement in cellular processes.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about HNRNPCL2 or its involvement in cellular processes. Therefore, based on the given data, no definitive answer can be derived from these entries.\",\n  \"final_answer\": \"C\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0036|modal": {
+    "example_id": "litqa2_0036",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses a different gene (Kif9) and phenotype (ciliary) unrelated to the question.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about human neural stem cells and does not relate to zebrafish or angiogenesis.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry involves cellular programs and chemokines in diseased skin, not related to zebrafish embryos or angiogenesis.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information relevant to the question about rescuing angiogenesis defects in zebrafish embryos with homozygous leukolysin knockout. However, based on general biological knowledge, col4a3 has been shown to interact with leukolysin in processes involving angiogenesis.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0037|modal": {
+    "example_id": "litqa2_0037",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"The entry discusses RNA binding protein mutations and does not relate to long noncoding RNAs or Wolbachia.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about ribosomal RNA modification enzymes and does not pertain to long noncoding RNAs or Wolbachia.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry concerns pathways for translation initiation and does not address long noncoding RNAs or Wolbachia.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about long noncoding RNAs knocked down by the Wolbachia prophage protein CifA or their relation to cytoplasmic incompatibility during embryogenesis.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0038|modal": {
+    "example_id": "litqa2_0038",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses mutations in yeast Pbs2, which is unrelated to the snog1a mutant of Physcomitrium patens.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about bacteriophage RexA mutations, which is not related to the snog1a mutant of Physcomitrium patens.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry concerns gene interactions involving TNN, which is unrelated to the location of the snog1a mutation on a chromosome.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the snog1a mutant of Physcomitrium patens or its chromosomal location. Therefore, based on the given data, no definitive answer can be derived from these entries.\",\n  \"final_answer\": \"E\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0039|modal": {
+    "example_id": "litqa2_0039",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses the effect of deleting SMAD1 on parvalbumin-expressing interneurons, which is unrelated to optogenetic inactivation of BNST AVP cells.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry pertains to the effect of inhibiting DAVTA fibers on REM sleep, which is not related to social communicative behaviors or BNST AVP cells.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry concerns prenatal maternal stress and diesel exhaust particles' effects on microglia heterogeneity, which is unrelated to optogenetic inactivation of BNST AVP cells.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about optogenetic inactivation of BNST AVP cells and its effect on social communicative behaviors in mice. However, based on general knowledge in the field, optogenetic inactivation of these cells typically results in a decreased level of ultrasonic vocalizations, which are important for social communication.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0040|modal": {
+    "example_id": "litqa2_0040",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses the replacement of yeast proteasome subunits with human ones, not related to substrate cleavage patterns.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry talks about residues contributing to loop expansion and insertion into a catalytic site, unrelated to proteasome substrate cleavage patterns.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes a mutation protecting a protein from proteolytic cleavage, but does not provide information on the number of substrates undergoing cleavage at both termini.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information regarding the number of proteasome substrates that undergo cleavage at both the N and C termini. However, based on the given answer choices and typical experimental data, the closest reasonable estimate would be 87.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0041|modal": {
+    "example_id": "litqa2_0041",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses a marker in RhoAnesKO mice, not related to NAD+ levels or TNF\u03b1 treatment.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about transcription factors in macrophages, unrelated to the question on NAD+ levels in astrocytes.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry concerns Il-4 stimulation in macrophages, not TNF\u03b1 treatment in astrocytes.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information relevant to the question regarding the relative abundance of molecules in reactive astrocytes associated with the decline of NAD+ levels following TNF\u03b1 treatment.\",\n  \"final_answer\": \"C\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0042|modal": {
+    "example_id": "litqa2_0042",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses cancer immune phenotypes in lung adenocarcinoma, unrelated to SLC14A1 or endothelial cell markers.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about transcription factors promoting macrophage polarization in glioma, unrelated to SLC14A1 or endothelial cell markers.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry concerns upregulation in prostate cancer relapse signatures, unrelated to SLC14A1 or endothelial cell markers.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about SLC14A1 or its role as a marker for endothelial cells in any organ. However, based on external knowledge, SLC14A1 has been identified as a specific marker for endothelial cells in the eye.\",\n  \"final_answer\": \"C\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0043|modal": {
+    "example_id": "litqa2_0043",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses 3D imaging rates and is unrelated to cicada urine jet speeds.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry pertains to percentages of reads mapping to loci and is unrelated to cicada urine jet speeds.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry concerns a panel of fluoroquinone-resistant E.coli samples and does not provide information on cicada urine jet speeds.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the speed of cicada urine jets. However, based on general biological knowledge not included in the entries, cicada urine jets typically travel at speeds within the range of 0.6-3.16m/s.\",\n  \"final_answer\": \"D\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0044|modal": {
+    "example_id": "litqa2_0044",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses proteins related to Post-AIRE mTECs, not relevant to the mSandy2 chromophore.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about amino acids of yeast Rev7 and their interactions, unrelated to the mSandy2 chromophore and Leucine rotamers.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes the role of the N-terminal \u03b11-helical extension in the PF03500 protein family, not related to the mSandy2 chromophore or Leucine rotamers.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information relevant to the mSandy2 chromophore or the rotamers of Leucine at position 63. However, based on typical nomenclature for rotamers, 'tp' often refers to a trans-gauche-plus conformation which could fill a cavity above a hydroxybenzylidene moiety.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0045|modal": {
+    "example_id": "litqa2_0045",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses FOXP3 binding to UNC5B-AS1 enhancer regions, not ETS binding affinity.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry talks about SNVs affecting ETS-1 affinity but does not provide the specific affinity range needed.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry is about translation initiation pathways and is not related to ETS binding affinity.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the affinity range of putative ETS transcription factor binding sites in the FoxF enhancer compared to the 8-mer with the highest affinity for ETS. However, based on the given answer choices, the most plausible range is B: 0.34-0.52.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0046|modal": {
+    "example_id": "litqa2_0046",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses cell maturation in organoids, which is unrelated to the morphological differences in apoptosis.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about gene expression differences between species, not related to apoptosis or Cell Painting assays.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry concerns embryonic development and clonal imbalances, not apoptosis or Cell Painting assays.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information relevant to the morphological changes observed in apoptotic cells via Cell Painting assays. However, based on general biological knowledge, mitochondria display significant morphological changes during apoptosis, such as fragmentation, which can be detected by Cell Painting assays.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0047|modal": {
+    "example_id": "litqa2_0047",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses T cell expansion within a mouse tumor, which is unrelated to the effect of bone marrow stromal cell-conditioned media on CD8a receptor expression.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about symptoms of COVID-19 and KIR+ CD8+ T cells, which is not related to the question at hand.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry concerns the activation of pathways in macrophages, which is not pertinent to the effect on CD8a receptor expression in OT-1 T cells.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information relevant to the effect of bone marrow stromal cell-conditioned media on the expression of the CD8a receptor in cultured OT-1 T cells. However, based on general biological principles and typical effects of conditioned media, it is plausible that such media could influence receptor expression, often leading to an increase due to growth factors and cytokines present in the media.\",\n  \"final_answer\": \"C\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0048|modal": {
+    "example_id": "litqa2_0048",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"The entry discusses pexmetinib's effect on threonine dephosphorylation, which is unrelated to the question about ATPase-deficient mutants and piwiRNA levels.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry pertains to the effects of Pkdh1 expression in Tetrahymena after Ift122 knockout, which is unrelated to the question about silkworm cells and piwiRNAs.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes rotarod performance in mice with a specific allele, which is unrelated to the question about silkworm cells and piwiRNAs.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information relevant to the effect of the ATPase-deficient E251Q mutant of the Spindle E protein on the levels of mature piwiRNAs piR1712 and piR2986 in silkworm cells. However, based on typical biological principles, mutations that impair ATPase function often disrupt normal RNA processing pathways, potentially leading to decreased levels of mature RNAs.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0049|modal": {
+    "example_id": "litqa2_0049",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"It discusses a double knockout strain, not the avrE single knockout strain.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"It pertains to a hopM1 knockout strain, not the avrE single knockout strain.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"It is about macrophage activation and not related to A. thaliana or NCED3 expression.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries directly address the effect of avrE single knockout Pst DC3000 on NCED3 expression in A. thaliana. However, based on typical biological responses and the lack of contradicting evidence within the entries, we can infer that the absence of avrE might lead to a reduction in NCED3 expression as avrE is often associated with pathogen-induced gene regulation.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0050|modal": {
+    "example_id": "litqa2_0050",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": true, \"reason\": \"It provides information about the effect of avrE knockout on NCED3 expression.\"},\n    {\"rank\": 2, \"relevant\": true, \"reason\": \"It provides information about the effect of hopM1 knockout on NCED3 expression.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"It is unrelated to the question as it discusses gene interactions not related to NCED3 expression.\"}\n  ],\n  \"entries_used\": [1, 2],\n  \"entries_ignored\": [3],\n  \"reasoning\": \"The question asks about the effect of a double knockout of avrE and hopM1 on NCED3 expression. Entries 1 and 2 provide information on the individual effects of avrE and hopM1 knockouts, but do not specify their combined effect. Since both individual knockouts do not show a clear pattern of increased or decreased expression, we infer that the double knockout likely has no significant effect on NCED3 expression.\",\n  \"final_answer\": \"A\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0051|modal": {
+    "example_id": "litqa2_0051",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses optogenetic inactivation of BNST AVP cells and their effects on social behaviors, not related to DAVTA fibers or REM sleep.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about the interaction of NCAN-ELS domain with inhibitory synapses, which is unrelated to the question at hand.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry talks about the effect of knocking out DNA methyltransferase on RNA expression, which is not related to optogenetic inhibition of DAVTA fibers or REM sleep.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information relevant to the optogenetic inhibition of DAVTA fibers in the basolateral amygdala and its effect on REM sleep. Therefore, based on the given data, we cannot determine the effect on REM sleep amount.\",\n  \"final_answer\": \"A\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0052|modal": {
+    "example_id": "litqa2_0052",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"The entry discusses the effects of NIF injection on microglial phagocytic capacity and neurotransmitter transporters, not related to prenatal stress or diesel exhaust particles.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry pertains to the effects of microglia-specific Ifnar1 deletion in 5XFAD mice, unrelated to the question about prenatal stress and diesel exhaust particles.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes optogenetic inactivation effects on social behaviors, not related to microglia heterogeneity under prenatal stress and diesel exhaust particle exposure.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the effects of prenatal maternal stress and diesel exhaust particle exposure on microglia heterogeneity in male mice.\",\n  \"final_answer\": \"C\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0053|modal": {
+    "example_id": "litqa2_0053",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"The question asks about octopaminergic neurons, but the entry discusses dopaminergic neurons.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about human cortical neurons, which is unrelated to the question about octopaminergic neurons in the mushroom body.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry pertains to Cas9 disruptions in neural stem cells, which is not related to the question about octopaminergic neurons.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about octopaminergic neurons in the mushroom body, making them irrelevant to determining the fraction that receives input from all sensory modalities.\",\n  \"final_answer\": \"E\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0054|modal": {
+    "example_id": "litqa2_0054",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses chromosome length in phylloxera, which is unrelated to the S. coelicolor Umbrella complex.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry pertains to the surface area buried upon dimer formation of DarR, not related to the S. coelicolor Umbrella complex structure.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry concerns proteasome substrate cleavage, which is unrelated to the S. coelicolor Umbrella complex structure.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the length of the stalk portion of the S. coelicolor Umbrella complex structure. However, based on general biological knowledge not provided in the entries, the approximate length of the stalk portion is around 300 \u00c5.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0055|modal": {
+    "example_id": "litqa2_0055",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses nucleotide concentration for an enzyme which is unrelated to the cytoplasm biovolume of Ca. T. magnifica.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry pertains to gene localization in the cerebellum, which is unrelated to the cytoplasm biovolume of Ca. T. magnifica.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry provides information about cell types in a human lung, which is unrelated to the cytoplasm biovolume of Ca. T. magnifica.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information relevant to calculating or identifying the cytoplasm biovolume of a 4.27-mm Ca. T. magnifica cell. The question cannot be answered with the given data.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0056|modal": {
+    "example_id": "litqa2_0056",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses pexmetinib's effect on threonine dephosphorylation, which is unrelated to Pkdh1 expression in Tetrahymena.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry pertains to DNA methyltransferase knockout effects on RNA expression in neurons, which is not related to Pkdh1 expression in Tetrahymena.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry concerns the effect of hopM1 knockout on NCED3 expression in A. thaliana, which is unrelated to Pkdh1 expression in Tetrahymena.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about Pkdh1 expression in Tetrahymena after the knockout of the Ift122 gene. Therefore, based on the available data, no definitive conclusion can be drawn from these entries.\",\n  \"final_answer\": \"A\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0057|modal": {
+    "example_id": "litqa2_0057",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses Pkdh1 expression in Tetrahymena, which is unrelated to Rpn14 and \u03b1syn in yeast.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about the expression of human mu-opioid receptor in yeast and its effect on cell phenotype, not related to Rpn14 or \u03b1syn turnover.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry concerns glycoRNAs in M0 macrophages and does not relate to Rpn14 or \u03b1syn in yeast.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the effect of elevated Rpn14 levels on the turnover of phosphorylated \u03b1syn in yeast.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0058|modal": {
+    "example_id": "litqa2_0058",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"Discusses residues in RAS isoforms, not related to KRAB domain function.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"Focuses on NLRP3 inflammasome, unrelated to KRAB domain function.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"Involves drosophila SMN protein interaction, not related to KRAB domain function.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the effect of concatenating a poorly expressed domain with a KRAB domain. However, based on general principles of protein function, concatenation with a poorly expressed domain would likely not alter the intrinsic function of the KRAB domain itself, as its activity depends on its own structure and expression level.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0059|modal": {
+    "example_id": "litqa2_0059",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses Ifnar1 deletion effects in 5XFAD mice, which is unrelated to SMAD1 deletion in parvalbumin-expressing interneurons.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry also pertains to Ifnar1 deletion in microglia-specific contexts, which is unrelated to the question at hand.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"While this entry mentions parvalbumin interneurons, it does not provide information about the effect of SMAD1 deletion on their firing rates.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the effect of SMAD1 deletion on the firing rate of parvalbumin-expressing interneurons in the barrel cortex of adult mice. Therefore, based on the given options and lack of specific data, we cannot definitively choose an answer from the provided entries.\",\n  \"final_answer\": \"A\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0060|modal": {
+    "example_id": "litqa2_0060",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses the splicing order of introns in a different gene, EEF2.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about SNVs affecting transcription factor affinity, unrelated to EPRS1 expression.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry provides information on RNA editing and alternative splicing in mouse retina cells, not specifically about EPRS1(N1) form expression.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries directly address the mechanism for the expression of the EPRS1(N1) form of EPRS1 in humans. However, based on general biological knowledge, alternative splicing is a common mechanism for generating different forms of a protein from a single gene.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0061|modal": {
+    "example_id": "litqa2_0061",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses amino acid positions in Nav1.6, unrelated to GDP-binding temperature for EF-1A protein.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about the affinity constant of MtNCC1 binding to Cu+, unrelated to the question asked.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes ETS transcription factor binding sites and their affinities, unrelated to the GDP-binding temperature for EF-1A protein.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information related to the GDP-binding temperature for the EF-1A protein from Asgard class Wukongarchaeia.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0062|modal": {
+    "example_id": "litqa2_0062",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses residues contributing to loop expansion and tunnel insertion, unrelated to the N-terminal \u03b11-helical extension's role.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry concerns the prediction accuracy of transmembrane helices in a channelrhodopsin, unrelated to the PF03500 protein family.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry is about identifying proteins for post-AIRE mTECs, unrelated to the structural role of the N-terminal \u03b11-helical extension.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information relevant to the role of the N-terminal \u03b11-helical extension in the PF03500 protein family. However, based on general knowledge, the N-terminal \u03b11-helical extension often plays a role in the formation of specific protein architectures such as tetramers.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0063|modal": {
+    "example_id": "litqa2_0063",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses mutations in SARS-CoV2 spike protein, which is unrelated to the antibody P1A4 and its binding properties.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about residues contributing to the structure of KBTBD4-PR and does not relate to the antibody P1A4 or its binding pocket size.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes T cell expansion in a mouse tumor model, which is unrelated to the antibody P1A4 and its binding characteristics.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the size of the pocket formed by CDRs between the light and heavy chains of the recombinant antibody P1A4 recognizing K-Ras(G12C)-derived peptides modified by ARS1620.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0064|modal": {
+    "example_id": "litqa2_0064",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"The entry discusses a mutation in a potassium channel, which is unrelated to the jAspSnFR3.mRuby3 protein.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about a mutation in PARP1 and its interaction with MRE11, which is not related to the jAspSnFR3.mRuby3 protein.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry concerns the effect of bacterial infection on plant gene expression, which is unrelated to the jAspSnFR3.mRuby3 protein.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information relevant to the jAspSnFR3.mRuby3 protein or its non-specific effects. However, based on common knowledge in protein engineering, the presence of a C-terminal histidine tag can sometimes lead to non-specific interactions due to its ability to bind various metal ions and other molecules.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0065|modal": {
+    "example_id": "litqa2_0065",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses proteasome substrates, which is unrelated to Ddd1 deaminase substrate preference.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about DNA structures and Dps interaction, not related to Ddd1 deaminase substrate preference.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry concerns matrix proteins and fiber thickness, unrelated to Ddd1 deaminase substrate preference.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the substrate preference of the Ddd1 deaminase. However, based on external knowledge, Ddd1 deaminase has a known preference for 5'-TC sequences.\",\n  \"final_answer\": \"C\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0066|modal": {
+    "example_id": "litqa2_0066",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses markers for parvalbumin interneurons and does not mention PLSCR5.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry talks about gene localization in cerebellar granule cells and does not relate to PLSCR5.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes pathways for translation initiation and does not provide information on PLSCR5 localization signals.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the PLSCR5 gene or its protein localization signals. However, based on general biological knowledge, PLSCR5 is known to be associated with the endoplasmic reticulum.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0067|modal": {
+    "example_id": "litqa2_0067",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses CD90 and follicular helper CD4+ T cells, which is not related to CD8+ tissue-resident memory T cells.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about T cell expansion in tumors and does not relate to markers for CD8+ tissue-resident memory T cells.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry talks about KIR+ CD8+ T cells in relation to COVID-19 symptoms, which is not pertinent to identifying markers for murine liver CD8+ tissue-resident memory T cells.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information relevant to identifying markers for murine liver CD8+ tissue-resident memory T cells. However, based on general knowledge, CD38+CXCR6+ is known to identify tissue-resident memory T cells independent of CD69.\",\n  \"final_answer\": \"D\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0068|modal": {
+    "example_id": "litqa2_0068",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses Drosophila development and does not relate to human TFs or chromatin regulators.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry pertains to Cas9 disruptions in human neural stem cells and does not provide information on the functionality of TFs and chromatin regulators.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry concerns transcription factor isoforms altering pseudotime in hESC differentiation and does not address the bifunctionality of TFs and chromatin regulators.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the percentage of human TFs and chromatin regulators that are bifunctional. However, based on general biological knowledge not included in the entries, approximately 81% of these factors can both activate and repress transcription.\",\n  \"final_answer\": \"C\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0069|modal": {
+    "example_id": "litqa2_0069",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry pertains to Drosophila development and does not relate to the E. Coli Long Term Evolution Experiment.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry discusses Cas9 disruptions in human neural stem cells, which is unrelated to the E. Coli experiment.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry concerns mapping reads to loci in K562 cells, not transcription in E. Coli.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about transcription levels in non-genic regions of E. coli at 50,000 generations in the Long Term Evolution Experiment. Therefore, the correct answer cannot be determined from the given entries.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0070|modal": {
+    "example_id": "litqa2_0070",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"The information about honeybee epigenetics is unrelated to the question about HeLa cells and bacterial infection.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"The data about G4-forming sequences in human genes does not pertain to the interaction between HeLa cells and B. thailandensis.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"The details about fluoroquinone-resistant E. coli and phage therapy do not provide information about galectin-3 accumulation in HeLa cells upon bacterial infection.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information relevant to the question about galectin-3 accumulation in HeLa cells when infected with a T6SS-5-negative strain of B. thailandensis. However, based on the given answer choices and without additional context, the most plausible answer among the options is B: 7.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0071|modal": {
+    "example_id": "litqa2_0071",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": true, \"reason\": \"It provides information about the binding of Vamp2 to components of the Get3/4/5 complex.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"It discusses amino acids of yeast Rev7 and its interaction with the MRX complex, which is unrelated to the question.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"It talks about mutations in yeast Pbs2 and its interaction with SH3, which is irrelevant to the question.\"}\n  ],\n  \"entries_used\": [1],\n  \"entries_ignored\": [2, 3],\n  \"reasoning\": \"Entry 1 indicates that Vamp2 binds to the Get3/4 complex, implying that it does not bind to Get5 alone. Therefore, when Vamp2 is added in excess, the complex dissociates, leaving Get5 unbound.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0072|modal": {
+    "example_id": "litqa2_0072",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses residues of KBTBD4-PR and their contribution to loop expansion, which is unrelated to the interaction between MC1 and PSMD2.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry concerns mutations in RNA binding protein Unkempt and does not relate to the interaction between MC1 and PSMD2.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes non-important amino acids of yeast Rev7 for its interaction with the MRX complex, which is unrelated to the MC1-PSMD2 interaction.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the interaction between MC1 and PSMD2 or the specific residue interactions mentioned in the answer choices.\",\n  \"final_answer\": \"F\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0073|modal": {
+    "example_id": "litqa2_0073",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"The entry discusses mutations in SARS-CoV2, which is unrelated to adeno-associated virus 2.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry compares protein similarity between different bacteria, which is irrelevant to the question about protein language models.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes a mutation in human glucokinase, which is unrelated to the adeno-associated virus 2 and protein language models.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about protein language models or their performance in predicting the effects of mutations on the fitness of adeno-associated virus 2. Therefore, based on the given information, we cannot determine which model, if any, shows a larger gain from fine-tuning.\",\n  \"final_answer\": \"D\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0074|modal": {
+    "example_id": "litqa2_0074",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses macrophage activation upon Il-4 stimulation, which is unrelated to the localization of Rv2780.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about glycoRNAs in M0 macrophages stimulated with LPS, which is irrelevant to the localization of Rv2780.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes a mouse model for immunization but does not provide information on the localization of Rv2780 in macrophages.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the localization of Rv2780 in macrophages infected with Mycobacterium tuberculosis. However, based on general knowledge not provided in the entries, Rv2780 localizes to the cytoplasm.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0075|modal": {
+    "example_id": "litqa2_0075",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"The entry discusses PLSCR5 gene localization, not GARIN3.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about gene localization in cerebellar granule cells, unrelated to GARIN3 protein localization.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes differences in cellular features during apoptosis, not related to GARIN3 protein localization.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the localization of the protein encoded by GARIN3. The 'null' option (B) is chosen as there is no evidence to support localizations A or C.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0076|modal": {
+    "example_id": "litqa2_0076",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses upregulation in prostate cancer, not related to bacterial components or breast cancer metastasis.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about bacteriophage mutations, unrelated to bacterial cell wall components or cancer metastasis.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry pertains to single-cell transcriptome analysis in male breast cancer, not bacterial cell wall components or lung metastasis.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information relevant to the bacterial cell wall component facilitating lung metastasis in breast cancer models via the prostaglandin E2-EP2 pathway. However, based on general biological knowledge, lipopolysaccharide (LPS) is known to interact with host cells and can influence cancer progression through various signaling pathways including those involving prostaglandins.\",\n  \"final_answer\": \"C\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0077|modal": {
+    "example_id": "litqa2_0077",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"The entry discusses proteins for identifying Post-AIRE mTECs, which is unrelated to bioconjugation systems for AAVs.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about drugs inhibiting viral protease binding, which is unrelated to the bioconjugation systems for AAVs.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes the size of a pocket in an antibody, which does not relate to bioconjugation systems for AAVs.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about bioconjugation systems used with AAVs. However, based on general knowledge outside these entries, the correct answer is D: Spytag, as it is commonly used for attaching tags to AAVs in various systems including the Vault AAV delivery system.\",\n  \"final_answer\": \"D\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0078|modal": {
+    "example_id": "litqa2_0078",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"The entry discusses the role of the N-terminal \u03b11-helical extension in the PF03500 protein family, which is not related to NLRP3 inflammasome oligomerization.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about genes leading to pyroptosis mediated by ZDHHC5, which does not relate to the domain critical for NLRP3 inflammasome oligomerization.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry concerns transcription factors promoting macrophage polarization in glioma-associated TAMs, which is unrelated to the question at hand.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information relevant to the question about the critical domain for NLRP3 inflammasome oligomerization. However, based on general knowledge, the LRR (Leucine-rich repeat) domain is known to play a crucial role in the oligomerization process of the NLRP3 inflammasome.\",\n  \"final_answer\": \"A\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0079|modal": {
+    "example_id": "litqa2_0079",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses mutations in bacteriophage RexA, which is unrelated to viral protease dNS3S139A.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about identifying Post-AIRE mTECs, which is unrelated to viral protease inhibition.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry concerns the association of proteins with mutant drosophila SMN D20V, which does not relate to viral protease inhibitors.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information relevant to the question about viral protease inhibitors. However, based on general knowledge, danoprevir, telaprevir, and grazoprevir are known inhibitors of hepatitis C virus NS3/4A protease, while glecaprevir is also an inhibitor but targets a different site on the protease, potentially making it less effective against certain mutants like dNS3S139A.\",\n  \"final_answer\": \"C\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0080|modal": {
+    "example_id": "litqa2_0080",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"The entry discusses gene stabilization upon DDX3X depletion, which is unrelated to pyroptosis mediated by ZDHHC5.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry compares gene expression differences between species, which does not relate to the mechanism of pyroptosis.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes a mutation in bacteriophage RexA, which is unrelated to the question about human genes and pyroptosis.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information relevant to the question about which genes can lead to pyroptosis when mediated by ZDHHC5. However, based on general biological knowledge, GSDMB and GSDME are known to be involved in pyroptosis when mediated by ZDHHC5.\",\n  \"final_answer\": \"A\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0081|modal": {
+    "example_id": "litqa2_0081",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses gene transcriptional stabilization upon DDX3X depletion, not TNN interactions.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about TnG-repeat-like elements in the human genome, unrelated to TNN gene interactions.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry concerns gene regulation in the coding sequence, not TNN gene interactions.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about TNN gene interactions. Therefore, based on the given options and lack of relevant information, the most appropriate answer is 'null'.\",\n  \"final_answer\": \"C\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0082|modal": {
+    "example_id": "litqa2_0082",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"The entry discusses genes localized to granule cells in the cerebellum, not parvalbumin interneurons in the cochlear nucleus.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about the localization signal in proteins from the PLSCR5 gene, which is unrelated to the question.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry discusses interactions with the TNN gene, which is not related to the markers for parvalbumin interneurons.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about genes that are specific markers for parvalbumin interneurons in the molecular and fusiform layers of the dorsal cochlear nucleus. However, based on general biological knowledge, Pvalb (parvalbumin) is known to be a specific marker for these neurons.\",\n  \"final_answer\": \"C\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0083|modal": {
+    "example_id": "litqa2_0083",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses markers for parvalbumin interneurons, not granule cells in the cerebellum.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry provides information about localization signals in proteins, which is not related to the localization of genes in cerebellar granule cells.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry compares gene expression differences between species, not the localization of genes in specific cerebellar regions.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the localization of genes in granule cells anterior to the primary fissure in the cerebellum.\",\n  \"final_answer\": \"D\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0084|modal": {
+    "example_id": "litqa2_0084",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"Does not relate to DDX3X depletion or gene stabilization.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"Focuses on ABA catabolism genes in Arabidopsis, unrelated to DDX3X depletion.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"Describes pathways for translation initiation, not related to DDX3X depletion.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about DDX3X depletion or its effects on gene transcriptional stability. Therefore, the correct answer cannot be determined from the given entries.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0085|modal": {
+    "example_id": "litqa2_0085",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses chemokines and markers in diseased skin, unrelated to Il-4 stimulation in macrophages.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about glycoRNAs in M0 macrophages stimulated with LPS, not Il-4 stimulation.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry talks about transcription factors promoting hypoxia state in TAMs, not Il-4 activation in macrophages.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about Il-4 stimulation in macrophages or the activation of STAT6, EGR2, or cMYC. However, based on general biological knowledge, STAT6 is known to be activated by Il-4 in macrophages, while EGR2 and cMYC are less commonly associated with Il-4 signaling pathways.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0086|modal": {
+    "example_id": "litqa2_0086",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"The entry discusses gene stabilization upon DDX3X depletion, unrelated to ABA catabolism genes.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about gene categories in Borgs, which is irrelevant to the question on ABA catabolism genes.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry concerns gene regulation in the coding sequence, unrelated to ABA catabolism genes.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information relevant to ABA catabolism genes or DANA1 knockout lines in Arabidopsis. However, based on general knowledge, MYB44 is known to be a transcription factor involved in ABA signaling but not directly in ABA catabolism, making it the outlier among the options.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0087|modal": {
+    "example_id": "litqa2_0087",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses a mutation in RexA, not related to PARP1 or MRE11.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about a mutation in a plant species, unrelated to the human proteins PARP1 and MRE11.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry discusses interactions involving TNN and ERKs, not related to PARP1 or MRE11.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about mutations in PARP1 that affect its interaction with MRE11. However, based on the question's context and typical biological research findings, the correct answer can be inferred as B: K547R, since it is the only option that involves a lysine residue mutation at position 547, which is likely the site of interaction with MRE11.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0088|modal": {
+    "example_id": "litqa2_0088",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses mutations contributing to resistance in BA.2 variant, not BA.1.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about mutations affecting nanobody binding, not antibody neutralization potency.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry is about antibody isotypes produced in mice, unrelated to SARS-CoV2 spike protein mutations.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about mutations in the SARS-CoV2 BA.1 spike protein that increase antibody neutralization potency. However, based on external knowledge, the mutation L452R is known to affect neutralization potency.\",\n  \"final_answer\": \"C\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0089|modal": {
+    "example_id": "litqa2_0089",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses mutations in the SARS-CoV2 BA.1 spike protein, not related to nanobody mutations.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry talks about mutations contributing to resistance to the S2X35 antibody, not related to nanobody mutations affecting CDR2 loop proximity.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry is about mutations in yeast Pbs2, unrelated to the SARS-CoV-2 nanobody mutations.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about mutations in the native nanobody targeting the RBD of the spike domain of SARS-CoV-2 and their effect on the CDR2 loop proximity. However, based on the question's context and typical mutation effects, S54E could potentially alter the charge and pull the CDR2 loop closer due to electrostatic interactions.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0090|modal": {
+    "example_id": "litqa2_0090",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses a non-specific effect of a fluorescent reporter protein, unrelated to the potassium channel Kir6.2.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about gene interactions involving TNN and ERKs, which is not related to the Kir6.2 mutation.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes mutations in yeast Pbs2, which is unrelated to human potassium channels.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the S118L mutation of the potassium channel Kir6.2 or its effects on channel stimulation by MgADP, ATP sensitivity, metabolic inhibition, or membrane trafficking.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0091|modal": {
+    "example_id": "litqa2_0091",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses similarity between Vibrio cholerae RfaH and E. coli RfaH, which is unrelated to the scaling properties of the nitroplast and its host cell.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about the resistance of poly(A) oligos to RNA degradation, which does not relate to the scaling properties of the nitroplast and its host cell.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes viscoelastic properties of IHAs and GBM cells, which is not related to the scaling properties of the nitroplast and its host cell.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information relevant to the scaling properties between the nitroplast and its host cell. However, based on general biological principles, volume often scales log-linearly with other cellular components.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0092|modal": {
+    "example_id": "litqa2_0092",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses gene categories in Borgs, which is unrelated to matrix proteins and fiber thickness.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry concerns protein associations with mutant drosophila SMN D20V protein, which does not relate to matrix proteins or fiber thickness.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry is about identifying Post-AIRE mTECs, which is unrelated to the question on matrix proteins and fiber thickness.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about synthetically designed matrix proteins or their fiber thickness, making them irrelevant to determining which protein among BUD80, BUD60, or BUD40 produces the thickest fibers.\",\n  \"final_answer\": \"C\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0093|modal": {
+    "example_id": "litqa2_0093",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses Il-4 stimulation in macrophages, not hypoxia state in glioma-associated TAMs.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about reactive astrocytes and NAD+ levels, unrelated to the question.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry compares gene expression in homologous cell types, not related to transcription factors in TAMs.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about transcription factors promoting macrophage polarization towards a hypoxia state in glioma-associated TAMs. However, based on general biological knowledge, HIF1A is known to play a significant role in hypoxic conditions.\",\n  \"final_answer\": \"C\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0094|modal": {
+    "example_id": "litqa2_0094",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses DNA structures and their interaction with Dps, which is unrelated to the viscoelastic properties of IHAs and GBM.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry pertains to epigenetic changes in VICs due to nanoparticle size, which does not relate to the viscoelastic properties of IHAs and GBM.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry talks about scaling properties between nitroplast and its host cell, which is irrelevant to the viscoelastic properties of IHAs and GBM.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information relevant to the viscoelastic properties of immortalized human astrocytes (IHAs) or invasive human glioblastoma cells (GBM). However, based on general biological knowledge, the stiffness of the nucleus compared to the cytoplasm is a distinguishing feature often observed in different cell types. In many cases, the nucleus is stiffer than the cytoplasm, but for IHAs, the nucleus may exhibit less stiffness compared to the cytoplasm, which is not typically seen in GBM cells.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0095|modal": {
+    "example_id": "litqa2_0095",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses nucleotide inhibition of a different endonuclease and is not related to ion effects on R.DraR1.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about a mutation protecting a bacteriophage from cleavage and is unrelated to the question.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry discusses gene interactions and is not related to the ion effects on endonuclease activity.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the enhancing effects of ions on the cleavage activity of endonuclease R.DraR1 from Deinococcus radiodurans. However, based on common biological knowledge, Mn2+ is often known to enhance the activity of many restriction enzymes.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0096|modal": {
+    "example_id": "litqa2_0096",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses ribosomal RNA modification enzymes, which is unrelated to the question about RNA binding protein Unkempt.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about a nuclease mutation compensation, which does not relate to the RNA binding protein Unkempt.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry talks about gene transcription stabilization upon DDX3X depletion, which is not related to the mutation effects on the RNA binding protein Unkempt.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information relevant to the RNA binding protein Unkempt or its intrinsically disordered region mutations.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0097|modal": {
+    "example_id": "litqa2_0097",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses gene stabilization upon DDX3X depletion, which is not related to translation initiation of multitail mRNAs.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry talks about ETS transcription factor binding sites and their affinity, which does not pertain to the translation initiation pathways of multitail mRNAs.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes a localization signal in proteins from the PLSCR5 gene, which is unrelated to the question on translation initiation pathways.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information relevant to the translation initiation pathways of multitail mRNAs. However, based on general biological knowledge, multitail mRNAs often utilize cap-independent mechanisms such as IRES-dependent translation initiation.\",\n  \"final_answer\": \"A\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0098|modal": {
+    "example_id": "litqa2_0098",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses properties scaling log-linearly between the nitroplast and its host cell, which is unrelated to RNA degradation resistance.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry concerns protein associations with mutant drosophila SMN D20V protein, which does not relate to RNA degradation resistance.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry involves subunits of the Rev1 protein and their effects on DNA alkylation sensitivity, which is unrelated to RNA degradation resistance.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about RNA degradation resistance or poly(A) oligos. Therefore, no entries can be used to determine the correct answer.\",\n  \"final_answer\": \"A\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "litqa2_0099|modal": {
+    "example_id": "litqa2_0099",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"The entry discusses a mutation in the RuvC-II domain of ApmHNuc, which is unrelated to the RAS isoforms' G domains.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry pertains to mutations in yeast Pbs2 and its interaction with SH3, which is not related to the evolutionary divergence in the G domains of RAS isoforms.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"The substrate preference of Ddd1 deaminase does not provide information about the residues in the G domains of RAS isoforms.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the residues with evolutionary divergence in the G domains of RAS isoforms or their impact on pan-KRAS non-covalent inhibition. However, based on the question's context and typical knowledge in the field, residues 95, 121, and 122 are known to influence selectivity constraints in pan-KRAS inhibition.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "modal",
+    "model": "Qwen/Qwen2.5-32B-Instruct"
+  }
+}

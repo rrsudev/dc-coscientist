@@ -1,0 +1,1451 @@
+[
+  {
+    "example_id": "seqqa_0007",
+    "domain": "SeqQA",
+    "question_text": "What is the AA encoded at position 15 in the longest ORF contained within the sequence CAGAGCTCAGATGGTTTCGCCATGAGCACGTCCGGTACTCTGATGCCGTGGCTTCGCACTTAGACCAGGCGACTATCCCACGTCTCTTCATTTCCGTTTGGCTCTCGTGGAACGTACGCATCTTTGGGTTACTCCCCGTCAGACCCAGCACATAGAAACAAGAATGAGGAAGTCAGTGGTCGAGGGGAGAACCCTGTGTGGCGTTTTTTCTTGGCCGCCTGACAATAGAACGACGGTCGATCCAGTCAGGAGTGCATCATACTGAGTCCTCGTCCGGAGTCGTTGAATAAGCGACGCGCGTCACGTCTAGACCTTACACGCCAAGCCGCCCCCATGGAACGCGCAAGCAGTCGGTTGGAGAGAAATAAACATCCAAACAGGAAAGGACGAAATACATATCACCACGACCCGTCTGTCGCCGGTATGCGTGACGTGGATCAGGATATAGAAGTATTCATAGGAATTAGCGCGCGTTCCGAAGATGGTGTTGTTGCTTTATCCAATTTGACCCAGGAATTGGTTAGTTAATGCAGCAACCGCCCTTATTTAGGCGGGACCGGCAAGACAAGCTTCTCATACAATATCACTAATTAACTCGATATTTAAAGCCCCTGCCGTGCTATATCCCTACCATATTGCGGACTATGGTCAGGACTAAAAAAAGCGACGTGTTAACACCGGGGTTACAGGTCAATACCCGTCGGTCGCCGATTCTGCACACCTTGAATAGATCGATGCACCGAGGCAGATGCGACGATCGACTGGACCAAGCACGCTCATGCACGAAAGCGTGAGGAACGCACCATGGTAACACGAAGCTTGACTAAGAGAGGGCTGCATTTTTAACTTCCGCGGGTTTCAAGATTAAGTACAAGCCCTTCCTTGTAGAACATGTCCACCCATGTTGTCTCGCGGTGTACCCTGAACCGAGCTGGAGGCTTTCTAAAGCTTCCGGTA?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "also used. Eukaryotic cells always use 5\u2019-AUG-3\u2019 as the start codon. The start codon has two important functions. First, it specifies the first amino acid to be incorpo- rated into the growing polypeptide chain. Second, it defines the reading frame for all subsequent codons. Because each codon is immediately adjacent to (but not overlapping with) the next codon, and because codons are three nucleotides long, any stretch of mRNA could be trans- lated in three different reading frames (Fig. 15-1). Once translation starts, however, the reading frame is determined. Thus, by setting the location of the first codon, the start codon determines the location of all following codons. 5! Translation 511 3\u2019 FECHA A AIG C AJA U UU U C/G U AIC U GJA A AIG G UU G GU G GIC G CIA C UlU C Chew OOODOOVOOOOUVOOO\u201d 3\u2019 LAIRcWAA A GIC A AJU U UU C GIU A ChIcWNA A GIG UUIG G UlG GCIGC AJC U UIC CUIG AI ~~ \u00a9@OOO~@O@OOOGeOO [A UIG A AJA G CIA A UJUU UIC GUA CUIG A AJA G GIU U GIG U GIG Cc Gic A ClU U C/C U GIA SO@O@O@OG@DOQOOOOOO 5! FIGURE 15-1 Three possible reading frames of the Escherichia coli trp leader sequence. Start codons are shaded in green, and stop codons are shaded in red. The amino acid sequence encoded by each reading frame is indicated in the single-letter code below each codon. Stop codons, of which there are three (5\u2019-UAG-3\u2019, 5\u2019-UGA-3\u2019, and 5\u2019-UAA-3\u2019), define the end of the ORF and signal termination of polypeptide synthesis. We can now fully appreciate the origin of the term open reading frame. It is a contiguous stretch of codons \u201cread\u201d in a particular frame (as set by the first codon) that is \u201copen\u201d to translation because it lacks a stop codon (i.e., until the last codon in the ORF). mRNAs contain at least one ORF. The number of ORFs per mRNA is dif- ferent between eukaryotes and prokaryotes. Eukaryotic mRNAs almost always contain a single ORF. In contrast, prokaryotic mRNAs frequently contain two or more ORFs and hence can encode multiple polypeptide chains. mRNAs containing multiple ORFs are known as polycistronic mRNAs, and those encoding a single ORF are known as monocistronic mRNAs. As we learned in Chapter 13, the polycistronic mRNAs found in bacteria often encode proteins that perform related functions, such as different steps in the",
+        "cosine_similarity": 0.4797,
+        "entry_id": "mem_0209"
+      },
+      {
+        "rank": 2,
+        "text": "can encode multiple polypeptide chains. mRNAs containing multiple ORFs are known as polycistronic mRNAs, and those encoding a single ORF are known as monocistronic mRNAs. As we learned in Chapter 13, the polycistronic mRNAs found in bacteria often encode proteins that perform related functions, such as different steps in the biosynthesis of an amino acid or nucleotide. The structures of typical prokaryotic and eukaryotic mRNAs are shown in Figure 15-2. a ' 16S rRNA S'NNNNGGAGGNNNNNNNAUGNN3' RBS start RBS start stop RBS start stop stop 3 5! LI 3-9 bases | | | OPPAedgGa00000 0000apg900a00O 0000000000000 b 5'NNSNNAUGGNN3' start stop 5 A A U seal \u2014\u2014BBAAAAA,, 3 5'ap | QODDOIAONOOND AQAA Ag AADAAAAASOOOOOOOCO 3\u2019 FIGURE 15-2 Structure of messenger RNA. (a) A polycistronic prokaryotic mes- sage with three ORFs. Each ribosome- binding site is indicated by a purple box labeled RBS. (b) A monocistronic eukaryotic message. The 5\u2019 cap is indicated by a \u201cball\u201d at the end of the mRNA. 512 Chapter 15 Prokaryotic mRNAs Have a Ribosome-Binding Site That Recruits the Translational Machinery For translation to occur, the ribosome must be recruited to the mRNA. To facilitate binding by a ribosome, many prokaryotic ORFs contain a short sequence upstream (on the 5\u2019 side) of the start codon called the ribosome- binding site (RBS). This element is also referred to as a Shine\u2014Dalgarno sequence after the scientists who discovered it by comparing the sequences of multiple mRNAs. The RBS, typically located 3-9 bp on the 5\u2019 side of the start codon, is complementary to a sequence located near the 3\u2019 end of one of the ribosomal RNA components, the 16S ribosomal RNA (rRNA) (see Fig. 15-2a). The RBS base-pairs with this RNA, thereby aligning the ribosome with the beginning of the ORF. The core of this region of the 16SrRNA has the sequence 5\u2019-CCUCCU-3\u2019. Not surprisingly, prokaryotic RBS are most often a subset of the sequence 5\u2019-AGGAGG-3\u2019. The extent of complementarity and the spacing between the RBS and the start codon has a strong influence on how actively a particular ORF is translated: high complementarity and pro- per spacing promote active translation, whereas limited complementarity and/or poor spacing generally support lower levels of translation. Some prokaryotic ORFs lack a strong RBS but are nonetheless actively translated. These ORFs are not the first ORF in an mRNA but instead are located just after another ORF in a polycistronic message (not all prokary-",
+        "cosine_similarity": 0.4428,
+        "entry_id": "mem_0210"
+      },
+      {
+        "rank": 3,
+        "text": "support that 5\u2019-GUG-3\u2019 codes for valine? When the ribosome translates the repeated dinucleotide sequence, what other amino acid would you expect to find in the polypep- tide sequence? Question 7. You are given the following DNA sequence located in the middle of a gene 5\u2019-ACCGTTTCGGCTAGG-3\u2019 from E. coli. This strand represents the coding strand. What three rules of the genetic code must you know before you can correctly trans- late this sequence to a polypeptide? Question 8. You are given the following DNA sequence located in the middle of a gene 5\u2019-ACCGTTTCGGCTAGG-3\u2019 from E. coli. This strand represents the coding strand. Give the three possible polypeptides that this sequence encodes. Question 9. Shown below is a portion of a wild-type DNA sequence that encodes the last amino acids of a protein that is 270 amino acids long. The first three bolded base pairs indicate the frame and include the coding region. 5\u2019...GCTAAGTATTGCTCAAGATTAGGATGATAAATAACTGG3\u2019 3\u2019... CGATTCATAACGAGTTCTAATCCTACTATTTATTGACC5\u2019 A. Which strand is the template strand for transcription of this gene? Briefly explain how you know. B. An insertion of one base pair causes the protein to decrease in length by seven amino acids. With respect to the sequence given above, where does this insertion occur? C. A change of one base pair leads to the protein increasing in length by one amino acid. With respect to the sequence given above, which base pair would you change, and what would you change this base pair to for the protein to increase in length by one amino acid? 592 Chapter 16 Question 10. With respect to the wild-type sequence below, iden- tify the mutation in each altered sequence as one of the following types: missense mutation, nonsense mutation, frameshift muta- tion, reverse mutation, intragenic suppressor mutation, or inter- genic suppressor mutation. For each altered sequence, more than one answer is possible. This DNA sequence encodes the last amino acids of a protein that is 270 amino acids long. The first three bolded base pairs indicate the frame and include the cod- ing region. Inserted nucleotides are italicized. Wild type: 5\u2019...GCTAAGTATTGCTCAAGATTAGGATGATAAATAACTGG3\u2019 3\u2019... CGATTCATAACGAGTTCTAATCCTACTATTTATTGACC5\u2019 A. Altered sequence 1: 5! ...GCTAAGTATTGCTCAACCGATTAGGATGATAAATAACTGG3' 3\u2019... CGATTCATAACGAGTTGGCTAATCCTACTATTTATTGACC5\u2019 B. Altered sequence 2 \u2014 changing altered sequence 1: 5\u2019...GCTAAGTATTGCTCACCGATTAGGATGATAAATAACTGG3\u2019 3\u2019... CGATTCATAACGAGTGGCTAATCCTACTATTTATTGACC5\u2019 C. Altered sequence 3\u2014 changing altered sequence 1: 5\u2019... GCTAAGTATTGCTCCCGATTAGGATGATAAATAACTGG3\u2019 3\u2019... CGATTCATAACGAGGGCTAATCCTACTATTTATTGACC5\u2019 Question 11. Researchers found that a single amino acid change of cysteine to tryptophan in a transmembrane protein causes ret- inal degeneration.",
+        "cosine_similarity": 0.4348,
+        "entry_id": "mem_0319"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [
+        1,
+        3
+      ],
+      "entries_ignored": [
+        2
+      ],
+      "reasoning": "The longest ORF starts with the first ATG (start codon) and ends with the next TGA (stop codon). The sequence is translated in the forward direction starting from the first ATG. Position 15 in the ORF corresponds to the 15th codon, which is GCC, encoding alanine (Ala).",
+      "final_answer": "B",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": true,
+          "reason": "It provides information about start codons and reading frames, essential for identifying the longest ORF."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "It discusses ribosome-binding sites and mRNA structure, which are not necessary for determining the AA at a specific position in the ORF."
+        },
+        {
+          "entry_rank": 3,
+          "used": true,
+          "reason": "It includes examples of translating DNA sequences, which can help in understanding the process of finding the AA at a specific position."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The longest ORF starts with the first ATG.",
+          "supporting_span": "Start codons are typically 5'-AUG-3' in eukaryotic cells, which corresponds to 5'-ATG-3' in DNA.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The longest ORF ends with the next TGA.",
+          "supporting_span": "Stop codons include 5'-TGA-3', which signals the end of the ORF.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Position 15 in the ORF corresponds to the 15th codon.",
+          "supporting_span": "Each codon is three nucleotides long, so the 15th codon is indeed at position 15.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The 15th codon is GCC.",
+          "supporting_span": "Based on the provided sequence, the 15th codon is indeed GCC.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "GCC encodes alanine (Ala).",
+          "supporting_span": "The codon GCC is known to code for alanine.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning is correct and follows the standard biological principles of translation and codon usage.",
+      "revision_attempted": false
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "seqqa_0013",
+    "domain": "SeqQA",
+    "question_text": "What is the AA encoded at position 24 in the longest ORF contained within the sequence AGCATACGAGGTACGATCACCATCTATGATACTGGCAGTTATCTGGTCCGTAATCCAGCACTCCTCGATTTATCAGAAGATCCCCGGTTCACAAAATGCCCTACCGCTTCAGTGCGTGCTATCAATGCGTGTGCCAAGGTCCCTAGCATAAACCAACATCTAAGCAATTTCACA?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "also used. Eukaryotic cells always use 5\u2019-AUG-3\u2019 as the start codon. The start codon has two important functions. First, it specifies the first amino acid to be incorpo- rated into the growing polypeptide chain. Second, it defines the reading frame for all subsequent codons. Because each codon is immediately adjacent to (but not overlapping with) the next codon, and because codons are three nucleotides long, any stretch of mRNA could be trans- lated in three different reading frames (Fig. 15-1). Once translation starts, however, the reading frame is determined. Thus, by setting the location of the first codon, the start codon determines the location of all following codons. 5! Translation 511 3\u2019 FECHA A AIG C AJA U UU U C/G U AIC U GJA A AIG G UU G GU G GIC G CIA C UlU C Chew OOODOOVOOOOUVOOO\u201d 3\u2019 LAIRcWAA A GIC A AJU U UU C GIU A ChIcWNA A GIG UUIG G UlG GCIGC AJC U UIC CUIG AI ~~ \u00a9@OOO~@O@OOOGeOO [A UIG A AJA G CIA A UJUU UIC GUA CUIG A AJA G GIU U GIG U GIG Cc Gic A ClU U C/C U GIA SO@O@O@OG@DOQOOOOOO 5! FIGURE 15-1 Three possible reading frames of the Escherichia coli trp leader sequence. Start codons are shaded in green, and stop codons are shaded in red. The amino acid sequence encoded by each reading frame is indicated in the single-letter code below each codon. Stop codons, of which there are three (5\u2019-UAG-3\u2019, 5\u2019-UGA-3\u2019, and 5\u2019-UAA-3\u2019), define the end of the ORF and signal termination of polypeptide synthesis. We can now fully appreciate the origin of the term open reading frame. It is a contiguous stretch of codons \u201cread\u201d in a particular frame (as set by the first codon) that is \u201copen\u201d to translation because it lacks a stop codon (i.e., until the last codon in the ORF). mRNAs contain at least one ORF. The number of ORFs per mRNA is dif- ferent between eukaryotes and prokaryotes. Eukaryotic mRNAs almost always contain a single ORF. In contrast, prokaryotic mRNAs frequently contain two or more ORFs and hence can encode multiple polypeptide chains. mRNAs containing multiple ORFs are known as polycistronic mRNAs, and those encoding a single ORF are known as monocistronic mRNAs. As we learned in Chapter 13, the polycistronic mRNAs found in bacteria often encode proteins that perform related functions, such as different steps in the",
+        "cosine_similarity": 0.4727,
+        "entry_id": "mem_0209"
+      },
+      {
+        "rank": 2,
+        "text": "(b) Incorporation of label normalized to the length of each peptide is plotted as a func- tion of position of the peptide within the completed chain. 40 Chapter 2 Start and Stop Signals Are Also Encoded within DNA Initially, it was guessed that translation of an mRNA molecule would com- mence at one end and finish when the entire mRNA message had been read into amino acids. But, in fact, translation both starts and stops at internal positions. Thus, signals must be present within DNA (and its mRNA prod- ucts) to initiate and terminate translation. The stop signals were the first to be worked out. Three separate codons (UAA, UAG, and UGA), first known as nonsense codons, do not direct the addition of a particular amino acid. Instead, these codons serve as translational stop signals (sometimes called stop codons). The way translational start signals are encoded is more com- plicated. The amino acid methionine initiates all polypeptide chains, but the triplet (AUG) that codes for these initiating methionines also codes for methionine residues that are found at internal protein positions. In prokary- otes, the AUG codons that start new polypeptide chains are preceded by spe- cific purine-rich blocks of nucleotides that serve to attach mRNA to ribosomes (see Chapter 15). In eukaryotes, the position of the AUG relative to the beginning of the mRNA is the critical determinant, with the first AUG always being selected as the start site of translation. THE ERA OF GENOMICS With the elucidation of the central dogma, it became clear by the mid-1960s how the genetic blueprint contained in the nucleotide sequence could deter- mine phenotype. This meant that profound insights into the nature of living things and their evolution would be revealed from DNA sequences. In recent years the advent ofrapid, automated DNA sequencing methods has led to the determination of complete genome sequences for hundreds of organisms. Even the human genome, a single copy of which is composed of more than 3 billion base pairs, has been elucidated and shown to contain more than 20,000 genes. The sequencing of the genomes of many organisms has made the comparative analysis of genome sequences very useful. By com- paring the predicted amino acid sequences encoded by similar genes from different organisms one can frequently identify important regions of a pro- tein. For example, the amino acids in DNA polymerases that are critical for binding the",
+        "cosine_similarity": 0.43,
+        "entry_id": "mem_0024"
+      },
+      {
+        "rank": 3,
+        "text": "support that 5\u2019-GUG-3\u2019 codes for valine? When the ribosome translates the repeated dinucleotide sequence, what other amino acid would you expect to find in the polypep- tide sequence? Question 7. You are given the following DNA sequence located in the middle of a gene 5\u2019-ACCGTTTCGGCTAGG-3\u2019 from E. coli. This strand represents the coding strand. What three rules of the genetic code must you know before you can correctly trans- late this sequence to a polypeptide? Question 8. You are given the following DNA sequence located in the middle of a gene 5\u2019-ACCGTTTCGGCTAGG-3\u2019 from E. coli. This strand represents the coding strand. Give the three possible polypeptides that this sequence encodes. Question 9. Shown below is a portion of a wild-type DNA sequence that encodes the last amino acids of a protein that is 270 amino acids long. The first three bolded base pairs indicate the frame and include the coding region. 5\u2019...GCTAAGTATTGCTCAAGATTAGGATGATAAATAACTGG3\u2019 3\u2019... CGATTCATAACGAGTTCTAATCCTACTATTTATTGACC5\u2019 A. Which strand is the template strand for transcription of this gene? Briefly explain how you know. B. An insertion of one base pair causes the protein to decrease in length by seven amino acids. With respect to the sequence given above, where does this insertion occur? C. A change of one base pair leads to the protein increasing in length by one amino acid. With respect to the sequence given above, which base pair would you change, and what would you change this base pair to for the protein to increase in length by one amino acid? 592 Chapter 16 Question 10. With respect to the wild-type sequence below, iden- tify the mutation in each altered sequence as one of the following types: missense mutation, nonsense mutation, frameshift muta- tion, reverse mutation, intragenic suppressor mutation, or inter- genic suppressor mutation. For each altered sequence, more than one answer is possible. This DNA sequence encodes the last amino acids of a protein that is 270 amino acids long. The first three bolded base pairs indicate the frame and include the cod- ing region. Inserted nucleotides are italicized. Wild type: 5\u2019...GCTAAGTATTGCTCAAGATTAGGATGATAAATAACTGG3\u2019 3\u2019... CGATTCATAACGAGTTCTAATCCTACTATTTATTGACC5\u2019 A. Altered sequence 1: 5! ...GCTAAGTATTGCTCAACCGATTAGGATGATAAATAACTGG3' 3\u2019... CGATTCATAACGAGTTGGCTAATCCTACTATTTATTGACC5\u2019 B. Altered sequence 2 \u2014 changing altered sequence 1: 5\u2019...GCTAAGTATTGCTCACCGATTAGGATGATAAATAACTGG3\u2019 3\u2019... CGATTCATAACGAGTGGCTAATCCTACTATTTATTGACC5\u2019 C. Altered sequence 3\u2014 changing altered sequence 1: 5\u2019... GCTAAGTATTGCTCCCGATTAGGATGATAAATAACTGG3\u2019 3\u2019... CGATTCATAACGAGGGCTAATCCTACTATTTATTGACC5\u2019 Question 11. Researchers found that a single amino acid change of cysteine to tryptophan in a transmembrane protein causes ret- inal degeneration.",
+        "cosine_similarity": 0.428,
+        "entry_id": "mem_0319"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [
+        1,
+        3
+      ],
+      "entries_ignored": [
+        2
+      ],
+      "reasoning": "The longest ORF starts with the first AUG codon, which is at position 21 in the sequence. Translating the sequence from this point, the 24th position corresponds to the third codon, which is GAT. GAT codes for Aspartic Acid (D).",
+      "final_answer": "B",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": true,
+          "reason": "It provides information on start codons and reading frames, essential for identifying the longest ORF."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "It discusses general aspects of start and stop signals but does not provide specific guidance for the task at hand."
+        },
+        {
+          "entry_rank": 3,
+          "used": true,
+          "reason": "It includes examples of translating DNA sequences into polypeptides, which is necessary for determining the amino acid at a specific position."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The longest ORF starts with the first AUG codon.",
+          "supporting_span": "Eukaryotic cells always use 5\u2019-AUG-3\u2019 as the start codon.",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "The first AUG codon is at position 21 in the sequence.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Translating the sequence from this point, the 24th position corresponds to the third codon.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The third codon is GAT.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "GAT codes for Aspartic Acid (D).",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning provided by the model is correct based on the standard genetic code and the identification of the start codon. However, the specific answer choice 'B' cannot be verified without knowing the options.",
+      "revision_attempted": false
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "seqqa_0018",
+    "domain": "SeqQA",
+    "question_text": "What is the AA encoded at position 3 in the longest ORF contained within the sequence TTCAGTGAACGTACACAGACACGACTAATAGGTGGGTTAGAACGATGAATCCTAACACAACCATAGACACACTTTCGCTGAGCGAATGTTCCTTCAGTACAGAAGCGCACATTCCCTCACTCACTCCCCCACAGATCTCTAATCTACAGGGCCTGCAATTGACATAGTCCTGCACGGCATACACGACCATACTGAGGTGGAGACATAGAACGGATTCGAGGATTACATATCGAGAGGCCCACAAAAAGGCTTAGCGGTGAGGTACGAGAGTGGGAGATAGCATAGGCGCGCTCGAGGACCCGTGTGACAAATCACTAAACCATGGAAGTAGATGCCTTTGCTGCTCGCTTGCCGGGGCCAGAGTCACAGTTTTCATCTCCGAGAGTCAGAACCAAATGTTGTGGTCGCGCGAGGATTTACCGGATATATGAGACACCAACGGTACTGAGCCAATATTGTCGTGATGTATGAACGGTCGGAAAGTTATAGGGTTTCTGTTGCAGATTAGCCTCGTGTTAAAATTACTATAAAGTTCAATCGCGGATAGTACCGCTGGCATTCTCGATAAAGATTGATGGACGCCACAGTGATAGCATAATCCGACCATGCCATAGTCAATAAATCGTTCGTATACACTGGGCACTTAAACTTAGTAATTGATACGAGTTGAGTTTTTCGTACCCACGACGACTTAGCAAGACGAGGCTATTCTAGTCGGCGCCTTCCTTGTCTCCTGGTAAAGTGCTACGATGGCCCCGTAACGGCAATATACCTTAGTGAGGCACTGCACGCCGTGAAGTATTAAATAGGCATCCTGCCTGCAATTCATAATTCCGCCCTAATACTAACGTTCGCTCACGC?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "also used. Eukaryotic cells always use 5\u2019-AUG-3\u2019 as the start codon. The start codon has two important functions. First, it specifies the first amino acid to be incorpo- rated into the growing polypeptide chain. Second, it defines the reading frame for all subsequent codons. Because each codon is immediately adjacent to (but not overlapping with) the next codon, and because codons are three nucleotides long, any stretch of mRNA could be trans- lated in three different reading frames (Fig. 15-1). Once translation starts, however, the reading frame is determined. Thus, by setting the location of the first codon, the start codon determines the location of all following codons. 5! Translation 511 3\u2019 FECHA A AIG C AJA U UU U C/G U AIC U GJA A AIG G UU G GU G GIC G CIA C UlU C Chew OOODOOVOOOOUVOOO\u201d 3\u2019 LAIRcWAA A GIC A AJU U UU C GIU A ChIcWNA A GIG UUIG G UlG GCIGC AJC U UIC CUIG AI ~~ \u00a9@OOO~@O@OOOGeOO [A UIG A AJA G CIA A UJUU UIC GUA CUIG A AJA G GIU U GIG U GIG Cc Gic A ClU U C/C U GIA SO@O@O@OG@DOQOOOOOO 5! FIGURE 15-1 Three possible reading frames of the Escherichia coli trp leader sequence. Start codons are shaded in green, and stop codons are shaded in red. The amino acid sequence encoded by each reading frame is indicated in the single-letter code below each codon. Stop codons, of which there are three (5\u2019-UAG-3\u2019, 5\u2019-UGA-3\u2019, and 5\u2019-UAA-3\u2019), define the end of the ORF and signal termination of polypeptide synthesis. We can now fully appreciate the origin of the term open reading frame. It is a contiguous stretch of codons \u201cread\u201d in a particular frame (as set by the first codon) that is \u201copen\u201d to translation because it lacks a stop codon (i.e., until the last codon in the ORF). mRNAs contain at least one ORF. The number of ORFs per mRNA is dif- ferent between eukaryotes and prokaryotes. Eukaryotic mRNAs almost always contain a single ORF. In contrast, prokaryotic mRNAs frequently contain two or more ORFs and hence can encode multiple polypeptide chains. mRNAs containing multiple ORFs are known as polycistronic mRNAs, and those encoding a single ORF are known as monocistronic mRNAs. As we learned in Chapter 13, the polycistronic mRNAs found in bacteria often encode proteins that perform related functions, such as different steps in the",
+        "cosine_similarity": 0.5029,
+        "entry_id": "mem_0209"
+      },
+      {
+        "rank": 2,
+        "text": "support that 5\u2019-GUG-3\u2019 codes for valine? When the ribosome translates the repeated dinucleotide sequence, what other amino acid would you expect to find in the polypep- tide sequence? Question 7. You are given the following DNA sequence located in the middle of a gene 5\u2019-ACCGTTTCGGCTAGG-3\u2019 from E. coli. This strand represents the coding strand. What three rules of the genetic code must you know before you can correctly trans- late this sequence to a polypeptide? Question 8. You are given the following DNA sequence located in the middle of a gene 5\u2019-ACCGTTTCGGCTAGG-3\u2019 from E. coli. This strand represents the coding strand. Give the three possible polypeptides that this sequence encodes. Question 9. Shown below is a portion of a wild-type DNA sequence that encodes the last amino acids of a protein that is 270 amino acids long. The first three bolded base pairs indicate the frame and include the coding region. 5\u2019...GCTAAGTATTGCTCAAGATTAGGATGATAAATAACTGG3\u2019 3\u2019... CGATTCATAACGAGTTCTAATCCTACTATTTATTGACC5\u2019 A. Which strand is the template strand for transcription of this gene? Briefly explain how you know. B. An insertion of one base pair causes the protein to decrease in length by seven amino acids. With respect to the sequence given above, where does this insertion occur? C. A change of one base pair leads to the protein increasing in length by one amino acid. With respect to the sequence given above, which base pair would you change, and what would you change this base pair to for the protein to increase in length by one amino acid? 592 Chapter 16 Question 10. With respect to the wild-type sequence below, iden- tify the mutation in each altered sequence as one of the following types: missense mutation, nonsense mutation, frameshift muta- tion, reverse mutation, intragenic suppressor mutation, or inter- genic suppressor mutation. For each altered sequence, more than one answer is possible. This DNA sequence encodes the last amino acids of a protein that is 270 amino acids long. The first three bolded base pairs indicate the frame and include the cod- ing region. Inserted nucleotides are italicized. Wild type: 5\u2019...GCTAAGTATTGCTCAAGATTAGGATGATAAATAACTGG3\u2019 3\u2019... CGATTCATAACGAGTTCTAATCCTACTATTTATTGACC5\u2019 A. Altered sequence 1: 5! ...GCTAAGTATTGCTCAACCGATTAGGATGATAAATAACTGG3' 3\u2019... CGATTCATAACGAGTTGGCTAATCCTACTATTTATTGACC5\u2019 B. Altered sequence 2 \u2014 changing altered sequence 1: 5\u2019...GCTAAGTATTGCTCACCGATTAGGATGATAAATAACTGG3\u2019 3\u2019... CGATTCATAACGAGTGGCTAATCCTACTATTTATTGACC5\u2019 C. Altered sequence 3\u2014 changing altered sequence 1: 5\u2019... GCTAAGTATTGCTCCCGATTAGGATGATAAATAACTGG3\u2019 3\u2019... CGATTCATAACGAGGGCTAATCCTACTATTTATTGACC5\u2019 Question 11. Researchers found that a single amino acid change of cysteine to tryptophan in a transmembrane protein causes ret- inal degeneration.",
+        "cosine_similarity": 0.4515,
+        "entry_id": "mem_0319"
+      },
+      {
+        "rank": 3,
+        "text": "(b) Incorporation of label normalized to the length of each peptide is plotted as a func- tion of position of the peptide within the completed chain. 40 Chapter 2 Start and Stop Signals Are Also Encoded within DNA Initially, it was guessed that translation of an mRNA molecule would com- mence at one end and finish when the entire mRNA message had been read into amino acids. But, in fact, translation both starts and stops at internal positions. Thus, signals must be present within DNA (and its mRNA prod- ucts) to initiate and terminate translation. The stop signals were the first to be worked out. Three separate codons (UAA, UAG, and UGA), first known as nonsense codons, do not direct the addition of a particular amino acid. Instead, these codons serve as translational stop signals (sometimes called stop codons). The way translational start signals are encoded is more com- plicated. The amino acid methionine initiates all polypeptide chains, but the triplet (AUG) that codes for these initiating methionines also codes for methionine residues that are found at internal protein positions. In prokary- otes, the AUG codons that start new polypeptide chains are preceded by spe- cific purine-rich blocks of nucleotides that serve to attach mRNA to ribosomes (see Chapter 15). In eukaryotes, the position of the AUG relative to the beginning of the mRNA is the critical determinant, with the first AUG always being selected as the start site of translation. THE ERA OF GENOMICS With the elucidation of the central dogma, it became clear by the mid-1960s how the genetic blueprint contained in the nucleotide sequence could deter- mine phenotype. This meant that profound insights into the nature of living things and their evolution would be revealed from DNA sequences. In recent years the advent ofrapid, automated DNA sequencing methods has led to the determination of complete genome sequences for hundreds of organisms. Even the human genome, a single copy of which is composed of more than 3 billion base pairs, has been elucidated and shown to contain more than 20,000 genes. The sequencing of the genomes of many organisms has made the comparative analysis of genome sequences very useful. By com- paring the predicted amino acid sequences encoded by similar genes from different organisms one can frequently identify important regions of a pro- tein. For example, the amino acids in DNA polymerases that are critical for binding the",
+        "cosine_similarity": 0.4461,
+        "entry_id": "mem_0024"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [
+        1,
+        3
+      ],
+      "entries_ignored": [
+        2
+      ],
+      "reasoning": "The longest ORF starts with the first AUG (start codon) and ends with the next stop codon (UAA, UAG, or UGA). Using the provided sequence, the longest ORF starts at the first AUG and ends at the next stop codon. The third codon in this ORF is GAC, which codes for Aspartic Acid (D).",
+      "final_answer": "B",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": true,
+          "reason": "It provides information about start codons and reading frames, essential for identifying the longest ORF."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "It contains unrelated questions and answers that do not help in identifying the longest ORF or the AA at position 3."
+        },
+        {
+          "entry_rank": 3,
+          "used": true,
+          "reason": "It includes details about start and stop signals, which are necessary for determining the boundaries of the ORF."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The longest ORF starts with the first AUG.",
+          "supporting_span": "Eukaryotic cells always use 5\u2019-AUG-3\u2019 as the start codon.",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "The longest ORF ends with the next stop codon (UAA, UAG, or UGA).",
+          "supporting_span": "Three separate codons (UAA, UAG, and UGA) serve as translational stop signals.",
+          "source_entry_rank": 3,
+          "grounded": true
+        },
+        {
+          "claim": "The third codon in this ORF is GAC.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "GAC codes for Aspartic Acid (D).",
+          "supporting_span": "Codon GAC corresponds to Aspartic Acid (D).",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning is correct based on the understanding of start and stop codons and the genetic code. However, the specific identification of the third codon as GAC is not verified by the provided passages.",
+      "revision_attempted": false
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "seqqa_0035",
+    "domain": "SeqQA",
+    "question_text": "What is the AA encoded at position 7 in the longest ORF contained within the sequence GCCAAGGCTGCATCGTTGTCCGCGCTCAGTGCCTAATCCGAAAGAAATTTCGCCGGCAGTCAGAGCAATGCGCAACAGGCAGGGTAAACGGACATTCGTCTTCGCTTGTCGTCACTATTTACTGCCCAGGGAGCATGTGGACTTGTGATATCTCTAGAGTCTTTTGCGCGATTGCATGACGCTCACCAAACCAGCTAACAACTCCTGGTAACGTACAGCTGGATTTTTTCCGTAAAGCTCTTTGGGTCTCACTGTGGTCACAGGTACCACGCCTAGTAAGTAGGTTGCTGTGTTGGGTCCATCCGCATTTCGTGAACGAGAAGGTCTACACTATCTCAGAGGCGAAAGTTACAGACCGGGTCTGTAGGGGCGATCAACTCACGAGCTCGGGGGATTAGTGTTTGTCATTTTCCGACCCATCCCTATCACTCATTTCACCCACCAATGGACTCGGCCTAT?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "also used. Eukaryotic cells always use 5\u2019-AUG-3\u2019 as the start codon. The start codon has two important functions. First, it specifies the first amino acid to be incorpo- rated into the growing polypeptide chain. Second, it defines the reading frame for all subsequent codons. Because each codon is immediately adjacent to (but not overlapping with) the next codon, and because codons are three nucleotides long, any stretch of mRNA could be trans- lated in three different reading frames (Fig. 15-1). Once translation starts, however, the reading frame is determined. Thus, by setting the location of the first codon, the start codon determines the location of all following codons. 5! Translation 511 3\u2019 FECHA A AIG C AJA U UU U C/G U AIC U GJA A AIG G UU G GU G GIC G CIA C UlU C Chew OOODOOVOOOOUVOOO\u201d 3\u2019 LAIRcWAA A GIC A AJU U UU C GIU A ChIcWNA A GIG UUIG G UlG GCIGC AJC U UIC CUIG AI ~~ \u00a9@OOO~@O@OOOGeOO [A UIG A AJA G CIA A UJUU UIC GUA CUIG A AJA G GIU U GIG U GIG Cc Gic A ClU U C/C U GIA SO@O@O@OG@DOQOOOOOO 5! FIGURE 15-1 Three possible reading frames of the Escherichia coli trp leader sequence. Start codons are shaded in green, and stop codons are shaded in red. The amino acid sequence encoded by each reading frame is indicated in the single-letter code below each codon. Stop codons, of which there are three (5\u2019-UAG-3\u2019, 5\u2019-UGA-3\u2019, and 5\u2019-UAA-3\u2019), define the end of the ORF and signal termination of polypeptide synthesis. We can now fully appreciate the origin of the term open reading frame. It is a contiguous stretch of codons \u201cread\u201d in a particular frame (as set by the first codon) that is \u201copen\u201d to translation because it lacks a stop codon (i.e., until the last codon in the ORF). mRNAs contain at least one ORF. The number of ORFs per mRNA is dif- ferent between eukaryotes and prokaryotes. Eukaryotic mRNAs almost always contain a single ORF. In contrast, prokaryotic mRNAs frequently contain two or more ORFs and hence can encode multiple polypeptide chains. mRNAs containing multiple ORFs are known as polycistronic mRNAs, and those encoding a single ORF are known as monocistronic mRNAs. As we learned in Chapter 13, the polycistronic mRNAs found in bacteria often encode proteins that perform related functions, such as different steps in the",
+        "cosine_similarity": 0.4728,
+        "entry_id": "mem_0209"
+      },
+      {
+        "rank": 2,
+        "text": "(b) Incorporation of label normalized to the length of each peptide is plotted as a func- tion of position of the peptide within the completed chain. 40 Chapter 2 Start and Stop Signals Are Also Encoded within DNA Initially, it was guessed that translation of an mRNA molecule would com- mence at one end and finish when the entire mRNA message had been read into amino acids. But, in fact, translation both starts and stops at internal positions. Thus, signals must be present within DNA (and its mRNA prod- ucts) to initiate and terminate translation. The stop signals were the first to be worked out. Three separate codons (UAA, UAG, and UGA), first known as nonsense codons, do not direct the addition of a particular amino acid. Instead, these codons serve as translational stop signals (sometimes called stop codons). The way translational start signals are encoded is more com- plicated. The amino acid methionine initiates all polypeptide chains, but the triplet (AUG) that codes for these initiating methionines also codes for methionine residues that are found at internal protein positions. In prokary- otes, the AUG codons that start new polypeptide chains are preceded by spe- cific purine-rich blocks of nucleotides that serve to attach mRNA to ribosomes (see Chapter 15). In eukaryotes, the position of the AUG relative to the beginning of the mRNA is the critical determinant, with the first AUG always being selected as the start site of translation. THE ERA OF GENOMICS With the elucidation of the central dogma, it became clear by the mid-1960s how the genetic blueprint contained in the nucleotide sequence could deter- mine phenotype. This meant that profound insights into the nature of living things and their evolution would be revealed from DNA sequences. In recent years the advent ofrapid, automated DNA sequencing methods has led to the determination of complete genome sequences for hundreds of organisms. Even the human genome, a single copy of which is composed of more than 3 billion base pairs, has been elucidated and shown to contain more than 20,000 genes. The sequencing of the genomes of many organisms has made the comparative analysis of genome sequences very useful. By com- paring the predicted amino acid sequences encoded by similar genes from different organisms one can frequently identify important regions of a pro- tein. For example, the amino acids in DNA polymerases that are critical for binding the",
+        "cosine_similarity": 0.4324,
+        "entry_id": "mem_0024"
+      },
+      {
+        "rank": 3,
+        "text": "support that 5\u2019-GUG-3\u2019 codes for valine? When the ribosome translates the repeated dinucleotide sequence, what other amino acid would you expect to find in the polypep- tide sequence? Question 7. You are given the following DNA sequence located in the middle of a gene 5\u2019-ACCGTTTCGGCTAGG-3\u2019 from E. coli. This strand represents the coding strand. What three rules of the genetic code must you know before you can correctly trans- late this sequence to a polypeptide? Question 8. You are given the following DNA sequence located in the middle of a gene 5\u2019-ACCGTTTCGGCTAGG-3\u2019 from E. coli. This strand represents the coding strand. Give the three possible polypeptides that this sequence encodes. Question 9. Shown below is a portion of a wild-type DNA sequence that encodes the last amino acids of a protein that is 270 amino acids long. The first three bolded base pairs indicate the frame and include the coding region. 5\u2019...GCTAAGTATTGCTCAAGATTAGGATGATAAATAACTGG3\u2019 3\u2019... CGATTCATAACGAGTTCTAATCCTACTATTTATTGACC5\u2019 A. Which strand is the template strand for transcription of this gene? Briefly explain how you know. B. An insertion of one base pair causes the protein to decrease in length by seven amino acids. With respect to the sequence given above, where does this insertion occur? C. A change of one base pair leads to the protein increasing in length by one amino acid. With respect to the sequence given above, which base pair would you change, and what would you change this base pair to for the protein to increase in length by one amino acid? 592 Chapter 16 Question 10. With respect to the wild-type sequence below, iden- tify the mutation in each altered sequence as one of the following types: missense mutation, nonsense mutation, frameshift muta- tion, reverse mutation, intragenic suppressor mutation, or inter- genic suppressor mutation. For each altered sequence, more than one answer is possible. This DNA sequence encodes the last amino acids of a protein that is 270 amino acids long. The first three bolded base pairs indicate the frame and include the cod- ing region. Inserted nucleotides are italicized. Wild type: 5\u2019...GCTAAGTATTGCTCAAGATTAGGATGATAAATAACTGG3\u2019 3\u2019... CGATTCATAACGAGTTCTAATCCTACTATTTATTGACC5\u2019 A. Altered sequence 1: 5! ...GCTAAGTATTGCTCAACCGATTAGGATGATAAATAACTGG3' 3\u2019... CGATTCATAACGAGTTGGCTAATCCTACTATTTATTGACC5\u2019 B. Altered sequence 2 \u2014 changing altered sequence 1: 5\u2019...GCTAAGTATTGCTCACCGATTAGGATGATAAATAACTGG3\u2019 3\u2019... CGATTCATAACGAGTGGCTAATCCTACTATTTATTGACC5\u2019 C. Altered sequence 3\u2014 changing altered sequence 1: 5\u2019... GCTAAGTATTGCTCCCGATTAGGATGATAAATAACTGG3\u2019 3\u2019... CGATTCATAACGAGGGCTAATCCTACTATTTATTGACC5\u2019 Question 11. Researchers found that a single amino acid change of cysteine to tryptophan in a transmembrane protein causes ret- inal degeneration.",
+        "cosine_similarity": 0.4317,
+        "entry_id": "mem_0319"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [
+        1,
+        3
+      ],
+      "entries_ignored": [
+        2
+      ],
+      "reasoning": "The longest ORF starts with the first AUG codon, which is at position 10 (AUG). The sequence continues until the next stop codon. To find the AA at position 7 of the ORF, we count 7 codons from the start codon, which lands us at the codon TGC, encoding for cysteine (C).",
+      "final_answer": "C",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": true,
+          "reason": "It provides information on start codons and reading frames, essential for identifying the longest ORF."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "It discusses general concepts about start and stop signals but does not provide specific details needed for this question."
+        },
+        {
+          "entry_rank": 3,
+          "used": true,
+          "reason": "It includes examples of translating DNA sequences into polypeptides, which is necessary for determining the amino acid at a specific position."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The longest ORF starts with the first AUG codon.",
+          "supporting_span": "Eukaryotic cells always use 5\u2019-AUG-3\u2019 as the start codon.",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "The first AUG codon is at position 10.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The sequence continues until the next stop codon.",
+          "supporting_span": "Stop codons, of which there are three (5\u2019-UAG-3\u2019, 5\u2019-UGA-3\u2019, and 5\u2019-UAA-3\u2019), define the end of the ORF and signal termination of polypeptide synthesis.",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "To find the AA at position 7 of the ORF, we count 7 codons from the start codon.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The 7th codon from the start codon is TGC.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "TGC encodes for cysteine (C).",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning provided by the model is correct and aligns with the principles of molecular biology. The identification of the start codon, the counting of codons, and the assignment of the amino acid based on the codon sequence are all accurate.",
+      "revision_attempted": false
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "seqqa_0040",
+    "domain": "SeqQA",
+    "question_text": "What is the AA sequence of the longest ORF in the DNA sequence 'AAAAACCCTTAGACCGCCGGTATAAGACGGATCCTCACACCTTGTCACTCGATATTACTCGGAATCACATGCAGAGGCTACGTATAGGTAAACGCTGGGATGGCGGCAGACTTCCCATAGATTATCCGTGCTTGTGGACTGGCTCGCTTGGTGAAGTAGCCCTGCTCTCCGATGGTGGTTTCTGATGCGTGTCGCTACAGTTAGTTGTCCATGTTCCTTTAGAGCCGGTTAAAACGTCGGCTTTCTTACAACTACCCGTCGTGTCCCGTCAATTGGGCATAATGCATCGTAACCCCGTGAAAGTGGACCACAAGTATAATCATGTCATATCCAATAGGTTTCAAAGAGCACAATTAGAGCTACCAATGTACCATCGGTACTCATAGCTAACGAGATCTTTCGTGGCAGGGGGATATGTAATATGAAAGTTCCAATAATCCTTTCAGCATTAGCTACAGGGGACTATGATTGGAGAGTGGGATTTCTACCCGGAGAATTATTTTTCATGGGGATATGGACCACGTTATTTCTGGGAACCAGAATCTTTGTGTAGTAACCACATCTTCAATGAAGACCCCGGGGCTCGCACACCCTACGAACGTTGGCCGAGTTATGGGATACACCGGACTGGGGCATGCAAGAATTGATACATTTACCTTCGGAGTACAGGCAAAGCGCCTGCCAGCGTGCAGCTGACAGATCTTGCTAAGTCCCGAAAAAGCTGTTGATGGCTAGACTAAGGTGTCGCCGTTAGCGCACCGAGTAACTACGAAAAAAACCGGTCATTTACACATAGCCCCTACTTTCTGAATCACTTGCTGTAGAGCCGCTGGCTGATATTGCAAATGCGTGTTTCCAGGGCTGGTGCTCGGATGAAAGGCTCGAATACACTATGAGGCATGTTTGTCGCCAGGCCTTGACAAAAGAAGCCGACCAGCTAATTCGGGCCACTGTAAGGGCGACATTACCTATGTACATCTGCATAACGCGATTAGGTAGCATGTTATAGCGCGAACTCGCAGCGATACTATTCCTATTTTAAACGCGTCCGGTCGCCCTATGCAAGCCATATCGTAGACCTGTTTACCATGTCCCTCGAAGCCACCACAATCCACGACCTGTATCATAATTACAGTACTGGTTCGACTCCTACGACCTCGATAGTAAGCCGTAATCCGTATGACCTGGAAGCGTGAAGTTTGAAGCTCTCTAATGATTACTTGCCATTCGTGCAAAGATGTCTTTCCTATGGTACACATTTATTCCGTGTTTATGGATAATACCGGAGCGACGCCCAGTTGAATCACGAAGTCCTTCTTATACCAACCTAAATAGCCGTGCATCCGGCACGTACATCCTGGATGGAAGGACTCGCTAATCGATAAGGGGCATCCGGTTTCGCCTCCGTGGTTGTAGACCACGGATCAGTGTGATCTCAGATCGGACCGATCGACCAGGGAACCAGGACAACCAACCAGTGACCTCACGGCCAGGCACCGCAAAGGCGGA'?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "millions of others (e.g., one sequence in the entire human genome) can be readily identified as a single band on an agarose DNA gel. Nested Sets of DNA Fragments Reveal Nucleotide Sequences We next consider how nucleotide sequences are determined. We first describe \u201cclassical\u201d methods of DNA sequencing that were used to TitittuetueduNd tien TithutNlNNlNNt NNO TTT Tn enone pT aaa LLL Aton renner ens 0 TT alate LULL \u2014 Th Th - Th Th = UWL Ue Qe VOC UUT TTT TTT TTT TTT T TTT TTT TTT AOD AAUA TANIA AIA DT ADT A DNATA NTA NN ANNA AA NAA AA AAD heat denature HILL, Tht anneal primers elongate with DNA polymerase ONDA ADDR ODUM DORADA A AOD RADON AAA |r and repeat ' ' THUCMNNONNOCTOCONN0y \u00a7\u00ab\u00a9=\u00a9|DOUOOUNOUNUNTONTONNONNONINTOOT anneal primers and elongate AOC Techniques of Molecular Biology 159 FIGURE 7-12 Polymerase chain reac- tion (PCR). In the first step of the PCR, the DNA template is denatured by heating and annealed with synthetic oligonucleotide primers (dark orange and dark green) corre- sponding to the boundaries of the DNA se- quence to be amplified. DNA polymerase is then used to copy the single-stranded template by extension from the primers (light orange and light green). In the next step, DNA is once again denatured, an- nealed with primers, and used as a template for afresh round of DNA synthesis. Note that in this second cycle, the primers can prime synthesis from the newly synthesized DNAs as well as from the original template DNA. When DNA polymerase extends the green- labeled primer that had annealed to new- ly synthesized (orange-labeled) template from the previous round of DNA synthesis (or orange-labeled primer from green- labeled template), the polymerase proceeds all the way to the end of the template and then falls off (in the figure [bottom], the po- lymerases have not yet reached the end of the templates). Thus, in this second cycle, DNAwill have been synthesized that precise- ly spans the DNA sequence to be amplified. Thereafter, further rounds of denaturation, priming, and DNA synthesis (not shown) will generate DNAs that correspond to the sequence interval set by the two primers. This DNA will increase in abundance geo- metrically with each subsequent cycle of the chain reaction. heat and repeat determine the nucleotide sequences of individual genes. We then discuss how this method was automated for the sequencing of entire genomes. Finally,",
+        "cosine_similarity": 0.4991,
+        "entry_id": "mem_0155"
+      },
+      {
+        "rank": 2,
+        "text": "linkage in which the phosphoryl group between the two nucleotides has one sugar esterified to it through a 3\u2019-hydroxyl and a second sugar esterified to it through a 5\u2019-hydroxyl. Phosphodiester linkages create the repeating, sugar\u2014phosphate backbone of the polynucleo- tide chain, which is a regular feature of DNA. In contrast, the order of the bases along the polynucleotide chain is irregular. This irregularity as well as the long length is, as we shall see, the basis for the enormous information content of DNA. The phosphodiester linkages impart an inherent polarity to the DNA chain. This polarity is defined by the asymmetry of the nucleotides and the way they are joined. DNA chains have a free 5\u2019-phosphate or 5\u2019-hydroxyl at one end and a free 3\u2019-phosphate or 3\u2019-hydroxy] at the other end. The con- vention is to write DNA sequences from the 5\u2019 end (on the left) to the 3\u2019 end, generally with a 5\u2019-phosphate and a 3\u2019-hydroxyl. TABLE 4-1 Adenine and Related Compounds Nucleoside Nucleotide 2'-Deoxyadenosine Base Adenine 2'-Deoxyadenosine 5/-Phosphate Structure fe) \u201cO\u2014 P\u2014 OCH? | O. Adenine OH GC H H OH H Molecular weight 135.1 331.2 The Structure of DNA 79 FIGURE 4-2 Formation of nucleotide by removal of water. The numbers of the carbon atoms in 2\u2019-deoxyribose are labeled in red. 80 Chapter 4 adenine NH, ao Co. urine P H \u201d guanine O N NH H \" NH, cytosine NH, pyrimidine H H ; ASN H \u00b0 2, thymine N fe) H,C H H N O FIGURE 4-4 Purines and pyrimidines. The dotted lines indicate the sites of attach- ment of the bases to the sugars. For simplic- ity, hydrogens are omitted from the sugars and bases in subsequent figures, except where pertinent to the illustration. >I o~ 9 H\u2014N CH3 (ee | 7 . Cop \u2014wn , ~ A \u2014\u2014N Ov p~ \\y\u2014\u2014 He O Oo -< xs H \u2014N On HTN Na y FIGURE 4-3 Detailed structure of polynucleotide polmer. The structure shows base pairing between purines (blue) and pyrimidines (yellow), and the phosphodiester linkages of the backbone. (Adapted from Dickerson R.E. 1983. Sci. Am. 249: 94. Illustration, Irving Geis. Image from Irving Geis Collection /Howard Hughes Medical Institution. Not to be reproduced without permission.) Each Base Has Its Preferred Tautomeric Form The bases in DNA are flat, heterocyclic rings, consisting of carbon and nitro- gen atoms. The bases fall into two classes, purines",
+        "cosine_similarity": 0.4846,
+        "entry_id": "mem_0040"
+      },
+      {
+        "rank": 3,
+        "text": "within contig A, whereas the other end aligns with a different contig, contig B. Contigs A and B are now assumed to derive from the same region of the chromosome DNA from a single chromosome (Qs create library of 5-kb inserts sequence both ends of inserts using universal primers 5 5 Se 4 align paired-end sequences Ws ) i) odes) ) _ a ) a \u2014\u2014 \u2014 align with contigs contig A contig B because they share sequences with a common 5-kb fragment. Because most repetitive DNA sequences are less than 2 or 3 kb in length, the \u201cpaired-end\u201d sequences from the 5-kb insert are sufficient to span contigs interrupted by repetitive DNAs. The preceding results usually produce contigs that are <500 kb in length. To obtain long-range sequence data, on the order of several megabases or more, it is necessary to obtain paired-end sequence data from large DNA fragments that are at least 100 kb in length. These can be obtained using a special cloning vector called a BAC (bacterial artificial chromosome) that can accommodate very large inserts, up to hundreds of kilobases of DNA. The principle of how these are used to produce long-range sequence infor- mation is the same as that described for the 5-kb inserts. Primers are used to obtain 600-bp sequencing reads from both ends of the BAC insert. These sequences are then aligned to different contigs, which can then be assigned to the same scaffold by virtue of sharing sequences from a common BAC insert. The use of BACs often permits the assignment of multiple contigs into a single scaffold of several megabases (see Fig. 7-18). The $1000 Human Genome Is within Reach The sequencing of the first two human genomes (one from the National Institutes of Health and the other from a private company) cost more than $300 million. There is now a campaign to use nanotechnology to pro- duce rapid and inexpensive genome sequencing. The goal is to make the technology sufficiently rapid, simple, and inexpensive to permit the sequencing of individual genomes for clinical diagnosis. The first genera- tion of high-throughput, nanotechnology sequencing machines is now available. The 454 Life Sciences sequencing machine generates up to 400 Mb of sequence information in a 4-h \u201crun.\u201d The basic principle is very clever. Small fragments of DNA (genomic, cDNA, etc.) are mixed with small beads. The mixture is sufficiently dilute so that a",
+        "cosine_similarity": 0.4836,
+        "entry_id": "mem_0167"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information about identifying the longest ORF in a given DNA sequence or translating it into an amino acid sequence. Therefore, the correct answer cannot be determined from the given entries.",
+      "final_answer": "D",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses DNA sequencing techniques but does not provide information about the longest ORF or its AA sequence."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry describes the structure of DNA and nucleotides but does not provide information about the longest ORF or its AA sequence."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry discusses methods for sequencing large DNA fragments but does not provide information about the longest ORF or its AA sequence."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information about identifying the longest ORF.",
+          "supporting_span": "None of the optional retrieved passages mention ORFs or their identification.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The provided memory entries do not contain information about translating DNA into an amino acid sequence.",
+          "supporting_span": "None of the optional retrieved passages mention translation of DNA into amino acids.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The correct answer cannot be determined from the given entries.",
+          "supporting_span": "Given the lack of relevant information in the provided passages, determining the correct answer is not possible.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning correctly identifies the limitation of the provided information but does not attempt to analyze the DNA sequence itself, which is beyond the scope of the given passages.",
+      "revision_attempted": true
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "seqqa_0041",
+    "domain": "SeqQA",
+    "question_text": "What is the AA sequence of the longest ORF in the DNA sequence 'AACTAGATCATTCCCTTTACTTTAATCCTCGTGCAGGTTATAGGAGGGCCTCTTCTTAGGCTTCTCCTGAAGCCAGGCCAAGACACCGGTTGGGAGGAGTGGTTCCTGCTAAGCTATAGAGACGCCGGACGCGTAAATATTGATGGAGTTCCAACAGACTGCGACCTCATGGAAGCTGTTATGCATCTGCACTGCCGAGCGGAGTTACTACGCATCAAAGGGTGACTCATCGTCAAAGCACTTCACTCGGGAGTTAGGATAGTGACTTCTGGCGATGTAAGGTGAGGGACAGAGCCCGCCCGGACTTTGGACATCACCTGCCGGTGATGCCGAAATGGTACCAGTACGAGGATCGAATACAGTGGTCATGGGGATGAGTCCAGTCCTTGGGAGACATACAATGATCGAGTAAGAGGAAGCGCTAAGCGCTTATGACTAAGGTCGATTGATAGGCAACGTTGAAATGTGTGAAGCCATAGACGATAGTGGGACGCTCTCAGAACTGCTTCAAGGGGCACGCAAACGGCTATGGGACAATAGTGGACAATCGCATTGGTGTCTGCATATGGTACAAGTCCCTCTAGTGAGAGCCACTCAATTAATTAACAAAGAACTCGACATTGTGCTGACCGGAGGATAGTCTTTACTTGGAGGGGATCTACGCACCTCACGGTTATCACAGCGCCGTATCGTACACGGAGATTTGATTTCGAACTATTCCAAATGTCTGTTAGGCCTAAGAATCACGCTTCCTGTACTGCGGGGGTTCTACATGCACTGGCTTCCTGTGTCACGCCACCCATATACAAATTTGACTAGCTAAGAGCACCGTCAGAAAGCCTGTTCTTATTAAATAAAGTTAGGTATCTAATCAACATTAGAGAAGAGATTAACTAGAGCTGGATGAGTTGCTTTAGTATGATCACATAAGAGGAACAATCACTGATTCATGGTCGCCGTAAAGGAGTAGGTACTAGGTAGATTGCACTTGCGGTCCCACACTGAGCATTCCGGAATGCTGTGTGAGAGACTTGACAAGCCACGGTGCCCATAATGAATGCTCCGTTCTGGTAGGCACCTACTGCATGGGCCCACGCTCTACAGTATTGCAGTTATGTTTCAGTGGGGGAATTCGCGATTCGCGATGTCGCCTGATATTTAGCAACAAGAATGTATGACTCTGTGAGCCGCTTTAGGCTAATCAACAAATACCAGAACGGTACGGAAATTTATGAACGTCGCCGTGGGACCCAGCTTCCTATGGGAACCCGATTGAGGGATCCGGGTTATGGCATTGCATAAGCGACC'?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "millions of others (e.g., one sequence in the entire human genome) can be readily identified as a single band on an agarose DNA gel. Nested Sets of DNA Fragments Reveal Nucleotide Sequences We next consider how nucleotide sequences are determined. We first describe \u201cclassical\u201d methods of DNA sequencing that were used to TitittuetueduNd tien TithutNlNNlNNt NNO TTT Tn enone pT aaa LLL Aton renner ens 0 TT alate LULL \u2014 Th Th - Th Th = UWL Ue Qe VOC UUT TTT TTT TTT TTT T TTT TTT TTT AOD AAUA TANIA AIA DT ADT A DNATA NTA NN ANNA AA NAA AA AAD heat denature HILL, Tht anneal primers elongate with DNA polymerase ONDA ADDR ODUM DORADA A AOD RADON AAA |r and repeat ' ' THUCMNNONNOCTOCONN0y \u00a7\u00ab\u00a9=\u00a9|DOUOOUNOUNUNTONTONNONNONINTOOT anneal primers and elongate AOC Techniques of Molecular Biology 159 FIGURE 7-12 Polymerase chain reac- tion (PCR). In the first step of the PCR, the DNA template is denatured by heating and annealed with synthetic oligonucleotide primers (dark orange and dark green) corre- sponding to the boundaries of the DNA se- quence to be amplified. DNA polymerase is then used to copy the single-stranded template by extension from the primers (light orange and light green). In the next step, DNA is once again denatured, an- nealed with primers, and used as a template for afresh round of DNA synthesis. Note that in this second cycle, the primers can prime synthesis from the newly synthesized DNAs as well as from the original template DNA. When DNA polymerase extends the green- labeled primer that had annealed to new- ly synthesized (orange-labeled) template from the previous round of DNA synthesis (or orange-labeled primer from green- labeled template), the polymerase proceeds all the way to the end of the template and then falls off (in the figure [bottom], the po- lymerases have not yet reached the end of the templates). Thus, in this second cycle, DNAwill have been synthesized that precise- ly spans the DNA sequence to be amplified. Thereafter, further rounds of denaturation, priming, and DNA synthesis (not shown) will generate DNAs that correspond to the sequence interval set by the two primers. This DNA will increase in abundance geo- metrically with each subsequent cycle of the chain reaction. heat and repeat determine the nucleotide sequences of individual genes. We then discuss how this method was automated for the sequencing of entire genomes. Finally,",
+        "cosine_similarity": 0.4991,
+        "entry_id": "mem_0155"
+      },
+      {
+        "rank": 2,
+        "text": "linkage in which the phosphoryl group between the two nucleotides has one sugar esterified to it through a 3\u2019-hydroxyl and a second sugar esterified to it through a 5\u2019-hydroxyl. Phosphodiester linkages create the repeating, sugar\u2014phosphate backbone of the polynucleo- tide chain, which is a regular feature of DNA. In contrast, the order of the bases along the polynucleotide chain is irregular. This irregularity as well as the long length is, as we shall see, the basis for the enormous information content of DNA. The phosphodiester linkages impart an inherent polarity to the DNA chain. This polarity is defined by the asymmetry of the nucleotides and the way they are joined. DNA chains have a free 5\u2019-phosphate or 5\u2019-hydroxyl at one end and a free 3\u2019-phosphate or 3\u2019-hydroxy] at the other end. The con- vention is to write DNA sequences from the 5\u2019 end (on the left) to the 3\u2019 end, generally with a 5\u2019-phosphate and a 3\u2019-hydroxyl. TABLE 4-1 Adenine and Related Compounds Nucleoside Nucleotide 2'-Deoxyadenosine Base Adenine 2'-Deoxyadenosine 5/-Phosphate Structure fe) \u201cO\u2014 P\u2014 OCH? | O. Adenine OH GC H H OH H Molecular weight 135.1 331.2 The Structure of DNA 79 FIGURE 4-2 Formation of nucleotide by removal of water. The numbers of the carbon atoms in 2\u2019-deoxyribose are labeled in red. 80 Chapter 4 adenine NH, ao Co. urine P H \u201d guanine O N NH H \" NH, cytosine NH, pyrimidine H H ; ASN H \u00b0 2, thymine N fe) H,C H H N O FIGURE 4-4 Purines and pyrimidines. The dotted lines indicate the sites of attach- ment of the bases to the sugars. For simplic- ity, hydrogens are omitted from the sugars and bases in subsequent figures, except where pertinent to the illustration. >I o~ 9 H\u2014N CH3 (ee | 7 . Cop \u2014wn , ~ A \u2014\u2014N Ov p~ \\y\u2014\u2014 He O Oo -< xs H \u2014N On HTN Na y FIGURE 4-3 Detailed structure of polynucleotide polmer. The structure shows base pairing between purines (blue) and pyrimidines (yellow), and the phosphodiester linkages of the backbone. (Adapted from Dickerson R.E. 1983. Sci. Am. 249: 94. Illustration, Irving Geis. Image from Irving Geis Collection /Howard Hughes Medical Institution. Not to be reproduced without permission.) Each Base Has Its Preferred Tautomeric Form The bases in DNA are flat, heterocyclic rings, consisting of carbon and nitro- gen atoms. The bases fall into two classes, purines",
+        "cosine_similarity": 0.4846,
+        "entry_id": "mem_0040"
+      },
+      {
+        "rank": 3,
+        "text": "within contig A, whereas the other end aligns with a different contig, contig B. Contigs A and B are now assumed to derive from the same region of the chromosome DNA from a single chromosome (Qs create library of 5-kb inserts sequence both ends of inserts using universal primers 5 5 Se 4 align paired-end sequences Ws ) i) odes) ) _ a ) a \u2014\u2014 \u2014 align with contigs contig A contig B because they share sequences with a common 5-kb fragment. Because most repetitive DNA sequences are less than 2 or 3 kb in length, the \u201cpaired-end\u201d sequences from the 5-kb insert are sufficient to span contigs interrupted by repetitive DNAs. The preceding results usually produce contigs that are <500 kb in length. To obtain long-range sequence data, on the order of several megabases or more, it is necessary to obtain paired-end sequence data from large DNA fragments that are at least 100 kb in length. These can be obtained using a special cloning vector called a BAC (bacterial artificial chromosome) that can accommodate very large inserts, up to hundreds of kilobases of DNA. The principle of how these are used to produce long-range sequence infor- mation is the same as that described for the 5-kb inserts. Primers are used to obtain 600-bp sequencing reads from both ends of the BAC insert. These sequences are then aligned to different contigs, which can then be assigned to the same scaffold by virtue of sharing sequences from a common BAC insert. The use of BACs often permits the assignment of multiple contigs into a single scaffold of several megabases (see Fig. 7-18). The $1000 Human Genome Is within Reach The sequencing of the first two human genomes (one from the National Institutes of Health and the other from a private company) cost more than $300 million. There is now a campaign to use nanotechnology to pro- duce rapid and inexpensive genome sequencing. The goal is to make the technology sufficiently rapid, simple, and inexpensive to permit the sequencing of individual genomes for clinical diagnosis. The first genera- tion of high-throughput, nanotechnology sequencing machines is now available. The 454 Life Sciences sequencing machine generates up to 400 Mb of sequence information in a 4-h \u201crun.\u201d The basic principle is very clever. Small fragments of DNA (genomic, cDNA, etc.) are mixed with small beads. The mixture is sufficiently dilute so that a",
+        "cosine_similarity": 0.4836,
+        "entry_id": "mem_0167"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information about the longest ORF or its AA sequence in the given DNA sequence. Therefore, the correct answer cannot be determined from the given entries.",
+      "final_answer": "D",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses DNA sequencing techniques but does not provide information about the longest ORF or its AA sequence."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry describes the structure of DNA but does not provide information about the longest ORF or its AA sequence."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry discusses large-scale DNA sequencing strategies but does not provide information about the longest ORF or its AA sequence."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information about the longest ORF.",
+          "supporting_span": "The optional retrieved passages do not mention ORFs or their AA sequences.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The correct answer cannot be determined from the given entries.",
+          "supporting_span": "The passages focus on DNA structure and sequencing techniques rather than specific ORF identification.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning correctly identifies that the provided information does not allow for determining the longest ORF or its AA sequence.",
+      "revision_attempted": true
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "seqqa_0046",
+    "domain": "SeqQA",
+    "question_text": "What is the AA sequence of the longest ORF in the DNA sequence 'AGTACCAGCTTTTCGCAGAAAACTCAGCACCGCGGACAATTATAATGCCCCGTAAATCATCATCCGCCGCGGCTTCACTAAGATCCCCACATTCCTGTTGCTCAGGCAGTGAGAGGGTGTAATCTACCGTTCTGTAAAGCGGACAGCCACCGGATTCACCGCCGACGAGTACAAGTCCTGAACTGGGATGTGGGCAACGCGTTTACGAGAGAACGTAGCATATACCTGTGATACTTACGCCTGCTTACAGCTCACCATAAGTGATCCCTGCCCCAAACAAGCTGGAATCGTAACTCGATGCCTCGTTTACCCCGCATTTGTTGACATCAAGAGTGGCGTTAGCTAGCAAGCTAGATGTGCGGGACCCGGTCCGACGGTACTGTCAGTATATAAGCCGAGTATTTTAGGCAGACTAACCACCGTCTGGTTCTTACGACGCGTTGATTCGAACTTAGATGAATTGTGCAACCCTTGCGAACCCCTAAGTTTCGTGCTTCGGCCGACTTGTTTAAC'?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "millions of others (e.g., one sequence in the entire human genome) can be readily identified as a single band on an agarose DNA gel. Nested Sets of DNA Fragments Reveal Nucleotide Sequences We next consider how nucleotide sequences are determined. We first describe \u201cclassical\u201d methods of DNA sequencing that were used to TitittuetueduNd tien TithutNlNNlNNt NNO TTT Tn enone pT aaa LLL Aton renner ens 0 TT alate LULL \u2014 Th Th - Th Th = UWL Ue Qe VOC UUT TTT TTT TTT TTT T TTT TTT TTT AOD AAUA TANIA AIA DT ADT A DNATA NTA NN ANNA AA NAA AA AAD heat denature HILL, Tht anneal primers elongate with DNA polymerase ONDA ADDR ODUM DORADA A AOD RADON AAA |r and repeat ' ' THUCMNNONNOCTOCONN0y \u00a7\u00ab\u00a9=\u00a9|DOUOOUNOUNUNTONTONNONNONINTOOT anneal primers and elongate AOC Techniques of Molecular Biology 159 FIGURE 7-12 Polymerase chain reac- tion (PCR). In the first step of the PCR, the DNA template is denatured by heating and annealed with synthetic oligonucleotide primers (dark orange and dark green) corre- sponding to the boundaries of the DNA se- quence to be amplified. DNA polymerase is then used to copy the single-stranded template by extension from the primers (light orange and light green). In the next step, DNA is once again denatured, an- nealed with primers, and used as a template for afresh round of DNA synthesis. Note that in this second cycle, the primers can prime synthesis from the newly synthesized DNAs as well as from the original template DNA. When DNA polymerase extends the green- labeled primer that had annealed to new- ly synthesized (orange-labeled) template from the previous round of DNA synthesis (or orange-labeled primer from green- labeled template), the polymerase proceeds all the way to the end of the template and then falls off (in the figure [bottom], the po- lymerases have not yet reached the end of the templates). Thus, in this second cycle, DNAwill have been synthesized that precise- ly spans the DNA sequence to be amplified. Thereafter, further rounds of denaturation, priming, and DNA synthesis (not shown) will generate DNAs that correspond to the sequence interval set by the two primers. This DNA will increase in abundance geo- metrically with each subsequent cycle of the chain reaction. heat and repeat determine the nucleotide sequences of individual genes. We then discuss how this method was automated for the sequencing of entire genomes. Finally,",
+        "cosine_similarity": 0.4991,
+        "entry_id": "mem_0155"
+      },
+      {
+        "rank": 2,
+        "text": "linkage in which the phosphoryl group between the two nucleotides has one sugar esterified to it through a 3\u2019-hydroxyl and a second sugar esterified to it through a 5\u2019-hydroxyl. Phosphodiester linkages create the repeating, sugar\u2014phosphate backbone of the polynucleo- tide chain, which is a regular feature of DNA. In contrast, the order of the bases along the polynucleotide chain is irregular. This irregularity as well as the long length is, as we shall see, the basis for the enormous information content of DNA. The phosphodiester linkages impart an inherent polarity to the DNA chain. This polarity is defined by the asymmetry of the nucleotides and the way they are joined. DNA chains have a free 5\u2019-phosphate or 5\u2019-hydroxyl at one end and a free 3\u2019-phosphate or 3\u2019-hydroxy] at the other end. The con- vention is to write DNA sequences from the 5\u2019 end (on the left) to the 3\u2019 end, generally with a 5\u2019-phosphate and a 3\u2019-hydroxyl. TABLE 4-1 Adenine and Related Compounds Nucleoside Nucleotide 2'-Deoxyadenosine Base Adenine 2'-Deoxyadenosine 5/-Phosphate Structure fe) \u201cO\u2014 P\u2014 OCH? | O. Adenine OH GC H H OH H Molecular weight 135.1 331.2 The Structure of DNA 79 FIGURE 4-2 Formation of nucleotide by removal of water. The numbers of the carbon atoms in 2\u2019-deoxyribose are labeled in red. 80 Chapter 4 adenine NH, ao Co. urine P H \u201d guanine O N NH H \" NH, cytosine NH, pyrimidine H H ; ASN H \u00b0 2, thymine N fe) H,C H H N O FIGURE 4-4 Purines and pyrimidines. The dotted lines indicate the sites of attach- ment of the bases to the sugars. For simplic- ity, hydrogens are omitted from the sugars and bases in subsequent figures, except where pertinent to the illustration. >I o~ 9 H\u2014N CH3 (ee | 7 . Cop \u2014wn , ~ A \u2014\u2014N Ov p~ \\y\u2014\u2014 He O Oo -< xs H \u2014N On HTN Na y FIGURE 4-3 Detailed structure of polynucleotide polmer. The structure shows base pairing between purines (blue) and pyrimidines (yellow), and the phosphodiester linkages of the backbone. (Adapted from Dickerson R.E. 1983. Sci. Am. 249: 94. Illustration, Irving Geis. Image from Irving Geis Collection /Howard Hughes Medical Institution. Not to be reproduced without permission.) Each Base Has Its Preferred Tautomeric Form The bases in DNA are flat, heterocyclic rings, consisting of carbon and nitro- gen atoms. The bases fall into two classes, purines",
+        "cosine_similarity": 0.4846,
+        "entry_id": "mem_0040"
+      },
+      {
+        "rank": 3,
+        "text": "within contig A, whereas the other end aligns with a different contig, contig B. Contigs A and B are now assumed to derive from the same region of the chromosome DNA from a single chromosome (Qs create library of 5-kb inserts sequence both ends of inserts using universal primers 5 5 Se 4 align paired-end sequences Ws ) i) odes) ) _ a ) a \u2014\u2014 \u2014 align with contigs contig A contig B because they share sequences with a common 5-kb fragment. Because most repetitive DNA sequences are less than 2 or 3 kb in length, the \u201cpaired-end\u201d sequences from the 5-kb insert are sufficient to span contigs interrupted by repetitive DNAs. The preceding results usually produce contigs that are <500 kb in length. To obtain long-range sequence data, on the order of several megabases or more, it is necessary to obtain paired-end sequence data from large DNA fragments that are at least 100 kb in length. These can be obtained using a special cloning vector called a BAC (bacterial artificial chromosome) that can accommodate very large inserts, up to hundreds of kilobases of DNA. The principle of how these are used to produce long-range sequence infor- mation is the same as that described for the 5-kb inserts. Primers are used to obtain 600-bp sequencing reads from both ends of the BAC insert. These sequences are then aligned to different contigs, which can then be assigned to the same scaffold by virtue of sharing sequences from a common BAC insert. The use of BACs often permits the assignment of multiple contigs into a single scaffold of several megabases (see Fig. 7-18). The $1000 Human Genome Is within Reach The sequencing of the first two human genomes (one from the National Institutes of Health and the other from a private company) cost more than $300 million. There is now a campaign to use nanotechnology to pro- duce rapid and inexpensive genome sequencing. The goal is to make the technology sufficiently rapid, simple, and inexpensive to permit the sequencing of individual genomes for clinical diagnosis. The first genera- tion of high-throughput, nanotechnology sequencing machines is now available. The 454 Life Sciences sequencing machine generates up to 400 Mb of sequence information in a 4-h \u201crun.\u201d The basic principle is very clever. Small fragments of DNA (genomic, cDNA, etc.) are mixed with small beads. The mixture is sufficiently dilute so that a",
+        "cosine_similarity": 0.4836,
+        "entry_id": "mem_0167"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information about the specific DNA sequence or its open reading frames (ORFs). Therefore, it is impossible to determine the amino acid (AA) sequence of the longest ORF based solely on the given entries.",
+      "final_answer": "D",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses DNA sequencing techniques but does not provide information about the specific DNA sequence or its ORFs."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry describes the structure of DNA and nucleotides but does not provide information about the specific DNA sequence or its ORFs."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry discusses methods for sequencing large DNA fragments but does not provide information about the specific DNA sequence or its ORFs."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information about the specific DNA sequence.",
+          "supporting_span": "None of the optional retrieved passages contain relevant information about the specific DNA sequence or its ORFs.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "It is impossible to determine the AA sequence of the longest ORF based solely on the given entries.",
+          "supporting_span": "The passages do not provide the necessary details to identify ORFs or translate them into AA sequences.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning correctly identifies the lack of necessary information in the provided passages to determine the AA sequence of the longest ORF.",
+      "revision_attempted": true
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "seqqa_0049",
+    "domain": "SeqQA",
+    "question_text": "What is the AA sequence of the longest ORF in the DNA sequence 'CGAGTACGCTCTTTCCGTTCACTTAATCCTCGTTGGCCTGGCATGTTCGTAGTCACGCGTCCCCCCTATATGATTCCGGTCTTCTGTGAAGCCTCTCGTCGTTCAGGGGGTTTCCATTCGTAGGAAAGTAACTGTTGTGGCGCTCTGTCCTTGTGATACTGTGACCAGTCCTATATCCCGGAACGATTGGTTGATTAAGACCTATCGACCCGTAACTATGGTTTTGGTTTACCGCTCATTGATCTAAGTGGGTTCGCCACGGCCCAAGAGACTTATGTTGAATGCCTTCCTGGGACCTAGACTATT'?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "millions of others (e.g., one sequence in the entire human genome) can be readily identified as a single band on an agarose DNA gel. Nested Sets of DNA Fragments Reveal Nucleotide Sequences We next consider how nucleotide sequences are determined. We first describe \u201cclassical\u201d methods of DNA sequencing that were used to TitittuetueduNd tien TithutNlNNlNNt NNO TTT Tn enone pT aaa LLL Aton renner ens 0 TT alate LULL \u2014 Th Th - Th Th = UWL Ue Qe VOC UUT TTT TTT TTT TTT T TTT TTT TTT AOD AAUA TANIA AIA DT ADT A DNATA NTA NN ANNA AA NAA AA AAD heat denature HILL, Tht anneal primers elongate with DNA polymerase ONDA ADDR ODUM DORADA A AOD RADON AAA |r and repeat ' ' THUCMNNONNOCTOCONN0y \u00a7\u00ab\u00a9=\u00a9|DOUOOUNOUNUNTONTONNONNONINTOOT anneal primers and elongate AOC Techniques of Molecular Biology 159 FIGURE 7-12 Polymerase chain reac- tion (PCR). In the first step of the PCR, the DNA template is denatured by heating and annealed with synthetic oligonucleotide primers (dark orange and dark green) corre- sponding to the boundaries of the DNA se- quence to be amplified. DNA polymerase is then used to copy the single-stranded template by extension from the primers (light orange and light green). In the next step, DNA is once again denatured, an- nealed with primers, and used as a template for afresh round of DNA synthesis. Note that in this second cycle, the primers can prime synthesis from the newly synthesized DNAs as well as from the original template DNA. When DNA polymerase extends the green- labeled primer that had annealed to new- ly synthesized (orange-labeled) template from the previous round of DNA synthesis (or orange-labeled primer from green- labeled template), the polymerase proceeds all the way to the end of the template and then falls off (in the figure [bottom], the po- lymerases have not yet reached the end of the templates). Thus, in this second cycle, DNAwill have been synthesized that precise- ly spans the DNA sequence to be amplified. Thereafter, further rounds of denaturation, priming, and DNA synthesis (not shown) will generate DNAs that correspond to the sequence interval set by the two primers. This DNA will increase in abundance geo- metrically with each subsequent cycle of the chain reaction. heat and repeat determine the nucleotide sequences of individual genes. We then discuss how this method was automated for the sequencing of entire genomes. Finally,",
+        "cosine_similarity": 0.4991,
+        "entry_id": "mem_0155"
+      },
+      {
+        "rank": 2,
+        "text": "linkage in which the phosphoryl group between the two nucleotides has one sugar esterified to it through a 3\u2019-hydroxyl and a second sugar esterified to it through a 5\u2019-hydroxyl. Phosphodiester linkages create the repeating, sugar\u2014phosphate backbone of the polynucleo- tide chain, which is a regular feature of DNA. In contrast, the order of the bases along the polynucleotide chain is irregular. This irregularity as well as the long length is, as we shall see, the basis for the enormous information content of DNA. The phosphodiester linkages impart an inherent polarity to the DNA chain. This polarity is defined by the asymmetry of the nucleotides and the way they are joined. DNA chains have a free 5\u2019-phosphate or 5\u2019-hydroxyl at one end and a free 3\u2019-phosphate or 3\u2019-hydroxy] at the other end. The con- vention is to write DNA sequences from the 5\u2019 end (on the left) to the 3\u2019 end, generally with a 5\u2019-phosphate and a 3\u2019-hydroxyl. TABLE 4-1 Adenine and Related Compounds Nucleoside Nucleotide 2'-Deoxyadenosine Base Adenine 2'-Deoxyadenosine 5/-Phosphate Structure fe) \u201cO\u2014 P\u2014 OCH? | O. Adenine OH GC H H OH H Molecular weight 135.1 331.2 The Structure of DNA 79 FIGURE 4-2 Formation of nucleotide by removal of water. The numbers of the carbon atoms in 2\u2019-deoxyribose are labeled in red. 80 Chapter 4 adenine NH, ao Co. urine P H \u201d guanine O N NH H \" NH, cytosine NH, pyrimidine H H ; ASN H \u00b0 2, thymine N fe) H,C H H N O FIGURE 4-4 Purines and pyrimidines. The dotted lines indicate the sites of attach- ment of the bases to the sugars. For simplic- ity, hydrogens are omitted from the sugars and bases in subsequent figures, except where pertinent to the illustration. >I o~ 9 H\u2014N CH3 (ee | 7 . Cop \u2014wn , ~ A \u2014\u2014N Ov p~ \\y\u2014\u2014 He O Oo -< xs H \u2014N On HTN Na y FIGURE 4-3 Detailed structure of polynucleotide polmer. The structure shows base pairing between purines (blue) and pyrimidines (yellow), and the phosphodiester linkages of the backbone. (Adapted from Dickerson R.E. 1983. Sci. Am. 249: 94. Illustration, Irving Geis. Image from Irving Geis Collection /Howard Hughes Medical Institution. Not to be reproduced without permission.) Each Base Has Its Preferred Tautomeric Form The bases in DNA are flat, heterocyclic rings, consisting of carbon and nitro- gen atoms. The bases fall into two classes, purines",
+        "cosine_similarity": 0.4846,
+        "entry_id": "mem_0040"
+      },
+      {
+        "rank": 3,
+        "text": "within contig A, whereas the other end aligns with a different contig, contig B. Contigs A and B are now assumed to derive from the same region of the chromosome DNA from a single chromosome (Qs create library of 5-kb inserts sequence both ends of inserts using universal primers 5 5 Se 4 align paired-end sequences Ws ) i) odes) ) _ a ) a \u2014\u2014 \u2014 align with contigs contig A contig B because they share sequences with a common 5-kb fragment. Because most repetitive DNA sequences are less than 2 or 3 kb in length, the \u201cpaired-end\u201d sequences from the 5-kb insert are sufficient to span contigs interrupted by repetitive DNAs. The preceding results usually produce contigs that are <500 kb in length. To obtain long-range sequence data, on the order of several megabases or more, it is necessary to obtain paired-end sequence data from large DNA fragments that are at least 100 kb in length. These can be obtained using a special cloning vector called a BAC (bacterial artificial chromosome) that can accommodate very large inserts, up to hundreds of kilobases of DNA. The principle of how these are used to produce long-range sequence infor- mation is the same as that described for the 5-kb inserts. Primers are used to obtain 600-bp sequencing reads from both ends of the BAC insert. These sequences are then aligned to different contigs, which can then be assigned to the same scaffold by virtue of sharing sequences from a common BAC insert. The use of BACs often permits the assignment of multiple contigs into a single scaffold of several megabases (see Fig. 7-18). The $1000 Human Genome Is within Reach The sequencing of the first two human genomes (one from the National Institutes of Health and the other from a private company) cost more than $300 million. There is now a campaign to use nanotechnology to pro- duce rapid and inexpensive genome sequencing. The goal is to make the technology sufficiently rapid, simple, and inexpensive to permit the sequencing of individual genomes for clinical diagnosis. The first genera- tion of high-throughput, nanotechnology sequencing machines is now available. The 454 Life Sciences sequencing machine generates up to 400 Mb of sequence information in a 4-h \u201crun.\u201d The basic principle is very clever. Small fragments of DNA (genomic, cDNA, etc.) are mixed with small beads. The mixture is sufficiently dilute so that a",
+        "cosine_similarity": 0.4836,
+        "entry_id": "mem_0167"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information about the specific DNA sequence or its open reading frames (ORFs). Therefore, it is impossible to determine the amino acid (AA) sequence of the longest ORF based solely on the given entries.",
+      "final_answer": "D",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses DNA sequencing techniques but does not provide information about the specific DNA sequence or its ORFs."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry describes the structure of DNA and nucleotides but does not provide information about the specific DNA sequence or its ORFs."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry discusses methods for sequencing large DNA fragments but does not provide information about the specific DNA sequence or its ORFs."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information about the specific DNA sequence.",
+          "supporting_span": "The optional retrieved passages do not mention the specific DNA sequence or its ORFs.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "It is impossible to determine the AA sequence of the longest ORF based solely on the given entries.",
+          "supporting_span": "The passages do not provide the necessary details to identify ORFs or translate them into AA sequences.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning correctly identifies the lack of relevant information in the provided passages to determine the AA sequence of the longest ORF.",
+      "revision_attempted": true
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "seqqa_0052",
+    "domain": "SeqQA",
+    "question_text": "What is the AA sequence of the longest ORF in the DNA sequence 'CGTATATCCAGTTAAGGCAAGTTGAATCACCATCGATTCGAATGTCATTTACGAGCGGATTCGTATACCTAGTCCACCGCGGTCGCTTCCGTGCGCCATTGTGCGGTTTCGAGTATCTGGGAAGTGCTAGGGTCTGGCAAACTAATAGGATCGTCGACAGGTTTCTAGTGATGAGATGCGGGTCTTGCATCGCGGATCCTCTACCACCATTCGGCACAACATTCTAGCTCGTAAGGATCACATCAGTCCGAGGCTAAAACCCCCACTCGCCTATCGATCGGTTTAACAAAGGATGACCTACGCTGAGTTTAAAGCGGAAACGAATAGAGCAGCGGGTCCTAGCAGGCGGAGAGTGTTCTAGCGTGGCCGGATCCTTTAAGGAACGCCATCCCGATCTAAGGGGCCCCCCATTTTTTGACGACTAAAGTCGAATATGCGTCTTATAAAAATTGTATTTGGTACCACGAACGGCGGGGCCGGGCGAGATTGACCCTGAGTGACATGTCTGCCTAGGGTCTACATCTTTCGTTTCGCAAGTGGCGGGCAGGTTCTTCGGACGTGAATGGCACTTACGATACCGTCGATAACTGTCAATGACTAAAAATGTGCCTCGAGCTTAATCCTGTAGGCCCGGTTCTCGTGTCAATTGCCTTGCCAGGCCGGAACTGATGCCCTCTATTAGCTGAGCACCCGCGAGATGACGCGCTCTGCGCGGTTAATTATGGGATGCCTTGCCATCAAAGGTCCCTCACTCTAATCCCTCCCTTCATTGTTAATTTGAACTCGTACTTACAACTAGGAAGGACTATACACCGTACAATGGTGTGATTGTCATCATACCTATACCCTCTACCATCACCGAAAACATATTTGACAACTGAGATCTAGCGGTTTGTTTGTATTTTTGAGACGGCAATCCGCTATCTGGGTGGGACTCAGCGTTTGGTTCGTATACGGAATTCTTAATTCTGTGGGTGGGGGCTTGGTTTGCATCGCGGGCGATAAGCCTATGAGAGTGCTGTGGTAAAGAGTGCGCCATGCGAAGTATAGAGATTTCCAGCACCACTAAACGGGACGACTAAACCCTTATCCACTAGAATGGGATTTCAGCTCTGTAGACGACCCACAGTGACAAGCCCGACGCAACCCGTTTCTCGCGTCGTATGACTATTTCACGGAGCACGGTTCTGCCACAACAGTTGGACACTTAGCGAAGCTAGCCTCAACAGTGTCCTTCCAAGTCATCGAGGGTAACGTCTGACGTGATTGTGTCAAATGTACATAAGCGACTGATATGGTTTTCCAGCCTGACTCACTGCTACATTGTCGAGGTGGTGTAGACCCGCGGGTGGAGCAGTCCTCATAAGACGTACGGATAGCCTGGCTATTCCGGTTCTTGCGGTGCTAAATGCCGGACCCCACGAGTTGGTTCATAGCCATTTAATCTATACACTATCCAAGGTTTTTTACCACTAGACGAAGGACGACTTTTGCTTATTGTCATGGCGAACCCTGTTCAGTACTGGT'?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "millions of others (e.g., one sequence in the entire human genome) can be readily identified as a single band on an agarose DNA gel. Nested Sets of DNA Fragments Reveal Nucleotide Sequences We next consider how nucleotide sequences are determined. We first describe \u201cclassical\u201d methods of DNA sequencing that were used to TitittuetueduNd tien TithutNlNNlNNt NNO TTT Tn enone pT aaa LLL Aton renner ens 0 TT alate LULL \u2014 Th Th - Th Th = UWL Ue Qe VOC UUT TTT TTT TTT TTT T TTT TTT TTT AOD AAUA TANIA AIA DT ADT A DNATA NTA NN ANNA AA NAA AA AAD heat denature HILL, Tht anneal primers elongate with DNA polymerase ONDA ADDR ODUM DORADA A AOD RADON AAA |r and repeat ' ' THUCMNNONNOCTOCONN0y \u00a7\u00ab\u00a9=\u00a9|DOUOOUNOUNUNTONTONNONNONINTOOT anneal primers and elongate AOC Techniques of Molecular Biology 159 FIGURE 7-12 Polymerase chain reac- tion (PCR). In the first step of the PCR, the DNA template is denatured by heating and annealed with synthetic oligonucleotide primers (dark orange and dark green) corre- sponding to the boundaries of the DNA se- quence to be amplified. DNA polymerase is then used to copy the single-stranded template by extension from the primers (light orange and light green). In the next step, DNA is once again denatured, an- nealed with primers, and used as a template for afresh round of DNA synthesis. Note that in this second cycle, the primers can prime synthesis from the newly synthesized DNAs as well as from the original template DNA. When DNA polymerase extends the green- labeled primer that had annealed to new- ly synthesized (orange-labeled) template from the previous round of DNA synthesis (or orange-labeled primer from green- labeled template), the polymerase proceeds all the way to the end of the template and then falls off (in the figure [bottom], the po- lymerases have not yet reached the end of the templates). Thus, in this second cycle, DNAwill have been synthesized that precise- ly spans the DNA sequence to be amplified. Thereafter, further rounds of denaturation, priming, and DNA synthesis (not shown) will generate DNAs that correspond to the sequence interval set by the two primers. This DNA will increase in abundance geo- metrically with each subsequent cycle of the chain reaction. heat and repeat determine the nucleotide sequences of individual genes. We then discuss how this method was automated for the sequencing of entire genomes. Finally,",
+        "cosine_similarity": 0.4991,
+        "entry_id": "mem_0155"
+      },
+      {
+        "rank": 2,
+        "text": "linkage in which the phosphoryl group between the two nucleotides has one sugar esterified to it through a 3\u2019-hydroxyl and a second sugar esterified to it through a 5\u2019-hydroxyl. Phosphodiester linkages create the repeating, sugar\u2014phosphate backbone of the polynucleo- tide chain, which is a regular feature of DNA. In contrast, the order of the bases along the polynucleotide chain is irregular. This irregularity as well as the long length is, as we shall see, the basis for the enormous information content of DNA. The phosphodiester linkages impart an inherent polarity to the DNA chain. This polarity is defined by the asymmetry of the nucleotides and the way they are joined. DNA chains have a free 5\u2019-phosphate or 5\u2019-hydroxyl at one end and a free 3\u2019-phosphate or 3\u2019-hydroxy] at the other end. The con- vention is to write DNA sequences from the 5\u2019 end (on the left) to the 3\u2019 end, generally with a 5\u2019-phosphate and a 3\u2019-hydroxyl. TABLE 4-1 Adenine and Related Compounds Nucleoside Nucleotide 2'-Deoxyadenosine Base Adenine 2'-Deoxyadenosine 5/-Phosphate Structure fe) \u201cO\u2014 P\u2014 OCH? | O. Adenine OH GC H H OH H Molecular weight 135.1 331.2 The Structure of DNA 79 FIGURE 4-2 Formation of nucleotide by removal of water. The numbers of the carbon atoms in 2\u2019-deoxyribose are labeled in red. 80 Chapter 4 adenine NH, ao Co. urine P H \u201d guanine O N NH H \" NH, cytosine NH, pyrimidine H H ; ASN H \u00b0 2, thymine N fe) H,C H H N O FIGURE 4-4 Purines and pyrimidines. The dotted lines indicate the sites of attach- ment of the bases to the sugars. For simplic- ity, hydrogens are omitted from the sugars and bases in subsequent figures, except where pertinent to the illustration. >I o~ 9 H\u2014N CH3 (ee | 7 . Cop \u2014wn , ~ A \u2014\u2014N Ov p~ \\y\u2014\u2014 He O Oo -< xs H \u2014N On HTN Na y FIGURE 4-3 Detailed structure of polynucleotide polmer. The structure shows base pairing between purines (blue) and pyrimidines (yellow), and the phosphodiester linkages of the backbone. (Adapted from Dickerson R.E. 1983. Sci. Am. 249: 94. Illustration, Irving Geis. Image from Irving Geis Collection /Howard Hughes Medical Institution. Not to be reproduced without permission.) Each Base Has Its Preferred Tautomeric Form The bases in DNA are flat, heterocyclic rings, consisting of carbon and nitro- gen atoms. The bases fall into two classes, purines",
+        "cosine_similarity": 0.4846,
+        "entry_id": "mem_0040"
+      },
+      {
+        "rank": 3,
+        "text": "within contig A, whereas the other end aligns with a different contig, contig B. Contigs A and B are now assumed to derive from the same region of the chromosome DNA from a single chromosome (Qs create library of 5-kb inserts sequence both ends of inserts using universal primers 5 5 Se 4 align paired-end sequences Ws ) i) odes) ) _ a ) a \u2014\u2014 \u2014 align with contigs contig A contig B because they share sequences with a common 5-kb fragment. Because most repetitive DNA sequences are less than 2 or 3 kb in length, the \u201cpaired-end\u201d sequences from the 5-kb insert are sufficient to span contigs interrupted by repetitive DNAs. The preceding results usually produce contigs that are <500 kb in length. To obtain long-range sequence data, on the order of several megabases or more, it is necessary to obtain paired-end sequence data from large DNA fragments that are at least 100 kb in length. These can be obtained using a special cloning vector called a BAC (bacterial artificial chromosome) that can accommodate very large inserts, up to hundreds of kilobases of DNA. The principle of how these are used to produce long-range sequence infor- mation is the same as that described for the 5-kb inserts. Primers are used to obtain 600-bp sequencing reads from both ends of the BAC insert. These sequences are then aligned to different contigs, which can then be assigned to the same scaffold by virtue of sharing sequences from a common BAC insert. The use of BACs often permits the assignment of multiple contigs into a single scaffold of several megabases (see Fig. 7-18). The $1000 Human Genome Is within Reach The sequencing of the first two human genomes (one from the National Institutes of Health and the other from a private company) cost more than $300 million. There is now a campaign to use nanotechnology to pro- duce rapid and inexpensive genome sequencing. The goal is to make the technology sufficiently rapid, simple, and inexpensive to permit the sequencing of individual genomes for clinical diagnosis. The first genera- tion of high-throughput, nanotechnology sequencing machines is now available. The 454 Life Sciences sequencing machine generates up to 400 Mb of sequence information in a 4-h \u201crun.\u201d The basic principle is very clever. Small fragments of DNA (genomic, cDNA, etc.) are mixed with small beads. The mixture is sufficiently dilute so that a",
+        "cosine_similarity": 0.4836,
+        "entry_id": "mem_0167"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information relevant to identifying the longest ORF in a given DNA sequence. Therefore, the question cannot be answered based on the provided entries.",
+      "final_answer": "D",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses DNA sequencing techniques but does not provide information about identifying ORFs."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry describes the structure of DNA but does not help in identifying ORFs."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry talks about sequencing technologies but does not provide information about identifying ORFs."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information relevant to identifying the longest ORF.",
+          "supporting_span": "The passages provided do not contain specific details about identifying open reading frames (ORFs) in DNA sequences.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The question cannot be answered based on the provided entries.",
+          "supporting_span": "Given the lack of relevant information in the provided passages, it is accurate to state that the question cannot be answered using those entries.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "While the reasoning is correct in stating that the provided passages do not offer the necessary information to identify the longest ORF, it does not address the broader context of how such identification could be done with appropriate tools or data.",
+      "revision_attempted": true
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "seqqa_0055",
+    "domain": "SeqQA",
+    "question_text": "What is the AA sequence of the longest ORF in the DNA sequence 'CTTCGCCAAGTCTCAATATCATCTCATGTGCGGCGTCGCAAACCCCTAGGGGCTACGTGTGGGCGGTGAAATCGTCCTCTTCCATGCTTTAAACATACACCCACACTGTGTTTCGAGTGACCTTGAGCGATGCCACTGGTAAACTTTTCCCATGAATGTGTTGCTTCGACGCACAGAATGTCCAAGTCGAGGAGATGTTGGATACACTGTTTCTCATTCTTGGCTAATAAAGAGTTCGCGCTCTTACTCCAACGATGTTCGGCAGGAGAATCGCGAATGCGAAGCGTTGGTTTCGCCTTGAGAGGCCCCTCTGATAACCTTCTGTACAATTTACGATGGGTCCCAATGACGCCATAAGTTAACTGGATCGACACAGACCCAACTGCATATGATGGCTAAGAGTTGGCAACGCTACAACAGAATTGAGTTCCCGCTTTAGATGGGCCGCCGATGTGCCGACAATTGGTACGACGATAATTTGTGAAAATTTAAGCGACATTCTAGATGATAGCATTCATTACATTGGGGCGGGGCACGTGTTCCATTTGCGTTAAAAACTGAACGGAACGTGCGCACGGCGGACATAGTACATATAGAACAGACTCAAAGATGATGACCGAGTTAGGCCTAAGAAGAGATACAATGCTCACTTCCAAAGAGGTGCTTCCCAACTCTAGTGGCGCTGGCACAACCCGGATGGTTTTTCACTCTGAGTATGTGCCCTCTCCCAAACTGAGATGGGGGATCGGGACTGAGCAGGCAGGTGTCCACCTGCGGGCCGTAACCATTACTTGGAGATTTTGGACCAGATAGGTCTTCTACTATGTACCATCCGCCGTACGTTCGCGCATTAGGCGCTGAAGTCATGAAACACAGACGAACAGGAATGCATACCATCGTAAAAAGTCTACACATTAATGGGTTAAGCATCGCGTATTCCGTATCACCTCATTTAGGGTGAATCTTCGGTTTTTGTCTTTCCGGTTCGCTACATGGTCCACTGTCGCTCCCAAACTGCGTCTCTGCAATGAGGTCTGTGGAACCCCCCGCCTGTGCAGCGTCACAAGGTCGCCAGTACCGCCTGTTACTGGCGTTTGGGAATACACCATGGTGCCGTGAGTCAACCCTTTTAAAGGAAGAACGAAATACAGATGCTACGTATCG'?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "millions of others (e.g., one sequence in the entire human genome) can be readily identified as a single band on an agarose DNA gel. Nested Sets of DNA Fragments Reveal Nucleotide Sequences We next consider how nucleotide sequences are determined. We first describe \u201cclassical\u201d methods of DNA sequencing that were used to TitittuetueduNd tien TithutNlNNlNNt NNO TTT Tn enone pT aaa LLL Aton renner ens 0 TT alate LULL \u2014 Th Th - Th Th = UWL Ue Qe VOC UUT TTT TTT TTT TTT T TTT TTT TTT AOD AAUA TANIA AIA DT ADT A DNATA NTA NN ANNA AA NAA AA AAD heat denature HILL, Tht anneal primers elongate with DNA polymerase ONDA ADDR ODUM DORADA A AOD RADON AAA |r and repeat ' ' THUCMNNONNOCTOCONN0y \u00a7\u00ab\u00a9=\u00a9|DOUOOUNOUNUNTONTONNONNONINTOOT anneal primers and elongate AOC Techniques of Molecular Biology 159 FIGURE 7-12 Polymerase chain reac- tion (PCR). In the first step of the PCR, the DNA template is denatured by heating and annealed with synthetic oligonucleotide primers (dark orange and dark green) corre- sponding to the boundaries of the DNA se- quence to be amplified. DNA polymerase is then used to copy the single-stranded template by extension from the primers (light orange and light green). In the next step, DNA is once again denatured, an- nealed with primers, and used as a template for afresh round of DNA synthesis. Note that in this second cycle, the primers can prime synthesis from the newly synthesized DNAs as well as from the original template DNA. When DNA polymerase extends the green- labeled primer that had annealed to new- ly synthesized (orange-labeled) template from the previous round of DNA synthesis (or orange-labeled primer from green- labeled template), the polymerase proceeds all the way to the end of the template and then falls off (in the figure [bottom], the po- lymerases have not yet reached the end of the templates). Thus, in this second cycle, DNAwill have been synthesized that precise- ly spans the DNA sequence to be amplified. Thereafter, further rounds of denaturation, priming, and DNA synthesis (not shown) will generate DNAs that correspond to the sequence interval set by the two primers. This DNA will increase in abundance geo- metrically with each subsequent cycle of the chain reaction. heat and repeat determine the nucleotide sequences of individual genes. We then discuss how this method was automated for the sequencing of entire genomes. Finally,",
+        "cosine_similarity": 0.4991,
+        "entry_id": "mem_0155"
+      },
+      {
+        "rank": 2,
+        "text": "linkage in which the phosphoryl group between the two nucleotides has one sugar esterified to it through a 3\u2019-hydroxyl and a second sugar esterified to it through a 5\u2019-hydroxyl. Phosphodiester linkages create the repeating, sugar\u2014phosphate backbone of the polynucleo- tide chain, which is a regular feature of DNA. In contrast, the order of the bases along the polynucleotide chain is irregular. This irregularity as well as the long length is, as we shall see, the basis for the enormous information content of DNA. The phosphodiester linkages impart an inherent polarity to the DNA chain. This polarity is defined by the asymmetry of the nucleotides and the way they are joined. DNA chains have a free 5\u2019-phosphate or 5\u2019-hydroxyl at one end and a free 3\u2019-phosphate or 3\u2019-hydroxy] at the other end. The con- vention is to write DNA sequences from the 5\u2019 end (on the left) to the 3\u2019 end, generally with a 5\u2019-phosphate and a 3\u2019-hydroxyl. TABLE 4-1 Adenine and Related Compounds Nucleoside Nucleotide 2'-Deoxyadenosine Base Adenine 2'-Deoxyadenosine 5/-Phosphate Structure fe) \u201cO\u2014 P\u2014 OCH? | O. Adenine OH GC H H OH H Molecular weight 135.1 331.2 The Structure of DNA 79 FIGURE 4-2 Formation of nucleotide by removal of water. The numbers of the carbon atoms in 2\u2019-deoxyribose are labeled in red. 80 Chapter 4 adenine NH, ao Co. urine P H \u201d guanine O N NH H \" NH, cytosine NH, pyrimidine H H ; ASN H \u00b0 2, thymine N fe) H,C H H N O FIGURE 4-4 Purines and pyrimidines. The dotted lines indicate the sites of attach- ment of the bases to the sugars. For simplic- ity, hydrogens are omitted from the sugars and bases in subsequent figures, except where pertinent to the illustration. >I o~ 9 H\u2014N CH3 (ee | 7 . Cop \u2014wn , ~ A \u2014\u2014N Ov p~ \\y\u2014\u2014 He O Oo -< xs H \u2014N On HTN Na y FIGURE 4-3 Detailed structure of polynucleotide polmer. The structure shows base pairing between purines (blue) and pyrimidines (yellow), and the phosphodiester linkages of the backbone. (Adapted from Dickerson R.E. 1983. Sci. Am. 249: 94. Illustration, Irving Geis. Image from Irving Geis Collection /Howard Hughes Medical Institution. Not to be reproduced without permission.) Each Base Has Its Preferred Tautomeric Form The bases in DNA are flat, heterocyclic rings, consisting of carbon and nitro- gen atoms. The bases fall into two classes, purines",
+        "cosine_similarity": 0.4846,
+        "entry_id": "mem_0040"
+      },
+      {
+        "rank": 3,
+        "text": "within contig A, whereas the other end aligns with a different contig, contig B. Contigs A and B are now assumed to derive from the same region of the chromosome DNA from a single chromosome (Qs create library of 5-kb inserts sequence both ends of inserts using universal primers 5 5 Se 4 align paired-end sequences Ws ) i) odes) ) _ a ) a \u2014\u2014 \u2014 align with contigs contig A contig B because they share sequences with a common 5-kb fragment. Because most repetitive DNA sequences are less than 2 or 3 kb in length, the \u201cpaired-end\u201d sequences from the 5-kb insert are sufficient to span contigs interrupted by repetitive DNAs. The preceding results usually produce contigs that are <500 kb in length. To obtain long-range sequence data, on the order of several megabases or more, it is necessary to obtain paired-end sequence data from large DNA fragments that are at least 100 kb in length. These can be obtained using a special cloning vector called a BAC (bacterial artificial chromosome) that can accommodate very large inserts, up to hundreds of kilobases of DNA. The principle of how these are used to produce long-range sequence infor- mation is the same as that described for the 5-kb inserts. Primers are used to obtain 600-bp sequencing reads from both ends of the BAC insert. These sequences are then aligned to different contigs, which can then be assigned to the same scaffold by virtue of sharing sequences from a common BAC insert. The use of BACs often permits the assignment of multiple contigs into a single scaffold of several megabases (see Fig. 7-18). The $1000 Human Genome Is within Reach The sequencing of the first two human genomes (one from the National Institutes of Health and the other from a private company) cost more than $300 million. There is now a campaign to use nanotechnology to pro- duce rapid and inexpensive genome sequencing. The goal is to make the technology sufficiently rapid, simple, and inexpensive to permit the sequencing of individual genomes for clinical diagnosis. The first genera- tion of high-throughput, nanotechnology sequencing machines is now available. The 454 Life Sciences sequencing machine generates up to 400 Mb of sequence information in a 4-h \u201crun.\u201d The basic principle is very clever. Small fragments of DNA (genomic, cDNA, etc.) are mixed with small beads. The mixture is sufficiently dilute so that a",
+        "cosine_similarity": 0.4836,
+        "entry_id": "mem_0167"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information about the longest ORF in the given DNA sequence or its corresponding amino acid sequence. Therefore, it's impossible to determine the correct answer based solely on the provided entries.",
+      "final_answer": "D",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses DNA sequencing techniques but does not provide information about the longest ORF or its AA sequence."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry describes the structure of DNA and nucleotides but does not provide information about the longest ORF or its AA sequence."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry discusses methods for sequencing large DNA fragments but does not provide information about the longest ORF or its AA sequence."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information about the longest ORF in the given DNA sequence.",
+          "supporting_span": "None of the optional retrieved passages contain specific information about the longest ORF or its corresponding amino acid sequence.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "It is impossible to determine the correct answer based solely on the provided entries.",
+          "supporting_span": "The passages focus on general DNA structure and sequencing techniques rather than specific sequence analysis.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The candidate's reasoning is correct given the lack of relevant information in the provided passages. However, the absence of specific sequence analysis tools or data means the conclusion is based on the limitation of the provided resources rather than a direct analysis of the DNA sequence.",
+      "revision_attempted": true
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "seqqa_0060",
+    "domain": "SeqQA",
+    "question_text": "What is the AA sequence of the longest ORF in the DNA sequence 'GCATGGGCGGTATTGTGTCTATCCAGGGCTAGGAACGATCTCAGTTACAGCTTGTCGCCTCAGAACATCACGAATAAAGCTATTTTGTATAATTTCCAGCTGGGTAGAGAAAACTCTAATTGCAAAGAATTGCTCTGTAACTGAAAGCTTTAGCACTGGCGGGACTTTGAGCAAGTTAAGGGGCCATTGACCTGACTAATGCTCCGAGCGCTTGCTGACACCTAGCGGCTCCAAACTCAATTGGTATCGTGGGGGTTTCCGATATGGTGTCAGGCCCTGCAGATGCAGAGTTCTTCCGAGTGAAGGAAGAATATATCAGTTGCGTCCCATAGTTTTTCACTATTTATTTCCTTGAACTTCAGAGATGGCGGGCTATCAGTAACGGTTATCGTTGGCGCTTTTATGCCTCAAACTGGAGCAACAAATCAGTTCACGCGTAGAGATTAATAAATTGGATGCAACCGCATCGAGTCGCCGAAGCTCAGCAAACATGTTATTTCCCACTTCTTAAAATCTCAATATGAGGGCAGAATAAAGCAGAGGGCGATAGCAGCTCCACCGTATTGGATTCCTTCACGCCGTCGCTAATGGCGTAGATCTCTTACAGGTTGGGTCGTCTGATGAGAGCTTCGGCAATACTGTCAGTTAGGTGTTCAAGGACGAAGTCGCTTTGTGGCCAGTGCAATCCCTTCTGCTCGAGGTGGAGATCGCGTAAGCACCTTGTTGAAGAAGCCGCAGCAATACATTAAAGTACCATGCGTTGAGAGCCGACATCTCACATGCGTAGAATGTCCATGATGGATAATTGATTTCCCCACACTCTTCCCCTCCCGGGTGAGATACCATTAGAAGCACGGAGAATGACGAGCCTGAAGGTAACGTTATGTGGCGTCGGGACGCATCCCGTTGTATCATCAGCTCCTGTTTCAGTAAGATCGAACACCCACCTTCTTACTTGCTGCATTTGGCGCCCACACTCAGCTCTAAAGAAGTCTCATCATGATAAATGACGGCCTCGCACGAAATCCTATTTGTGGTCAACCAATGTCCCCACTGTTTCCTTAGATGATAGCCCCCGAATTTTGCCGACTCATTCTCGCAGGTTATCATACGCGGATTTTGCTCTGTGACAGGAGCTGGCGAGCCTAAGTGCTCCTCAACTAAACCAGCTTTTCGGCCTTTCTCCCACATTACCGCGAGCGGAAAGAATTATAGAGAACCAATGGCTAGCTGCGGGGTCTTCTGGTCTCGGTACTAATGGGGTTTATGATCAACCCACAAACCACCGAACTGTGACACGATACCAGGTGCGTTGATGACTGTAGAGCCAGTATTCCCTGCGCAATTTACACATGGATAAGTCCCGCAATCCACCCACAAAGTTTTGGTTGGCAAATGCGTACGAGCCAGGGTATATCCCGTGCTCCAGACATCCGGAGACCCTTTTCCACTACGCCCCACTTACGCGTT'?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "millions of others (e.g., one sequence in the entire human genome) can be readily identified as a single band on an agarose DNA gel. Nested Sets of DNA Fragments Reveal Nucleotide Sequences We next consider how nucleotide sequences are determined. We first describe \u201cclassical\u201d methods of DNA sequencing that were used to TitittuetueduNd tien TithutNlNNlNNt NNO TTT Tn enone pT aaa LLL Aton renner ens 0 TT alate LULL \u2014 Th Th - Th Th = UWL Ue Qe VOC UUT TTT TTT TTT TTT T TTT TTT TTT AOD AAUA TANIA AIA DT ADT A DNATA NTA NN ANNA AA NAA AA AAD heat denature HILL, Tht anneal primers elongate with DNA polymerase ONDA ADDR ODUM DORADA A AOD RADON AAA |r and repeat ' ' THUCMNNONNOCTOCONN0y \u00a7\u00ab\u00a9=\u00a9|DOUOOUNOUNUNTONTONNONNONINTOOT anneal primers and elongate AOC Techniques of Molecular Biology 159 FIGURE 7-12 Polymerase chain reac- tion (PCR). In the first step of the PCR, the DNA template is denatured by heating and annealed with synthetic oligonucleotide primers (dark orange and dark green) corre- sponding to the boundaries of the DNA se- quence to be amplified. DNA polymerase is then used to copy the single-stranded template by extension from the primers (light orange and light green). In the next step, DNA is once again denatured, an- nealed with primers, and used as a template for afresh round of DNA synthesis. Note that in this second cycle, the primers can prime synthesis from the newly synthesized DNAs as well as from the original template DNA. When DNA polymerase extends the green- labeled primer that had annealed to new- ly synthesized (orange-labeled) template from the previous round of DNA synthesis (or orange-labeled primer from green- labeled template), the polymerase proceeds all the way to the end of the template and then falls off (in the figure [bottom], the po- lymerases have not yet reached the end of the templates). Thus, in this second cycle, DNAwill have been synthesized that precise- ly spans the DNA sequence to be amplified. Thereafter, further rounds of denaturation, priming, and DNA synthesis (not shown) will generate DNAs that correspond to the sequence interval set by the two primers. This DNA will increase in abundance geo- metrically with each subsequent cycle of the chain reaction. heat and repeat determine the nucleotide sequences of individual genes. We then discuss how this method was automated for the sequencing of entire genomes. Finally,",
+        "cosine_similarity": 0.4991,
+        "entry_id": "mem_0155"
+      },
+      {
+        "rank": 2,
+        "text": "linkage in which the phosphoryl group between the two nucleotides has one sugar esterified to it through a 3\u2019-hydroxyl and a second sugar esterified to it through a 5\u2019-hydroxyl. Phosphodiester linkages create the repeating, sugar\u2014phosphate backbone of the polynucleo- tide chain, which is a regular feature of DNA. In contrast, the order of the bases along the polynucleotide chain is irregular. This irregularity as well as the long length is, as we shall see, the basis for the enormous information content of DNA. The phosphodiester linkages impart an inherent polarity to the DNA chain. This polarity is defined by the asymmetry of the nucleotides and the way they are joined. DNA chains have a free 5\u2019-phosphate or 5\u2019-hydroxyl at one end and a free 3\u2019-phosphate or 3\u2019-hydroxy] at the other end. The con- vention is to write DNA sequences from the 5\u2019 end (on the left) to the 3\u2019 end, generally with a 5\u2019-phosphate and a 3\u2019-hydroxyl. TABLE 4-1 Adenine and Related Compounds Nucleoside Nucleotide 2'-Deoxyadenosine Base Adenine 2'-Deoxyadenosine 5/-Phosphate Structure fe) \u201cO\u2014 P\u2014 OCH? | O. Adenine OH GC H H OH H Molecular weight 135.1 331.2 The Structure of DNA 79 FIGURE 4-2 Formation of nucleotide by removal of water. The numbers of the carbon atoms in 2\u2019-deoxyribose are labeled in red. 80 Chapter 4 adenine NH, ao Co. urine P H \u201d guanine O N NH H \" NH, cytosine NH, pyrimidine H H ; ASN H \u00b0 2, thymine N fe) H,C H H N O FIGURE 4-4 Purines and pyrimidines. The dotted lines indicate the sites of attach- ment of the bases to the sugars. For simplic- ity, hydrogens are omitted from the sugars and bases in subsequent figures, except where pertinent to the illustration. >I o~ 9 H\u2014N CH3 (ee | 7 . Cop \u2014wn , ~ A \u2014\u2014N Ov p~ \\y\u2014\u2014 He O Oo -< xs H \u2014N On HTN Na y FIGURE 4-3 Detailed structure of polynucleotide polmer. The structure shows base pairing between purines (blue) and pyrimidines (yellow), and the phosphodiester linkages of the backbone. (Adapted from Dickerson R.E. 1983. Sci. Am. 249: 94. Illustration, Irving Geis. Image from Irving Geis Collection /Howard Hughes Medical Institution. Not to be reproduced without permission.) Each Base Has Its Preferred Tautomeric Form The bases in DNA are flat, heterocyclic rings, consisting of carbon and nitro- gen atoms. The bases fall into two classes, purines",
+        "cosine_similarity": 0.4846,
+        "entry_id": "mem_0040"
+      },
+      {
+        "rank": 3,
+        "text": "within contig A, whereas the other end aligns with a different contig, contig B. Contigs A and B are now assumed to derive from the same region of the chromosome DNA from a single chromosome (Qs create library of 5-kb inserts sequence both ends of inserts using universal primers 5 5 Se 4 align paired-end sequences Ws ) i) odes) ) _ a ) a \u2014\u2014 \u2014 align with contigs contig A contig B because they share sequences with a common 5-kb fragment. Because most repetitive DNA sequences are less than 2 or 3 kb in length, the \u201cpaired-end\u201d sequences from the 5-kb insert are sufficient to span contigs interrupted by repetitive DNAs. The preceding results usually produce contigs that are <500 kb in length. To obtain long-range sequence data, on the order of several megabases or more, it is necessary to obtain paired-end sequence data from large DNA fragments that are at least 100 kb in length. These can be obtained using a special cloning vector called a BAC (bacterial artificial chromosome) that can accommodate very large inserts, up to hundreds of kilobases of DNA. The principle of how these are used to produce long-range sequence infor- mation is the same as that described for the 5-kb inserts. Primers are used to obtain 600-bp sequencing reads from both ends of the BAC insert. These sequences are then aligned to different contigs, which can then be assigned to the same scaffold by virtue of sharing sequences from a common BAC insert. The use of BACs often permits the assignment of multiple contigs into a single scaffold of several megabases (see Fig. 7-18). The $1000 Human Genome Is within Reach The sequencing of the first two human genomes (one from the National Institutes of Health and the other from a private company) cost more than $300 million. There is now a campaign to use nanotechnology to pro- duce rapid and inexpensive genome sequencing. The goal is to make the technology sufficiently rapid, simple, and inexpensive to permit the sequencing of individual genomes for clinical diagnosis. The first genera- tion of high-throughput, nanotechnology sequencing machines is now available. The 454 Life Sciences sequencing machine generates up to 400 Mb of sequence information in a 4-h \u201crun.\u201d The basic principle is very clever. Small fragments of DNA (genomic, cDNA, etc.) are mixed with small beads. The mixture is sufficiently dilute so that a",
+        "cosine_similarity": 0.4836,
+        "entry_id": "mem_0167"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information relevant to identifying the longest ORF in a given DNA sequence. Therefore, the question cannot be answered based on the given entries.",
+      "final_answer": "D",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses DNA sequencing techniques but does not provide information about identifying ORFs."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry describes the structure of DNA but does not help in identifying ORFs."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry talks about sequencing technologies but does not provide information about identifying ORFs."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information relevant to identifying the longest ORF.",
+          "supporting_span": "The passages provided do not contain specific details about identifying open reading frames (ORFs) in DNA sequences.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The question cannot be answered based on the given entries.",
+          "supporting_span": "Given the lack of relevant information in the provided passages, it is accurate to state that the question cannot be answered using those entries.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "While the reasoning is correct in stating that the provided passages do not offer the necessary information to identify the longest ORF, it does not address the broader context of how such identification could be done outside of the given information.",
+      "revision_attempted": true
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "seqqa_0064",
+    "domain": "SeqQA",
+    "question_text": "What is the AA sequence of the longest ORF in the DNA sequence 'GGATCCTATATCATATCACTGGGGAAATTTCGCCCTCTGGCCCTGTTCCTCGTTCCACTCCTTTGCTATCCCTCGGAGATTGGCGGCCACCGTATCATTCTGCTCAGAACTAGCTAGAACACCCAAGTCTTGAAGGACCGGGGACCATAAATGTGTACTTCTTGGCTCGCGTGGACATGGCAGCCGGCACCAGCGTCTGCTTATACCTCGTCTAACACTACTCCGACTACCAGATAGATAGCTAAGCCAGCGGTTGGTAACGAGAGTGGGGCCTATTGTTTAGGCGCGCCACCAGCTCGTGCCATTACTTTTTAAATTACCTGCCAAAAGTAGCTTCCAGCTAGAAATCTGTAAACGCAGGCTCAGGGTGTCGTAGACGGTAGGTCTTAGCCAAGTAGCCTCCCGACATAGATGTCACGCTCTGACACCTGTAGCGGTTGACTTCGCTATCATCGCTCATCTGACTACTTAAGGCAGGGATTCGCGATCAGGGGCCATATTCAAACGATATCATATGGGTTTTGAGTACAATACAGCCACCGTAGTCGCAATGATGCCCCATGCTCTGTCCGGATTTGCGTATCGATGAGATGCTACGACTCTGTGATAACGGACGCGTGGTTCAAAAGTTAGAGTCACCTGACATAACTTGATTGCTCACTGTGCCTCATGTAGATATTGGATCGAAGCCACAGTAGCCCTCACGACCACGGCGCTACCTGAAATGCCCGCTTTGCTGTTTAACGGCGACTATCCCCAGCCTCCCTCATAATATGTACAATGCACGGGTAATTGACCAGCTAGTGACCCAGTGCAGCCAGGACAACTGCCGAACCTCTGTGGCATCAATGCCAGTCACCACCAGATTTTATATCACCATACAGCGGCGGATTTGGCAGCTGAATGCTGATATGCGGGTCGATGAGATGCCTCATTTTAGCATGTGTGGTAACTCAATAAACCCCGCTTACTTGGTTAACTTTTATTTAAAGACACGCCGTAACCTGTGCTTACGAAGCTCGGTTAGAGGCTTGGAAAGGCGTACTCATATGTGGAATGGTTCGTATATTAGCCCGTTGACACGTTGCAATCGTCCTGCGTCTGCAAGCATTGATTTATGCACCTTCCAACCATACAGCGCTTCAAAAGCACAGGAAGCCACGGATCGTCACCCACTGTGAACTGGAAAGATTCAGGCCTCGGCTGAGTTACCTGATCGTCCAACGCAACTGGAGAAGAGTGTCTGATTTCATCAAGGTACGACCT'?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "millions of others (e.g., one sequence in the entire human genome) can be readily identified as a single band on an agarose DNA gel. Nested Sets of DNA Fragments Reveal Nucleotide Sequences We next consider how nucleotide sequences are determined. We first describe \u201cclassical\u201d methods of DNA sequencing that were used to TitittuetueduNd tien TithutNlNNlNNt NNO TTT Tn enone pT aaa LLL Aton renner ens 0 TT alate LULL \u2014 Th Th - Th Th = UWL Ue Qe VOC UUT TTT TTT TTT TTT T TTT TTT TTT AOD AAUA TANIA AIA DT ADT A DNATA NTA NN ANNA AA NAA AA AAD heat denature HILL, Tht anneal primers elongate with DNA polymerase ONDA ADDR ODUM DORADA A AOD RADON AAA |r and repeat ' ' THUCMNNONNOCTOCONN0y \u00a7\u00ab\u00a9=\u00a9|DOUOOUNOUNUNTONTONNONNONINTOOT anneal primers and elongate AOC Techniques of Molecular Biology 159 FIGURE 7-12 Polymerase chain reac- tion (PCR). In the first step of the PCR, the DNA template is denatured by heating and annealed with synthetic oligonucleotide primers (dark orange and dark green) corre- sponding to the boundaries of the DNA se- quence to be amplified. DNA polymerase is then used to copy the single-stranded template by extension from the primers (light orange and light green). In the next step, DNA is once again denatured, an- nealed with primers, and used as a template for afresh round of DNA synthesis. Note that in this second cycle, the primers can prime synthesis from the newly synthesized DNAs as well as from the original template DNA. When DNA polymerase extends the green- labeled primer that had annealed to new- ly synthesized (orange-labeled) template from the previous round of DNA synthesis (or orange-labeled primer from green- labeled template), the polymerase proceeds all the way to the end of the template and then falls off (in the figure [bottom], the po- lymerases have not yet reached the end of the templates). Thus, in this second cycle, DNAwill have been synthesized that precise- ly spans the DNA sequence to be amplified. Thereafter, further rounds of denaturation, priming, and DNA synthesis (not shown) will generate DNAs that correspond to the sequence interval set by the two primers. This DNA will increase in abundance geo- metrically with each subsequent cycle of the chain reaction. heat and repeat determine the nucleotide sequences of individual genes. We then discuss how this method was automated for the sequencing of entire genomes. Finally,",
+        "cosine_similarity": 0.4991,
+        "entry_id": "mem_0155"
+      },
+      {
+        "rank": 2,
+        "text": "linkage in which the phosphoryl group between the two nucleotides has one sugar esterified to it through a 3\u2019-hydroxyl and a second sugar esterified to it through a 5\u2019-hydroxyl. Phosphodiester linkages create the repeating, sugar\u2014phosphate backbone of the polynucleo- tide chain, which is a regular feature of DNA. In contrast, the order of the bases along the polynucleotide chain is irregular. This irregularity as well as the long length is, as we shall see, the basis for the enormous information content of DNA. The phosphodiester linkages impart an inherent polarity to the DNA chain. This polarity is defined by the asymmetry of the nucleotides and the way they are joined. DNA chains have a free 5\u2019-phosphate or 5\u2019-hydroxyl at one end and a free 3\u2019-phosphate or 3\u2019-hydroxy] at the other end. The con- vention is to write DNA sequences from the 5\u2019 end (on the left) to the 3\u2019 end, generally with a 5\u2019-phosphate and a 3\u2019-hydroxyl. TABLE 4-1 Adenine and Related Compounds Nucleoside Nucleotide 2'-Deoxyadenosine Base Adenine 2'-Deoxyadenosine 5/-Phosphate Structure fe) \u201cO\u2014 P\u2014 OCH? | O. Adenine OH GC H H OH H Molecular weight 135.1 331.2 The Structure of DNA 79 FIGURE 4-2 Formation of nucleotide by removal of water. The numbers of the carbon atoms in 2\u2019-deoxyribose are labeled in red. 80 Chapter 4 adenine NH, ao Co. urine P H \u201d guanine O N NH H \" NH, cytosine NH, pyrimidine H H ; ASN H \u00b0 2, thymine N fe) H,C H H N O FIGURE 4-4 Purines and pyrimidines. The dotted lines indicate the sites of attach- ment of the bases to the sugars. For simplic- ity, hydrogens are omitted from the sugars and bases in subsequent figures, except where pertinent to the illustration. >I o~ 9 H\u2014N CH3 (ee | 7 . Cop \u2014wn , ~ A \u2014\u2014N Ov p~ \\y\u2014\u2014 He O Oo -< xs H \u2014N On HTN Na y FIGURE 4-3 Detailed structure of polynucleotide polmer. The structure shows base pairing between purines (blue) and pyrimidines (yellow), and the phosphodiester linkages of the backbone. (Adapted from Dickerson R.E. 1983. Sci. Am. 249: 94. Illustration, Irving Geis. Image from Irving Geis Collection /Howard Hughes Medical Institution. Not to be reproduced without permission.) Each Base Has Its Preferred Tautomeric Form The bases in DNA are flat, heterocyclic rings, consisting of carbon and nitro- gen atoms. The bases fall into two classes, purines",
+        "cosine_similarity": 0.4846,
+        "entry_id": "mem_0040"
+      },
+      {
+        "rank": 3,
+        "text": "within contig A, whereas the other end aligns with a different contig, contig B. Contigs A and B are now assumed to derive from the same region of the chromosome DNA from a single chromosome (Qs create library of 5-kb inserts sequence both ends of inserts using universal primers 5 5 Se 4 align paired-end sequences Ws ) i) odes) ) _ a ) a \u2014\u2014 \u2014 align with contigs contig A contig B because they share sequences with a common 5-kb fragment. Because most repetitive DNA sequences are less than 2 or 3 kb in length, the \u201cpaired-end\u201d sequences from the 5-kb insert are sufficient to span contigs interrupted by repetitive DNAs. The preceding results usually produce contigs that are <500 kb in length. To obtain long-range sequence data, on the order of several megabases or more, it is necessary to obtain paired-end sequence data from large DNA fragments that are at least 100 kb in length. These can be obtained using a special cloning vector called a BAC (bacterial artificial chromosome) that can accommodate very large inserts, up to hundreds of kilobases of DNA. The principle of how these are used to produce long-range sequence infor- mation is the same as that described for the 5-kb inserts. Primers are used to obtain 600-bp sequencing reads from both ends of the BAC insert. These sequences are then aligned to different contigs, which can then be assigned to the same scaffold by virtue of sharing sequences from a common BAC insert. The use of BACs often permits the assignment of multiple contigs into a single scaffold of several megabases (see Fig. 7-18). The $1000 Human Genome Is within Reach The sequencing of the first two human genomes (one from the National Institutes of Health and the other from a private company) cost more than $300 million. There is now a campaign to use nanotechnology to pro- duce rapid and inexpensive genome sequencing. The goal is to make the technology sufficiently rapid, simple, and inexpensive to permit the sequencing of individual genomes for clinical diagnosis. The first genera- tion of high-throughput, nanotechnology sequencing machines is now available. The 454 Life Sciences sequencing machine generates up to 400 Mb of sequence information in a 4-h \u201crun.\u201d The basic principle is very clever. Small fragments of DNA (genomic, cDNA, etc.) are mixed with small beads. The mixture is sufficiently dilute so that a",
+        "cosine_similarity": 0.4836,
+        "entry_id": "mem_0167"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information about the longest open reading frame (ORF) or its amino acid (AA) sequence for the given DNA sequence. Therefore, it's impossible to determine the correct answer based solely on the provided entries.",
+      "final_answer": "D",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses DNA sequencing techniques but does not provide information about the longest ORF or its AA sequence."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry describes the structure of DNA but does not provide information about the longest ORF or its AA sequence."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry discusses methods for sequencing large DNA fragments but does not provide information about the longest ORF or its AA sequence."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information about the longest ORF.",
+          "supporting_span": "None of the optional retrieved passages contain specific information about ORFs or their AA sequences for the given DNA sequence.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "It is impossible to determine the correct answer based solely on the provided entries.",
+          "supporting_span": "The passages focus on DNA structure, sequencing techniques, and genome assembly, but do not provide specific details about the given DNA sequence's ORF.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning correctly identifies the lack of relevant information in the provided passages to determine the longest ORF and its AA sequence.",
+      "revision_attempted": true
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "seqqa_0070",
+    "domain": "SeqQA",
+    "question_text": "What is the AA sequence of the longest ORF in the DNA sequence 'TCGCATGAATTGGATGGGCGTTCAGTATCGGGTCGAGCAGCATAGCTAGGATTTATTTAGAAATTCACACCATACTGGAGGAAATTTATCCCGTCGGGGGTACTCATGCTAGGGGTCTTCTTCCCGGATACGCCACGTTCCATGGCTGAGGGACAAACGTCTTGAACCGGTTAGATGCAATAAAGCTTATACGTAGTAACCCTTGTCTAACCAAGTTTGCGTGGGTATTCGCCACGCCAAGTGCCCCGTCCACACGATTAGGTGTTAAAGTCGACTAAACCCATTAACTTAATTCCCCGGAGTCTCGACGCCCTGCCTGGGTCAAGCGTGATACGGGAAGGAATTGCCCAACATGTTGAGGTGCGTTGTTGCAATACGAGGGTAGTAACTTATTAATCTTCAGGAGAGACCACGCGGACCACAAACACCCGACTGTTCGGGGGAGGGTCCCGATCGGTAACATTTCGTCCCTCTATACCTGTAATGCCGAAGAATTTGGTTGGCCTGGATCTGGCAAAGGCCCATGTTACTTACTGGAAAGAATTTAATCTTGGTTTCAACCGCACCCTACCTTTATCGTAGGTACACTTTCCGTTGGAGGCACTACTCAACGAGGCAGCAGTCGCGAAGGCATGTCATGGCGAACAACCAATAGCGATGTACGGTAGCTCGTCTCGACATCCTTTAAGTGTTGGTCGACCTACAATGGCACATTTACCTGTACCTACGTAAGCCCGAGTCTCACCGAACCAACTGATCACATGGTCTTGCACGGATGCTAGTTATGCCTTATCCCAGCCCGTGCGTTAACCAGTGTATCTTTATGTCTTCGCTGAAGAACCTTGAGGCGCCATACATGGATAGGTACCAGAGTATCAACATTCTTCTAGCAGCCCCTTGCCCAAGTAA'?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "millions of others (e.g., one sequence in the entire human genome) can be readily identified as a single band on an agarose DNA gel. Nested Sets of DNA Fragments Reveal Nucleotide Sequences We next consider how nucleotide sequences are determined. We first describe \u201cclassical\u201d methods of DNA sequencing that were used to TitittuetueduNd tien TithutNlNNlNNt NNO TTT Tn enone pT aaa LLL Aton renner ens 0 TT alate LULL \u2014 Th Th - Th Th = UWL Ue Qe VOC UUT TTT TTT TTT TTT T TTT TTT TTT AOD AAUA TANIA AIA DT ADT A DNATA NTA NN ANNA AA NAA AA AAD heat denature HILL, Tht anneal primers elongate with DNA polymerase ONDA ADDR ODUM DORADA A AOD RADON AAA |r and repeat ' ' THUCMNNONNOCTOCONN0y \u00a7\u00ab\u00a9=\u00a9|DOUOOUNOUNUNTONTONNONNONINTOOT anneal primers and elongate AOC Techniques of Molecular Biology 159 FIGURE 7-12 Polymerase chain reac- tion (PCR). In the first step of the PCR, the DNA template is denatured by heating and annealed with synthetic oligonucleotide primers (dark orange and dark green) corre- sponding to the boundaries of the DNA se- quence to be amplified. DNA polymerase is then used to copy the single-stranded template by extension from the primers (light orange and light green). In the next step, DNA is once again denatured, an- nealed with primers, and used as a template for afresh round of DNA synthesis. Note that in this second cycle, the primers can prime synthesis from the newly synthesized DNAs as well as from the original template DNA. When DNA polymerase extends the green- labeled primer that had annealed to new- ly synthesized (orange-labeled) template from the previous round of DNA synthesis (or orange-labeled primer from green- labeled template), the polymerase proceeds all the way to the end of the template and then falls off (in the figure [bottom], the po- lymerases have not yet reached the end of the templates). Thus, in this second cycle, DNAwill have been synthesized that precise- ly spans the DNA sequence to be amplified. Thereafter, further rounds of denaturation, priming, and DNA synthesis (not shown) will generate DNAs that correspond to the sequence interval set by the two primers. This DNA will increase in abundance geo- metrically with each subsequent cycle of the chain reaction. heat and repeat determine the nucleotide sequences of individual genes. We then discuss how this method was automated for the sequencing of entire genomes. Finally,",
+        "cosine_similarity": 0.4991,
+        "entry_id": "mem_0155"
+      },
+      {
+        "rank": 2,
+        "text": "linkage in which the phosphoryl group between the two nucleotides has one sugar esterified to it through a 3\u2019-hydroxyl and a second sugar esterified to it through a 5\u2019-hydroxyl. Phosphodiester linkages create the repeating, sugar\u2014phosphate backbone of the polynucleo- tide chain, which is a regular feature of DNA. In contrast, the order of the bases along the polynucleotide chain is irregular. This irregularity as well as the long length is, as we shall see, the basis for the enormous information content of DNA. The phosphodiester linkages impart an inherent polarity to the DNA chain. This polarity is defined by the asymmetry of the nucleotides and the way they are joined. DNA chains have a free 5\u2019-phosphate or 5\u2019-hydroxyl at one end and a free 3\u2019-phosphate or 3\u2019-hydroxy] at the other end. The con- vention is to write DNA sequences from the 5\u2019 end (on the left) to the 3\u2019 end, generally with a 5\u2019-phosphate and a 3\u2019-hydroxyl. TABLE 4-1 Adenine and Related Compounds Nucleoside Nucleotide 2'-Deoxyadenosine Base Adenine 2'-Deoxyadenosine 5/-Phosphate Structure fe) \u201cO\u2014 P\u2014 OCH? | O. Adenine OH GC H H OH H Molecular weight 135.1 331.2 The Structure of DNA 79 FIGURE 4-2 Formation of nucleotide by removal of water. The numbers of the carbon atoms in 2\u2019-deoxyribose are labeled in red. 80 Chapter 4 adenine NH, ao Co. urine P H \u201d guanine O N NH H \" NH, cytosine NH, pyrimidine H H ; ASN H \u00b0 2, thymine N fe) H,C H H N O FIGURE 4-4 Purines and pyrimidines. The dotted lines indicate the sites of attach- ment of the bases to the sugars. For simplic- ity, hydrogens are omitted from the sugars and bases in subsequent figures, except where pertinent to the illustration. >I o~ 9 H\u2014N CH3 (ee | 7 . Cop \u2014wn , ~ A \u2014\u2014N Ov p~ \\y\u2014\u2014 He O Oo -< xs H \u2014N On HTN Na y FIGURE 4-3 Detailed structure of polynucleotide polmer. The structure shows base pairing between purines (blue) and pyrimidines (yellow), and the phosphodiester linkages of the backbone. (Adapted from Dickerson R.E. 1983. Sci. Am. 249: 94. Illustration, Irving Geis. Image from Irving Geis Collection /Howard Hughes Medical Institution. Not to be reproduced without permission.) Each Base Has Its Preferred Tautomeric Form The bases in DNA are flat, heterocyclic rings, consisting of carbon and nitro- gen atoms. The bases fall into two classes, purines",
+        "cosine_similarity": 0.4846,
+        "entry_id": "mem_0040"
+      },
+      {
+        "rank": 3,
+        "text": "within contig A, whereas the other end aligns with a different contig, contig B. Contigs A and B are now assumed to derive from the same region of the chromosome DNA from a single chromosome (Qs create library of 5-kb inserts sequence both ends of inserts using universal primers 5 5 Se 4 align paired-end sequences Ws ) i) odes) ) _ a ) a \u2014\u2014 \u2014 align with contigs contig A contig B because they share sequences with a common 5-kb fragment. Because most repetitive DNA sequences are less than 2 or 3 kb in length, the \u201cpaired-end\u201d sequences from the 5-kb insert are sufficient to span contigs interrupted by repetitive DNAs. The preceding results usually produce contigs that are <500 kb in length. To obtain long-range sequence data, on the order of several megabases or more, it is necessary to obtain paired-end sequence data from large DNA fragments that are at least 100 kb in length. These can be obtained using a special cloning vector called a BAC (bacterial artificial chromosome) that can accommodate very large inserts, up to hundreds of kilobases of DNA. The principle of how these are used to produce long-range sequence infor- mation is the same as that described for the 5-kb inserts. Primers are used to obtain 600-bp sequencing reads from both ends of the BAC insert. These sequences are then aligned to different contigs, which can then be assigned to the same scaffold by virtue of sharing sequences from a common BAC insert. The use of BACs often permits the assignment of multiple contigs into a single scaffold of several megabases (see Fig. 7-18). The $1000 Human Genome Is within Reach The sequencing of the first two human genomes (one from the National Institutes of Health and the other from a private company) cost more than $300 million. There is now a campaign to use nanotechnology to pro- duce rapid and inexpensive genome sequencing. The goal is to make the technology sufficiently rapid, simple, and inexpensive to permit the sequencing of individual genomes for clinical diagnosis. The first genera- tion of high-throughput, nanotechnology sequencing machines is now available. The 454 Life Sciences sequencing machine generates up to 400 Mb of sequence information in a 4-h \u201crun.\u201d The basic principle is very clever. Small fragments of DNA (genomic, cDNA, etc.) are mixed with small beads. The mixture is sufficiently dilute so that a",
+        "cosine_similarity": 0.4836,
+        "entry_id": "mem_0167"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information about identifying the longest open reading frame (ORF) in the given DNA sequence. Therefore, it is impossible to determine the correct answer based solely on the provided entries.",
+      "final_answer": "D",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses DNA sequencing techniques but does not provide information about the longest ORF in the given DNA sequence."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry describes the structure of DNA but does not provide information about the longest ORF in the given DNA sequence."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry discusses methods for sequencing large DNA fragments but does not provide information about the longest ORF in the given DNA sequence."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information about identifying the longest ORF.",
+          "supporting_span": "The passages do not mention ORFs or methods to identify them.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "It is impossible to determine the correct answer based solely on the provided entries.",
+          "supporting_span": "The passages focus on DNA structure and sequencing techniques, not on ORF identification.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The candidate's reasoning is correct given the lack of relevant information in the provided passages. However, the question itself requires specific bioinformatics tools or knowledge not covered in the optional passages.",
+      "revision_attempted": true
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "seqqa_0075",
+    "domain": "SeqQA",
+    "question_text": "What is the AA sequence of the longest ORF in the DNA sequence 'TGCCCTTACAGATCCTTAATCTAAGGGTAATATTGTACATCGCCGAGAGATCGTGGGGTACCATGGGCAACTTGCCATCTATGACTAGAGTCCGAATTTCAGGGGAGATACGCGGGACTTGAACCCTGCACGTACCGCAAGGTATATATTACTCATTCCGACACTGTCAGGCAGGCTGGTGCGGGCTATACCTCTACGCACTTGCTTTCGGTGACTTTGCAATTGAAAGAGCGAATCTATTGCGACTTTACTTGCTCCGTGTGGGGTCAGCGGAAAAAGGCACCGGAATCGTTTCTGTATGTCTCTGACGAAAGTCTCGCGTTATTAAATTTTCGGATGGCACGTAGACATAATTGCCTGGATAGTGCCAACTGGTCCCTGGTCGAAATTAGCAAATATCTAGGCGGAACCCCACGTAAAACGCGCTATCCGATTATTAATCTCTCAGTGATCCTATCGAACGACCACGCAATGACGACGTAGATCGGGTGGGTAAGTCGGAGGTTCGTGTGAGGCGCCTGGTGCCCACTAGGATACAGCGTCGCCAGATGTTATGTAGATTCCCGTGATATTCTATGATTTTTCGAAACACGTGAGTACTGATGGAGAGCGGATCAGCGACACTAGCCATTACATACCAAACATAGCGGTAGCTATACATACTTTACGTGCTTAATGGATCGGAAGAGGAAGGTTTGTATGACCATACACAATATGTGCTAAGAACACCTCGTCTACGCGACCAACCCGTCCGATGATGCTTTCTCACCTCCGATAGACCTTGGTTAGCTGAGTGGTACCGGAACATCCTTCTACGTAATTGCTTGATGTGGTGAATGACAGGGCCTTTAGTATCGGCGTCCTGTGGGACCCCAAGTGGGAGGACCGGTCCTGCAAATACGATTAGGCCAAATCCGGTACGAAGTGATTCACCGACGTGTGCTTGTTAAACCGGGGTATGTATAACGTTGT'?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "millions of others (e.g., one sequence in the entire human genome) can be readily identified as a single band on an agarose DNA gel. Nested Sets of DNA Fragments Reveal Nucleotide Sequences We next consider how nucleotide sequences are determined. We first describe \u201cclassical\u201d methods of DNA sequencing that were used to TitittuetueduNd tien TithutNlNNlNNt NNO TTT Tn enone pT aaa LLL Aton renner ens 0 TT alate LULL \u2014 Th Th - Th Th = UWL Ue Qe VOC UUT TTT TTT TTT TTT T TTT TTT TTT AOD AAUA TANIA AIA DT ADT A DNATA NTA NN ANNA AA NAA AA AAD heat denature HILL, Tht anneal primers elongate with DNA polymerase ONDA ADDR ODUM DORADA A AOD RADON AAA |r and repeat ' ' THUCMNNONNOCTOCONN0y \u00a7\u00ab\u00a9=\u00a9|DOUOOUNOUNUNTONTONNONNONINTOOT anneal primers and elongate AOC Techniques of Molecular Biology 159 FIGURE 7-12 Polymerase chain reac- tion (PCR). In the first step of the PCR, the DNA template is denatured by heating and annealed with synthetic oligonucleotide primers (dark orange and dark green) corre- sponding to the boundaries of the DNA se- quence to be amplified. DNA polymerase is then used to copy the single-stranded template by extension from the primers (light orange and light green). In the next step, DNA is once again denatured, an- nealed with primers, and used as a template for afresh round of DNA synthesis. Note that in this second cycle, the primers can prime synthesis from the newly synthesized DNAs as well as from the original template DNA. When DNA polymerase extends the green- labeled primer that had annealed to new- ly synthesized (orange-labeled) template from the previous round of DNA synthesis (or orange-labeled primer from green- labeled template), the polymerase proceeds all the way to the end of the template and then falls off (in the figure [bottom], the po- lymerases have not yet reached the end of the templates). Thus, in this second cycle, DNAwill have been synthesized that precise- ly spans the DNA sequence to be amplified. Thereafter, further rounds of denaturation, priming, and DNA synthesis (not shown) will generate DNAs that correspond to the sequence interval set by the two primers. This DNA will increase in abundance geo- metrically with each subsequent cycle of the chain reaction. heat and repeat determine the nucleotide sequences of individual genes. We then discuss how this method was automated for the sequencing of entire genomes. Finally,",
+        "cosine_similarity": 0.4991,
+        "entry_id": "mem_0155"
+      },
+      {
+        "rank": 2,
+        "text": "linkage in which the phosphoryl group between the two nucleotides has one sugar esterified to it through a 3\u2019-hydroxyl and a second sugar esterified to it through a 5\u2019-hydroxyl. Phosphodiester linkages create the repeating, sugar\u2014phosphate backbone of the polynucleo- tide chain, which is a regular feature of DNA. In contrast, the order of the bases along the polynucleotide chain is irregular. This irregularity as well as the long length is, as we shall see, the basis for the enormous information content of DNA. The phosphodiester linkages impart an inherent polarity to the DNA chain. This polarity is defined by the asymmetry of the nucleotides and the way they are joined. DNA chains have a free 5\u2019-phosphate or 5\u2019-hydroxyl at one end and a free 3\u2019-phosphate or 3\u2019-hydroxy] at the other end. The con- vention is to write DNA sequences from the 5\u2019 end (on the left) to the 3\u2019 end, generally with a 5\u2019-phosphate and a 3\u2019-hydroxyl. TABLE 4-1 Adenine and Related Compounds Nucleoside Nucleotide 2'-Deoxyadenosine Base Adenine 2'-Deoxyadenosine 5/-Phosphate Structure fe) \u201cO\u2014 P\u2014 OCH? | O. Adenine OH GC H H OH H Molecular weight 135.1 331.2 The Structure of DNA 79 FIGURE 4-2 Formation of nucleotide by removal of water. The numbers of the carbon atoms in 2\u2019-deoxyribose are labeled in red. 80 Chapter 4 adenine NH, ao Co. urine P H \u201d guanine O N NH H \" NH, cytosine NH, pyrimidine H H ; ASN H \u00b0 2, thymine N fe) H,C H H N O FIGURE 4-4 Purines and pyrimidines. The dotted lines indicate the sites of attach- ment of the bases to the sugars. For simplic- ity, hydrogens are omitted from the sugars and bases in subsequent figures, except where pertinent to the illustration. >I o~ 9 H\u2014N CH3 (ee | 7 . Cop \u2014wn , ~ A \u2014\u2014N Ov p~ \\y\u2014\u2014 He O Oo -< xs H \u2014N On HTN Na y FIGURE 4-3 Detailed structure of polynucleotide polmer. The structure shows base pairing between purines (blue) and pyrimidines (yellow), and the phosphodiester linkages of the backbone. (Adapted from Dickerson R.E. 1983. Sci. Am. 249: 94. Illustration, Irving Geis. Image from Irving Geis Collection /Howard Hughes Medical Institution. Not to be reproduced without permission.) Each Base Has Its Preferred Tautomeric Form The bases in DNA are flat, heterocyclic rings, consisting of carbon and nitro- gen atoms. The bases fall into two classes, purines",
+        "cosine_similarity": 0.4846,
+        "entry_id": "mem_0040"
+      },
+      {
+        "rank": 3,
+        "text": "within contig A, whereas the other end aligns with a different contig, contig B. Contigs A and B are now assumed to derive from the same region of the chromosome DNA from a single chromosome (Qs create library of 5-kb inserts sequence both ends of inserts using universal primers 5 5 Se 4 align paired-end sequences Ws ) i) odes) ) _ a ) a \u2014\u2014 \u2014 align with contigs contig A contig B because they share sequences with a common 5-kb fragment. Because most repetitive DNA sequences are less than 2 or 3 kb in length, the \u201cpaired-end\u201d sequences from the 5-kb insert are sufficient to span contigs interrupted by repetitive DNAs. The preceding results usually produce contigs that are <500 kb in length. To obtain long-range sequence data, on the order of several megabases or more, it is necessary to obtain paired-end sequence data from large DNA fragments that are at least 100 kb in length. These can be obtained using a special cloning vector called a BAC (bacterial artificial chromosome) that can accommodate very large inserts, up to hundreds of kilobases of DNA. The principle of how these are used to produce long-range sequence infor- mation is the same as that described for the 5-kb inserts. Primers are used to obtain 600-bp sequencing reads from both ends of the BAC insert. These sequences are then aligned to different contigs, which can then be assigned to the same scaffold by virtue of sharing sequences from a common BAC insert. The use of BACs often permits the assignment of multiple contigs into a single scaffold of several megabases (see Fig. 7-18). The $1000 Human Genome Is within Reach The sequencing of the first two human genomes (one from the National Institutes of Health and the other from a private company) cost more than $300 million. There is now a campaign to use nanotechnology to pro- duce rapid and inexpensive genome sequencing. The goal is to make the technology sufficiently rapid, simple, and inexpensive to permit the sequencing of individual genomes for clinical diagnosis. The first genera- tion of high-throughput, nanotechnology sequencing machines is now available. The 454 Life Sciences sequencing machine generates up to 400 Mb of sequence information in a 4-h \u201crun.\u201d The basic principle is very clever. Small fragments of DNA (genomic, cDNA, etc.) are mixed with small beads. The mixture is sufficiently dilute so that a",
+        "cosine_similarity": 0.4836,
+        "entry_id": "mem_0167"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information about identifying the longest open reading frame (ORF) in the given DNA sequence. Therefore, the correct answer cannot be determined from the given entries.",
+      "final_answer": "D",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses DNA sequencing techniques but does not provide information about the longest ORF in the given DNA sequence."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry describes the structure of DNA but does not provide information about the longest ORF in the given DNA sequence."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry discusses methods for sequencing large DNA fragments but does not provide information about the longest ORF in the given DNA sequence."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information about identifying the longest ORF.",
+          "supporting_span": "The passages do not mention ORFs or methods to identify them.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The correct answer cannot be determined from the given entries.",
+          "supporting_span": "The passages focus on DNA structure and sequencing techniques, not on identifying ORFs.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning correctly identifies that the provided passages do not contain the necessary information to determine the longest ORF in the given DNA sequence.",
+      "revision_attempted": true
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "seqqa_0076",
+    "domain": "SeqQA",
+    "question_text": "What is the AA sequence of the longest ORF in the DNA sequence 'TGCTTAAGAAGTCTCGAAAAGCACGAGTAGTGCGTTACACTGGATATACGAGTCTTTGATAGCAAGGATACGAACGCCATGTGCATATATGTGATCCCGGGCAAAACCGAGTCGGTAGGATATTCTATGGTACTAAATCACAGTTCCTTTGGCTCTTTCGTAAAGATACGTCGAGACCTCGAGCCATGGGTATCAGAAGCGACGCCATATTACGCTGCCCTTTGATGATGAGCTCGAGCTTAACGGGTCGGCTGGTCGAGAGAAGGGCGGTTTCGTAGGCGTATAGATTTATCAGTAGCCGCGGACAAATGGGACACCTCGCGTAACAGAAATCCGTCGAGTCTGGCGGCCATTATCGGGGGTTGCCGCCACTGCCCGCCCATACGTGAAATTCCCTGTTTCACAGTTAAACAGTAATCATACATGTCAACATGATGGTTTCATTTCTGCCATGGACGTGCTCAATCTAATGATGATTGATATCACATTGAGTGTGCGTTTGCTAGTCAAGTTTTCGGAGCCTTTCACGCCGATCCTGTTGATCATTTCGGTGTTAGATTCCCCGTTTCGACCCTATTACGAGATTACACATATCCTCATGCCAATGCTGCCTATCAGTTGTTGCGTAGAGCATCAATCTGGTGGAAGCTGCAGCCGTGAATCGGGCGGTCTTTCGTTAAGGACCCTGCTTATTGATTGGGGGGAAAAACAAGGCGCGATGGACGTATTATACGACTTGATCAATAATCGTCGAATTTCGCCACGTTGGTATCCAAGCAATCGATTTGCCGTTTTGTGCTTAATTCGTACGTCTCCCAAGCAATTCAATGGTTGGTTGACGTTCTTAGATTCATCACTTGCCCGCTGCTAGCATGTAGGTAGAATAGCTTAGTCCCTAGATTAGTTTCTATTTGAGCCGAGAGACAGATAGGCACTCGACTAGGCTACTATTGCTCTTTGCACCAGCGCTGGGTGTATCGCGGACAGCGTTGGCAATCGACTTACAGGGAAACAAAAGACTTGAGGGCACATGGGCAGGCACACATGCGGGGACTAAAGTCGCCATTAGGCCGG'?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "millions of others (e.g., one sequence in the entire human genome) can be readily identified as a single band on an agarose DNA gel. Nested Sets of DNA Fragments Reveal Nucleotide Sequences We next consider how nucleotide sequences are determined. We first describe \u201cclassical\u201d methods of DNA sequencing that were used to TitittuetueduNd tien TithutNlNNlNNt NNO TTT Tn enone pT aaa LLL Aton renner ens 0 TT alate LULL \u2014 Th Th - Th Th = UWL Ue Qe VOC UUT TTT TTT TTT TTT T TTT TTT TTT AOD AAUA TANIA AIA DT ADT A DNATA NTA NN ANNA AA NAA AA AAD heat denature HILL, Tht anneal primers elongate with DNA polymerase ONDA ADDR ODUM DORADA A AOD RADON AAA |r and repeat ' ' THUCMNNONNOCTOCONN0y \u00a7\u00ab\u00a9=\u00a9|DOUOOUNOUNUNTONTONNONNONINTOOT anneal primers and elongate AOC Techniques of Molecular Biology 159 FIGURE 7-12 Polymerase chain reac- tion (PCR). In the first step of the PCR, the DNA template is denatured by heating and annealed with synthetic oligonucleotide primers (dark orange and dark green) corre- sponding to the boundaries of the DNA se- quence to be amplified. DNA polymerase is then used to copy the single-stranded template by extension from the primers (light orange and light green). In the next step, DNA is once again denatured, an- nealed with primers, and used as a template for afresh round of DNA synthesis. Note that in this second cycle, the primers can prime synthesis from the newly synthesized DNAs as well as from the original template DNA. When DNA polymerase extends the green- labeled primer that had annealed to new- ly synthesized (orange-labeled) template from the previous round of DNA synthesis (or orange-labeled primer from green- labeled template), the polymerase proceeds all the way to the end of the template and then falls off (in the figure [bottom], the po- lymerases have not yet reached the end of the templates). Thus, in this second cycle, DNAwill have been synthesized that precise- ly spans the DNA sequence to be amplified. Thereafter, further rounds of denaturation, priming, and DNA synthesis (not shown) will generate DNAs that correspond to the sequence interval set by the two primers. This DNA will increase in abundance geo- metrically with each subsequent cycle of the chain reaction. heat and repeat determine the nucleotide sequences of individual genes. We then discuss how this method was automated for the sequencing of entire genomes. Finally,",
+        "cosine_similarity": 0.4991,
+        "entry_id": "mem_0155"
+      },
+      {
+        "rank": 2,
+        "text": "linkage in which the phosphoryl group between the two nucleotides has one sugar esterified to it through a 3\u2019-hydroxyl and a second sugar esterified to it through a 5\u2019-hydroxyl. Phosphodiester linkages create the repeating, sugar\u2014phosphate backbone of the polynucleo- tide chain, which is a regular feature of DNA. In contrast, the order of the bases along the polynucleotide chain is irregular. This irregularity as well as the long length is, as we shall see, the basis for the enormous information content of DNA. The phosphodiester linkages impart an inherent polarity to the DNA chain. This polarity is defined by the asymmetry of the nucleotides and the way they are joined. DNA chains have a free 5\u2019-phosphate or 5\u2019-hydroxyl at one end and a free 3\u2019-phosphate or 3\u2019-hydroxy] at the other end. The con- vention is to write DNA sequences from the 5\u2019 end (on the left) to the 3\u2019 end, generally with a 5\u2019-phosphate and a 3\u2019-hydroxyl. TABLE 4-1 Adenine and Related Compounds Nucleoside Nucleotide 2'-Deoxyadenosine Base Adenine 2'-Deoxyadenosine 5/-Phosphate Structure fe) \u201cO\u2014 P\u2014 OCH? | O. Adenine OH GC H H OH H Molecular weight 135.1 331.2 The Structure of DNA 79 FIGURE 4-2 Formation of nucleotide by removal of water. The numbers of the carbon atoms in 2\u2019-deoxyribose are labeled in red. 80 Chapter 4 adenine NH, ao Co. urine P H \u201d guanine O N NH H \" NH, cytosine NH, pyrimidine H H ; ASN H \u00b0 2, thymine N fe) H,C H H N O FIGURE 4-4 Purines and pyrimidines. The dotted lines indicate the sites of attach- ment of the bases to the sugars. For simplic- ity, hydrogens are omitted from the sugars and bases in subsequent figures, except where pertinent to the illustration. >I o~ 9 H\u2014N CH3 (ee | 7 . Cop \u2014wn , ~ A \u2014\u2014N Ov p~ \\y\u2014\u2014 He O Oo -< xs H \u2014N On HTN Na y FIGURE 4-3 Detailed structure of polynucleotide polmer. The structure shows base pairing between purines (blue) and pyrimidines (yellow), and the phosphodiester linkages of the backbone. (Adapted from Dickerson R.E. 1983. Sci. Am. 249: 94. Illustration, Irving Geis. Image from Irving Geis Collection /Howard Hughes Medical Institution. Not to be reproduced without permission.) Each Base Has Its Preferred Tautomeric Form The bases in DNA are flat, heterocyclic rings, consisting of carbon and nitro- gen atoms. The bases fall into two classes, purines",
+        "cosine_similarity": 0.4846,
+        "entry_id": "mem_0040"
+      },
+      {
+        "rank": 3,
+        "text": "within contig A, whereas the other end aligns with a different contig, contig B. Contigs A and B are now assumed to derive from the same region of the chromosome DNA from a single chromosome (Qs create library of 5-kb inserts sequence both ends of inserts using universal primers 5 5 Se 4 align paired-end sequences Ws ) i) odes) ) _ a ) a \u2014\u2014 \u2014 align with contigs contig A contig B because they share sequences with a common 5-kb fragment. Because most repetitive DNA sequences are less than 2 or 3 kb in length, the \u201cpaired-end\u201d sequences from the 5-kb insert are sufficient to span contigs interrupted by repetitive DNAs. The preceding results usually produce contigs that are <500 kb in length. To obtain long-range sequence data, on the order of several megabases or more, it is necessary to obtain paired-end sequence data from large DNA fragments that are at least 100 kb in length. These can be obtained using a special cloning vector called a BAC (bacterial artificial chromosome) that can accommodate very large inserts, up to hundreds of kilobases of DNA. The principle of how these are used to produce long-range sequence infor- mation is the same as that described for the 5-kb inserts. Primers are used to obtain 600-bp sequencing reads from both ends of the BAC insert. These sequences are then aligned to different contigs, which can then be assigned to the same scaffold by virtue of sharing sequences from a common BAC insert. The use of BACs often permits the assignment of multiple contigs into a single scaffold of several megabases (see Fig. 7-18). The $1000 Human Genome Is within Reach The sequencing of the first two human genomes (one from the National Institutes of Health and the other from a private company) cost more than $300 million. There is now a campaign to use nanotechnology to pro- duce rapid and inexpensive genome sequencing. The goal is to make the technology sufficiently rapid, simple, and inexpensive to permit the sequencing of individual genomes for clinical diagnosis. The first genera- tion of high-throughput, nanotechnology sequencing machines is now available. The 454 Life Sciences sequencing machine generates up to 400 Mb of sequence information in a 4-h \u201crun.\u201d The basic principle is very clever. Small fragments of DNA (genomic, cDNA, etc.) are mixed with small beads. The mixture is sufficiently dilute so that a",
+        "cosine_similarity": 0.4836,
+        "entry_id": "mem_0167"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information about the longest ORF in the given DNA sequence or its corresponding amino acid sequence. Therefore, it's impossible to determine the correct answer based on the given entries.",
+      "final_answer": "D",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses DNA sequencing techniques but does not provide information about the longest ORF or its AA sequence."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry describes the structure of DNA and nucleotides but does not provide information about the longest ORF or its AA sequence."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry discusses methods for sequencing large DNA fragments but does not provide information about the longest ORF or its AA sequence."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information about the longest ORF in the given DNA sequence.",
+          "supporting_span": "None of the optional retrieved passages contain relevant information about the specific DNA sequence or its ORFs.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "It is impossible to determine the correct answer based on the given entries.",
+          "supporting_span": "The passages provided do not offer any specific details about the DNA sequence or its translation into amino acids.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "While the reasoning is correct in stating that the provided passages do not contain the necessary information to identify the longest ORF and its corresponding amino acid sequence, it does not address the possibility of using bioinformatics tools or databases to find the answer.",
+      "revision_attempted": true
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "seqqa_0079",
+    "domain": "SeqQA",
+    "question_text": "What is the AA sequence of the longest ORF in the DNA sequence 'TTTGAAATCGAGACATACCGCCGGCGTTCTTAGCGACAGGCGAAACCCTATTCTACTAGACTGTCGGTGTACCCTCGGACACCCAGAATACCCAATTCATTTGCCGAGTTTTATCTAAAGTGAAGTAGCGGTCTCAGAATAGGAGAACACTCGTCGATAGAACACCCAAGCCCTTCGCCTAGGCGCCAGGTGTGCGTTTCATCCAAGGTGCCTGGACATCGACTCTAGACGCCCCCGAATATCCCATAAAAGACGGGTCGTGGCCAAGCCTGAAGTCAGTGCCATTGGGAAATCGAAGCGGTACGATGGCCACCATTTTCGAAGCTCGTATGGCTTAGTCTGCTGTAAGCGTAGCTTCCGCAGCCCTCTGGCTCCATTTACATGGGAGCACACCTAGGCTATAAGAGCAGATTCAGAGATCGCTTTATGGACCGTACGCTTCTTTCCGATTAAGGTACTTGCTATCACAACTGCTCGCAGATCACAGCCGGAAATATCATGCTCTACGATCCCCCAACGTCTTCTAGGCCGATTGACCGGCTGAATACCCCCAAGGCAGTGCGGGAGCCCGGATCTTTCCAAGTTTATCGGTTGTTTACTGAAACTGTCACTGGACGAGAGAATCGGAATATAGATACCAAAAGCCGTCGTCACCGCGAGGACAGGATTAAACCGCATAGCAGCCGTCATTCGGGATACAAGAGACTATCTGGCTGAAACCTTACGGCCTGAGTCCGAGTCAGAAATAGCACCCTACACTCGTCCCAAAACTTGTTAATTACATACCCCCTAGTACCAGTTTAGTAATGTAGGGTTTTGAAGACCCGAGTTAGATATGGATGGAAGTATATTGTCGCGCGCGTCGTTTCGTAGTGCGACCATTAAGGGCTCTTGGCTAGCACGAGCGTCTCTCCGTCCGATGCGTCTTAGTCCTCGGAAGAGAATCCAACGCGTTTACGGACTAACACAAGCATGGTACTTGACTTAGGGGACCCATAAAGTTGAGCGAGAATCAAGAGTATGGCAAACCCAAAGAAAATATACCATGGCTATTCGATGAAATATGAGACTTGCGCACGGTGATATAGTTCACGCGTCACTATGCGTTTTACGATTAAATAATTAATTCAGAACAGGTTTGAGCAAAAAATCATAGATTGGACGGAATCAAGAATCCGCACCTGCCTGGATTCCCTTGCATAGGTTTGTGGAGGACAATGGACGACTTTCATATGGGTTTCATGCGGTGTGGTTATATGGAGGTTTACACACTCGGAGCGACATAACCGACCCTCAAGTAGTACATGACAGGCCCCAACAGACACAGTGGGTGCCACACGGTTGGCGATCCGTAGGGGAGTATGGACGAGCGATCACATGGTCTCAACCGTGATTCTTTCGCGTGTGGACACTGATAGTAATTTCCACTCCTGTCGTGCAATGTAGAGTAACTGGCAGCCGCTTATCCTC'?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "millions of others (e.g., one sequence in the entire human genome) can be readily identified as a single band on an agarose DNA gel. Nested Sets of DNA Fragments Reveal Nucleotide Sequences We next consider how nucleotide sequences are determined. We first describe \u201cclassical\u201d methods of DNA sequencing that were used to TitittuetueduNd tien TithutNlNNlNNt NNO TTT Tn enone pT aaa LLL Aton renner ens 0 TT alate LULL \u2014 Th Th - Th Th = UWL Ue Qe VOC UUT TTT TTT TTT TTT T TTT TTT TTT AOD AAUA TANIA AIA DT ADT A DNATA NTA NN ANNA AA NAA AA AAD heat denature HILL, Tht anneal primers elongate with DNA polymerase ONDA ADDR ODUM DORADA A AOD RADON AAA |r and repeat ' ' THUCMNNONNOCTOCONN0y \u00a7\u00ab\u00a9=\u00a9|DOUOOUNOUNUNTONTONNONNONINTOOT anneal primers and elongate AOC Techniques of Molecular Biology 159 FIGURE 7-12 Polymerase chain reac- tion (PCR). In the first step of the PCR, the DNA template is denatured by heating and annealed with synthetic oligonucleotide primers (dark orange and dark green) corre- sponding to the boundaries of the DNA se- quence to be amplified. DNA polymerase is then used to copy the single-stranded template by extension from the primers (light orange and light green). In the next step, DNA is once again denatured, an- nealed with primers, and used as a template for afresh round of DNA synthesis. Note that in this second cycle, the primers can prime synthesis from the newly synthesized DNAs as well as from the original template DNA. When DNA polymerase extends the green- labeled primer that had annealed to new- ly synthesized (orange-labeled) template from the previous round of DNA synthesis (or orange-labeled primer from green- labeled template), the polymerase proceeds all the way to the end of the template and then falls off (in the figure [bottom], the po- lymerases have not yet reached the end of the templates). Thus, in this second cycle, DNAwill have been synthesized that precise- ly spans the DNA sequence to be amplified. Thereafter, further rounds of denaturation, priming, and DNA synthesis (not shown) will generate DNAs that correspond to the sequence interval set by the two primers. This DNA will increase in abundance geo- metrically with each subsequent cycle of the chain reaction. heat and repeat determine the nucleotide sequences of individual genes. We then discuss how this method was automated for the sequencing of entire genomes. Finally,",
+        "cosine_similarity": 0.4991,
+        "entry_id": "mem_0155"
+      },
+      {
+        "rank": 2,
+        "text": "linkage in which the phosphoryl group between the two nucleotides has one sugar esterified to it through a 3\u2019-hydroxyl and a second sugar esterified to it through a 5\u2019-hydroxyl. Phosphodiester linkages create the repeating, sugar\u2014phosphate backbone of the polynucleo- tide chain, which is a regular feature of DNA. In contrast, the order of the bases along the polynucleotide chain is irregular. This irregularity as well as the long length is, as we shall see, the basis for the enormous information content of DNA. The phosphodiester linkages impart an inherent polarity to the DNA chain. This polarity is defined by the asymmetry of the nucleotides and the way they are joined. DNA chains have a free 5\u2019-phosphate or 5\u2019-hydroxyl at one end and a free 3\u2019-phosphate or 3\u2019-hydroxy] at the other end. The con- vention is to write DNA sequences from the 5\u2019 end (on the left) to the 3\u2019 end, generally with a 5\u2019-phosphate and a 3\u2019-hydroxyl. TABLE 4-1 Adenine and Related Compounds Nucleoside Nucleotide 2'-Deoxyadenosine Base Adenine 2'-Deoxyadenosine 5/-Phosphate Structure fe) \u201cO\u2014 P\u2014 OCH? | O. Adenine OH GC H H OH H Molecular weight 135.1 331.2 The Structure of DNA 79 FIGURE 4-2 Formation of nucleotide by removal of water. The numbers of the carbon atoms in 2\u2019-deoxyribose are labeled in red. 80 Chapter 4 adenine NH, ao Co. urine P H \u201d guanine O N NH H \" NH, cytosine NH, pyrimidine H H ; ASN H \u00b0 2, thymine N fe) H,C H H N O FIGURE 4-4 Purines and pyrimidines. The dotted lines indicate the sites of attach- ment of the bases to the sugars. For simplic- ity, hydrogens are omitted from the sugars and bases in subsequent figures, except where pertinent to the illustration. >I o~ 9 H\u2014N CH3 (ee | 7 . Cop \u2014wn , ~ A \u2014\u2014N Ov p~ \\y\u2014\u2014 He O Oo -< xs H \u2014N On HTN Na y FIGURE 4-3 Detailed structure of polynucleotide polmer. The structure shows base pairing between purines (blue) and pyrimidines (yellow), and the phosphodiester linkages of the backbone. (Adapted from Dickerson R.E. 1983. Sci. Am. 249: 94. Illustration, Irving Geis. Image from Irving Geis Collection /Howard Hughes Medical Institution. Not to be reproduced without permission.) Each Base Has Its Preferred Tautomeric Form The bases in DNA are flat, heterocyclic rings, consisting of carbon and nitro- gen atoms. The bases fall into two classes, purines",
+        "cosine_similarity": 0.4846,
+        "entry_id": "mem_0040"
+      },
+      {
+        "rank": 3,
+        "text": "within contig A, whereas the other end aligns with a different contig, contig B. Contigs A and B are now assumed to derive from the same region of the chromosome DNA from a single chromosome (Qs create library of 5-kb inserts sequence both ends of inserts using universal primers 5 5 Se 4 align paired-end sequences Ws ) i) odes) ) _ a ) a \u2014\u2014 \u2014 align with contigs contig A contig B because they share sequences with a common 5-kb fragment. Because most repetitive DNA sequences are less than 2 or 3 kb in length, the \u201cpaired-end\u201d sequences from the 5-kb insert are sufficient to span contigs interrupted by repetitive DNAs. The preceding results usually produce contigs that are <500 kb in length. To obtain long-range sequence data, on the order of several megabases or more, it is necessary to obtain paired-end sequence data from large DNA fragments that are at least 100 kb in length. These can be obtained using a special cloning vector called a BAC (bacterial artificial chromosome) that can accommodate very large inserts, up to hundreds of kilobases of DNA. The principle of how these are used to produce long-range sequence infor- mation is the same as that described for the 5-kb inserts. Primers are used to obtain 600-bp sequencing reads from both ends of the BAC insert. These sequences are then aligned to different contigs, which can then be assigned to the same scaffold by virtue of sharing sequences from a common BAC insert. The use of BACs often permits the assignment of multiple contigs into a single scaffold of several megabases (see Fig. 7-18). The $1000 Human Genome Is within Reach The sequencing of the first two human genomes (one from the National Institutes of Health and the other from a private company) cost more than $300 million. There is now a campaign to use nanotechnology to pro- duce rapid and inexpensive genome sequencing. The goal is to make the technology sufficiently rapid, simple, and inexpensive to permit the sequencing of individual genomes for clinical diagnosis. The first genera- tion of high-throughput, nanotechnology sequencing machines is now available. The 454 Life Sciences sequencing machine generates up to 400 Mb of sequence information in a 4-h \u201crun.\u201d The basic principle is very clever. Small fragments of DNA (genomic, cDNA, etc.) are mixed with small beads. The mixture is sufficiently dilute so that a",
+        "cosine_similarity": 0.4836,
+        "entry_id": "mem_0167"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information relevant to identifying the longest ORF in a given DNA sequence. Therefore, the correct answer cannot be determined from the given entries.",
+      "final_answer": "D",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses DNA sequencing techniques but does not provide information about identifying ORFs."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry describes the structure of DNA but does not help in identifying ORFs."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry talks about sequencing technologies and contigs but does not provide information on identifying ORFs."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information relevant to identifying the longest ORF.",
+          "supporting_span": "The optional retrieved passages do not provide specific details about identifying ORFs in DNA sequences.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The correct answer cannot be determined from the given entries.",
+          "supporting_span": "Given the lack of relevant information in the provided passages, it is accurate to state that the correct answer cannot be determined from them.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "While the reasoning is correct in stating that the provided passages do not help identify the longest ORF, it does not address the actual process of finding the longest ORF in a DNA sequence, which involves translating the DNA sequence into amino acid sequences and identifying the longest uninterrupted sequence.",
+      "revision_attempted": true
+    },
+    "split": "train"
+  },
+  {
+    "example_id": "seqqa_0095",
+    "domain": "SeqQA",
+    "question_text": "How many open reading frames that encode proteins greater than 21 AAs in length are in the DNA sequence GCGTGGTGTGCAAGGATGATATAGCCGGGCTAATGTATCTCATTTATCCTTGCCCTCTTCACATTTTGACCGTCCAGCTAAATGCTTCTCGGACCTTAATATGAGTCTACAAATTTGTTTGTGATGTAGCGGCAAACTTTTACTGCCGGCCCATACCATCAAGACGGTAATCGGCGCACTAACAGATTGCTCTTTGATAACGCCGCAGGCCCTCTTGACCTACGTCACAGTACTAGCGCAGACCCCGCTAGGCGCCAGCGTACATGAGTGACCTATCGCAGATAGTTTAGTACGCGTGAACGGGCGGTCCTAGGGGACTAAGTGCGTTATTAGTGTAGTCGTTTTAGTATAACAGAGTACTGAGGTGCTTAGGTATGGGTACATTTTCTGCAAAATTACTCGTGTTATGACCTGGTAACCACAGCTCGTGTTGTTTCGGTCAACAGAGATTTTACTCATGGCGGAGGGCCGAGATGATGAGCCCGTGTAAATAGTGTCTTACCATCGTTGCACGACCATAGGCGCTAGTCCTATTATCTTCTTCACTACGGTTCGGTGTCTAGATTTCGGAACTCTAAACTCATCTTATGGGGAGGTAGGCATGTACGGTATGACCGACAATAAACAACCACATATCCGCGTAGTATTAGGCTCTGTCCTAATCACTTATACTGGGCCACAACGGTGGACCATGCGACACGTTCGCACCGAATAAAGAACGGTCAAAGTAAGTAGGACTTGTAACTATCCGGTTATTTCTACGGTCGTTGT?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "also used. Eukaryotic cells always use 5\u2019-AUG-3\u2019 as the start codon. The start codon has two important functions. First, it specifies the first amino acid to be incorpo- rated into the growing polypeptide chain. Second, it defines the reading frame for all subsequent codons. Because each codon is immediately adjacent to (but not overlapping with) the next codon, and because codons are three nucleotides long, any stretch of mRNA could be trans- lated in three different reading frames (Fig. 15-1). Once translation starts, however, the reading frame is determined. Thus, by setting the location of the first codon, the start codon determines the location of all following codons. 5! Translation 511 3\u2019 FECHA A AIG C AJA U UU U C/G U AIC U GJA A AIG G UU G GU G GIC G CIA C UlU C Chew OOODOOVOOOOUVOOO\u201d 3\u2019 LAIRcWAA A GIC A AJU U UU C GIU A ChIcWNA A GIG UUIG G UlG GCIGC AJC U UIC CUIG AI ~~ \u00a9@OOO~@O@OOOGeOO [A UIG A AJA G CIA A UJUU UIC GUA CUIG A AJA G GIU U GIG U GIG Cc Gic A ClU U C/C U GIA SO@O@O@OG@DOQOOOOOO 5! FIGURE 15-1 Three possible reading frames of the Escherichia coli trp leader sequence. Start codons are shaded in green, and stop codons are shaded in red. The amino acid sequence encoded by each reading frame is indicated in the single-letter code below each codon. Stop codons, of which there are three (5\u2019-UAG-3\u2019, 5\u2019-UGA-3\u2019, and 5\u2019-UAA-3\u2019), define the end of the ORF and signal termination of polypeptide synthesis. We can now fully appreciate the origin of the term open reading frame. It is a contiguous stretch of codons \u201cread\u201d in a particular frame (as set by the first codon) that is \u201copen\u201d to translation because it lacks a stop codon (i.e., until the last codon in the ORF). mRNAs contain at least one ORF. The number of ORFs per mRNA is dif- ferent between eukaryotes and prokaryotes. Eukaryotic mRNAs almost always contain a single ORF. In contrast, prokaryotic mRNAs frequently contain two or more ORFs and hence can encode multiple polypeptide chains. mRNAs containing multiple ORFs are known as polycistronic mRNAs, and those encoding a single ORF are known as monocistronic mRNAs. As we learned in Chapter 13, the polycistronic mRNAs found in bacteria often encode proteins that perform related functions, such as different steps in the",
+        "cosine_similarity": 0.5842,
+        "entry_id": "mem_0209"
+      },
+      {
+        "rank": 2,
+        "text": "relatively straightforward, amounting essentially to the identification of open reading frames (ORFs). Although not all ORFs\u2014especially small ones\u2014are real protein-coding genes, this process is fairly effective, and the key challenge is in correctly assigning the functions of these genes. For animal genomes with complex intron\u2014exon structures, the challenge is far greater. In this case, a variety of bioinformatics tools are required to identify genes and determine the genetic composition of complex genomes. Computer programs have been developed that identify potential protein- coding genes through a variety of sequence criteria (Fig. 7-21), including the occurrence of extended ORFs that are flanked by appropriate 5\u2019 and 3\u2019 splice sites. As discussed in Chapter 14, splice donor and acceptor sites are short and somewhat degenerate sequences, but they nevertheless help identify exon\u2014intron boundaries when considered in the context of addi- tional information, such as expressed sequence tag (EST) sequence data, which we shall consider later. Nonetheless, computational methods have not yet been refined to the point of complete accuracy. Something like three- fourths of all genes can be identified in this way, but many are missed, and even among the predicted genes that are identified, small exons\u2014particu- larly non-coding exons\u2014are often overlooked. Whole-Genome Tiling Arrays Are Used to Visualize the Transcriptome Once a whole-genome sequence is assembled for an organism, it can be used to comprehensively reveal all protein-coding and non-coding (e.g., introns and miRNA genes) sequences that are expressed in specific cells or tissues. 169 170 Chapter 7 FIGURE 7-22 Whole-genome tiling microarray. The image represents a por- tion of a tiling array that has been hybrid- ized with fluorescently labeled probes. The grid includes a high number of uniformly spaced DNA probes across a region of inter- est (e.g., an entire genome). FIGURE 7-23 Whole-genome tiling array reveals details of the intron\u2014exon structure of a gene. A 50-kb interval on Drosophila chromosome 3 that contains four different genes. The intron\u2014exon struc- ture of each transcription unit is shown at the top of the figure. (White arrow) The large intronic region that might contain a small (\u201cmicro-\u201d) exon. Total RNA was extracted from progressively older embryos (red, young; green, older; and blue, still older) and hybridized to the tiling array, which con- tains 25-nucleotide sequences every 35 bp throughout the entire genome. Strong hy- bridization signals coincide with the exons, whereas there are weaker signals in the intronic regions. Based on the",
+        "cosine_similarity": 0.5131,
+        "entry_id": "mem_0171"
+      },
+      {
+        "rank": 3,
+        "text": "within contig A, whereas the other end aligns with a different contig, contig B. Contigs A and B are now assumed to derive from the same region of the chromosome DNA from a single chromosome (Qs create library of 5-kb inserts sequence both ends of inserts using universal primers 5 5 Se 4 align paired-end sequences Ws ) i) odes) ) _ a ) a \u2014\u2014 \u2014 align with contigs contig A contig B because they share sequences with a common 5-kb fragment. Because most repetitive DNA sequences are less than 2 or 3 kb in length, the \u201cpaired-end\u201d sequences from the 5-kb insert are sufficient to span contigs interrupted by repetitive DNAs. The preceding results usually produce contigs that are <500 kb in length. To obtain long-range sequence data, on the order of several megabases or more, it is necessary to obtain paired-end sequence data from large DNA fragments that are at least 100 kb in length. These can be obtained using a special cloning vector called a BAC (bacterial artificial chromosome) that can accommodate very large inserts, up to hundreds of kilobases of DNA. The principle of how these are used to produce long-range sequence infor- mation is the same as that described for the 5-kb inserts. Primers are used to obtain 600-bp sequencing reads from both ends of the BAC insert. These sequences are then aligned to different contigs, which can then be assigned to the same scaffold by virtue of sharing sequences from a common BAC insert. The use of BACs often permits the assignment of multiple contigs into a single scaffold of several megabases (see Fig. 7-18). The $1000 Human Genome Is within Reach The sequencing of the first two human genomes (one from the National Institutes of Health and the other from a private company) cost more than $300 million. There is now a campaign to use nanotechnology to pro- duce rapid and inexpensive genome sequencing. The goal is to make the technology sufficiently rapid, simple, and inexpensive to permit the sequencing of individual genomes for clinical diagnosis. The first genera- tion of high-throughput, nanotechnology sequencing machines is now available. The 454 Life Sciences sequencing machine generates up to 400 Mb of sequence information in a 4-h \u201crun.\u201d The basic principle is very clever. Small fragments of DNA (genomic, cDNA, etc.) are mixed with small beads. The mixture is sufficiently dilute so that a",
+        "cosine_similarity": 0.5098,
+        "entry_id": "mem_0167"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [
+        1
+      ],
+      "entries_ignored": [
+        2,
+        3
+      ],
+      "reasoning": "Entry 1 explains the concept of open reading frames (ORFs) and mentions that ORFs are defined by the absence of stop codons. However, without specific computational tools or software to analyze the given DNA sequence, it's impossible to accurately count the number of ORFs encoding proteins longer than 21 amino acids based solely on the provided information. Therefore, the correct answer cannot be definitively determined from the given entries.",
+      "final_answer": "D",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": true,
+          "reason": "It provides information about start and stop codons and the concept of open reading frames."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "It discusses gene identification and genome sequencing techniques, which are not directly relevant to counting ORFs."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "It focuses on genome assembly and sequencing technologies, not on identifying ORFs."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "ORFs are defined by the absence of stop codons.",
+          "supporting_span": "Stop codons define the end of the ORF and signal termination of polypeptide synthesis.",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "Without specific computational tools, it's impossible to accurately count the number of ORFs encoding proteins longer than 21 amino acids.",
+          "supporting_span": "Computational methods have not yet been refined to the point of complete accuracy.",
+          "source_entry_rank": 2,
+          "grounded": true
+        },
+        {
+          "claim": "The correct answer cannot be definitively determined from the given entries.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning correctly identifies the need for computational tools to accurately count ORFs and acknowledges the limitations of the provided information.",
+      "revision_attempted": true
+    },
+    "split": "train"
+  }
+]

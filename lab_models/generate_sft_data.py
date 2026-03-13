@@ -171,6 +171,7 @@ def build_teacher_user_prompt_structured(
     choices: Dict[str, str],
     entries: List[Dict[str, Any]],
     include_rationale: bool = True,
+    domain: str = "",
 ) -> str:
     """
     Build teacher prompt with STRUCTURED JSON output requirement.
@@ -201,6 +202,15 @@ def build_teacher_user_prompt_structured(
   "final_answer": "B"
 }'''
     
+    # CloningScenarios: tighten instructions to avoid DNA echo/hallucination and truncation
+    cloning_extra = ""
+    if domain == "CloningScenarios":
+        cloning_extra = """
+For this cloning question:
+- Keep reasoning concise. Do not repeat or echo DNA sequences from the question or choices.
+- final_answer must be exactly one letter (A, B, C, or D) that matches your chosen option—not the option's content.
+"""
+    
     return f"""Question: {question_text}
 
 Answer choices:
@@ -212,7 +222,7 @@ Retrieved memory entries:
 Instructions:
 1. For each memory entry, determine if it is relevant to answering this question.
 2. Reason step by step using only the relevant entries.
-3. Determine the correct answer.
+3. Determine the correct answer.{cloning_extra}
 
 After your analysis, output a JSON block in this EXACT format (no markdown code fences):
 {json_format}
@@ -309,6 +319,15 @@ def _parse_teacher_output_fallback(
     final_answer = ""
     for line in reversed(lines):
         line_stripped = line.strip()
+        # Handle patterns like "The correct answer is: A"
+        match = re.search(
+            r"\bcorrect answer is[:\s]*[\[\(]?([A-H])[\]\)]?\b",
+            line_stripped,
+            re.IGNORECASE,
+        )
+        if match:
+            final_answer = match.group(1).upper()
+            break
         if len(line_stripped) == 1 and line_stripped.upper() in "ABCDEFGH":
             final_answer = line_stripped.upper()
             break
@@ -882,7 +901,7 @@ def generate_sft_dataset(config: TeacherConfig) -> Tuple[List[Dict[str, Any]], D
             
             system_prompt = build_teacher_system_prompt()
             user_prompt = build_teacher_user_prompt_structured(
-                question_text, answer_choices, retrieved_entries, config.include_rationale
+                question_text, answer_choices, retrieved_entries, config.include_rationale, domain=config.domain
             )
             
             if config.verbose or config.dry_run:

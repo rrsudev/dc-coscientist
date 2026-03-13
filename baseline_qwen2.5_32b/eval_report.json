@@ -1,0 +1,40 @@
+{
+  "threshold": 0.7,
+  "per_subtask": [
+    {
+      "subtask": "baseline_qwen2.5-7b_sft_eval_CloningScenarios_dc_rs",
+      "correct": 0,
+      "total": 5,
+      "accuracy": 0.0
+    },
+    {
+      "subtask": "baseline_qwen2.5-32b_sft_eval_DbQA",
+      "correct": 0,
+      "total": 15,
+      "accuracy": 0.0
+    },
+    {
+      "subtask": "baseline_qwen2.5-32b_sft_eval_LitQA2",
+      "correct": 5,
+      "total": 15,
+      "accuracy": 33.33
+    },
+    {
+      "subtask": "baseline_qwen2.5-32b_sft_eval_ProtocolQA",
+      "correct": 0,
+      "total": 15,
+      "accuracy": 0.0
+    },
+    {
+      "subtask": "baseline_qwen2.5-32b_sft_eval_SeqQA_dc_rs",
+      "correct": 0,
+      "total": 15,
+      "accuracy": 0.0
+    }
+  ],
+  "overall": {
+    "correct": 5,
+    "total": 65,
+    "accuracy": 7.69
+  }
+}

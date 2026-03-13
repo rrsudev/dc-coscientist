@@ -1,0 +1,137 @@
+[
+  {
+    "id": "protocolqa_0002",
+    "question": null,
+    "question_text": "After completing the listed protocol, you notice low transfection efficiency. Which of the following steps may address this?",
+    "context": null,
+    "model_answer": "",
+    "gold_answer": "A",
+    "ideal": null
+  },
+  {
+    "id": "protocolqa_0014",
+    "question": null,
+    "question_text": "After expressing and purifying the PI3KC3-C1 complex using the protocol given, you notice low levels of the complex. Which of the following changes would best increase the yield of the complex?",
+    "context": null,
+    "model_answer": "",
+    "gold_answer": "A",
+    "ideal": null
+  },
+  {
+    "id": "protocolqa_0020",
+    "question": null,
+    "question_text": "After performing Step 28 you notice that you have very little RNA fragments to suspend in RNA-ase free water. What could you do to improve the yield?",
+    "context": null,
+    "model_answer": "",
+    "gold_answer": "A",
+    "ideal": null
+  },
+  {
+    "id": "protocolqa_0021",
+    "question": null,
+    "question_text": "After performing fluorescent microscopy, you notice that you struggle to differentiate the stem cells and neuron bodies. What could you do to perform to aid your visualisation?",
+    "context": null,
+    "model_answer": "he protocols are also used in the analysis of DNA by in situ hybridization, which is the most common method of DNA analysis. The protocols are also used in the analysis of DNA by in situ hybridization, which is the most common method of DNA analysis. The protocols are also used in the analysis of DNA by in situ hybridization, which is the most common method of DNA analysis. The protocols are also used in the analysis of DNA by in situ hybridization, which is the most common method of DNA analysis. The protocols are also used in the analysis of DNA by in situ hybridization, which is the most common method of",
+    "gold_answer": "A",
+    "ideal": null
+  },
+  {
+    "id": "protocolqa_0023",
+    "question": null,
+    "question_text": "After performing the listed protocol, a positive control suggests additional or unclean reads. Which of the following may address this?",
+    "context": null,
+    "model_answer": "e is not present in the template DNA, no band should be visible in the template DNA lane. If the target sequence is present in the template DNA, a band of the expected size should be visible in the negative control lane. If the target sequence is not present in the template DNA, no band should be visible in the negative control lane. If the target sequence is present in the template DNA, a band of the expected size should be visible in the negative control lane. If the target sequence is not present in the template DNA, no band should be visible in the negative control lane. If the target sequence is present in the template DNA, a band of the expected size should be visible in the negative control lane. If the target sequence is not present in the template DNA, no band should be visible in the negative control lane. If the target sequence is present in the template DNA, a band of the expected size should be visible in the negative control lane. If the target sequence is not present in the template DNA, no band should be visible in the negative control lane. If the target sequence is present in the template",
+    "gold_answer": "A",
+    "ideal": null
+  },
+  {
+    "id": "protocolqa_0051",
+    "question": null,
+    "question_text": "I need to extract RNA to test inflammatory gene expression using this protocol. However, in the step 20, measuring RNA concentration with NanoDrop, I obtain nearly 0 ng/ul of RNA in my sample. What is the problem of this protocol and how you can solve it?",
+    "context": null,
+    "model_answer": "",
+    "gold_answer": "A",
+    "ideal": null
+  },
+  {
+    "id": "protocolqa_0052",
+    "question": null,
+    "question_text": "I needed to obtain enough organoids to infect them with lentivirus mixture to deliver the Tet-activator and he pTREG3-mutant gene of interest into the genome and perform my experiments. However, following this protocol, appropriately-sized organoids are not generated. What is the error that led to this unwanted result?",
+    "context": null,
+    "model_answer": "",
+    "gold_answer": "A",
+    "ideal": null
+  },
+  {
+    "id": "protocolqa_0060",
+    "question": null,
+    "question_text": "In downstream steps of this protocol, it become apparent that the urate crystals do not have the ideal structure. Which of the following may address this?",
+    "context": null,
+    "model_answer": "",
+    "gold_answer": "A",
+    "ideal": null
+  },
+  {
+    "id": "protocolqa_0071",
+    "question": null,
+    "question_text": "Which of the following changes would result in an improved purification of the protein product?",
+    "context": null,
+    "model_answer": "h a 90-nucleotide sequence is 1 in 1,099,511,627,776,000,000,000,000,000,000,000 (4-90). The probability of a",
+    "gold_answer": "A",
+    "ideal": null
+  },
+  {
+    "id": "protocolqa_0074",
+    "question": null,
+    "question_text": "While performing step 29, you obtain noisy results for a positive control. Which of the following may address this?",
+    "context": null,
+    "model_answer": "uence. The Ct value is inversely correlated with the log of the initial copy number of the target sequence. The Ct value is inversely correlated with the log of the initial copy number of the target sequence. The Ct value is inversely correlated with the log of the initial copy number of the target sequence. The Ct value is inversely correlated with the log of the initial copy number of the target sequence. The Ct value is inversely correlated with the log of the initial copy number of the target sequence. The Ct value is inversely correlated with the log of the initial copy number of the target sequence. The Ct value is inversely correlated with the log of the initial copy number of the target sequence. The Ct value is inversely correlated with the log of the initial copy number of the target sequence. The Ct value is inversely correlated with the log of the initial copy number of the target sequence. The Ct value is inversely correlated with the log of the initial copy number of the target sequence. The Ct value is inversely correlated with the log of the initial copy number of the target sequence. The Ct value is inversely correlated with the log of the initial copy",
+    "gold_answer": "A",
+    "ideal": null
+  },
+  {
+    "id": "protocolqa_0082",
+    "question": null,
+    "question_text": "While performing the listed protocol, you obtain low yields of RNA in step 20. Which of the following may address your issues?",
+    "context": null,
+    "model_answer": "",
+    "gold_answer": "A",
+    "ideal": null
+  },
+  {
+    "id": "protocolqa_0086",
+    "question": null,
+    "question_text": "You complete the listed protocol but obtain no or very few crystals visible by the eye in step 10. Which of the following will improve your yield of visible crystals?",
+    "context": null,
+    "model_answer": "",
+    "gold_answer": "A",
+    "ideal": null
+  },
+  {
+    "id": "protocolqa_0087",
+    "question": null,
+    "question_text": "You complete the protocol as listed but notice low count numbers during FACS. Which of the following may increase your count numbers?",
+    "context": null,
+    "model_answer": "",
+    "gold_answer": "A",
+    "ideal": null
+  },
+  {
+    "id": "protocolqa_0091",
+    "question": null,
+    "question_text": "You notice after taking the tissues out of preservation that some of the tissues are degraded. What could you do to improve the quality of preservation?",
+    "context": null,
+    "model_answer": "",
+    "gold_answer": "A",
+    "ideal": null
+  },
+  {
+    "id": "protocolqa_0092",
+    "question": null,
+    "question_text": "You notice low efficiency in downstream steps using RNA prepared with the listed protocol. Which of the following changes would improve the quality of the recovered RNA?",
+    "context": null,
+    "model_answer": "",
+    "gold_answer": "A",
+    "ideal": null
+  }
+]
