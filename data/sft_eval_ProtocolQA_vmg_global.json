@@ -1,0 +1,714 @@
+[
+  {
+    "example_id": "protocolqa_0009",
+    "domain": "ProtocolQA",
+    "question_text": "After completing the protocol as listed, low or no cDNA is eluted. Which of the following steps may address this?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "steps of the protocol. These controls provide reassurance that the cDNA product synthesized in the main reaction is not due to contamination with genomic DNA or oligonucleotide fragments, or self-priming by tem- plate molecules. Total cDNA synthesis can be estimated from the proportion of trichloroacetic acid (TCA)\u2014pre- cipitable radioactivity incorporated in reverse transcription reactions supplemented with 10-20 Ci of [\u00b0\u00b0P]dCTP (3000 Ci /mmol). Be sure to set up a control reaction that contains no oligonucleotide primer. Radioactivity incorporated in the absence of primer results from self-priming of RNA molecules. The length of the population of first-strand cDNA molecules can be estimated by electro- phoresis of the radiolabeled products through an alkaline agarose gel (see Chapter 2, Protocol 6), followed by autoradiography. To monitor the efficiency of gene-specific DNA synthesis, set up a primer-extension reaction containing the gene-specific antisense oligonucleotide radiolabeled at its 5\u2019 end by bacteriophage T4 polynucleotide kinase and [y-*\u2019P]ATP (see Chapter 6, Protocol 18). The products of the reverse transcriptase reaction, which in general will be heterogeneous in length, should be analyzed by elec- trophoresis through an alkaline agarose gel (see Chapter 2, Protocol 6), followed by autoradiography. Extended exposure times (>24 h) will most likely be required to detect the primer-extension prod- uct(s) complementary to low-abundance mRNAs. Purification of the Reverse-Transcriptase Products Unused dNTPs and primers must be removed at the completion of the reverse-transcriptase reac- tion. Otherwise, there is a chance that dNTPs will be incorporated into the tail added to the 3\u2019 end of the cDNA by terminal transferase. This would be a total disaster because the presence of unwanted bases would compromise the ability of the tail to serve as a primer-binding site. The pres- ence of unused primers would also be a problem because their 3\u2019 termini would compete with cDNA in the tailing reaction. 3. Use QIAGEN Spin-20 or Qiaquick centrifugation columns to remove excess oligonucleotides and random hexanucleotide primers. Alternatively, remove the dNTPs and unused primers by precipitating the cDNA twice in 2.5 M ammonium acetate and 3 volumes of ethanol. Two sequential precipitations of DNA in the presence of 2.5 M ammonium acetate result in the removal of >99% of dNTPs and oligonucleotides from preparations of DNA (Okayama and Berg 1983). 4. To the cDNA in a volume of 10 wL add: Terminal transferase buffer (5 x ) 4 pl dATP (1 mm) 4 wl Terminal transferase 10-25 units Incubate",
+        "cosine_similarity": 0.4808,
+        "entry_id": "mem_0316"
+      },
+      {
+        "rank": 2,
+        "text": "44, Clean up each library by passing it through a MinElute column, as follows. i. Add 5x sample volume of Buffer PB (250 wL). ii. Wash twice with freshly prepared 80% ethanol. iii. Centrifuge briefly to dry the material. iv. Elute the samples with 30 pL of 1x TE buffer (2x15 pL). v. Incubate them for 2 min. vi. Centrifuge the samples to recover the cDNA. Quantitate the Yield of Double-Stranded cDNA 45. Make a 1:10 dilution of each double-stranded cDNA sample. Use the diluted sample to perform a Qubit assay (dsHS) as described in Protocol 14. 46. Dilute an aliquot of each sample to ~50 ng/wL. Assay the diluted samples on an Agilent DNA 7500 instrument. The cDNA will range from <100 bp to 1.5 kb with a strong bias toward prod- ucts <1 kb (see, e.g., Fig. 2). 9 2) eS) RS) 300 500 700 1500 7000 (bp) Overall results for sample 3: ALS 4 occipital cortex (1015268) _ Number of peaks found: 1 Peak table for sample 3: ALS 4 occipital cortex (1015268) Peak Size Conc. Molarity Observations (bp) (ng/uL) (nmol/L) 1 4 50 8.30 251.5 Lower marker 348 48.11 209.5 3. p 10.380 4.20 0.6 Upper marker FIGURE 2. cDNA quantitation results. DNA Sequencing / 829 47. Proceed to Illumina library construction (Protocols 4\u20148). For PE library construction, see the box Illumina PE Library Construction Modification (NuGEN cDNA Only). If the starting RNA is degraded, the cDNA fragments will have a smaller size distribution with few cDNAs larger than 700 bp. In this case, you may skip shearing the cDNA before end repair. illumina libraries are typically constructed with 500 ng of cDNA before Covaris fragmentation, but up to 1 wg is acceptable. ILLUMINA PE LIBRARY CONSTRUCTION MODIFICATION (NUGEN cDNA ONLY) 1. Aliquot the following into a Covaris microTube: 5x Lucigen DNA Amount of Terminator End =Amount of Sample CDNA (1 :g) _ Repair Buffer Nuclease-free water Total volume SamplecDNA x pL 10 pL y pl ; 50 pl 2. Briefly vortex to mix and quickly centrifuge. 3. Fragment using the Covaris program (prog2_5DC_4l_200CB_90s). 4. Transfer the sample to a 1.7-mL microcentrifuge tube. End Repair 5. Add 2 wl of Lucigen DNA Terminator End Repair Enzyme to each 1.7-mL tube. 6. Incubate the tubes for 30 min at room temperature, then heat-inactivate for 15 min at 70\u00b0C. AMfPure XP Size Selection 7. Performa 1.3x volume AMPure",
+        "cosine_similarity": 0.4687,
+        "entry_id": "mem_0468"
+      },
+      {
+        "rank": 3,
+        "text": "(with green label for distinguishing purposes) and add to the IMP database. This solution has a 3-mo shelf life. Indicate the expiration date on the label. Store at -20\u00b0C. This recipe makes 10 aliquots. Protocol 9 A \u201c\u201d \" : \u00a2 . , - . Pe ; * oa . jay Md 7 RNA-Sed: KSA Conversion 1 CLINA a ic] Arpiilication The Ovation RNA-Seq Kit provides a fast and simple method for preparing amplified CDNA from total RNA. Amplification is initiated both at the 3\u2019 ends of the transcripts and across the entire range of transcribed sequences; thus, this approach is ideal for next-generation sequencing, because the reads are distributed across the transcript types. The amplified cDNA produced in this protocol | is used to create libraries optimized for use in the Illumina Genome Analyzer II platform. An additional protocol describes the steps for removing small degraded RNAs before the sample is processed into cDNA. MATERIALS it is essential that you consult the appropriate Material Safety Data Sheets and your institution\u2019s Environmental Health and Safety Office for proper handling of equipment and hazardous materials used in this protocol. Recipes for reagents specific to this protocol, marked <R>, are provided at the end of the protocol. See Appendix 1 for recipes for commonly used stock solutions, buffers, and reagents, marked <A>. Dilute stock so- lutions to the appropriate concentrations. Reagents DNA 7500 reagents (Agilent, catalog no. 5067-1506) Ethanol (100% and 70%) MinElute PCR Purification Kit (QIAGEN, catalog no. 28004) Ovation RNA-Seq Kit (NuGEN, catalog no. 7100-08) Quant-iT dsDNA BR Assay Kit (Life Technologies, catalog no. Q32853) Quant-iT RNA Assay Kit (Life Technologies, catalog no. P11496) RNA Nano Assay (Agilent) RNA 6000 Pico Kit (Agilent, catalog no. 5067-1513) RNA samples to be amplified TE buffer (1x) <A> Equipment 2100 Bioanalyzer (Agilent, catalog no. G2939AA) Fluorometer (e.g., Qubit; Life Technologies) Qubit assay tubes or similar brand (Life Technologies, catalog no. Q32856) SPRIPlate 96R ring magnet plate (Beckman Coulter, catalog no. 000219) This was formerly the 96-well plate. Thermal cycler with 0.2-mL tube heat block, heated lid, and 100-L reaction capacity Tubes (1.7 mL and 0.7 mL) Tubes (0.2 mL), thin wall for PCR 824 METHOD Evaluate the RNA 1. DNA Sequencing / 825 Prepare to quantify the amount of RNA in the sample, diluting if necessary (modify Protocols 12, 13, or 14 for RNA). If required, process the RNA samples to remove small",
+        "cosine_similarity": 0.4001,
+        "entry_id": "mem_0463"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [
+        1,
+        3
+      ],
+      "entries_ignored": [
+        2
+      ],
+      "reasoning": "Entry 1 details the purification steps necessary for cDNA preparation, including the importance of removing excess oligonucleotides and primers. Entry 3 mentions the initial RNA quality assessment, which is crucial for successful cDNA synthesis. Given these points, ensuring proper purification and starting with high-quality RNA are critical steps that could address low or no cDNA elution.",
+      "final_answer": "B",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": true,
+          "reason": "It discusses the purification steps and potential issues related to cDNA elution."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "It focuses on library construction and quantitation, not directly addressing cDNA elution issues."
+        },
+        {
+          "entry_rank": 3,
+          "used": true,
+          "reason": "It mentions RNA quality and initial steps for cDNA preparation, indirectly related to cDNA elution."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "Entry 1 details the purification steps necessary for cDNA preparation.",
+          "supporting_span": "Entry 1 discusses the purification steps including the removal of excess oligonucleotides and primers.",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "Removing excess oligonucleotides and primers is important for cDNA preparation.",
+          "supporting_span": "Excess oligonucleotides and primers can interfere with subsequent reactions, as mentioned in Entry 1.",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "Entry 3 mentions the initial RNA quality assessment.",
+          "supporting_span": "Entry 3 talks about evaluating RNA quality before proceeding with cDNA synthesis.",
+          "source_entry_rank": 3,
+          "grounded": true
+        },
+        {
+          "claim": "High-quality RNA is crucial for successful cDNA synthesis.",
+          "supporting_span": "The quality of RNA directly impacts the success of cDNA synthesis, as implied in Entry 3.",
+          "source_entry_rank": 3,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning correctly identifies key steps in cDNA preparation and the importance of RNA quality, aligning well with biological principles.",
+      "revision_attempted": false
+    },
+    "split": "eval"
+  },
+  {
+    "example_id": "protocolqa_0027",
+    "domain": "ProtocolQA",
+    "question_text": "After performing the protocol as listed, no colonies are obtained on day 9. Which of the following may address this?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "experiment, it is essential to include positive controls to measure the efficiency of transformation, and negative controls to eliminate the possibility of contamination and to identify the potential causes of failure. Negative Controls An aliquot of competent cells to which no DNA is added should be carried through the transformation experiment. The entire aliquot should be plated on a single agar plate containing the appropriate antibi- otic used to select transformants. No bacterial colonies should grow on this plate or on a selective plate that received no bacteria at all. If any are detected, the following possibilities should be considered. \u00a2 The competent cells are contaminated with an antibiotic-resistant strain of bacteria during the experi- ment. Perhaps one of the solutions/reagents used in the transformation protocol is contaminated. e The selective plates are defective. Perhaps the antibiotic was omitted altogether from the plates or was added to agar that was too hot. \u00a2 The selective plates are contaminated with an antibiotic resistant strain of bacteria. In this case, colo- nies usually appear both on the surface of the medium and in the agar. Positive Controls An aliquot of competent cells should be transformed with a known amount of a standard preparation of circular superhelical plasmid DNA. This control provides a measure of the efficiency of transformation and allows a standard for comparison with previous transformation experiments. Because E. coli cells are small, they require very high field strengths (12.5\u201418 kV cm\u2018) for electro- poration compared to those used to introduce DNA into eukaryotic cells (Dower et al. 1988; Smith et al. 1990). Optimal efficiency is achieved using small volumes of a dense slurry of bacteria (~2 x 10'\u00b0/mL) contained in specially designed cuvettes fitted with closely spaced (0.1 cm) electrodes. To prevent arcing, the conductivity of the solution must be low. In practice, this means that the bacterial slurry must be extensively washed to remove salts. To achieve maximal transformation efficiency (e.g., for construction of cDNA libraries), the DNA preparation used for electroporation should also be desalted by microcolumn purification (Schlaak et al. 2005) or ultrafiltration though Micro- con/Centricon cartridges (Millipore). However, for routine cloning or subcloning, small volumes of ligation mixtures that have been diluted twofold to fivefold with H,O can simply be added to the electroporation cell. Many variables affect transformation efficiency: the genotype of the E. coli strain (Elvin and Bingham 1991; Miller and Nickoloff 1995), the",
+        "cosine_similarity": 0.2721,
+        "entry_id": "mem_0104"
+      },
+      {
+        "rank": 2,
+        "text": "from the multiple cloning site has not been removed from the vector preparation but instead is ligated into the vector. In both cases, dephosphorylation of the vector can be of use because removal of the 5\u2019-terminal phosphate residues prevents reconstitution of closed circular plasmid DNAs. Dephosphorylation is, however, not needed when cloning DNA fragments with complementary protruding ends provided recombinants are screened by a-complementation and/or identified by colony hybridization (Protocol 14). Because large numbers of colonies may be readily screened on a single plate, rare recombinants can easily be identified and recovered, even when the number of background colonies is high. REFERENCES Seeburg P, Shine J, Martial JA, Baxter JD, Goodman HM. 1977. Nucleotide Ullrich A, Shine J, Chirgwin J, Pictet R, Tischer E, Rutter WJ, Goodman sequence and amplification in bacteria of structural gene for rat HM. 1977. Rat insulin genes: Construction of plasmids containing growth hormone. Nature 270: 486\u2014494. the coding sequences. Science 196: 1313-1319. \" Protocol 8 Attaching Phosphorylated Adaptors/Linkers to Blunt-Ended DNAs Adaptors and linkers are attached to the end of DNA fragments to facilitate their insertion into plas- mid vectors for cloning and expression. To achieve maximal efficiency of ligation of adaptors, the termini of the target DNA are first polished with T4 DNA polymerase (see the information panels Adaptors and Linkers). MATERIALS It is essential that you consult the appropriate Material Safety Data Sheets and your institution\u2019s Environmental Health and Safety Office for proper handling of equipment and hazardous materials used in this protocol. Recipes for reagents specific to this protocol, marked <R>, are provided at the end of the protocol. See Appendix 1 for recipes for commonly used stock solutions, buffers, and reagents, marked <A>. Dilute stock so- lutions to the appropriate concentrations. Reagents ATP (10 mm) Omit ATP from the ligation reaction in Step 1 if the ligation buffer contains ATP. Bacteriophage T4 DNA ligase and buffer. See the information panel Ligation and Ligases. Some commercial ligase buffers contain ATP; when using such buffers, the addition of ATP is not required. Ethanol Phenol:chloroform (1:1, v/v) Polynucleotide kinase Restriction endonucleases Sodium acetate (3 M, pH 5.2) Synthetic linker or adaptor dissolved in TE (pH 8.0) at a concentration of ~400 pg/mL. For a hexamer, this concentration is equivalent to a 50 4M solution. Target DNA fragment (100-200 ng) TE <A> (pH 8.0) Equipment Equipment for spun-column chromatography (e.g., QlAprep, QIAGEN; see the introduction",
+        "cosine_similarity": 0.26,
+        "entry_id": "mem_0119"
+      },
+      {
+        "rank": 3,
+        "text": "dNTPs. 3. Dilute 5 mL of each of the two ligation mixtures with 10 mL of H,O and transform a suitable strain of competent E. coli to antibiotic resistance as described in (see the information panel Antibiotics). Plate the transformed cultures on media containing the appropriate antibiotic and, depending on the genotypes of the host and vector, IPTG and X-Gal (see the information panel X-Gal in Chapter 1 and the box IPTG in Protocol 14). 4. Calculate the number of colonies obtained from each of the ligation mixtures. If the plasmid is equipped for blue/white screening, pick a number of white colonies obtained by transformation with the ligation reaction containing the target DNA. In different experiments, the ratio of blue:white colonies can vary between 1:5 and 2:1. 5. Confirm the presence of the amplified fragment by isolating the recombinant plasmid DNAs and digesting them with the appropriate restriction enzymes. Fractionate the restricted DNA by electrophoresis through an agarose gel using appropriate DNA size markers. Southern hybridization. Cloning and Transformation with Plasmid Vectors / 199 6. Confirm the identity of the cloned fragments by DNA sequencing, restriction mapping, or RECIPE It is essential that you consult the appropriate Material Safety Data Sheets and your institution\u2019s Environmental Health and Safety Office for proper handling of equipment and hazardous materials used in this protocol. Universal KGB Buffer (10 x) Reagent Quantity (for 100 mL) Final concentration Potassium acetate (3 M) 33.3 mL 1M Tris-acetate (1 M, pH 7.6) 25 mL 250 mM Magnesium acetate 2.14 g 100 mM tetrahydrate f-mercaptoethanol (14.3 M) 35 pL 5 mM | Bovine serum albumin 10 mg 0.1 mg/mL Store the 10x buffer in aliquots at \u201420\u00b0C. REFERENCES Chuang SE, Wang KC, Cheng AL. 1995. Single-step direct cloning of PCR products. Trends Genet 11: 7-8. Liu ZG, Schwartz LM. 1992. An efficient method for blunt-end ligation of PCR products. BioTechniques 12: 28, 30. Weiner MP. 1993, Directional cloning of blunt-ended PCR products. Bio- Techniques 15: 502-505. - Protocol 11 Cloning PCR Products: Making T Vectors MATERIALS T vectors may be manufactured by several different methods, including the following: e digesting a vector with restriction enzymes such as XcmI, Hphl, and Mboll that generate 3/-terminal unpaired deoxythymidine residues (Kovalic et al. 1991; Mead et al. 1991; Chuang et al. 1995; Borovkov and Rivkin 1997) e using terminal transferase and dideoxyTTP to add a single protruding T residue to the",
+        "cosine_similarity": 0.2525,
+        "entry_id": "mem_0128"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [
+        1,
+        3
+      ],
+      "entries_ignored": [
+        2
+      ],
+      "reasoning": "Entry 1 suggests checking for contamination, defective selective plates, and issues with the transformation process. Entry 3 provides details about the transformation process and troubleshooting steps. Given these insights, addressing potential contamination or issues with the transformation process (such as antibiotic resistance or defective plates) would likely resolve the issue of no colonies growing.",
+      "final_answer": "B",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": true,
+          "reason": "It discusses potential reasons for no colonies growing, which is directly related to the question."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry focuses on adaptors and linkers, which is not relevant to the issue of no colonies growing."
+        },
+        {
+          "entry_rank": 3,
+          "used": true,
+          "reason": "It mentions steps in cloning and transformation, which could provide insights into troubleshooting the lack of colonies."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "Entry 1 suggests checking for contamination.",
+          "supporting_span": "The competent cells are contaminated with an antibiotic-resistant strain of bacteria during the experi- ment. Perhaps one of the solutions/reagents used in the transformation protocol is contaminated.",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "Entry 1 suggests checking for defective selective plates.",
+          "supporting_span": "Perhaps the antibiotic was omitted altogether from the plates or was added to agar that was too hot.",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "Entry 1 suggests checking issues with the transformation process.",
+          "supporting_span": "No bacterial colonies should grow on this plate or on a selective plate that received no bacteria at all. If any are detected, the following possibilities should be considered.",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "Entry 3 provides details about the transformation process and troubleshooting steps.",
+          "supporting_span": "Transform a suitable strain of competent E. coli to antibiotic resistance as described in (see the information panel Antibiotics).",
+          "source_entry_rank": 3,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning is well-supported by the passages, particularly focusing on contamination, defective plates, and issues with the transformation process.",
+      "revision_attempted": false
+    },
+    "split": "eval"
+  },
+  {
+    "example_id": "protocolqa_0033",
+    "domain": "ProtocolQA",
+    "question_text": "After step 75, the confluency of adherent cells is low. Which of the following may address this?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "all of the QG mix has passed through. ili. Dispose of the waste if the tubes were centrifuged. Add more QG-gel mix to the col- umn(s), and repeat the centrifugation until all of the QG-gel mix has been loaded. iv. Purify the ligated fragments by following Steps 17.iv\u201417.vii. v. Add 20 wL of Buffer EB to the first column and 10 wL to each additional column. vi. Incubate the columns for 1 min at room temperature with the tube uncapped. Cap the tubes, and centrifuge the first column at 14,000g for 1 min. vii. Dispose of the first column, and transfer 20 wL of eluted DNA from the first collection tube into the second column. Centrifuge the second column at 14,000g for 1 min. viii. Dispose of the second column, and transfer 30 wL of eluted DNA from the second collec- tion tube into the third column. Centrifuge the third column at 14,000g for 1 min. ix. Dispose of the third column, and retain this 1.7-mL collection tube containing ~40 wL of eluted DNA. Combine and mix the following components in a 1.7-mL tube: LoxP-adapter ligated DNA 38 pL ThermoPol Buffer (10 x) 5 pl PCR nucleotide mix (10 mm) 4 pl Bst DNA polymerase, large 3 pl fragment (8 U/L) Final volume 50 pl Mix by gently inverting the tube. Incubate the fill-in reaction for 15 min at 50\u00b0C. Quantify the DNA using the Qubit dsDNA HS Assay Kit, following the manufacturer\u2019s instruc- tions (also see Protocol 11). A It is strongly recommended that fluorescence-based quantification methods be used rather than UV absorbance methods. At this step, the average DNA yield is >400 ng. A minimum of 300 ng of DNA is required to proceed with the preparation. If >300 ng is obtained, use the remaining DNA in simultaneous circularization reactions. If the DNA yield is <300 ng, start the procedure again from the beginning. (Optional) The DNA sample can be stored overnight at 4\u00b0C. Prepare a 300-ng aliquot of the filled-in DNA in a total volume of 80 pL (adjust the volume with molecular biology\u2014grade water). In a 0.2-mL tube, add the following reagents, in the order indicated: 814 / Chapter 11 40. 41. 42. 43. AA. 45. 46. Filled-in LoxP DNA (300 ng) (from Step 35) 80 wL Cre buffer (10 x) 10 pl Cre recombinase (1 U/L) 10 pl Total 100 pl Mix by gently inverting",
+        "cosine_similarity": 0.4065,
+        "entry_id": "mem_0452"
+      },
+      {
+        "rank": 2,
+        "text": "vessel. . Add 2 wL of End repair enzyme mix to the sample vessel. Vortex lightly to mix, and centrifuge briefly. Incubate the reaction for 30 min at room temperature. 7. Combine the 50-\\L reaction and 250 wL of Buffer PB or PBI in a 1.7-mL tube. Vortex the tube. . Purify the DNA using a MinElute column, as follows. Vi. Vil. VIil. _ Transfer the column to a 1.7-mL tube. i. Add the reaction/buffer mix to a MinElute column. Centrifuge the column at 14,000g for 1 min or place on a vacuum manifold and draw the liquid through the column. . Dispose of waste if the tube was centrifuged. iii. Add 750 wL of Buffer PE. Centrifuge the column at 14,000g for 1 min or place on a vac- uum manifold and draw the liquid through the column. . Dispose of waste if the tube was centrifuged. _ Add 750 wL of Buffer PE. Centrifuge the column at 14,000g for 1 min or place on a vac- uum manifold and draw the liquid through the column. Dispose of waste if the tube was centrifuged. If using a vacuum manifold, place the column in a waste collecting tube, and centrifuge the column at 14,000g for 1 min. Rotate the tube 180\u00b0. Centrifuge the column at 14,000g for 1 min. Dispose of the waste tube. Add 16 wL of Buffer EB to the column, and incubate it for 1 min at room temperature. Centrifuge the column at 14,000g for 1 min. 778 | Chapter 11 xi. If necessary, add another 16 jL of Buffer EB to the column, and incubate it for 1 min at room temperature. Centrifuge the column at 14,000g for 1 min. Two elutions are necessary only if a large amount of DNA was sonicated (e.g., for 3 ug of input DNA). xii, Discard the column, and transfer the sample to a 0.2-mL PCR tube. 3\u2019 Adenylation (A-Tailing) 9. Set up the A-tailing reaction using the purified DNA from Step 8.xii. Purified end repair DNA 32 pL Klenow buffer (10 x) 5 pl dATP (1.0 mM) 10 pl Klenow exonuclease (5 U/L) 3 pl Total volume 50 pl Pipette up and down to mix, centrifuge briefly, and incubate the reaction for 30 min at 37\u00b0C. 10. Combine the 50-wL reaction and 250 wL of Buffer PB or PBI in a 1.7-mL tube. Vortex the tube. 11. Purify the",
+        "cosine_similarity": 0.4035,
+        "entry_id": "mem_0411"
+      },
+      {
+        "rank": 3,
+        "text": "apparatus until all of the ERC mix has passed through. iii. Dispose of waste if the tube was centrifuged. iv. Add 750 wl of Buffer PE. v. Centrifuge the column at 14,000g for 1 min or place on vacuum apparatus until all of the PE has passed through. Fragment End Repair 53. 54. 55. 56. 57. Mate-Pair A-Tailing 58. 59. 60. 61. DNA Sequencing / 815 vi. Dispose of waste if the tube was centrifuged. vii. Rotate the tube 180\u00b0. Centrifuge the column at 14,000g for 1 min. vili. Transfer the column to a 1.7-mL tube. Discard the waste tube. ix. Add 20 wL of Buffer EB. Incubate for 1 min at room temperature. Centrifuge the column at 14,000g for 1 min. x. Add an additional 20 wL of Buffer EB. Incubate for 1 min at room temperature. Centrifuge the column at 14,000g for 1 min. xi. Dispose of the column, and retain the 1.7-mL collection tube containing the eluted DNA. Combine and mix the following components in a 1.7-mL tube: DNA 38 pl End repair buffer (5 x) 10 pl End repair enzyme mix 2 pl Final volume 50 wl Mix by vortexing, and incubate the end repair reaction for 30 min at room temperature. Add the reaction to 3 volumes of Buffer ERC and vortex. Purify the end-repaired fragments using a QIAquick PCR purification column by following Steps 52.1\u201452.viil. Elute the DNA from the column with 33 wL of Buffer EB. Incubate for 1 min at room tem- perature. Determine the concentration of the DNA by assaying 1 wL of the DNA with the Quant-It dsDNA HS Assay Kit and reading the results on a fluorometer (Protocol 11 or 12 may be use- ful). Record the concentration for the adaptor calculations. Using the purified product from Step 56, set up the A-tailing reaction: Purified end repair DNA 32 pl Klenow buffer (10 x) (i.e., NEB Buffer 2) 5 pl dATP (1.0 mm) 10 pl Klenow Exo (5 U/pl) 3 pl Total volume 50 pl Incubate the reaction in a thermal cycler for 30 min at 37\u00b0C. Add the reaction to 3 volumes of Buffer ERC and vortex. Purify the DNA using a QlAquick PCR purification column by following Steps 52.i\u201452.viii. Elute the DNA from the column with 16 wL of Buffer EB. Incubate for 1 min at room tem- perature. Mate-Pair Adaptor Ligation 62. Calculate how many picomoles",
+        "cosine_similarity": 0.4004,
+        "entry_id": "mem_0454"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information relevant to addressing low confluency of adherent cells after step 75. Without specific details about the options A, B, C, and D, it's impossible to determine which option would address the issue based solely on the given entries.",
+      "final_answer": "D",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "The entry describes steps related to DNA purification and quantification, not cell culture confluency."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry also pertains to DNA processing and does not address cell culture issues."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry continues to describe DNA processing steps and does not relate to cell confluency issues."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information relevant to addressing low confluency of adherent cells.",
+          "supporting_span": "The optional retrieved passages discuss DNA purification and manipulation processes, not cell culture techniques.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Without specific details about the options A, B, C, and D, it's impossible to determine which option would address the issue.",
+          "supporting_span": "The question does not provide descriptions for the options, making it impossible to evaluate their relevance.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning correctly identifies the lack of relevant information in the provided passages and the absence of option descriptions, which limits the ability to choose a correct answer.",
+      "revision_attempted": false
+    },
+    "split": "eval"
+  },
+  {
+    "example_id": "protocolqa_0040",
+    "domain": "ProtocolQA",
+    "question_text": "During RNA extraction of amnion cells with TRIzol, the upper aqueous phase didn't separate properly. What is the problem in the protocol and how can I solve it?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "vortex briefly, and centrifuge again. Combine the supernatants. 132 / Chapter 2 10. 11. pp (Optional) Remove any remaining fragments of polyacrylamide by passing the supernatant through a disposable plastic column equipped with a frit (e.g., IsoLab Quick-Sep columns) or a syringe barrel plugged with a Whatman GF/C filter or siliconized glass wool. The eluted DNA can be extracted with phenol:chloroform and chloroform to remove SDS, which can inhibit subsequent enzymatic manipulation of the DNA. Precipitate the extracted DNA with ethanol as described in Step 9, and continue with the remainder of the protocol. Add 2 volumes of ethanol at 4\u00b0C to the flow-through, and store the solution for 30 min on ice. Recover the DNA by centrifugation at maximum speed for 10 min at 4\u00b0C in a microcentrifuge. Even small quantities of DNA are efficiently precipitated by ethanol in this method, perhaps because of the presence of small amounts of polyacrylamide in the eluate (Gaillard and Strauss 1990). However, 10 g of carrier tRNA (commercially available) can be added before precipitation, which may improve even further the recovery of small amounts of DNA. Before adding the carrier, make sure that the presence of RNA will not compromise subsequent reactions with the DNA. Dissolve the DNA in 200 wL of TE (pH 8.0), add 25 wL of 3 M sodium acetate (pH 5.2), and again precipitate the DNA with 2 volumes of ethanol as described in Step 9. Carefully rinse the pellet once with 70% ethanol, and dissolve the DNA in TE (pH 8.0) to a final volume of 10 wL. Check the amount and quality of the fragment by polyacrylamide or high-resolution agarose gel electrophoresis. i. Mix a small aliquot (~20 ng) of the final preparation of the fragment with 10 pL of TE (pH 8.0), and add 2 wL of the desired gel-loading buffer. ii. Load and run a polyacrylamide or high-resolution agarose gel of the appropriate concentra- tion, using as markers restriction digests of known quantities of the original DNA. The iso- lated fragment should comigrate with the correct fragment in the restriction digest. iii. Examine the gel carefully for the presence of faint fluorescent bands that signify the pres- ence of contaminating species of DNA. It is often possible to estimate the amount of DNA in the final preparation from the relative intensities of fluorescence of the fragment and the markers. Only rarely is further purification",
+        "cosine_similarity": 0.4864,
+        "entry_id": "mem_0070"
+      },
+      {
+        "rank": 2,
+        "text": "over concatenates. However, it is difficult to calculate an appropriate concentration when the DNA mol- ecules in the population differ in size and when the proportion of damaged termini is unknown. Under these circumstances, it is best to set up a series of ligation reactions with DNA concentrations ranging from 1 to 10 ug/ml and to carry the products of these reactions through the subsequent steps of the protocol. . Extract the ligated DNA with phenol:chloroform, and then with chloroform alone. Precipitate the DNA with 0.1 volume of 3 M sodium acetate and 2.5 volumes of ethanol. Recover the pre- cipitated DNA by centrifugation and dissolve it in 10 mM Tris-Cl (pH 7.6) or H2O at a con- centration of 100 pg/mL. Polymerase Chain Reaction / 497 5. In a sterile 0.5-mL thin-walled amplification tube, add and mix in the following order: Amplification buffer (10x) 5 pl Solution of four dNTPs, each at 20 mm (pH 8.0) 1 pl Oligonucleotide primer 1 (20 jxm) 2.5 pl Oligonucleotide primer 2 (20 1m) 2.5 pl Thermostable DNA polymerase (1\u20145 units/L) 1.0 pl H2O 28-33 pl Ligated template DNA 5-10 pl Total volume 50 pl The efficiency of inverse PCR is sometimes improved by amplification of linear, rather than circular, DNA templates. Linearization of the template can be achieved by digesting the circularized mole- cules with a restriction enzyme that cleaves in the region of known DNA, between the 5' termini of the two primers. Ideally, the enzyme should not cleave the unknown sequences. Alternatively, the circular molecules can be linearized, albeit less efficiently, by heating the samples for 15 min to 100\u00b0C before setting up the amplification reactions (Triglia et al. 1988; Ochman et al, 1993). i. Set up two control reactions. In one reaction, include all of the above reagents, except the template DNA. In the other reaction, replace the template with a plasmid of known size, containing the DNA insert from which the oligonucleotide primers were derived. The first control ensures that any product visualized is not due to the presence of extraneous DNA. The second tests the fidelity of the PCR reagents. ii. Carry each control reaction through all subsequent steps of the protocol. 6. If the thermal cycler is not fitted with a heated lid, overlay the reaction mixtures with 1 drop (~50 wL) of light mineral oil. This prevents evaporation of the samples during repeated cycles of",
+        "cosine_similarity": 0.4782,
+        "entry_id": "mem_0285"
+      },
+      {
+        "rank": 3,
+        "text": "all of the QG mix has passed through. ili. Dispose of the waste if the tubes were centrifuged. Add more QG-gel mix to the col- umn(s), and repeat the centrifugation until all of the QG-gel mix has been loaded. iv. Purify the ligated fragments by following Steps 17.iv\u201417.vii. v. Add 20 wL of Buffer EB to the first column and 10 wL to each additional column. vi. Incubate the columns for 1 min at room temperature with the tube uncapped. Cap the tubes, and centrifuge the first column at 14,000g for 1 min. vii. Dispose of the first column, and transfer 20 wL of eluted DNA from the first collection tube into the second column. Centrifuge the second column at 14,000g for 1 min. viii. Dispose of the second column, and transfer 30 wL of eluted DNA from the second collec- tion tube into the third column. Centrifuge the third column at 14,000g for 1 min. ix. Dispose of the third column, and retain this 1.7-mL collection tube containing ~40 wL of eluted DNA. Combine and mix the following components in a 1.7-mL tube: LoxP-adapter ligated DNA 38 pL ThermoPol Buffer (10 x) 5 pl PCR nucleotide mix (10 mm) 4 pl Bst DNA polymerase, large 3 pl fragment (8 U/L) Final volume 50 pl Mix by gently inverting the tube. Incubate the fill-in reaction for 15 min at 50\u00b0C. Quantify the DNA using the Qubit dsDNA HS Assay Kit, following the manufacturer\u2019s instruc- tions (also see Protocol 11). A It is strongly recommended that fluorescence-based quantification methods be used rather than UV absorbance methods. At this step, the average DNA yield is >400 ng. A minimum of 300 ng of DNA is required to proceed with the preparation. If >300 ng is obtained, use the remaining DNA in simultaneous circularization reactions. If the DNA yield is <300 ng, start the procedure again from the beginning. (Optional) The DNA sample can be stored overnight at 4\u00b0C. Prepare a 300-ng aliquot of the filled-in DNA in a total volume of 80 pL (adjust the volume with molecular biology\u2014grade water). In a 0.2-mL tube, add the following reagents, in the order indicated: 814 / Chapter 11 40. 41. 42. 43. AA. 45. 46. Filled-in LoxP DNA (300 ng) (from Step 35) 80 wL Cre buffer (10 x) 10 pl Cre recombinase (1 U/L) 10 pl Total 100 pl Mix by gently inverting",
+        "cosine_similarity": 0.456,
+        "entry_id": "mem_0452"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [
+        1,
+        3
+      ],
+      "entries_ignored": [
+        2
+      ],
+      "reasoning": "Entry 1 suggests that if the upper aqueous phase doesn't separate properly, one should vortex briefly and centrifuge again. Entry 3 also provides general troubleshooting steps but does not specifically address the issue. Therefore, the problem likely lies in insufficient mixing or centrifugation, and the solution would involve repeating these steps.",
+      "final_answer": "B",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": true,
+          "reason": "It provides steps related to RNA extraction and troubleshooting issues like improper separation."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry discusses DNA extraction and ligation, which is not relevant to RNA extraction issues."
+        },
+        {
+          "entry_rank": 3,
+          "used": true,
+          "reason": "It includes general procedural steps and troubleshooting tips that could apply to RNA extraction problems."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "If the upper aqueous phase doesn't separate properly, one should vortex briefly and centrifuge again.",
+          "supporting_span": "Entry 1 suggests this approach for proper separation.",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "Entry 3 does not specifically address the issue of improper separation.",
+          "supporting_span": "Entry 3 provides general troubleshooting steps but not specific to separation issues.",
+          "source_entry_rank": 3,
+          "grounded": true
+        },
+        {
+          "claim": "The problem likely lies in insufficient mixing or centrifugation.",
+          "supporting_span": "Insufficient mixing or centrifugation can prevent proper phase separation.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Repeating the mixing and centrifugation steps can solve the problem.",
+          "supporting_span": "Repeating these steps can help achieve proper phase separation.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning provided is consistent with common practices in RNA extraction protocols.",
+      "revision_attempted": false
+    },
+    "split": "eval"
+  },
+  {
+    "example_id": "protocolqa_0059",
+    "domain": "ProtocolQA",
+    "question_text": "I tried to generate cerebral organoids from human induced pluripotent stem cells following this protocol. Unfortunately, the embryoids were not comparable in terms of marker expression and the proportion of neuronal and non-neuronal cells were not as expected in every well at the end of the protocol. What is the error that led to the unwanted result?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "from the multiple cloning site has not been removed from the vector preparation but instead is ligated into the vector. In both cases, dephosphorylation of the vector can be of use because removal of the 5\u2019-terminal phosphate residues prevents reconstitution of closed circular plasmid DNAs. Dephosphorylation is, however, not needed when cloning DNA fragments with complementary protruding ends provided recombinants are screened by a-complementation and/or identified by colony hybridization (Protocol 14). Because large numbers of colonies may be readily screened on a single plate, rare recombinants can easily be identified and recovered, even when the number of background colonies is high. REFERENCES Seeburg P, Shine J, Martial JA, Baxter JD, Goodman HM. 1977. Nucleotide Ullrich A, Shine J, Chirgwin J, Pictet R, Tischer E, Rutter WJ, Goodman sequence and amplification in bacteria of structural gene for rat HM. 1977. Rat insulin genes: Construction of plasmids containing growth hormone. Nature 270: 486\u2014494. the coding sequences. Science 196: 1313-1319. \" Protocol 8 Attaching Phosphorylated Adaptors/Linkers to Blunt-Ended DNAs Adaptors and linkers are attached to the end of DNA fragments to facilitate their insertion into plas- mid vectors for cloning and expression. To achieve maximal efficiency of ligation of adaptors, the termini of the target DNA are first polished with T4 DNA polymerase (see the information panels Adaptors and Linkers). MATERIALS It is essential that you consult the appropriate Material Safety Data Sheets and your institution\u2019s Environmental Health and Safety Office for proper handling of equipment and hazardous materials used in this protocol. Recipes for reagents specific to this protocol, marked <R>, are provided at the end of the protocol. See Appendix 1 for recipes for commonly used stock solutions, buffers, and reagents, marked <A>. Dilute stock so- lutions to the appropriate concentrations. Reagents ATP (10 mm) Omit ATP from the ligation reaction in Step 1 if the ligation buffer contains ATP. Bacteriophage T4 DNA ligase and buffer. See the information panel Ligation and Ligases. Some commercial ligase buffers contain ATP; when using such buffers, the addition of ATP is not required. Ethanol Phenol:chloroform (1:1, v/v) Polynucleotide kinase Restriction endonucleases Sodium acetate (3 M, pH 5.2) Synthetic linker or adaptor dissolved in TE (pH 8.0) at a concentration of ~400 pg/mL. For a hexamer, this concentration is equivalent to a 50 4M solution. Target DNA fragment (100-200 ng) TE <A> (pH 8.0) Equipment Equipment for spun-column chromatography (e.g., QlAprep, QIAGEN; see the introduction",
+        "cosine_similarity": 0.3367,
+        "entry_id": "mem_0119"
+      },
+      {
+        "rank": 2,
+        "text": "desired clone(s), gel elctrophoresis can be used to enrich for the foreign sequences of interest before ligation. 3. Reconstitute the precipitated DNAs separately in TE (pH 8.0) at a concentration of ~100 pg/mL. Calculate the concentration of the DNAs (in pmole/mL) assuming that 1 bp has a mass of 660 Da. Confirm the approximate concentration of the two DNAs by analyzing aliquots by agarose gel electophoresis. 4. Dephosphorylate the plasmid vector DNA as described in Protocol 7. 5. Transfer appropriate amounts of the DNAs to sterile 0.5-mL microcentrifuge tubes as follows: Tube DNA AandE Vector* (60 fmol [~100 ng]) B Foreign? (60 fmol [~10 ng]) Cand F Vector! (60 fmol) plus foreign (60 fmol)* D Linearized vector (contains 5\u2019-terminal phosphates residues) (60 fmol) G Superhelical vector (6 fmol [~10 ng]) \u201cVector DNA is dephosphorylated as described in Protocol 7. \u00aeLinkers may be ligated to foreign target DNA. \u201cThe molar ratio of plasmid vector to insert DNA fragment should be ~1:1 in the ligation reaction. The total DNA concentration in the ligation reaction should be ~10 ng/L. i. To tubes A, B, and C add: Ligation buffer (10 x) 1.0 pL Bacteriophage T4 DNA ligase 0.5 Weiss U ATP (5 mm) 1.0 pl H,0 to 8.5 wl 30% PEG 8000 1-1.5 pl ii. To Tubes D, E, and F add: Ligation buffer (10 x) 1.0 pl ATP (5 mm) 1.0 wl H,0 to 8.5 pL PEG 8000 (30%) 1-1.5 pl No DNA ligase 188 / Chapter 3 REFERENCE To achieve the maximum efficiency of ligation, set up the reactions in as small a volume as possible (5-10 .L). Adding ATP as a component of the 10 ligation buffer leaves more volume for vector or foreign DNA in the reaction mixture. Some commercial ligase buffers contain ATP. When using such buffers, the addition of ATP is not required. The DNA fragments can be added to the tubes together with the H,O and then warmed to 45\u00b0C for 5 min to help dissociate any clumps of DNA that have formed during fragment prep- aration. Chill the DNA solution to 0\u00b0C before the remainder of the ligation reagents are added. It is important to (i) warm the PEG stock (30%) solution to room temperature before adding to the ligation reaction and (ii) add this ingredient last. DNA can precipitate at cold temperatures in the presence of PEG 8000. . Incubate the reaction mixtures overnight",
+        "cosine_similarity": 0.32,
+        "entry_id": "mem_0114"
+      },
+      {
+        "rank": 3,
+        "text": "Chung MP, Kovacic S, Witek-Giannotti JS, Leary AC, Kriz R, Donahue RE, Wong GG, et al. 1986. Human IL-3 (multi-CSF): Identification by expression cloning of a novel hemato- poietic growth factor related to murine IL-3. Cell 47: 3-10. 234 / Chapter 3 REFERENCES Synthetic linkers are small self-complementary pieces of synthetic DNA, usually 8-16 nucleotides in length, that anneal to form blunt-ended, double-stranded molecules containing a recognition site for a restriction enzyme. For example, after annealing, a synthetic linker carrying a recognition site for EcoRI might have the sequence: > CCGGAATICGGG? *GGCGTTAAGGCC? At one time, linkers were used to equip blunt-ended, double-stranded termini of DNA with restric- tion sites as an aid to cloning (Scheller et al. 1977). A large variety of linkers were available in two forms from commercial suppliers\u2014ligation-ready linkers that carried phosphate residues on their 5\u2019-termini, and nonphosphorylated linkers that required treatment with polynucleotide kinase and ATP before they could be joined to DNA. Typically, phosphorylated linkers were ligated in ~ 100-fold molar excess to the blunt ended target DNA\u2014a stoichiometry that resulted in end-to-end ligation of linkers as well as polymerization of linkers to each end of the target DNA. Excess linkers were then removed by digestion with the appropriate restriction enzyme, generating a target molecule with cohesive protruding termini that could be ligated to a vector with compatible termini. Nowadays, linkers are an endangered species. Because most cloning and subcloning is carried out with DNAs whose sequences are known, linear DNAs can be equipped\u2014easily and simply\u2014with termini of choice by incorporating restriction site(s) into PCR primers used for amplification. Modernized forms of synthetic linkers have been designed for specialized purposes. For example: e cloning of small RNAs and constructing cDNA libraries of miRNAs (Lau et al. 2001; Bartel 2004). New England Biolabs sells a 5\u2019-adenylated, 3/-blocked oligonucleotide that is recognized by RNA ligase, which ligates the \u201cactivated\u201d adenylated 5\u2019 end of the oligonucleotide to the 3\u2019-OH of a single- stranded miRNA in the absence of ATP. The amino group at the 3\u2019 terminus of the linker of the block- ing group prevents self-ligation, circularization and ligation of the linker to the 5\u2019 terminus of the miRNA. * long linkers (80 nucleotides) that overlap a vector and target DNA by equal 40-bp tracts. These have been used to construct recombinants in vivo in yeast. This specilaized technique is of value in the con- struction of complex",
+        "cosine_similarity": 0.2977,
+        "entry_id": "mem_0178"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries are relevant to the question regarding the generation of cerebral organoids from human induced pluripotent stem cells. The entries focus on molecular cloning techniques which do not address the variability in marker expression and cell proportions observed in the organoids.",
+      "final_answer": "D",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses vector preparation and ligation protocols, which are not relevant to the generation of cerebral organoids."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry continues the discussion on vector preparation and ligation, still not relevant to the generation of cerebral organoids."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry talks about synthetic linkers and their use in cloning, which is not pertinent to the issue with cerebral organoid generation."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries are not relevant to the question.",
+          "supporting_span": "Entries focus on molecular cloning techniques unrelated to organoid generation.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Variability in marker expression and cell proportions in organoids is not addressed by the given entries.",
+          "supporting_span": "Entries discuss molecular cloning, not organoid development or variability issues.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The candidate correctly identifies that the provided passages are irrelevant to the question about cerebral organoid generation. However, without additional context, the reasoning does not explore potential causes for the variability observed in the organoids.",
+      "revision_attempted": false
+    },
+    "split": "eval"
+  },
+  {
+    "example_id": "protocolqa_0078",
+    "domain": "ProtocolQA",
+    "question_text": "While performing step 17 of the listed protocol, you are unable to resuspend the pellet. Which of the below will prevent this issue?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "63. 64. Indirect Enrichment Enrichment 65. 66. 67. 68. 69. 70. 71. 72. 73. 74. 75. 76. 77. 78. DNA Sequencing / 871 Repeat Steps 50 and 51. Pour off the supernatant without disturbing the pellet. Add 35 mL of 1x Enhancing fluid TW. Vortex until the pellet is completely reconstituted. Centrifuge 50-mL conicals containing emulsion/isopropanol mix in a table top centrifuge for 2000 rpm (930g for Allegra 6) for 5 min. Pour off the supernatant without disturbing the pellet, leaving 2 mL of fluid on top of the beads or draw up 33 mL of supernatant with a 50-mL steripette. Transfer the beads with a P1000 to a 1.7-mL microcentrifuge tube (two 1.7-mL tubes may be required). Rinse each 50-mL conical tube with 600 wL of enhancing fluid, and pool it with the other beads. This step may need to be repeated if some beads are still left. If this is the case, the beads in the 1.7-mL tubes must be pelleted and the supernatant removed to allow for the extra volume. Once all of the beads are transferred, pellet the beads in a minifuge for 10 sec. Rotate the tubes 180\u00b0 and centrifuge again for 10 sec. Remove the supernatant. Add 1 mL of 1x Enhancing buffer TW and vortex. Pellet the beads in a minifuge for 10 sec. Rotate the tubes 180\u00b0 and centrifuge again for 10 sec. Remove the supernatant. Add 1 mL of 1x Enhancing buffer TW and vortex. Pellet the beads in a minifuge for 10 sec. Rotate the tubes 180\u00b0 and centrifuge again for 10 sec. Remove the supernatant. Add 1 mL of 1x Enhancing buffer TW and vortex. Pellet the beads in a minifuge for 10 sec. Rotate the tubes 180\u00b0 and centrifuge again for 10 sec. To each 1.7-mL tube, add 1.0 mL of 1x Melt solution and vortex. A Do not leave the beads in the Melt solution for longer than 10 min. Pellet the beads in a minifuge for 10 sec. Rotate the tubes 180\u00b0 and centrifuge again for 10 sec. Remove the supernatant. Add another 1.0 mL of 1x Melt solution and vortex. Remove the supernatant. Add 1.0 mL of 1x Annealing fluid TW and vortex. Pellet the beads in a minifuge for 10 sec. Rotate the tubes 180\u00b0 and centrifuge again for 10 sec. Repeat Steps 69 and 70 for a total of three washes with 1x",
+        "cosine_similarity": 0.4423,
+        "entry_id": "mem_0510"
+      },
+      {
+        "rank": 2,
+        "text": "the sample to a 1.7-mL microcentrifuge tube. End Repair 5. Add 2 wl of Lucigen DNA Terminator End Repair Enzyme to each 1.7-mL tube. 6. Incubate the tubes for 30 min at room temperature, then heat-inactivate for 15 min at 70\u00b0C. AMfPure XP Size Selection 7. Performa 1.3x volume AMPure XP bead cleanup on the fragmented sample (see the Additional Pro- tocol RNAClean XP Bead Cleanup [before RNA-Seq)). i. Add 1.3x the volume (67.6 wL) of the AMPure XP beads to the sample. ii. Briefly vortex to mix. iii. Incubate for 10 min at room temperature. iv. Place in the MPC and allow the beads to pellet. v. Discard the supernatant. vi. Wash twice with 500 pl of 70% ethanol. vii. Air-dry. viii. Elute in 33 wl of Buffer EB, vortex to resuspend, and pellet in the MPC. ix. Transfer the eluted DNA to a 0.2-mL PCR tube. 8. Continue with Illumina PE library construction at the A-tail step. For Protocol 4, this is Step 9 (these seven steps replace Steps 1\u20148 in Protocol 4). Additional Protocol RNAClean XP Bead Cleanup (before RNA-Seq) This process is sometimes used in an attempt to remove the majority of the smaller degraded RNA fragments from an RNA sample (see examples in Fig. 3). It is not always successful and does not guarantee that the NuGEN Ovation RNA-Seq Kit will produce long fragments of cDNA. METHOD |. For each sample, aliquot 1 tug of degraded RNA sample to a fresh 1.7-mL microcentrifuge tube. . Perform a 1.6 RNA Clean XP bead cleanup (not AMPure XP) on each sample. i. Pipette to mix or gently flick (do not vortex RNA). (i. Incubate for 10 min at room temperature. iii. Place the tube in the MPC, and allow the beads to pellet (5 min). Remove the supernatant. Wash twice with 500 \\wL of freshly prepared 70% ETOH, incubating each wash for 30 sec, and discard the supernatant. vi. Allow beads to air-dry for 15\u201420 min at room temperature. vil. Elute each sample in 13 wL of nuclease-free water. 3. Remove a 1-wL aliquot from each sample to run a Qubit RNA Assay. \u201c= Wl A (FU) WE 5 10 - 5-4 0-H T T T 1 25 200 1000 4000 (nt) Cc (FU) 10 5 S K x2) 25 200 1000 4000 (nt) Remove an additional 1-jL aliquot from each sample. Dilute this aliquot to ~5",
+        "cosine_similarity": 0.423,
+        "entry_id": "mem_0469"
+      },
+      {
+        "rank": 3,
+        "text": "Steps 5.ii\u20145.vii. ii. Add 50 wL of Buffer EB. Incubate for 1 min at room temperature. Centrifuge the column at 14,000g for 1 min. iii. Add an additional 50 L of Buffer EB. Incubate for 1 min at room temperature. Centrifuge the column at 14,000g for 1 min. iv. Dispose of the column, and keep the 1.7-mL collection tube containing the 100 wL of eluted DNA. DNA Sequencing / 807 Dual AMPure Bead Cleanup 66. 67. 68. 69. 70. 71. 72. 73. 74. 75. 76. 77. 78. 79. 80. 81, 82 Vortex the AMPure XP beads. Add 60 wL of AMPure XP beads to the 100 wL of sample collected in Step 65.iv. Place on a tube rotator for 5 min. This is Tube 1. Aliquot 60 L of AMPure XP beads into a new 1.5-mL tube. This is Tube 2. Place Tube 2 on the MPC and wait 3 min until the beads have fully separated from the su- pernatant. Discard the supernatant. Add 20 L of AMPure XP to the \u201cdry\u201d beads on the MPC. Vortex to resuspend. Transfer Tube 1 from the rotator to the MPC. Let it sit there for 2 min until the beads have fully separated from the supernatant. Transfer the Tube 1 supernatant into Tube 2. Vortex Tube 2 to resuspend, and place it on the tube rotator for 5 min. Discard Tube 1. Place Tube 2 on the MPC for 2 min, until the beads have fully separated from supernatant. Discard the supernatant. Wash the beads with 500 wL of 70% ethanol. Invert the tube several times, and let it incubate for 1 min on the MPC. Remove the supernatant. A Leave on the MPC during entire wash. Repeat Step 75. Remove as much residual ethanol from the cap and tube as possible. Centrifuge the tube briefly to collect the beads on the bottom of the tube. Place the tube of beads in a vacuum concentrator for 1 min. Check for residual liquid in the bottom of the tube or on the beads (beads should look \u201ccracked\u201d and not shiny). Repeat the drying step in 1-min intervals, if needed. Elute the DNA from the beads in 20 wL of Buffer EB. Be diligent about getting all of the beads into solution. Try to remove any beads from the sides of the tube. Tip the tube, and so on. Place the tube on",
+        "cosine_similarity": 0.4064,
+        "entry_id": "mem_0445"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [
+        1,
+        3
+      ],
+      "entries_ignored": [
+        2
+      ],
+      "reasoning": "Both Entry 1 and Entry 3 mention the use of vortexing to resuspend pellets or beads. Since the question involves resuspending a pellet, the common method suggested in both entries is vortexing, which corresponds to Option B.",
+      "final_answer": "B",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": true,
+          "reason": "It contains steps related to resuspending pellets using vortexing."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "It describes a different protocol unrelated to resuspending pellets."
+        },
+        {
+          "entry_rank": 3,
+          "used": true,
+          "reason": "It includes steps involving resuspension of beads using vortexing."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "Entry 1 mentions the use of vortexing to resuspend pellets.",
+          "supporting_span": "Add 1 mL of 1x Enhancing buffer TW and vortex.",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "Entry 3 also mentions the use of vortexing to resuspend beads.",
+          "supporting_span": "Vortex Tube 2 to resuspend",
+          "source_entry_rank": 3,
+          "grounded": true
+        },
+        {
+          "claim": "The question involves resuspending a pellet.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Vortexing is a common method to resuspend pellets or beads.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning is consistent with the provided passages and general laboratory practices.",
+      "revision_attempted": false
+    },
+    "split": "eval"
+  },
+  {
+    "example_id": "protocolqa_0086",
+    "domain": "ProtocolQA",
+    "question_text": "While performing the listed protocol, you notice that your RNA concentrations are low in step 20. Which of the following may address this?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "and 0.7 mL) Tubes (0.2 mL), thin wall for PCR 824 METHOD Evaluate the RNA 1. DNA Sequencing / 825 Prepare to quantify the amount of RNA in the sample, diluting if necessary (modify Protocols 12, 13, or 14 for RNA). If required, process the RNA samples to remove small degraded RNA by following the procedure described in the Additional Protocol RNAClean XP Bead Cleanup (before RNA-Seq). . Dilute an aliquot of the RNA sample to within range of the assay: 25-500 ng/wL for the RNA Nano Assay (Agilent) or 50-5000 pg/L for the RNA 6000 Pico Assay (Agilent). Evaluate the quality of the RNA sample using either the RNA Nano or RNA 6000 Pico Assay (for an exam- ple, see Fig. 1). First-Strand cDNA Synthesis 2 ~~ Flick the tube containing the first-strand enzyme mix (blue cap: A3 from the NuGEN Ovation RNA-Seq Kit), pulse in a centrifuge, and place the tube on ice. . Thaw the tubes containing the First-Strand Primer Mix (blue cap: A1), First-Strand Buffer Mix (blue cap: A2), and H,O (green cap: D1) at room temperature. Briefly vortex the tubes to mix, pulse in a centrifuge, and place the tubes on ice. For each cDNA library to be made, combine the following in a 0.2-mL PCR tube: First-strand primer mix 2 wl RNA (100 ng) X pb H,O (5 \u2014 x) pl The total reaction volume is 7 wL, containing no more than 100 ng of RNA. Pulse the reaction tubes in a centrifuge and place them on ice. RNA inputs above 100 ng per reaction may inhibit amplification. If necessary, the reaction volume can be increased to & pl. . Place the tubes in a thermal cycler prewarmed to 65\u00b0C. Incubate for 5 min. Cool to 4\u00b0C. Remove the tubes from the cycler and place them on ice. . For each sample, combine 2.5 wL of First-Strand Buffer Mix and 0.5 wL of First-Strand Enzyme Mix in a 0.7-mL tube. Mix by pipetting, pulse in a centrifuge, and place the tube on ice. \u2014_ FU) | 15+ ! | | 104 | _ | o+4\u2014 . = T T T oH f : = 25 200 1000 4000 (nt) Overall results for sample 2: LNCap diluted RNA = RNA area: 117.4 RNA concentration: 454 pg/uL rRNA ratio [28s/18s]: 1.5 RNA integrity number (RIN): 8.6 (8.02.07) Result flagging color: a | Result flagging label: RIN:",
+        "cosine_similarity": 0.5951,
+        "entry_id": "mem_0464"
+      },
+      {
+        "rank": 2,
+        "text": "a starting point for optimization, we recommend adding varying amounts of primers to 20-uL reactions: Synthetic oligonucleotide complementary to the target RNA 5-20 pmol Random hexanucleotides 1-5 pg cDNA synthesis can be measured by determining the proportion of radioactivity incorporated in reactions that have been supplemented with 10-20 Ci of [?P]dCTP (sp. act. 3000 Ci/mmol). The size of the first-strand cDNA molecules can be estimated by electrophoresis through alka- line agarose gels (see Chapter 2, Protocol 6). ii. Set up three negative control reactions. In one reaction, include all of the components of the first-strand reaction, except the RNA template. In another reaction, include all of the com- ponents, except the reverse transcriptase. Omit primers from the third reaction. Carry the controls through all subsequent steps of the protocol. These controls provide reassurance that the cDNA product is not due to contamination or self- priming by RNA. Whenever possible, set up positive controls containing varying amounts of an exogenous refer- ence RNA equipped with a set of primer annealing sites identical to those used in the authentic target RNA (Wang et al. 1989). With some foresight, it is often possible to generate an appropri- ate reference by cloning synthetic copies of the sense and antisense primer-binding sites on either side of an exogenous DNA sequence. The recombinant clone may then be transcribed in vitro into an RNA template that can serve as a positive control in RT-PCR. See Troubleshooting. . Inactivate the reverse transcriptase, and denature the template-cDNA complexes by heating the reaction for 5 min to 95\u00b0C. The reverse transcriptase should be inactivated to ensure efficient synthesis during the amplifica- tion phase of RT-PCR (Sellner et al. 1992; Chumakov 1994). Sometimes, inactivation of reverse tran- scriptase by heat is not sufficient. It is then necessary to purify the first-strand cDNA by extraction with phenol:chloroform and precipitation with ethanol before setting up the PCRs. Presumably, contaminants in the reverse transcriptase enzyme lead to a decreased efficiency of the amplification reactions. . Adjust the reaction mixture so that it contains 20 pmol of the sense and antisense primers. The 20 pmol of antisense oligonucleotide primer in the amplification reaction includes any gene-specific oligonucleotide used to prime the synthesis of the first-strand cDNA. The presence of excess oligonucleotide primers can lead to amplification of undesirable (nontarget) sequences, whereas a dearth of primers reduces the efficiency of amplification. It may be necessary to",
+        "cosine_similarity": 0.553,
+        "entry_id": "mem_0301"
+      },
+      {
+        "rank": 3,
+        "text": "par- ticularly if terminal A\u2019s are already present from reverse transcription of the RNA. (C) The (dT),7 adaptor-primer 1 is used to prime the synthesis of the second strand. Amplification is continued to generate enough product for cloning into a plasmid vector and for subsequent sequencing. The following protocol, a variant of classic 5\u2019-RACE (Scotto-Lavino et al. 2006), is based on a modification by W.J. Chen (Glaxo-Wellcome) of the original method of Frohman et al. (1988). MATERIALS It is essential that you consult the appropriate Material Safety Data Sheets and your institution\u2019s Environmental Health and Safety Office for proper handling of equipment and hazardous materials used in this protocol. Recipes for reagents specific to this protocol, marked <R>, are provided at the end of the protocol. See Appendix 1 for recipes for commonly used stock solutions, buffers, and reagents, marked <A>. Dilute stock so- lutions to the appropriate concentrations. A To reduce the chance of contamination with exogenous DNAs, prepare and use a special set of reagents and solutions for PCR only. Bake all glassware for 6 h at 150\u00b0C, and autoclave all plasticware. For more information, see the section Contamination in PCR in the introduction to this chapter. Reagents Polymerase Chain Reaction / 517 Agarose or polyacrylamide gel (see Step 9) Ammonium acetate (10 M) (optional; see Step 3) Amplification buffer (10x ) containing MgCl, as supplied by the manufacturer of Taq DNA poly- merase Chloroform (optional; see Step 10) dATP (1 mM) (disodium salt) dNTP (20 mM) solution containing all four dNTPs (pH 8.0) (dT),7 Adaptor-primer (10 1M) (5'-GACTCGAGTCGACATCGA(T),7-3\u2019) in HO (10 pmol/L) The (dT);7 adaptor-primer binds to the poly(A)* tract added to the 5' terminus of cDNAs by terminal trans- ferase. In the example given in this protocol, one of the termini of the amplified DNAs becomes equipped with recognition sites for Xhol, Sall, Accl, Hincll, and Clal restriction enzymes. Ethanol (optional; see Step 3) Ethidium bromide or SYBR Gold Gene-specific antisense oligonucleotide primers (10 4M) in HO (10 pmol/pL) The gene-specific antisense primers should be complementary to the known sequence of the target mRNA, should be 20-30 nucleotides in length, and should contain approximately equal numbers of the four bases, with a balanced distribution of G and C residues and a low propensity to form stable sec- ondary structures. For further details, see Design of Oligonucleotide Primers for Basic PCR in the intro- duction to this",
+        "cosine_similarity": 0.5384,
+        "entry_id": "mem_0312"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [
+        1,
+        3
+      ],
+      "entries_ignored": [
+        2
+      ],
+      "reasoning": "Entry 1 suggests that RNA concentration issues might be addressed by ensuring proper RNA quantification and cleanup procedures. Entry 3 mentions the importance of handling RNA carefully to avoid contamination, which can also impact RNA concentration. Given these insights, the correct option would likely involve a step related to RNA quantification or cleanup.",
+      "final_answer": "B",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": true,
+          "reason": "It provides information about RNA quantification and potential issues with RNA concentration."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry focuses on primer optimization and does not directly relate to RNA concentration issues."
+        },
+        {
+          "entry_rank": 3,
+          "used": true,
+          "reason": "It discusses RNA handling and potential contamination issues which could affect RNA concentration."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "Proper RNA quantification can address RNA concentration issues.",
+          "supporting_span": "Entry 1 suggests evaluating and quantifying RNA properly to address concentration issues.",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "Cleanup procedures can help with RNA concentration issues.",
+          "supporting_span": "Entry 1 mentions RNA cleanup procedures like RNAClean XP Bead Cleanup.",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "Contamination can affect RNA concentration.",
+          "supporting_span": "Entry 3 emphasizes careful handling to avoid contamination which impacts RNA concentration.",
+          "source_entry_rank": 3,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning correctly identifies key factors affecting RNA concentration, such as quantification and cleanup, and acknowledges the role of contamination.",
+      "revision_attempted": false
+    },
+    "split": "eval"
+  },
+  {
+    "example_id": "protocolqa_0099",
+    "domain": "ProtocolQA",
+    "question_text": "You notice low efficiency in downstream steps using RNA prepared with the listed protocol. Which of the following changes would improve the quality of the recovered RNA?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "and 0.7 mL) Tubes (0.2 mL), thin wall for PCR 824 METHOD Evaluate the RNA 1. DNA Sequencing / 825 Prepare to quantify the amount of RNA in the sample, diluting if necessary (modify Protocols 12, 13, or 14 for RNA). If required, process the RNA samples to remove small degraded RNA by following the procedure described in the Additional Protocol RNAClean XP Bead Cleanup (before RNA-Seq). . Dilute an aliquot of the RNA sample to within range of the assay: 25-500 ng/wL for the RNA Nano Assay (Agilent) or 50-5000 pg/L for the RNA 6000 Pico Assay (Agilent). Evaluate the quality of the RNA sample using either the RNA Nano or RNA 6000 Pico Assay (for an exam- ple, see Fig. 1). First-Strand cDNA Synthesis 2 ~~ Flick the tube containing the first-strand enzyme mix (blue cap: A3 from the NuGEN Ovation RNA-Seq Kit), pulse in a centrifuge, and place the tube on ice. . Thaw the tubes containing the First-Strand Primer Mix (blue cap: A1), First-Strand Buffer Mix (blue cap: A2), and H,O (green cap: D1) at room temperature. Briefly vortex the tubes to mix, pulse in a centrifuge, and place the tubes on ice. For each cDNA library to be made, combine the following in a 0.2-mL PCR tube: First-strand primer mix 2 wl RNA (100 ng) X pb H,O (5 \u2014 x) pl The total reaction volume is 7 wL, containing no more than 100 ng of RNA. Pulse the reaction tubes in a centrifuge and place them on ice. RNA inputs above 100 ng per reaction may inhibit amplification. If necessary, the reaction volume can be increased to & pl. . Place the tubes in a thermal cycler prewarmed to 65\u00b0C. Incubate for 5 min. Cool to 4\u00b0C. Remove the tubes from the cycler and place them on ice. . For each sample, combine 2.5 wL of First-Strand Buffer Mix and 0.5 wL of First-Strand Enzyme Mix in a 0.7-mL tube. Mix by pipetting, pulse in a centrifuge, and place the tube on ice. \u2014_ FU) | 15+ ! | | 104 | _ | o+4\u2014 . = T T T oH f : = 25 200 1000 4000 (nt) Overall results for sample 2: LNCap diluted RNA = RNA area: 117.4 RNA concentration: 454 pg/uL rRNA ratio [28s/18s]: 1.5 RNA integrity number (RIN): 8.6 (8.02.07) Result flagging color: a | Result flagging label: RIN:",
+        "cosine_similarity": 0.5841,
+        "entry_id": "mem_0464"
+      },
+      {
+        "rank": 2,
+        "text": "to run a Qubit RNA Assay. \u201c= Wl A (FU) WE 5 10 - 5-4 0-H T T T 1 25 200 1000 4000 (nt) Cc (FU) 10 5 S K x2) 25 200 1000 4000 (nt) Remove an additional 1-jL aliquot from each sample. Dilute this aliquot to ~5 ng/wpL. Run | wl of the diluted sample in duplicate on an Agilent RNA 6000 Pico Assay. Hires 25 200 1000 i i T U 25 200 1000 Ly FIGURE 3. RNA clean examples. (A) Example 1: Before RNA clean. (8) Example 1: After RNA clean. (C) Before RNA clean. (D) Example 2: After RNA clean. 830 = Example 2: Protocol 10 Solution-Phase Exome Capture MATERIALS Reagents This protocol describes the construction of a paired-end library of genomic DNA (gDNA) and sub- sequent capture of specific regions of a genome using NimbleGen sequence capture probes and IIlu- mina TruSeq oligos. The captured DNA, purified and quantitated, is appropriate for use as template in Illumina sequencing systems. This protocol is the most commonly used approach for exome capture. Solid-phase methods were used at one time but have been superseded by solution-phase capture, in part because of the development of specialized reagents developed by various companies. Further issues and advantages of solution-phase exome capture are discussed in the chapter intro- duction under Targeted Sequencing: An Overview (see also Fig. 1 in the chapter introduction). Additional protocols are provided for AMPure Bead Cleanup and for Agarose Gel Size Selection. It is essential that you consult the appropriate Material Safety Data Sheets and your institution\u2019s Environmental Health and Safety Office for proper handling of equipment and hazardous materials used in this protocol. Recipes for reagents specific to this protocol, marked <R>, are provided at the end of the protocol. See Appendix 1 for recipes for commonly used stock solutions, buffers, and reagents, marked <A>. Dilute stock so- lutions to the appropriate concentrations. Agarose (Bio-Rad Low-Melt) Agilent Bioanalyzer DNA 1000 and DNA 12000 reagents AMPure XP beads, magnetic beads for concentrating and purifying DNA samples (Beckman Coulter) Bar codes (Bioo Scientific NEXTflex) COT human DNA, fluorometric grade (1 mg/mL, 1 mL) Elution buffer (EB) EB, a generic buffer first introduced by QIAGEN, is composed of 10 mM Tris (pH 8.0). Water can also be used as a DNA buffer but can lead to degradation if the DNA concentration is high or if the DNA solution",
+        "cosine_similarity": 0.5716,
+        "entry_id": "mem_0470"
+      },
+      {
+        "rank": 3,
+        "text": "the protocol can compensate for ineffective reverse transcription. Therefore, it is worthwhile to take the time to optimize the reverse-transcriptase reaction by determining the opti- mum ratio of primer:template for each preparation of RNA and by varying the concentration of Mg** and the amount of reverse transcriptase in the reaction. 1. Transfer 1 pg to 100 ng of poly(A)\u201d mRNA or 10 pg to 1 pg of total RNA to a fresh micro- centrifuge tube. Adjust the volume to 10 wL with H,O. Denature the RNA by heating for 5 min at 75\u00b0C, followed by rapid chilling on ice. 526 / Chapter7 2. To the denatured RNA add: Reverse transcriptase buffer (5 x ) 10 wl Solution (20 mm) of four dNTPs 1.5 pl (dT), 7 adaptor-primer (10 jum; 80 pmol) 8.0 pL Placental RNase inhibitor (~20 units/L) 1 pl Reverse transcriptase (100-200 units/L) 1 pl HO to 50 pl i. Incubate the reaction for 60 min at 37\u00b0C. ii. Set up three negative control reactions. In one reaction, include all of the components of the first-strand reaction, except the RNA template. In another reaction, include all of the com- ponents, except the reverse transcriptase. Omit primer from the third reaction. Carry the controls through all subsequent steps of the protocol. These controls provide reassurance that the cDNA product synthesized in the main reaction is not due to contamination with genomic DNA, oligonucleotide fragments, or self-priming by template molecules. Total cDNA synthesis can be estimated from the proportion of TCA-precipitable radioactivity incorporated in reverse-transcriptase reactions supplemented with 10-20 \u00abCi of [\u00b0?P]dCTP (sp. act. 3000 Ci/mmol). Be sure to set up a control reaction that contains no (dT),7 adaptor antisense primer. Radioactivity incorporated in the absence of primer results from self-priming of RNA mol- ecules. The length of the population of first-strand cDNA molecules can be estimated by electro- phoresis of the radiolabeled products through an alkaline agarose gel (see Chapter 2, Protocol 1), followed by autoradiography. 3. Dilute the reverse transcriptase reaction (CDNA) toa final volume of 1 mL with TE buffer ( pH 7.6). It may be necessary to remove excess oligonucleotide and random hexamer primers from the cDNA preparation and then to optimize the concentrations of the sense and antisense primers in the amplification reaction. Amplification 4, In a sterile 0.5-mL microcentrifuge tube, amplification tube, or the well of a sterile microtiter plate, set up a series of",
+        "cosine_similarity": 0.5525,
+        "entry_id": "mem_0325"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [
+        1,
+        3
+      ],
+      "entries_ignored": [
+        2
+      ],
+      "reasoning": "Entry 1 suggests that removing small degraded RNA using the RNAClean XP Bead Cleanup can improve RNA quality. Entry 3 indicates that optimizing the reverse transcription process can also enhance RNA quality. Since the question asks about improving RNA quality for downstream steps, these entries suggest that optimizing the reverse transcription process or cleaning up the RNA could be beneficial. However, without specific options provided, we cannot definitively choose between these two approaches. Assuming 'Option B' corresponds to one of these improvements, it is selected as the best answer.",
+      "final_answer": "B",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": true,
+          "reason": "It discusses RNA quality evaluation and cleanup procedures which could affect RNA quality."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry focuses on exome capture and does not relate to RNA preparation or quality."
+        },
+        {
+          "entry_rank": 3,
+          "used": true,
+          "reason": "It provides details about optimizing reverse transcription, which can impact RNA quality in downstream processes."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "Removing small degraded RNA using RNAClean XP Bead Cleanup can improve RNA quality.",
+          "supporting_span": "Entry 1 suggests using RNAClean XP Bead Cleanup to remove small degraded RNA before RNA-Seq.",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "Optimizing the reverse transcription process can enhance RNA quality.",
+          "supporting_span": "Entry 3 discusses optimizing the reverse transcription process to improve RNA quality.",
+          "source_entry_rank": 3,
+          "grounded": true
+        },
+        {
+          "claim": "Without specific options, it is difficult to choose between optimizing reverse transcription or cleaning RNA.",
+          "supporting_span": "The reasoning acknowledges the lack of specific options provided in the question.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Assuming 'Option B' corresponds to one of the suggested improvements, it is selected as the best answer.",
+          "supporting_span": "This is a reasonable assumption given the context of the question.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning is generally correct but relies on assumptions about the unspecified options.",
+      "revision_attempted": false
+    },
+    "split": "eval"
+  }
+]

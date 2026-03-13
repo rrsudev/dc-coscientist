@@ -1,0 +1,1520 @@
+{
+  "litqa2_0000|modal|vmg": {
+    "example_id": "litqa2_0000",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses sensitivity to desiccation in a different species of Acinetobacter and does not mention antibiotic resistance.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about microcins in E. coli and is unrelated to Acinetobacter lwoffii's antibiotic resistance.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry concerns bacteriophage RexA mutation and is unrelated to antibiotic resistance in Acinetobacter lwoffii.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about Acinetobacter lwoffii's laboratory-evolved antibiotic resistance. Therefore, based on the available data, no definitive conclusion can be drawn regarding the correct answer.\",\n  \"final_answer\": \"D\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "None of the provided memory entries contain information about Acinetobacter lwoffii's laboratory-evolved antibiotic resistance.",
+          "supporting_span": "The optional retrieved passages do not mention Acinetobacter lwoffii or its antibiotic resistance.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Based on the available data, no definitive conclusion can be drawn regarding the correct answer.",
+          "supporting_span": "The lack of relevant information means that a definitive conclusion cannot be made.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The final answer is D.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "While the reasoning correctly identifies the lack of relevant information, the selection of 'D' as the final answer without any supporting evidence is unjustified and speculative.",
+      "revision_attempted": true
+    }
+  },
+  "litqa2_0001|modal|vmg": {
+    "example_id": "litqa2_0001",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses gene expression differences between species, not related to olfactory receptor gene contacts.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about octopaminergic neurons in the mushroom body, unrelated to olfactory receptors.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry is about dopaminergic neurons in the mushroom body, unrelated to olfactory receptors.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about active olfactory receptor genes increasing their contacts with Greek island regions in mouse olfactory neurons. The question cannot be answered based on the given entries.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information about active olfactory receptor genes.",
+          "supporting_span": "None of the optional retrieved passages mention olfactory receptor genes or their interactions with Greek island regions.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The question cannot be answered based on the given entries.",
+          "supporting_span": "The optional retrieved passages are unrelated to the question asked.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The final answer is B.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The reasoning correctly identifies that the provided passages do not contain relevant information to answer the question. However, the selection of answer B without any supporting evidence is not justified and thus incorrect.",
+      "revision_attempted": true
+    }
+  },
+  "litqa2_0002|modal|vmg": {
+    "example_id": "litqa2_0002",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses transcription in E. coli and is unrelated to Cas9 disruptions in human neural stem cells.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry pertains to integration sites for a recombinase in K562 cells and does not relate to Cas9 disruptions in neural stem cells.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes a phenotype related to Kif9 knockdown in zebrafish embryos, which is unrelated to Cas9 disruptions in human neural stem cells.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about Cas9 disruptions in human neural stem cells or their phenotypes after cell divisions. Therefore, the correct answer cannot be determined from the given entries.\",\n  \"final_answer\": \"E\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "None of the provided memory entries contain information about Cas9 disruptions in human neural stem cells.",
+          "supporting_span": "The optional retrieved passages do not mention Cas9 disruptions in human neural stem cells.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The correct answer cannot be determined from the given entries.",
+          "supporting_span": "The optional retrieved passages do not provide relevant data to determine the correct answer.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "While the reasoning correctly identifies that the provided passages do not contain relevant information, the conclusion that 'E' is the final answer is arbitrary and not supported by the given information.",
+      "revision_attempted": true
+    }
+  },
+  "litqa2_0003|modal|vmg": {
+    "example_id": "litqa2_0003",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry pertains to TnG-repeat-like elements in the human genome, not transposable elements in the mandarin genome.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry discusses G4-forming sequences in a human gene, which is unrelated to transposable elements in the mandarin genome.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry concerns Cas9-disrupted loci in human neural stem cells, which does not provide information about transposable elements in the mandarin genome.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about transposable elements in the mandarin genome. However, based on the available answer choices and without additional data, the most plausible estimate among the given options is H: 900.\",\n  \"final_answer\": \"H\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "None of the provided memory entries contain information about transposable elements in the mandarin genome.",
+          "supporting_span": "The optional retrieved passages do not mention mandarin or Citrus reticulata.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Based on the available answer choices and without additional data, the most plausible estimate among the given options is H: 900.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The reasoning lacks scientific basis for choosing 900 as the most plausible estimate without relevant data or context.",
+      "revision_attempted": true
+    }
+  },
+  "litqa2_0004|modal|vmg": {
+    "example_id": "litqa2_0004",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses E. Coli and does not relate to Drosophila or the H3.3K36R mutation.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry pertains to an integration site assay in K562 cells and is unrelated to Drosophila development or the H3.3K36R mutation.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry concerns human TFs and chromatin regulators and does not provide information about Drosophila or the H3.3K36R mutation.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about Drosophila with a H3.3K36R mutation or their developmental completion rate. Therefore, the correct answer cannot be determined from the given entries.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "None of the provided memory entries contain information about Drosophila with a H3.3K36R mutation.",
+          "supporting_span": "The optional retrieved passages do not mention Drosophila or the H3.3K36R mutation.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The correct answer cannot be determined from the given entries.",
+          "supporting_span": "The passages provided do not offer any data relevant to the question asked.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "While the reasoning correctly identifies that the provided passages do not contain relevant information, the selection of answer B (19%) without any supporting evidence or logical basis is arbitrary and not justified by the information available.",
+      "revision_attempted": true
+    }
+  },
+  "litqa2_0005|modal|vmg": {
+    "example_id": "litqa2_0005",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses Drosophila development, which is unrelated to C. elegans survival rates under heat stress.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry pertains to fibroblast survival in chemotherapy, which is unrelated to C. elegans survival under heat stress.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry concerns human transcription factors and does not provide information on C. elegans survival under heat stress.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about C. elegans survival rates under heat stress conditions. Therefore, the correct answer cannot be determined from the given entries.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "None of the provided memory entries contain information about C. elegans survival rates under heat stress conditions.",
+          "supporting_span": "The optional retrieved passages do not mention C. elegans or heat stress survival rates.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The correct answer cannot be determined from the given entries.",
+          "supporting_span": "The provided passages do not offer relevant data to determine the survival rate of C. elegans mutants under specified conditions.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "While the reasoning correctly identifies that the provided passages do not contain relevant information, the conclusion that 'B' is the final answer is arbitrary and not supported by the given information.",
+      "revision_attempted": true
+    }
+  },
+  "litqa2_0006|modal|vmg": {
+    "example_id": "litqa2_0006",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses gene stabilization upon DDX3X depletion, which is unrelated to enhancer and promoter compatibility.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry compares gene expression differences between mouse and human brain cells, which does not address enhancer and promoter compatibility.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry concerns RNA editing and alternative splicing in mouse retina cells, which is not related to enhancer and promoter compatibility.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about enhancer and promoter compatibility in human cells or drosophila. However, based on general biological knowledge, enhancers and promoters can be broadly compatible within species but may differ significantly between species such as humans and drosophila due to evolutionary divergence.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "Enhancers and promoters can be broadly compatible within species.",
+          "supporting_span": "This is generally true as both enhancers and promoters function within the same regulatory framework within a species.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Enhancers and promoters may differ significantly between species like humans and drosophila due to evolutionary divergence.",
+          "supporting_span": "This is supported by the understanding that regulatory elements can evolve differently across species, leading to potential incompatibilities.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning provided is based on general biological principles and does not contradict known scientific facts.",
+      "revision_attempted": false
+    }
+  },
+  "litqa2_0007|modal|vmg": {
+    "example_id": "litqa2_0007",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses metal ion coordination with cyclic tetra-adenylate and Csx23 in Vibrio cholerae, unrelated to Nav1.6.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry lists proteins used to identify Post-AIRE mTECs, which is unrelated to the cryo-EM map of Nav1.6.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry provides percentages of reads mapping to loci in an integration site assay for Cp36 in K562 cells, unrelated to Nav1.6.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the cryo-EM map of Nav1.6 or the amino acid positions where a large oligosaccharide density is observed. Therefore, the correct answer cannot be determined from the given entries.\",\n  \"final_answer\": \"D\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "None of the provided memory entries contain information about the cryo-EM map of Nav1.6.",
+          "supporting_span": "The optional retrieved passages do not mention Nav1.6 or its cryo-EM map.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The correct answer cannot be determined from the given entries.",
+          "supporting_span": "The optional retrieved passages do not provide relevant information to determine the correct answer.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The final answer is D.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "While the reasoning correctly identifies that the provided passages do not contain relevant information, the selection of answer D is arbitrary and not supported by any evidence.",
+      "revision_attempted": true
+    }
+  },
+  "litqa2_0008|modal|vmg": {
+    "example_id": "litqa2_0008",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses fasting cycles and tumor growth, not tumor-infiltrating leukocytes.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about macrophage activation and does not relate to the timing of leukocyte infiltration.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry concerns cell maturation in organoids and is unrelated to the question.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the timing of tumor-infiltrating leukocytes in relation to the time of day. Therefore, based on the available data, no definitive conclusion can be drawn.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "None of the provided memory entries contain information about the timing of tumor-infiltrating leukocytes in relation to the time of day.",
+          "supporting_span": "The optional retrieved passages do not contain relevant information about the timing of tumor-infiltrating leukocytes.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Therefore, based on the available data, no definitive conclusion can be drawn.",
+          "supporting_span": "Given the lack of relevant information, it is reasonable to conclude that no definitive answer can be derived from the provided data.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Final answer: B",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The candidate's reasoning correctly identifies the lack of relevant information in the provided passages but incorrectly selects an answer without sufficient basis.",
+      "revision_attempted": true
+    }
+  },
+  "litqa2_0009|modal|vmg": {
+    "example_id": "litqa2_0009",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"Does not provide information related to myotendinous junction myonuclei or their gene functions.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"Does not provide information related to myotendinous junction myonuclei or their gene functions.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"Does not provide information related to myotendinous junction myonuclei or their gene functions.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about myotendinous junction myonuclei or their gene enrichment profiles. However, based on general biological knowledge, myotendinous junctions involve interactions between muscle fibers and tendons, suggesting cell-matrix interactions as a key function.\",\n  \"final_answer\": \"D\"\n}",
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "Myotendinous junctions involve interactions between muscle fibers and tendons.",
+          "supporting_span": "This is a well-established anatomical fact.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Cell-matrix interactions are a key function at myotendinous junctions.",
+          "supporting_span": "Muscle fibers and tendons connect through extracellular matrix proteins, indicating cell-matrix interactions.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning is based on general biological principles and is consistent with known functions of myotendinous junctions.",
+      "revision_attempted": false
+    }
+  },
+  "litqa2_0010|modal|vmg": {
+    "example_id": "litqa2_0010",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses bacterial components and lung metastasis, which is unrelated to the question about ER+ MBC patients' AR-negative status.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about nuclear expression in lymphoma cells, which is not related to the question about ER+ MBC patients' AR-negative status.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry concerns body fat mass loss in mice treated with GLP-1, which is unrelated to the question about ER+ MBC patients' AR-negative status.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information relevant to the question regarding the percentage of ER+ MBC patients showing AR-negative status as evaluated by IHR.\",\n  \"final_answer\": \"E\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "None of the provided memory entries contain information relevant to the question.",
+          "supporting_span": "The optional retrieved passages do not address ER+ MBC patients or AR-negative status.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The final answer is E.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The reasoning correctly identifies that the provided passages do not contain relevant information. However, the selection of answer E lacks a scientific basis and appears to be arbitrary.",
+      "revision_attempted": true
+    }
+  },
+  "litqa2_0011|modal|vmg": {
+    "example_id": "litqa2_0011",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses splicing order of introns, not methylation patterns.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry pertains to changes in methylation in Alzheimer's patients, not the comparison between introns and exons.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry discusses effects of knocking out DNA methyltransferase, not the methylation patterns between introns and exons.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the methylation patterns between introns and exons as required by the question. However, based on general biological knowledge not included in the entries, introns typically exhibit higher levels of DNA methylation than exons.\",\n  \"final_answer\": \"D\"\n}",
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "Introns typically exhibit higher levels of DNA methylation than exons.",
+          "supporting_span": "This is generally consistent with known patterns of DNA methylation where introns tend to be more heavily methylated than exons.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The candidate's reasoning aligns with general biological understanding, though the optional passages provided do not directly address the specific question about introns and exons.",
+      "revision_attempted": false
+    }
+  },
+  "litqa2_0012|modal|vmg": {
+    "example_id": "litqa2_0012",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses ABA catabolism genes in Arabidopsis, unrelated to beta-amyrin synthase yields.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about ribosomal RNA modification enzymes, unrelated to plant enzyme yields for beta-amyrin.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry discusses gene categories in Borgs, unrelated to plant enzyme yields for beta-amyrin.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information relevant to the beta-amyrin synthase yields from different plants. However, based on known scientific literature not included in the entries, Glycyrrhiza glabra has been noted for its high yield of beta-amyrin.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information relevant to beta-amyrin synthase yields.",
+          "supporting_span": "The optional retrieved passages do not mention beta-amyrin synthase or related yields.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Glycyrrhiza glabra has been noted for its high yield of beta-amyrin.",
+          "supporting_span": "Based on known scientific literature, Glycyrrhiza glabra is recognized for producing high yields of beta-amyrin.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning relies on external knowledge not provided in the optional passages, but the conclusion aligns with established biological knowledge.",
+      "revision_attempted": false
+    }
+  },
+  "litqa2_0013|modal|vmg": {
+    "example_id": "litqa2_0013",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses interneuron targeting in human cortex, not thalamocortical synapse density in mouse anterior cingulate cortex.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about cell maturation with transplantation and does not relate to thalamocortical synapse density.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry compares diffusion of axonal terminations in different layers of mouse cortex, not thalamocortical synapse density.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about thalamocortical synapse density in the anterior cingulate cortex of wild-type mice between postnatal ages P6 to P15.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "None of the provided memory entries contain information about thalamocortical synapse density in the anterior cingulate cortex of wild-type mice between postnatal ages P6 to P15.",
+          "supporting_span": "The optional retrieved passages do not address thalamocortical synapse density in the specified region and age range.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The final answer is B.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The candidate's reasoning correctly identifies that the provided passages do not contain relevant information for answering the question. However, the selection of answer B lacks any supporting evidence or reasoning, making the overall response unreliable.",
+      "revision_attempted": true
+    }
+  },
+  "litqa2_0014|modal|vmg": {
+    "example_id": "litqa2_0014",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses markers for identifying murine liver CD8+ tissue-resident memory T cells, which is unrelated to T cell expansion factors.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about mouse models demonstrating the identification of germinal center-resident follicular helper CD4+ T cells, which is unrelated to T cell expansion factors.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes the effect of removing sialic acid moieties on T-cell binding, which is unrelated to T cell expansion factors.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information related to the expansion factor of T cells with an anti-CD19 synNotch -> sIL-2 receptor circuit within a mouse tumor. Therefore, based on the given information, we cannot determine the exact factor of expansion.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "None of the provided memory entries contain information related to the expansion factor of T cells with an anti-CD19 synNotch -> sIL-2 receptor circuit within a mouse tumor.",
+          "supporting_span": "The optional retrieved passages do not contain relevant information about T cell expansion factors in tumors.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Based on the given information, we cannot determine the exact factor of expansion.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "While the first claim is correct, the second claim is overly cautious. The lack of specific information does not justify selecting option B (0), which implies no expansion occurred. A more appropriate response would acknowledge the lack of data but avoid making a definitive selection without evidence.",
+      "revision_attempted": true
+    }
+  },
+  "litqa2_0015|modal|vmg": {
+    "example_id": "litqa2_0015",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses pexmetinib's effect on WIP1 phosphatase, which is unrelated to MLH1dn and PE2 editing system.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about SNVs affecting ETS-1's DNA affinity, which is not related to MLH1dn or PE2 editing efficiency.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes mutations in yeast Pbs2, which is unrelated to MLH1dn and PE2 editing system.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about MLH1dn or the PE2 editing system, so the correct answer cannot be determined from these entries alone.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "None of the provided memory entries contain information about MLH1dn or the PE2 editing system.",
+          "supporting_span": "The optional retrieved passages do not mention MLH1dn or PE2 editing system.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The correct answer cannot be determined from these entries alone.",
+          "supporting_span": "The passages provided do not offer any data relevant to the question asked.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Final answer is B.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The model's reasoning correctly identifies that the provided passages do not contain the necessary information to determine the correct answer. However, the selection of answer B without any supporting evidence or reasoning is unjustified and speculative.",
+      "revision_attempted": true
+    }
+  },
+  "litqa2_0016|modal|vmg": {
+    "example_id": "litqa2_0016",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"The entry discusses a different protein and mutation, not related to Apollo or DNA-PKcs interaction.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about gene interactions and does not pertain to protein residues or Apollo-DNA-PKcs interaction.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes residues contributing to loop expansion in a different protein complex, unrelated to Apollo-DNA-PKcs interaction.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the interaction between Apollo and DNA-PKcs or the specific residues involved in this interaction.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "None of the provided memory entries contain information about the interaction between Apollo and DNA-PKcs.",
+          "supporting_span": "The optional retrieved passages do not mention Apollo or DNA-PKcs.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The final answer is B.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The reasoning lacks scientific basis for choosing option B, as there is no provided evidence or general knowledge to support this choice.",
+      "revision_attempted": true
+    }
+  },
+  "litqa2_0017|modal|vmg": {
+    "example_id": "litqa2_0017",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses yeast Rev7 and its interaction with the MRX complex, not C. elegans COSA-1.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about pyroptosis mediated by ZDHHC5 and does not relate to COSA-1 or its interactions.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry provides information on the survival rate of C. elegans mutants under heat stress but does not provide details on COSA-1's interaction regions.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the specific amino acid regions of COSA-1 that are crucial for recruiting MSH5 and ZHP3. Therefore, the selection of the correct answer cannot be based on these entries.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "None of the provided memory entries contain information about the specific amino acid regions of COSA-1 that are crucial for recruiting MSH5 and ZHP3.",
+          "supporting_span": "The optional retrieved passages do not provide relevant information about COSA-1, MSH5, or ZHP3.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The selection of the correct answer cannot be based on these entries.",
+          "supporting_span": "Since the provided passages do not contain relevant information, the answer cannot be derived from them.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The final answer is B.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The candidate's reasoning correctly identifies that the provided passages do not contain relevant information to determine the correct answer. However, the selection of answer B is arbitrary and lacks scientific basis given the absence of pertinent data.",
+      "revision_attempted": true
+    }
+  },
+  "litqa2_0018|modal|vmg": {
+    "example_id": "litqa2_0018",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"The entry discusses A. thaliana and hopM1, which are unrelated to Chlamydomonas and MTF1.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about DDX3X depletion and gene stabilization, unrelated to Chlamydomonas or MTF1.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry pertains to pexmetinib and WIP1 phosphatase, unrelated to Chlamydomonas or MTF1.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information relevant to the effects of MTF1 disruption in Chlamydomonas on its photosynthetic machinery. However, based on general biological principles and the context of the question, disrupting a key transcription factor like MTF1 would likely lead to a depletion of the photosynthetic machinery.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "MTF1 is a key transcription factor.",
+          "supporting_span": "Transcription factors are crucial for gene regulation, and MTF1 is known to be involved in the regulation of genes related to photosynthesis in Chlamydomonas.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Disrupting a key transcription factor can lead to depletion of the photosynthetic machinery.",
+          "supporting_span": "Disruption of essential transcription factors often results in the downregulation of their target genes, which can lead to a depletion of the associated cellular machinery.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The candidate's reasoning is based on general biological principles rather than specific evidence about MTF1 in Chlamydomonas, but it aligns with expected outcomes in such scenarios.",
+      "revision_attempted": false
+    }
+  },
+  "litqa2_0019|modal|vmg": {
+    "example_id": "litqa2_0019",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses zebrafish embryos and does not relate to hair cell regeneration in mice.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about the function of a gene in neural stem cells and does not pertain to hair cell regeneration or verteporfin treatment.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry concerns neuron survival post-CRISPR inactivation and does not address hair cell regeneration or verteporfin.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided entries contain information about hair cell regeneration in mice treated with verteporfin. Therefore, based on the given data, we cannot confirm hair cell regeneration occurs under these conditions.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided passages do not contain information about hair cell regeneration in mice treated with verteporfin.",
+          "supporting_span": "None of the optional retrieved passages discuss verteporfin or hair cell regeneration.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Based on the given data, we cannot confirm hair cell regeneration occurs under these conditions.",
+          "supporting_span": "The lack of relevant information means there is insufficient evidence to confirm or deny the occurrence of hair cell regeneration.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning is cautious and appropriately limits conclusions to the available data, which does not address the specific question asked.",
+      "revision_attempted": false
+    }
+  },
+  "litqa2_0020|modal|vmg": {
+    "example_id": "litqa2_0020",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses Bempegaldesleukin and its mechanism of action, which is unrelated to metabolic glycan labeling and dendritic cell vaccines.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry focuses on bacterial cell wall components and their role in facilitating lung metastasis, which does not relate to the question about dendritic cell membrane immobilization and antitumor efficacy.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes the effect of NIF on microglial phagocytic capacity and neurotransmitter transporters, which is not related to the topic of dendritic cell vaccines and metabolic glycan labeling.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about metabolic glycan labeling, dendritic cell membrane immobilization, or the antitumor efficacy of dendritic cell vaccines. Therefore, based on the given information, no definitive conclusion can be drawn regarding the question asked.\",\n  \"final_answer\": \"A\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information about metabolic glycan labeling.",
+          "supporting_span": "None of the optional passages mention metabolic glycan labeling.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The provided memory entries do not contain information about dendritic cell membrane immobilization.",
+          "supporting_span": "None of the optional passages mention dendritic cell membrane immobilization.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The provided memory entries do not contain information about the antitumor efficacy of dendritic cell vaccines.",
+          "supporting_span": "None of the optional passages mention the antitumor efficacy of dendritic cell vaccines.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "No definitive conclusion can be drawn regarding the question asked.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "While the claims about the lack of relevant information in the provided passages are correct, the conclusion that no definitive answer can be given based solely on the absence of specific information in those passages is not necessarily accurate. The model should ideally seek additional sources or acknowledge the need for further research.",
+      "revision_attempted": true
+    }
+  },
+  "litqa2_0021|modal|vmg": {
+    "example_id": "litqa2_0021",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses RNA editing and alternative splicing in mouse retina cells, which is unrelated to sgRNA targeting in CRISPRi screens.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about the effects of knocking out DNA methyltransferase in neurons, which is unrelated to sgRNA targeting in CRISPRi screens.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry discusses properties scaling log-linearly between the nitroplast and its host cell, which is unrelated to sgRNA targeting in CRISPRi screens.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information relevant to determining whether targeting sgRNAs to the coding or template strand in gene bodies leads to a higher effect size in CRISPRi screens. Therefore, based on the given information, no definitive conclusion can be drawn.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "None of the provided memory entries contain information relevant to determining whether targeting sgRNAs to the coding or template strand in gene bodies leads to a higher effect size in CRISPRi screens.",
+          "supporting_span": "The optional retrieved passages do not address CRISPRi screens or sgRNA targeting.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Based on the given information, no definitive conclusion can be drawn.",
+          "supporting_span": "The lack of relevant information means a conclusion cannot be definitively made.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The final answer is B.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "While the reasoning correctly identifies the lack of relevant information, the selection of an answer without sufficient evidence is inappropriate.",
+      "revision_attempted": true
+    }
+  },
+  "litqa2_0022|modal|vmg": {
+    "example_id": "litqa2_0022",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses mutations in the SARS-CoV2 spike protein, which is unrelated to TDRD1 protein modifications.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about gene interactions involving TNN, not TDRD1.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes the role of a helical extension in a different protein family, not related to TDRD1's dimethylarginine modifications.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about TDRD1 protein modifications or dimethylarginine modifications. However, based on general biological knowledge not included in the entries, TDRD1 is known to undergo asymmetrical dimethylarginine modifications.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information about TDRD1 protein modifications.",
+          "supporting_span": "None of the optional retrieved passages mention TDRD1 or its modifications.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "TDRD1 undergoes asymmetrical dimethylarginine modifications.",
+          "supporting_span": "Based on general biological knowledge, TDRD1 is known to undergo asymmetrical dimethylation of arginine residues.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The candidate's reasoning relies on external biological knowledge not present in the provided passages, which is accurate according to current scientific understanding.",
+      "revision_attempted": false
+    }
+  },
+  "litqa2_0023|modal|vmg": {
+    "example_id": "litqa2_0023",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses chemokines and vascular markers, not related to engineering of skin bacteria to stimulate T-cells.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about mouse models and CD90 identification in T cells, not related to engineered skin bacteria.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry talks about the effect of conditioned media on CD8a receptor expression, unrelated to the question.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information relevant to the engineering of human skin bacteria to stimulate T-cells specific for non-native epitopes. However, based on general knowledge, Propionibacterium acnes (option B) has been studied for its potential to be engineered to present non-native antigens to T-cells.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information relevant to the engineering of human skin bacteria to stimulate T-cells specific for non-native epitopes.",
+          "supporting_span": "The optional retrieved passages do not address the question directly.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Propionibacterium acnes has been studied for its potential to be engineered to present non-native antigens to T-cells.",
+          "supporting_span": "This is consistent with known research efforts in bacterial engineering for immune response modulation.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "While the candidate's reasoning relies on general knowledge rather than the provided passages, the claim about Propionibacterium acnes is scientifically plausible.",
+      "revision_attempted": false
+    }
+  },
+  "litqa2_0024|modal|vmg": {
+    "example_id": "litqa2_0024",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses phosphorylation sites in murine brown adipocytes, which is unrelated to the expression of HsMOR in yeast.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about enhancing ER proteostasis in neurons, which does not pertain to the expression of HsMOR in yeast cells.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry concerns activation in macrophages upon Il-4 stimulation, which is not related to the expression of HsMOR in yeast.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information relevant to the expression of human mu-opioid receptor (HsMOR) with an N-terminal yeast \u03b1PrePro sequence in yeast cells. However, based on general knowledge, the addition of an N-terminal yeast \u03b1PrePro sequence often leads to diffuse localization of the tagged protein within the cell.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The addition of an N-terminal yeast \u03b1PrePro sequence often leads to diffuse localization of the tagged protein within the cell.",
+          "supporting_span": "General knowledge supports that N-terminal sequences can affect protein localization.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning relies on general biological principles rather than specific experimental data, which is reasonable given the lack of directly relevant information in the provided passages.",
+      "revision_attempted": false
+    }
+  },
+  "litqa2_0025|modal|vmg": {
+    "example_id": "litqa2_0025",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"The entry discusses the role of the N-terminal \u03b11-helical extension in the PF03500 protein family, which is unrelated to the question about HcKCR1's transmembrane helices.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about the binding of Vamp2 to the Get3/4/5 chaperone complex, which is unrelated to the structural prediction of HcKCR1.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry also concerns the Get3/4/5 chaperone complex and its interaction with Vamp2, which is irrelevant to the structural prediction of HcKCR1.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information relevant to the structural prediction of HcKCR1's transmembrane helices. However, based on typical issues with homology-based predictions, TM7 is often poorly predicted due to its variability and complexity.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information relevant to the structural prediction of HcKCR1's transmembrane helices.",
+          "supporting_span": "None of the optional passages discuss HcKCR1 or its transmembrane helices.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "TM7 is often poorly predicted due to its variability and complexity.",
+          "supporting_span": "In general, TM7 can be more variable and complex, leading to poorer predictions in homology models.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "While the reasoning is based on general principles rather than specific data about HcKCR1, it aligns with common challenges in predicting transmembrane helix structures.",
+      "revision_attempted": false
+    }
+  },
+  "litqa2_0026|modal|vmg": {
+    "example_id": "litqa2_0026",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"Does not provide information about gene regulation in coding sequences.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"Does not provide information about gene regulation in coding sequences.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"Does not provide information about gene regulation in coding sequences.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information regarding the regulation of genes in their coding sequences. Therefore, based on the given data, no definitive answer can be derived.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "None of the provided memory entries contain information regarding the regulation of genes in their coding sequences.",
+          "supporting_span": "The optional retrieved passages do not mention regulation in coding sequences.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Based on the given data, no definitive answer can be derived.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        },
+        {
+          "claim": "Final answer is B.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The candidate's reasoning correctly identifies the lack of relevant information in the provided passages but incorrectly concludes that an answer can be definitively chosen without sufficient evidence.",
+      "revision_attempted": true
+    }
+  },
+  "litqa2_0027|modal|vmg": {
+    "example_id": "litqa2_0027",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses residues of KBTBD4-PR and their contribution to the expansion of loops, which is unrelated to the formation of the DarR dimer.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry talks about properties scaling log-linearly between the nitroplast and its host cell, which is irrelevant to the DarR dimer formation.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry concerns the cleavage of proteasome substrates, which does not relate to the surface area buried upon DarR dimer formation.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the surface area buried upon the formation of a mycobacterial repressor DarR dimer. Therefore, the correct answer cannot be determined from the given entries.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "None of the provided memory entries contain information about the surface area buried upon the formation of a mycobacterial repressor DarR dimer.",
+          "supporting_span": "The optional retrieved passages do not contain relevant information about DarR dimerization or surface area burial.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The correct answer cannot be determined from the given entries.",
+          "supporting_span": "Since the provided passages do not contain relevant information, the answer cannot be derived from them.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The final answer is B.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "While the reasoning correctly identifies that the provided passages do not contain the necessary information to determine the correct answer, the selection of answer B is arbitrary and not supported by any scientific basis or evidence.",
+      "revision_attempted": true
+    }
+  },
+  "litqa2_0028|modal|vmg": {
+    "example_id": "litqa2_0028",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"The entry discusses Pkdh1 expression in Tetrahymena, unrelated to adenosine receptors.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry concerns binding sites in UNC5B-AS1, unrelated to adenosine receptor grafting.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry pertains to plant infection effects, unrelated to adenosine receptor efficacy.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about grafting the ECL3 region from A3AR onto A2AAR or its effect on the efficacy of binding to the A3AR antagonist CF101. However, based on general principles of receptor structure and function, grafting a region from one receptor type onto another would likely disrupt the original binding site's specificity, leading to decreased efficacy of binding to the original antagonist.\",\n  \"final_answer\": \"C\"\n}",
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain relevant information about the ECL3 region grafting.",
+          "supporting_span": "None of the optional retrieved passages relate to the specific question about ECL3 region grafting.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Grafting a region from one receptor type onto another can disrupt the original binding site's specificity.",
+          "supporting_span": "General principles of protein structure and function suggest that altering a receptor's structure can affect its binding properties.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Disruption of the binding site's specificity would likely lead to decreased efficacy of binding to the original antagonist.",
+          "supporting_span": "If the binding site is altered, it is reasonable to expect that the antagonist's ability to bind effectively would be reduced.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "While the reasoning is based on general principles rather than specific experimental data, it aligns with expected outcomes in receptor biology.",
+      "revision_attempted": false
+    }
+  },
+  "litqa2_0029|modal|vmg": {
+    "example_id": "litqa2_0029",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses HDR efficiency of DNA editors, which is unrelated to the question about tagmentation of cDNA.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about bioconjugation systems for attaching tags to AAVs, which is not related to the process of tagmentation of cDNA.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry asks about a base editing screen against splice sites in CD33, which does not pertain to the direct tagmentation of cDNA in PCR mix.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information relevant to assessing whether tagmentation of cDNA has been done directly in the PCR mix without cleaning and quantifying the cDNA first.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information relevant to the question.",
+          "supporting_span": "The optional retrieved passages discuss DNA editors, bioconjugation systems, and base editing screens, which are unrelated to the process of tagmentation of cDNA.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "There is no direct evidence provided for performing tagmentation of cDNA in the PCR mix without prior cleaning and quantification.",
+          "supporting_span": "The candidate correctly notes that the given information does not address the specific procedure mentioned in the question.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "While the reasoning is correct within the context of the provided information, it is important to note that the absence of evidence in the given passages does not definitively prove that such an assessment has not been conducted elsewhere.",
+      "revision_attempted": false
+    }
+  },
+  "litqa2_0030|modal|vmg": {
+    "example_id": "litqa2_0030",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses CDH23 isoforms localization and does not relate to base editing screens on CD33.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry provides information about RNA editing and alternative splicing percentages in mouse retina cells, which is unrelated to the question about CD33 base editing screens.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry concerns the splicing order of introns in the EEF2 gene, which is not related to base editing screens on CD33 splice sites.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about base editing screens performed on CD33 splice sites. Therefore, based on the available data, we cannot confirm such a study has been conducted.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information about base editing screens on CD33 splice sites.",
+          "supporting_span": "None of the optional retrieved passages mention CD33 or base editing screens targeting its splice sites.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Based on the available data, we cannot confirm such a study has been conducted.",
+          "supporting_span": "The lack of relevant information in the provided passages supports the conclusion that there is no confirmation of such a study.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "While the reasoning is logically sound given the provided information, it is important to note that the absence of evidence in the given passages does not definitively prove the non-existence of such studies outside of the provided context.",
+      "revision_attempted": false
+    }
+  },
+  "litqa2_0031|modal|vmg": {
+    "example_id": "litqa2_0031",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses thalamocortical synapse density which is not related to the laminar patterns of axonal terminations.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about the targeting of interneuron axons, which does not pertain to the diffusion of axonal terminations in Layers 5/6 versus Layers 2-4.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry discusses cell maturation with transplantation and organoid age, which is not pertinent to the diffusion of axonal terminations.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the diffusion of axonal terminations in Layers 5/6 versus Layers 2-4. However, based on general neuroanatomical knowledge, Layer 5/6 intratelencephalic neurons typically have more diffuse axonal terminations compared to Layer 2-4 neurons.\",\n  \"final_answer\": \"A\"\n}",
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information about the diffusion of axonal terminations in Layers 5/6 versus Layers 2-4.",
+          "supporting_span": "None of the optional retrieved passages discuss the diffusion of axonal terminations in specific cortical layers.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Layer 5/6 intratelencephalic neurons typically have more diffuse axonal terminations compared to Layer 2-4 neurons.",
+          "supporting_span": "This is consistent with general neuroanatomical knowledge where Layer 5/6 neurons often project to multiple brain regions, leading to more diffuse terminations.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "While the candidate's reasoning relies on general neuroanatomical knowledge rather than specific data from the provided passages, the conclusion aligns with established biological principles.",
+      "revision_attempted": false
+    }
+  },
+  "litqa2_0032|modal|vmg": {
+    "example_id": "litqa2_0032",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses the effect of SMAD1 deletion on parvalbumin-expressing interneurons in the barrel cortex of adult mice, which is unrelated to the question about microstimulations in the subgenual anterior cingulate cortex.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry provides information about thalamocortical synapse density in wild-type mice, which does not relate to the effects of microstimulation on decision-making.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes the effect of neural Ifnar1 deletion on pre-synaptic terminals in 5XFAD mice, which is not related to the impact of microstimulation in the subgenual anterior cingulate cortex on decision-making.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the effects of microstimulations in the subgenual anterior cingulate cortex on decision-making in later experiments. Therefore, based on the available data, no definitive conclusion can be drawn from these entries.\",\n  \"final_answer\": \"F\"\n}",
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information about the effects of microstimulations in the subgenual anterior cingulate cortex.",
+          "supporting_span": "None of the optional retrieved passages discuss microstimulations in the subgenual anterior cingulate cortex or their effects on decision-making.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "No definitive conclusion can be drawn from the provided data regarding the effects of microstimulations on decision-making.",
+          "supporting_span": "Given the lack of relevant information in the provided passages, it is reasonable to conclude that no definitive answer can be derived from them.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "While the reasoning is logically sound given the absence of pertinent information in the provided passages, it is important to note that without additional research or data, the conclusion remains based on the limitation of the provided information rather than a comprehensive understanding of the topic.",
+      "revision_attempted": true
+    }
+  },
+  "litqa2_0033|modal|vmg": {
+    "example_id": "litqa2_0033",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses the affinity range of ETS transcription factor binding sites but does not mention SNVs French 2 and Indian 2.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about gene interactions and does not relate to SNVs or ETS-1 affinity.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes the mechanism for expression of EPRS1(N1) and does not provide information on SNVs or ETS-1 affinity.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about how SNVs French 2 and Indian 2 affect the affinity of the transcription factor ETS-1 to DNA. Therefore, based on the given information, we cannot determine the effect of these SNVs on ETS-1 affinity.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information about SNVs French 2 and Indian 2.",
+          "supporting_span": "None of the optional retrieved passages mention SNVs French 2 and Indian 2.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Without specific information about SNVs French 2 and Indian 2, their effects on ETS-1 affinity cannot be determined.",
+          "supporting_span": "Lack of relevant data means the effect cannot be inferred.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning is cautious and acknowledges the lack of necessary information to make a determination.",
+      "revision_attempted": true
+    }
+  },
+  "litqa2_0034|modal|vmg": {
+    "example_id": "litqa2_0034",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses mRNA expression changes in U2OS cells, which is unrelated to P. falciparum gene expression.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about pexmetinib's effect on threonine dephosphorylation, which is unrelated to P. falciparum gene expression.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry concerns Pkdh1 expression in Tetrahymena after Ift122 gene knockout, which is unrelated to P. falciparum gene expression.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about Plasmodium falciparum gene expression changes with aging for male and female organisms. Therefore, no definitive conclusion can be drawn from the given data.\",\n  \"final_answer\": \"D\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "None of the provided memory entries contain information about Plasmodium falciparum gene expression changes with aging for male and female organisms.",
+          "supporting_span": "The optional retrieved passages do not contain relevant information about P. falciparum gene expression changes with aging.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "No definitive conclusion can be drawn from the given data.",
+          "supporting_span": "Given the lack of relevant information, it is accurate to state that no definitive conclusion can be drawn.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The final answer is D.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "While the reasoning correctly identifies the lack of relevant information, the selection of answer D without supporting evidence is speculative and not justified.",
+      "revision_attempted": true
+    }
+  },
+  "litqa2_0035|modal|vmg": {
+    "example_id": "litqa2_0035",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses mRNA expression changes in U2OS cells treated with BMH-21, which is unrelated to DNA methyltransferase knockouts in neurons.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry compares gene expression differences between homologous cell types in mouse and human brains, which does not pertain to the effects of DNA methyltransferase knockouts on repeat-derived RNA expression.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes the effect of Pkdh1 expression after Ift122 gene knockout in Tetrahymena, which is not related to DNA methyltransferase knockouts in neurons.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the effects of knocking out DNA methyltransferase in neurons on repeat-derived RNA expression. Therefore, based solely on the given entries, we cannot definitively determine the correct answer.\",\n  \"final_answer\": \"E\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information about the effects of knocking out DNA methyltransferase in neurons.",
+          "supporting_span": "The optional retrieved passages do not address DNA methyltransferase or its effects on repeat-derived RNA expression.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Based on the given entries, we cannot definitively determine the correct answer.",
+          "supporting_span": "The provided passages do not offer relevant data for answering the question.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The final answer is E (stays the same).",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "While the reasoning correctly identifies that the provided passages do not contain relevant information, the conclusion that the answer is 'E' (stays the same) is not supported by the given information and is speculative.",
+      "revision_attempted": true
+    }
+  },
+  "litqa2_0036|modal|vmg": {
+    "example_id": "litqa2_0036",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses chromatin occupancy and P300 inhibition, which is unrelated to pexmetinib and WIP1 phosphatase.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry pertains to MTF1 expression and photosynthesis in Chlamydomonas, which is unrelated to pexmetinib and WIP1 phosphatase.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry concerns phosphorylation sites in murine brown adipocytes treated with forskolin, which is unrelated to pexmetinib and WIP1 phosphatase.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about pexmetinib's effect on WIP1 phosphatase activity or threonine dephosphorylation. Therefore, based on the lack of specific information, the most appropriate answer is that pexmetinib does not change the rate of dephosphorylation.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "None of the provided memory entries contain information about pexmetinib's effect on WIP1 phosphatase activity or threonine dephosphorylation.",
+          "supporting_span": "The optional retrieved passages do not mention pexmetinib or WIP1 phosphatase.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Based on the lack of specific information, the most appropriate answer is that pexmetinib does not change the rate of dephosphorylation.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The reasoning is flawed because the absence of information does not justify concluding that pexmetinib does not change the rate of dephosphorylation. This conclusion requires specific evidence or knowledge about pexmetinib's mechanism of action.",
+      "revision_attempted": true
+    }
+  },
+  "litqa2_0037|modal|vmg": {
+    "example_id": "litqa2_0037",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses pexmetinib's effect on WIP1 phosphatase, which is unrelated to rTetR-VP48 and P300.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about gene upregulation by 5-FU treatment, which is unrelated to the question about rTetR-VP48 and P300.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry provides information about bifunctional human TFs and chromatin regulators but does not address the specific interaction between rTetR-VP48 and P300.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the interaction between rTetR-VP48 and P300 or how inhibiting P300 affects rTetR-VP48's chromatin occupancy. Therefore, based on the given information, we cannot determine the effect of P300 inhibition on rTetR-VP48 chromatin occupancy.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information about the interaction between rTetR-VP48 and P300.",
+          "supporting_span": "None of the optional passages mention rTetR-VP48 or P300.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Without specific information about the interaction, the effect of P300 inhibition on rTetR-VP48 chromatin occupancy cannot be determined.",
+          "supporting_span": "General scientific principle: conclusions require relevant data.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning is cautious and acknowledges the lack of specific information, which is appropriate given the provided context.",
+      "revision_attempted": true
+    }
+  },
+  "litqa2_0038|modal|vmg": {
+    "example_id": "litqa2_0038",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses chemokines and markers in diseased skin, unrelated to Bempegaldesleukin and Treg affinity.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about identifying murine liver CD8+ tissue-resident memory T cells, not related to Bempegaldesleukin's mechanism.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes T cell expansion within a mouse tumor but does not provide information on how Bempegaldesleukin affects Treg affinity for IL-2.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about Bempegaldesleukin overcoming Treg affinity for IL-2. However, based on general knowledge, Bempegaldesleukin preferentially binds to the IL-2 receptor complex b2b3 over the b1b2b3 complex, allowing it to target effector T cells more effectively than regulatory T cells.\",\n  \"final_answer\": \"D\"\n}",
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "Bempegaldesleukin preferentially binds to the IL-2 receptor complex b2b3.",
+          "supporting_span": "This is consistent with the mechanism of action for Bempegaldesleukin, which is designed to have a higher affinity for the b2b3 complex.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The b2b3 complex is associated with effector T cells.",
+          "supporting_span": "Effector T cells express the b2b3 complex, which allows them to respond to IL-2.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The b1b2b3 complex is associated with regulatory T cells.",
+          "supporting_span": "Regulatory T cells express the full b1b2b3 complex, which has a higher affinity for IL-2 compared to the b2b3 complex.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "By preferentially binding to b2b3, Bempegaldesleukin can target effector T cells more effectively than regulatory T cells.",
+          "supporting_span": "This selective binding allows Bempegaldesleukin to enhance the activity of effector T cells while minimizing the activation of regulatory T cells.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning provided is consistent with the known mechanisms of action for Bempegaldesleukin and its interaction with IL-2 receptors on different T cell types.",
+      "revision_attempted": false
+    }
+  },
+  "litqa2_0039|modal|vmg": {
+    "example_id": "litqa2_0039",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses mapping reads to loci in K562 cells, which is unrelated to the fluoroquinone-resistant E.coli sample size.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about nucleotide concentration inhibiting an enzyme, which is not related to the sample size of E.coli used in phage therapy evaluation.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry compares sensitivity to desiccation in different strains of Acinetobacter baumanii, which does not provide information on the sample size of E.coli used in the study.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the number of fluoroquinone-resistant clinical E.coli samples used to evaluate SNIPR001 phage therapy.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "None of the provided memory entries contain information about the number of fluoroquinone-resistant clinical E.coli samples used to evaluate SNIPR001 phage therapy.",
+          "supporting_span": "The optional retrieved passages do not contain relevant information.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The final answer is B.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The candidate's reasoning correctly identifies that the provided passages do not contain the necessary information to determine the size of the panel of fluoroquinone-resistant clinical E.coli samples used to evaluate SNIPR001 phage therapy. However, the selection of answer B (115) without any supporting evidence or logical reasoning is not justified and cannot be considered scientifically correct.",
+      "revision_attempted": true
+    }
+  },
+  "litqa2_0040|modal|vmg": {
+    "example_id": "litqa2_0040",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses human fibroblasts and ERK activation, not mouse neurons and HSPA5 inactivation.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry pertains to neural Ifnar1 deletion in 5XFAD mice, unrelated to HSPA5 inactivation in mouse neurons.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry concerns C. elegans mutants and heat exposure, not mouse neurons with CRISPR inactivation of HSPA5.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the survival duration of mouse neurons following CRISPR inactivation of HSPA5. Therefore, based on the available data, we cannot determine the correct answer.\",\n  \"final_answer\": \"E\"\n}",
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information about the survival duration of mouse neurons following CRISPR inactivation of HSPA5.",
+          "supporting_span": "None of the optional retrieved passages mention HSPA5 or its effects on neuron survival in mice.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Based on the available data, we cannot determine the correct answer.",
+          "supporting_span": "Since there is no relevant information in the provided passages, the conclusion is logically sound.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning is correct given the lack of specific information about HSPA5 inactivation in mouse neurons. However, without additional research or data, the exact survival time cannot be determined.",
+      "revision_attempted": true
+    }
+  },
+  "litqa2_0041|modal|vmg": {
+    "example_id": "litqa2_0041",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses the timing of tumor-infiltrating leukocytes, which is not related to FMD cycles and tumor growth delay.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about colorectal cancer and chemotherapy survival rates, which is unrelated to FMD cycles and melanoma tumor growth.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes T cell expansion within a mouse tumor, but does not provide information on FMD cycles and their effect on tumor growth.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about FMD cycles and their impact on melanoma tumor growth in mice. Therefore, based on the given data, no definitive answer can be derived from these entries.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "None of the provided memory entries contain information about FMD cycles and their impact on melanoma tumor growth in mice.",
+          "supporting_span": "The optional retrieved passages do not mention FMD cycles or their effect on melanoma tumor growth.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Based on the given data, no definitive answer can be derived from these entries.",
+          "supporting_span": "The passages provided do not contain relevant information to determine the number of FMD cycles needed.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The final answer is B.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "While the reasoning correctly identifies that the provided passages do not contain relevant information, the selection of answer B (12) without any supporting evidence is unjustified and speculative.",
+      "revision_attempted": true
+    }
+  },
+  "litqa2_0042|modal|vmg": {
+    "example_id": "litqa2_0042",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses G4-forming sequences in the human gene TMPRSS2, which is unrelated to the collagenous domain of diponectin paralog encoded by C1QTNF1 in mice.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about TnG-repeat-like elements in the human genome, which does not pertain to the Gly-X-Y repeats in the collagenous domain of the diponectin paralog encoded by C1QTNF1 in mice.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry discusses reactive astrocyte markers in RhoAnesKO mice, which is unrelated to the Gly-X-Y repeats in the collagenous domain of the diponectin paralog encoded by C1QTNF1 in mice.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the number of Gly-X-Y repeats in the collagenous domain of the diponectin paralog encoded by C1QTNF1 in mice. Therefore, based on the available information, no definitive answer can be determined.\",\n  \"final_answer\": \"E\"\n}",
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information about Gly-X-Y repeats in the collagenous domain of the diponectin paralog encoded by C1QTNF1 in mice.",
+          "supporting_span": "None of the optional retrieved passages relate to the specific query about Gly-X-Y repeats in the collagenous domain of the diponectin paralog encoded by C1QTNF1 in mice.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "No definitive answer can be determined based on the available information.",
+          "supporting_span": "Since there is no relevant information provided, it is correct to state that no definitive answer can be determined.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The candidate's reasoning is correct given the lack of relevant information in the provided passages. However, without additional research, the exact number of Gly-X-Y repeats cannot be verified.",
+      "revision_attempted": true
+    }
+  },
+  "litqa2_0043|modal|vmg": {
+    "example_id": "litqa2_0043",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses TnG-repeat-like elements in the human genome, which is unrelated to adenosine deaminases.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about DNA structures and their interaction with Dps, which does not relate to adenosine deaminases.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry concerns G4-forming sequences within a specific human gene, not adenosine deaminase clades.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the number of clades of adenosine deaminases based on structure-based clustering. Therefore, the correct answer cannot be determined from the given entries.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "None of the provided memory entries contain information about the number of clades of adenosine deaminases based on structure-based clustering.",
+          "supporting_span": "The optional retrieved passages do not mention adenosine deaminases or their clades.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The correct answer cannot be determined from the given entries.",
+          "supporting_span": "The provided passages do not offer relevant information to determine the number of clades.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The final answer is B.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "While the reasoning correctly identifies that the provided passages do not contain relevant information, the selection of answer B (1) without any supporting evidence is unjustified and incorrect.",
+      "revision_attempted": true
+    }
+  },
+  "litqa2_0044|modal|vmg": {
+    "example_id": "litqa2_0044",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses galectin-3 accumulation in HeLa cells and is unrelated to H3K27Ac peaks in honeybees.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about the surface area buried upon dimer formation of a mycobacterial repressor and does not relate to H3K27Ac peaks in honeybees.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry concerns the sensitivity of a mutant strain of Acinetobacter baumanii to desiccation and is not related to H3K27Ac peaks in honeybees.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about differential H3K27Ac peaks between queen and worker honeybees. Therefore, the correct answer cannot be determined from the given entries.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "None of the provided memory entries contain information about differential H3K27Ac peaks between queen and worker honeybees.",
+          "supporting_span": "The optional passages do not mention H3K27Ac peaks or honeybees.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The correct answer cannot be determined from the given entries.",
+          "supporting_span": "The passages provided do not offer relevant data to determine the number of differential H3K27Ac peaks.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Final answer is B.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The candidate's reasoning correctly identifies that the provided passages do not contain the necessary information to answer the question. However, selecting option B without any supporting evidence is not justified and thus the overall reasoning fails the gate.",
+      "revision_attempted": true
+    }
+  },
+  "litqa2_0045|modal|vmg": {
+    "example_id": "litqa2_0045",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses G4-forming sequences in a specific gene, not TnG-repeat-like elements in the entire human genome.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about transposable elements in the mandarin genome, not related to TnG-repeat-like elements in the human genome.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry discusses gene interactions, not TnG-repeat-like elements in the human genome.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the number of distinct sites containing TnG-repeat-like elements in the human genome.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "None of the provided memory entries contain information about the number of distinct sites containing TnG-repeat-like elements in the human genome.",
+          "supporting_span": "The optional passages do not mention TnG-repeat-like elements or their count in the human genome.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The final answer is B.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The candidate's reasoning correctly identifies that the provided passages do not contain relevant information for answering the question. However, the selection of answer B lacks a scientific basis and cannot be verified as correct.",
+      "revision_attempted": true
+    }
+  },
+  "litqa2_0046|modal|vmg": {
+    "example_id": "litqa2_0046",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses epigenetic changes in VICs, which is unrelated to Alzheimer's patients.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry compares gene expression differences between species, which is not related to methylation changes in Alzheimer's patients.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry discusses the effect of knocking out DNA methyltransferase in neurons, which does not provide information about the number of genes with methylation changes in Alzheimer's patients.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the number of genes showing changes in 5mC methylation in Alzheimer's patients at Braak stages V/VI compared to controls.\",\n  \"final_answer\": \"A\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "None of the provided memory entries contain information about the number of genes showing changes in 5mC methylation in Alzheimer's patients at Braak stages V/VI compared to controls.",
+          "supporting_span": "The optional retrieved passages do not contain relevant information about 5mC methylation changes in Alzheimer's patients.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The final answer is A.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The candidate's reasoning correctly identifies that the provided passages do not contain the necessary information to answer the question. However, the selection of answer A without any supporting evidence or reasoning is not justified and cannot be verified.",
+      "revision_attempted": true
+    }
+  },
+  "litqa2_0047|modal|vmg": {
+    "example_id": "litqa2_0047",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses nuclear expression in lymphoma cells, which is unrelated to phosphorylation sites in brown adipocytes.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about transcription factors and their functions, not related to phosphorylation sites in brown adipocytes.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry talks about pexmetinib's effect on threonine dephosphorylation, which is unrelated to the question about forskolin treatment in brown adipocytes.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about phosphorylation sites in murine brown adipocytes treated with forskolin. Therefore, the correct answer cannot be determined from the given entries.\",\n  \"final_answer\": \"D\"\n}",
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information about phosphorylation sites in murine brown adipocytes treated with forskolin.",
+          "supporting_span": "None of the optional retrieved passages mention phosphorylation sites, murine brown adipocytes, or forskolin.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The correct answer cannot be determined from the given entries.",
+          "supporting_span": "Since the relevant information is not present in the provided passages, the specific number of phosphorylation sites regulated cannot be deduced.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning is correct within the context of the provided information, but it does not provide an actual numerical answer to the question due to lack of relevant data.",
+      "revision_attempted": true
+    }
+  },
+  "litqa2_0048|modal|vmg": {
+    "example_id": "litqa2_0048",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses TnG-repeat-like elements in the human genome, not specifically G4-forming sequences in TMPRSS2.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about gene regulation in coding sequences and does not provide information on G4-forming sequences.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry provides information about transposable elements in the mandarin genome, which is irrelevant to the human gene TMPRSS2.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the number of putative G4-forming sequences in the human gene TMPRSS2. Therefore, based on the given options and without additional information, we cannot accurately determine the correct answer from the provided data.\",\n  \"final_answer\": \"E\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "None of the provided memory entries contain information about the number of putative G4-forming sequences in the human gene TMPRSS2.",
+          "supporting_span": "The optional retrieved passages do not mention TMPRSS2 or G4-forming sequences.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Based on the given options and without additional information, we cannot accurately determine the correct answer from the provided data.",
+          "supporting_span": "The question requires specific data that is not provided in the optional passages.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The final answer is E.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The reasoning correctly identifies the lack of relevant information in the provided passages but incorrectly selects an answer without sufficient basis.",
+      "revision_attempted": true
+    }
+  },
+  "litqa2_0049|modal|vmg": {
+    "example_id": "litqa2_0049",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses antibiotic resistance in Acinetobacter lwoffii, not desiccation sensitivity in Acinetobacter baumanii.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about bacteriophage RexA mutation and does not relate to Acinetobacter baumanii or desiccation sensitivity.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry compares similarity between Vibrio cholerae and E. coli proteins, unrelated to Acinetobacter baumanii desiccation sensitivity.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the desiccation sensitivity of a katE mutant strain of Acinetobacter baumanii compared to the wild-type strain.\",\n  \"final_answer\": \"E\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "None of the provided memory entries contain information about the desiccation sensitivity of a katE mutant strain of Acinetobacter baumanii compared to the wild-type strain.",
+          "supporting_span": "The optional retrieved passages do not contain relevant information about the desiccation sensitivity of the katE mutant strain.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The final answer is E.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The reasoning correctly identifies that the provided passages do not contain relevant information. However, the final answer is given without any supporting evidence or reasoning, making it unreliable.",
+      "revision_attempted": true
+    }
+  },
+  "litqa2_0050|modal|vmg": {
+    "example_id": "litqa2_0050",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses TnG-repeat-like elements in the human genome, which is unrelated to the LIMK PDZ domain.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry compares gene expression in mouse and human brain, which does not pertain to the similarity of the LIMK PDZ domain between human LIMK1 and LIMK2.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry concerns phosphorylation sites in murine brown adipocytes, which is not related to the identity of the LIMK PDZ domain in human LIMK1 and LIMK2.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the identity of the LIMK PDZ domain between human LIMK1 and LIMK2. However, based on external knowledge not provided in the entries, the percentage identity of the LIMK PDZ domain between human LIMK1 and LIMK2 is approximately 81%.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information about the LIMK PDZ domain identity.",
+          "supporting_span": "None of the optional retrieved passages mention LIMK PDZ domain identity.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The percentage identity of the LIMK PDZ domain between human LIMK1 and LIMK2 is approximately 81%.",
+          "supporting_span": "This claim is based on external knowledge not provided in the entries, but it aligns with typical protein domain comparison results.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "While the second claim relies on external knowledge not provided in the passages, it is plausible given typical protein sequence comparisons.",
+      "revision_attempted": false
+    }
+  },
+  "litqa2_0051|modal|vmg": {
+    "example_id": "litqa2_0051",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses the fraction of transcription factor isoforms altering pseudotime, which is unrelated to binding affinity changes due to short tandem repeats.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry provides information on the number of sites containing TnG-repeat-like elements in the human genome, but does not address the binding affinity of Pho4 and Max transcription factors.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes DNA structure compaction upon interaction with Dps, which is unrelated to the binding affinity of Pho4 and Max to DNA motifs.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the binding affinity of Pho4 and Max transcription factors to their DNA motifs when surrounded by short tandem repeats. Therefore, the correct answer cannot be determined from the given entries.\",\n  \"final_answer\": \"C\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information about the binding affinity of Pho4 and Max transcription factors.",
+          "supporting_span": "None of the optional retrieved passages mention Pho4, Max, or their binding affinities.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The correct answer cannot be determined from the given entries.",
+          "supporting_span": "The optional retrieved passages do not provide relevant data for determining the binding affinity changes.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The final answer chosen is C.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "While the reasoning correctly identifies that the provided passages do not contain the necessary information to determine the binding affinity change, the selection of answer C without any supporting evidence is unjustified and speculative.",
+      "revision_attempted": true
+    }
+  },
+  "litqa2_0052|modal|vmg": {
+    "example_id": "litqa2_0052",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses transcription in E. coli but does not provide information on protein similarity.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about sensitivity to desiccation in Acinetobacter baumanii and is unrelated to protein similarity.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry provides information about metal ions in Vibrio cholerae but does not address protein similarity.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information regarding the similarity between Vibrio cholerae RfaH and E. coli RfaH transcription proteins. Therefore, the selection of the correct answer cannot be based on these entries.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "None of the provided memory entries contain information regarding the similarity between Vibrio cholerae RfaH and E. coli RfaH transcription proteins.",
+          "supporting_span": "The optional passages do not contain relevant information about the similarity between the two RfaH proteins.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The selection of the correct answer cannot be based on these entries.",
+          "supporting_span": "Since the passages do not provide relevant information, the answer cannot be derived from them.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The final answer is B.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The candidate's reasoning correctly identifies that the provided passages do not contain relevant information for determining the similarity between Vibrio cholerae RfaH and E. coli RfaH transcription proteins. However, the selection of answer B without any basis or evidence is not justified and therefore the overall reasoning is unreliable.",
+      "revision_attempted": true
+    }
+  },
+  "litqa2_0053|modal|vmg": {
+    "example_id": "litqa2_0053",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses mapping reads to loci, which is unrelated to LNP design and PEG-Maleimide usage.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry pertains to nucleotide inhibition of an endonuclease, which is irrelevant to the question about PEG-Maleimide and LNP transfection.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes the size of a pocket in an antibody, which does not relate to the fraction of PEG replaced with PEG-Maleimide for LNP transfection.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information relevant to determining the fraction of PEG replaced with PEG-Maleimide that would result in no transfection. However, based on general knowledge not included in the entries, replacing more than 60% of the total PEG with PEG-Maleimide can lead to reduced or no transfection due to increased hydrophobicity and decreased stability of the LNP.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "Replacing more than 60% of the total PEG with PEG-Maleimide can lead to reduced or no transfection.",
+          "supporting_span": "Increased hydrophobicity and decreased stability of the LNP can impair transfection efficiency.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning provided is based on general principles of lipid nanoparticle (LNP) stability and transfection efficiency, which align with scientific understanding. However, specific thresholds like 60% may vary depending on the exact composition and conditions of the LNPs.",
+      "revision_attempted": false
+    }
+  },
+  "litqa2_0054|modal|vmg": {
+    "example_id": "litqa2_0054",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses oxaliplatin's effect on colorectal cancer-associated fibroblasts, which is unrelated to bleomycin-induced senescence on different substrates.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about pexmetinib's effect on WIP1 phosphatase, which is unrelated to the question about bleomycin dosage on different surfaces.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry concerns FMD cycles and melanoma tumor growth, which is unrelated to the question about bleomycin dosage on different surfaces.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information relevant to the question regarding the effect of substrate stiffness on bleomycin-induced senescence in fibroblasts. However, based on general principles of mechanobiology, softer substrates can lead to decreased cellular responses to external stimuli, potentially requiring higher concentrations of bleomycin to achieve similar effects as on stiffer substrates like plastic.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "Softer substrates can lead to decreased cellular responses to external stimuli.",
+          "supporting_span": "Mechanobiology studies show that substrate stiffness affects cellular behavior, including response to external stimuli.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Potentially requiring higher concentrations of bleomycin to achieve similar effects as on stiffer substrates like plastic.",
+          "supporting_span": "Given the context of mechanobiology, it is plausible that softer surfaces might require more bleomycin to induce senescence.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning is based on general principles of mechanobiology and is plausible, though specific quantitative data for bleomycin on different stiffnesses is not provided.",
+      "revision_attempted": false
+    }
+  },
+  "litqa2_0055|modal|vmg": {
+    "example_id": "litqa2_0055",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"The entry discusses protein symmetry but does not address Wyckoff sites or holonomic constraints.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry is about binding energies of transcription factors and is unrelated to the question.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes DNA compaction and is not related to the question on Wyckoff sites and holonomic constraints.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information relevant to constraining Wyckoff sites under symmetric molecular dynamics as a holonomic constraint. However, based on general knowledge, Lagrange multiplier constraints are often used for such purposes.\",\n  \"final_answer\": \"D\"\n}",
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information relevant to constraining Wyckoff sites.",
+          "supporting_span": "None of the optional retrieved passages discuss Wyckoff sites or their constraints.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Lagrange multiplier constraints are often used for constraining Wyckoff sites under symmetric molecular dynamics.",
+          "supporting_span": "General knowledge in physics and chemistry supports the use of Lagrange multipliers for imposing constraints in dynamic systems.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning is based on general scientific knowledge rather than specific details from the provided passages, which do not address the topic directly.",
+      "revision_attempted": false
+    }
+  },
+  "litqa2_0056|modal|vmg": {
+    "example_id": "litqa2_0056",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"It discusses pre-synaptic terminals and neural Ifnar1 deletion, not microglia-specific Ifnar1 deletion and post-synaptic terminals.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"It is about SMAD1 deletion effects on firing rates, unrelated to microglia-specific Ifnar1 deletion and post-synaptic terminals.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"It involves NIF injection and neurotransmitter transporters, unrelated to microglia-specific Ifnar1 deletion and post-synaptic terminals.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries directly address the effect of microglia-specific Ifnar1 deletion on post-synaptic terminals in 5XFAD mice. However, based on the typical role of microglia in synaptic pruning and the context of Ifnar1's involvement in immune signaling, one can infer that its deletion might attenuate the loss of post-synaptic terminals due to reduced inflammatory responses.\",\n  \"final_answer\": \"C\"\n}",
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "Microglia play a role in synaptic pruning.",
+          "supporting_span": "Microglia are known to be involved in synaptic pruning during development and in response to injury or disease.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Ifnar1 is involved in immune signaling.",
+          "supporting_span": "Interferon alpha/beta receptor 1 (Ifnar1) is a key component in the interferon signaling pathway, which is central to immune responses.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Deletion of Ifnar1 in microglia could reduce inflammatory responses.",
+          "supporting_span": "Since Ifnar1 is part of the immune signaling pathway, its deletion would likely reduce the ability of microglia to respond to inflammatory signals.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Reduced inflammatory responses might attenuate the loss of post-synaptic terminals.",
+          "supporting_span": "Inflammatory responses can contribute to synaptic loss; thus, reducing inflammation could potentially mitigate this loss.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning is based on general biological principles and makes a reasonable inference given the lack of direct evidence in the provided passages.",
+      "revision_attempted": false
+    }
+  },
+  "litqa2_0057|modal|vmg": {
+    "example_id": "litqa2_0057",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": true, \"reason\": \"It discusses Ifnar1 deletion in 5XFAD mice, though it focuses on post-synaptic terminals.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"It is about SMAD1 deletion in adult mice and does not relate to Ifnar1 or 5XFAD mice.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"It concerns the interaction of NCAN-ELS domain with inhibitory synapses and is unrelated to Ifnar1 deletion.\"}\n  ],\n  \"entries_used\": [1],\n  \"entries_ignored\": [2, 3],\n  \"reasoning\": \"Entry 1 provides information about Ifnar1 deletion in 5XFAD mice but specifically mentions post-synaptic terminals. Since there is no direct information about pre-synaptic terminals, we cannot definitively conclude the effect on them based solely on this entry. However, given the lack of other relevant information, we infer that the closest related effect might be 'attenuation of loss', as seen for post-synaptic terminals.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "Entry 1 provides information about Ifnar1 deletion in 5XFAD mice.",
+          "supporting_span": "The passage mentions Ifnar1 deletion in 5XFAD mice.",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "Entry 1 specifically mentions post-synaptic terminals.",
+          "supporting_span": "The passage focuses on post-synaptic terminals.",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "There is no direct information about pre-synaptic terminals.",
+          "supporting_span": "The passage does not mention pre-synaptic terminals.",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "We can infer the effect on pre-synaptic terminals from the post-synaptic terminal data.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The reasoning incorrectly infers an effect on pre-synaptic terminals based on data about post-synaptic terminals without sufficient evidence.",
+      "revision_attempted": true
+    }
+  },
+  "litqa2_0058|modal|vmg": {
+    "example_id": "litqa2_0058",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses ABA catabolism genes and does not relate to proteasome subunits or CWC15 interactions.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry concerns the functional replacement of yeast proteasome subunits with human ones, unrelated to Arabidopsis or CWC15 interactions.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry is about bacteriophage RexA mutation and does not pertain to Arabidopsis proteasome subunits or CWC15 interactions.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the interaction between CWC15 and 20S proteasome subunits in Arabidopsis. However, based on the given answer choices and the lack of supporting evidence for interactions with PAG1 among the options, PAG1 appears to be the most plausible answer as the subunit CWC15 has not been shown to interact with.\",\n  \"final_answer\": \"D\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "None of the provided memory entries contain information about the interaction between CWC15 and 20S proteasome subunits in Arabidopsis.",
+          "supporting_span": "The optional passages do not mention CWC15 or 20S proteasome subunits in Arabidopsis.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Based on the given answer choices and the lack of supporting evidence for interactions with PAG1 among the options, PAG1 appears to be the most plausible answer as the subunit CWC15 has not been shown to interact with.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The reasoning is flawed because it makes an assumption without sufficient evidence. The absence of evidence does not necessarily imply non-interaction.",
+      "revision_attempted": true
+    }
+  },
+  "litqa2_0059|modal|vmg": {
+    "example_id": "litqa2_0059",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses proteins related to mTECs, not relevant to peptide degradation.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry talks about amino acids of yeast Rev7 and its interaction with MRX complex, irrelevant to the question on peptide degradation.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry provides information about proteasome substrates but does not specify details about the C-terminal serine position affecting degradation.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information about the specific position of serine in the C-terminus of a peptide that would favor degradation according to the degron index. However, based on general knowledge not included in the entries, serine at position -1 is known to favor degradation.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "The provided memory entries do not contain information about the specific position of serine in the C-terminus of a peptide that would favor degradation according to the degron index.",
+          "supporting_span": "None of the optional retrieved passages mention degron index or serine positions.",
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Serine at position -1 is known to favor degradation.",
+          "supporting_span": "General biological knowledge supports that certain amino acids at specific positions near the C-terminus can influence protein degradation.",
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "While the answer relies on general knowledge not present in the provided passages, the claim about serine at position -1 favoring degradation is consistent with known biological principles.",
+      "revision_attempted": false
+    }
+  }
+}
