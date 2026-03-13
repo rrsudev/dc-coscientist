@@ -1,0 +1,896 @@
+{
+  "protocolqa_0000|modal|vmg": {
+    "example_id": "protocolqa_0000",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses sequencing protocols and does not relate to PBMC counts.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry focuses on DNA quantification and sequencing, not PBMC counts.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry is about cDNA quantitation and library construction, not PBMC counts.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information relevant to addressing low PBMC counts. Therefore, no definitive answer can be derived from the given entries.\",\n  \"final_answer\": \"D\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "None of the provided memory entries contain information relevant to addressing low PBMC counts.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        },
+        {
+          "claim": "Therefore, no definitive answer can be derived from the given entries.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The reasoning is not grounded in the provided passages as none of the passages discuss PBMC counts or potential solutions to low PBMC counts.",
+      "revision_attempted": true
+    }
+  },
+  "protocolqa_0001|modal|vmg": {
+    "example_id": "protocolqa_0001",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry focuses on cDNA library preparation and quantitation, not on troubleshooting noisy absorbance readings.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry discusses general procedures and safety measures for handling reagents, not specifically addressing noisy absorbance readings.\"},\n    {\"rank\": 3, \"relevant\": true, \"reason\": \"This entry provides troubleshooting tips for PCR reactions, including issues related to yield and amplification conditions, which can indirectly relate to absorbance readings.\"}\n  ],\n  \"entries_used\": [3],\n  \"entries_ignored\": [1, 2],\n  \"reasoning\": \"Entry 3 provides troubleshooting steps for PCR reactions, which can indirectly impact absorbance readings. However, none of the entries directly address how to improve noisy absorbance readings. Given the lack of direct information, the best approach is to select an option that might generally apply to improving experimental precision, such as ensuring proper dilution or checking reagent quality.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "Entry 3 provides troubleshooting steps for PCR reactions.",
+          "supporting_span": "The steps below describe commonly observed problems and suggest ways to solve them.",
+          "source_entry_rank": 3,
+          "grounded": true
+        },
+        {
+          "claim": "PCR reactions can indirectly impact absorbance readings.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        },
+        {
+          "claim": "None of the entries directly address how to improve noisy absorbance readings.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        },
+        {
+          "claim": "Selecting an option that might generally apply to improving experimental precision is the best approach.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "While the first claim is supported by Entry 3, the reasoning makes several assumptions and generalizations that are not directly supported by the provided passages. The candidate's conclusion lacks sufficient grounding in the given information.",
+      "revision_attempted": true
+    }
+  },
+  "protocolqa_0002|modal|vmg": {
+    "example_id": "protocolqa_0002",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"Does not provide information related to addressing low transfection efficiency.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"Focuses on cloning and transformation processes, not transfection efficiency.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"Details about PCR and RACE protocols, unrelated to transfection efficiency issues.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries offer specific guidance on improving transfection efficiency. They discuss various molecular biology techniques but do not address the issue presented in the question.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "None of the provided memory entries offer specific guidance on improving transfection efficiency.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        },
+        {
+          "claim": "They discuss various molecular biology techniques but do not address the issue presented in the question.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The candidate reasoning correctly identifies that the provided passages do not contain specific information related to improving transfection efficiency. However, this conclusion is not grounded in any explicit statement within the retrieved passages.",
+      "revision_attempted": true
+    }
+  },
+  "protocolqa_0003|modal|vmg": {
+    "example_id": "protocolqa_0003",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": true, \"reason\": \"Describes the process of cleaning up PCR products which is crucial for obtaining a final product.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"Focuses on troubleshooting and sequencing, not directly related to the absence of a final product.\"},\n    {\"rank\": 3, \"relevant\": true, \"reason\": \"Provides detailed steps for purifying DNA, which could explain why there is no final product if skipped.\"}\n  ],\n  \"entries_used\": [1, 3],\n  \"entries_ignored\": [2],\n  \"reasoning\": \"The absence of a final product could be due to improper cleanup or purification steps as described in Entries 1 and 3. Ensuring these steps are correctly followed would likely resolve the issue.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "Improper cleanup or purification steps can lead to the absence of a final product.",
+          "supporting_span": "Successful cloning therefore requires removal of residual polymerase and competing substrates before the amplified DNA is cleaved with restriction enzymes.",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "Proper cleanup steps involve using a QIAquick PCR purification column.",
+          "supporting_span": "Purify the end-repaired fragments using a QIAquick PCR purification column by following Steps 52.1\u201452.viil.",
+          "source_entry_rank": 3,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning is grounded in the passages, but the specific options (A-D) are not provided, making it impossible to verify the correctness of 'B' without additional context.",
+      "revision_attempted": false
+    }
+  },
+  "protocolqa_0004|modal|vmg": {
+    "example_id": "protocolqa_0004",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": true, \"reason\": \"It provides steps to verify the plasmid's identity and quality.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"It discusses plasmid compatibility and replication mechanisms, not directly related to improving plasmid quality.\"},\n    {\"rank\": 3, \"relevant\": true, \"reason\": \"It includes methods to validate the structure of the plasmid, which can help identify and correct errors.\"}\n  ],\n  \"entries_used\": [1, 3],\n  \"entries_ignored\": [2],\n  \"reasoning\": \"Entry 1 suggests verifying the plasmid's identity through restriction enzyme digestion and PCR, which can help identify errors. Entry 3 provides methods to validate the plasmid's structure, including restriction digests and PCR, which can be used to ensure the plasmid's integrity. Both entries suggest ways to improve the quality of the plasmid by identifying and correcting errors.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "Entry 1 suggests verifying the plasmid's identity through restriction enzyme digestion and PCR.",
+          "supporting_span": "verify its identity by several restriction endonuclease diges- tions and/or PCRs",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "Entry 1 suggests these methods can help identify errors in the plasmid.",
+          "supporting_span": "If, as is usually the case, everything is satisfactory, follow the protocol on storage of bacterial strains and place aliquots of the liquid cultures of bacteria into long-term storage in glycerol at \u201420\u00b0C.",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "Entry 3 provides methods to validate the plasmid's structure, including restriction digests and PCR.",
+          "supporting_span": "Digest an aliquot of the DNA with a number of restriction enzymes and analyze the products by agarose gel electrophoresis. Compare the sizes of the observed bands with the sizes predicted from maps provided by the sender or published in the literature. \u00bb PCR. Set up PCRs using two sets of primers (see Chapter 7).",
+          "source_entry_rank": 3,
+          "grounded": true
+        },
+        {
+          "claim": "These methods can be used to ensure the plasmid's integrity.",
+          "supporting_span": "Any of several methods can be used to validate the structure of the plasmid.",
+          "source_entry_rank": 3,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning is well-supported by the passages, providing clear methods for validating and improving the quality of the plasmid.",
+      "revision_attempted": false
+    }
+  },
+  "protocolqa_0005|modal|vmg": {
+    "example_id": "protocolqa_0005",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": true, \"reason\": \"It discusses the importance of positive controls and factors affecting transformation efficiency.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"It focuses on PCR improvements, which is not related to transfection efficiency.\"},\n    {\"rank\": 3, \"relevant\": true, \"reason\": \"It mentions steps involved in cloning and transformation, which can help understand issues with transfection efficiency.\"}\n  ],\n  \"entries_used\": [1, 3],\n  \"entries_ignored\": [2],\n  \"reasoning\": \"Entry 1 highlights the importance of positive controls and factors affecting transformation efficiency, such as the quality of competent cells and DNA preparations. Entry 3 provides details about the transformation process, including the need for high-quality DNA and competent cells. Given these points, addressing the issue of lower than expected transfection efficiency likely involves improving the quality of the DNA or the competence of the cells.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "Entry 1 highlights the importance of positive controls.",
+          "supporting_span": "An aliquot of competent cells should be transformed with a known amount of a standard preparation of circular superhelical plasmid DNA. This control provides a measure of the efficiency of transformation and allows a standard for comparison with previous transformation experiments.",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "Factors affecting transformation efficiency include the quality of competent cells and DNA preparations.",
+          "supporting_span": "Many variables affect transformation efficiency: the genotype of the E. coli strain (Elvin and Bingham 1991; Miller and Nickoloff 1995),",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "Entry 3 provides details about the transformation process.",
+          "supporting_span": "dNTPs. 3. Dilute 5 mL of each of the two ligation mixtures with 10 mL of H,O and transform a suitable strain of competent E. coli to antibiotic resistance as described in (see the information panel Antibiotics).",
+          "source_entry_rank": 3,
+          "grounded": true
+        },
+        {
+          "claim": "Improving the quality of the DNA or the competence of the cells can address lower than expected transfection efficiency.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The reasoning includes a claim about improving the quality of DNA or competence of cells to address lower transfection efficiency, which is not directly supported by the provided passages.",
+      "revision_attempted": true
+    }
+  },
+  "protocolqa_0006|modal|vmg": {
+    "example_id": "protocolqa_0006",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses improvements to LA PCR, which is not directly related to GFP transduction efficiency.\"},\n    {\"rank\": 2, \"relevant\": true, \"reason\": \"This entry discusses the importance of positive and negative controls in transformation experiments, which is relevant to understanding issues with transduction efficiency.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes the functionality of pUC vectors and their use in cloning, which is not directly related to GFP transduction efficiency.\"}\n  ],\n  \"entries_used\": [2],\n  \"entries_ignored\": [1, 3],\n  \"reasoning\": \"The question involves troubleshooting a GFP-expressing positive control showing lower transduction efficiency. Entry 2 discusses the importance of positive controls in measuring the efficiency of transformation, which is relevant to the issue described. However, without specific options provided, we cannot definitively choose an answer based solely on the given information.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "The question involves troubleshooting a GFP-expressing positive control showing lower transduction efficiency.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        },
+        {
+          "claim": "Entry 2 discusses the importance of positive controls in measuring the efficiency of transformation.",
+          "supporting_span": "An aliquot of competent cells should be transformed with a known amount of a standard preparation of circular superhelical plasmid DNA. This control provides a measure of the efficiency of transformation and allows a standard for comparison with previous transformation experiments.",
+          "source_entry_rank": 2,
+          "grounded": true
+        },
+        {
+          "claim": "However, without specific options provided, we cannot definitively choose an answer based solely on the given information.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The reasoning includes claims that are not directly supported by the retrieved passages, particularly regarding the specifics of the GFP-expressing positive control and the lack of provided options.",
+      "revision_attempted": true
+    }
+  },
+  "protocolqa_0007|modal|vmg": {
+    "example_id": "protocolqa_0007",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": true, \"reason\": \"It discusses the setup of positive controls and troubleshooting in RNA yield issues.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"It provides details about RNA quantification and preparation but does not address low RNA yield issues.\"},\n    {\"rank\": 3, \"relevant\": true, \"reason\": \"It mentions purification methods that could affect RNA yield and quality.\"}\n  ],\n  \"entries_used\": [1, 3],\n  \"entries_ignored\": [2],\n  \"reasoning\": \"Entry 1 indicates that positive controls should contain exogenous reference RNA and troubleshooting is needed when issues arise. Entry 3 suggests purification methods that might improve RNA yield. Since the question involves addressing low RNA yield in a positive control, focusing on purification methods or troubleshooting steps as suggested in these entries would be appropriate.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "Positive controls should contain exogenous reference RNA.",
+          "supporting_span": "Whenever possible, set up positive controls containing varying amounts of an exogenous refer- ence RNA equipped with a set of primer annealing sites identical to those used in the authentic target RNA (Wang et al. 1989).",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "Troubleshooting is needed when issues arise with RNA yield.",
+          "supporting_span": "See Troubleshooting.",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "Purification methods might improve RNA yield.",
+          "supporting_span": "Use QIAGEN Spin-20 or Qiaquick centrifugation columns to remove excess oligonucleotides and random hexanucleotide primers. Alternatively, remove the dNTPs and unused primers by precipitating the cDNA twice in 2.5 M ammonium acetate and 3 volumes of ethanol.",
+          "source_entry_rank": 3,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning is grounded in the provided passages, but the specific answer 'B' is not directly supported by the content of the passages.",
+      "revision_attempted": false
+    }
+  },
+  "protocolqa_0008|modal|vmg": {
+    "example_id": "protocolqa_0008",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": true, \"reason\": \"It discusses potential causes of colony growth patterns and contamination issues.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"It does not provide information related to colony growth patterns or contamination issues.\"},\n    {\"rank\": 3, \"relevant\": true, \"reason\": \"It mentions issues related to background colonies and recombinants, which could relate to colony growth patterns.\"}\n  ],\n  \"entries_used\": [1, 3],\n  \"entries_ignored\": [2],\n  \"reasoning\": \"Entry 1 suggests that colonies growing in patterns instead of isolated colonies might be due to contamination or defective selective plates. Entry 3 mentions issues with background colonies and recombinants, which could also contribute to non-isolated colony growth. Therefore, the correct option would likely involve addressing contamination or plate quality issues.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "Colonies growing in patterns instead of isolated colonies might be due to contamination.",
+          "supporting_span": "The competent cells are contaminated with an antibiotic-resistant strain of bacteria during the experi- ment. Perhaps one of the solutions/reagents used in the transformation protocol is contaminated.",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "Colonies growing in patterns instead of isolated colonies might be due to defective selective plates.",
+          "supporting_span": "Perhaps the antibiotic was omitted altogether from the plates or was added to agar that was too hot.",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "Issues with background colonies and recombinants could also contribute to non-isolated colony growth.",
+          "supporting_span": "Because large numbers of colonies may be readily screened on a single plate, rare recombinants can easily be identified and recovered, even when the number of background colonies is high.",
+          "source_entry_rank": 3,
+          "grounded": true
+        },
+        {
+          "claim": "The correct option would likely involve addressing contamination or plate quality issues.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "While the first three claims are supported by the retrieved passages, the final claim about the correct option is not directly supported by the passages provided. The passages do not provide enough information to determine which specific option (A, B, C, or D) addresses the issue.",
+      "revision_attempted": true
+    }
+  },
+  "protocolqa_0009|modal|vmg": {
+    "example_id": "protocolqa_0009",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": true, \"reason\": \"It discusses the purification of reverse-transcriptase products and potential issues with cDNA elution.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"It focuses on the cleanup process and quantitation of double-stranded cDNA, not directly related to low cDNA elution.\"},\n    {\"rank\": 3, \"relevant\": true, \"reason\": \"It mentions the Ovation RNA-Seq Kit and the importance of RNA quality for cDNA production.\"}\n  ],\n  \"entries_used\": [1, 3],\n  \"entries_ignored\": [2],\n  \"reasoning\": \"Entry 1 discusses the purification of reverse-transcriptase products and mentions that unused dNTPs and primers must be removed to avoid compromising the cDNA's ability to serve as a primer-binding site. Entry 3 introduces the Ovation RNA-Seq Kit and emphasizes the importance of RNA quality for effective cDNA production. Given these points, addressing issues in the purification step or ensuring high-quality RNA could help resolve low or no cDNA elution.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "Unused dNTPs and primers must be removed to avoid compromising the cDNA's ability to serve as a primer-binding site.",
+          "supporting_span": "Otherwise, there is a chance that dNTPs will be incorporated into the tail added to the 3\u2019 end of the cDNA by terminal transferase. This would be a total disaster because the presence of unwanted bases would compromise the ability of the tail to serve as a primer-binding site.",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "Addressing issues in the purification step could help resolve low or no cDNA elution.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        },
+        {
+          "claim": "Ensuring high-quality RNA could help resolve low or no cDNA elution.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The reasoning includes claims that are not directly supported by the retrieved passages, particularly regarding the impact of RNA quality and purification step issues on cDNA elution.",
+      "revision_attempted": true
+    }
+  },
+  "protocolqa_0010|modal|vmg": {
+    "example_id": "protocolqa_0010",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": true, \"reason\": \"It discusses signal intensity and focus quality, which are related to contrast issues.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"It describes a different protocol and does not relate to addressing poor contrast.\"},\n    {\"rank\": 3, \"relevant\": true, \"reason\": \"It mentions film types and their impact on image intensity, which can affect contrast.\"}\n  ],\n  \"entries_used\": [1, 3],\n  \"entries_ignored\": [2],\n  \"reasoning\": \"Entry 1 indicates that monitoring signal intensity and focus quality can help determine if there is sufficient representation of dyes and detect signal loss, which can cause poor contrast. Entry 3 discusses the importance of film selection and preexposure for achieving proper image intensity and contrast. Based on these points, adjusting imaging parameters or selecting appropriate film types (Option B) would likely address poor contrast.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "Monitoring signal intensity and focus quality can help determine if there is sufficient representation of dyes and detect signal loss.",
+          "supporting_span": "Monitoring signal intensity and focus quality by cycle across the flow cell allows you to determine if there is sufficiently even representation of the four dyes and to detect signal loss that could be the result of blocked reagent flow, camera or laser malfunction, bubbles, or other surface obstructions.",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "Adjusting imaging parameters or selecting appropriate film types would likely address poor contrast.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        },
+        {
+          "claim": "Film selection and preexposure are important for achieving proper image intensity and contrast.",
+          "supporting_span": "The best types of films, for all types of autoradiography except fluorography, are Kodak X-Omat-R and Fuji RX. When preexposed, these films yield images whose absorbances are proportional to the intensity of the source of radioactivity over a range of 0.15\u20141.0.",
+          "source_entry_rank": 3,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "While the first and third claims are supported by the retrieved passages, the second claim about adjusting imaging parameters or selecting appropriate film types is not directly supported by the provided information.",
+      "revision_attempted": true
+    }
+  },
+  "protocolqa_0011|modal|vmg": {
+    "example_id": "protocolqa_0011",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses the freezing process of competent cells and does not provide information related to improving iPSC yield.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry details the preparation of competent cells for transformation and does not address issues with iPSC yield.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes a protocol for DNA cleanup and size selection, which is unrelated to improving iPSC yield.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information relevant to improving the yield of iPSCs. Therefore, it is impossible to select a correct answer from the given options based solely on the provided entries.\",\n  \"final_answer\": \"D\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "None of the provided memory entries contain information relevant to improving the yield of iPSCs.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        },
+        {
+          "claim": "It is impossible to select a correct answer from the given options based solely on the provided entries.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The candidate's reasoning correctly identifies that the provided passages do not contain relevant information to address the question about improving iPSC yield. However, the claims are not grounded in the provided passages but rather in the absence of relevant information.",
+      "revision_attempted": true
+    }
+  },
+  "protocolqa_0012|modal|vmg": {
+    "example_id": "protocolqa_0012",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": true, \"reason\": \"It mentions a protocol for removing small degraded RNAs before processing into cDNA.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry discusses exome capture and does not provide information related to RNA contamination removal.\"},\n    {\"rank\": 3, \"relevant\": true, \"reason\": \"It includes a discussion on troubleshooting issues with library preparation which could indirectly relate to contamination removal.\"}\n  ],\n  \"entries_used\": [1, 3],\n  \"entries_ignored\": [2],\n  \"reasoning\": \"Entry 1 suggests a protocol for removing small degraded RNAs, which could help in reducing contamination. Entry 3 provides troubleshooting tips for library preparation, which might include steps to address contamination issues. However, without specific options provided, we cannot definitively choose an answer based solely on the given entries.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "Entry 1 suggests a protocol for removing small degraded RNAs.",
+          "supporting_span": "An additional protocol describes the steps for removing small degraded RNAs before the sample is processed into cDNA.",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "Removing small degraded RNAs could help in reducing contamination.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        },
+        {
+          "claim": "Entry 3 provides troubleshooting tips for library preparation.",
+          "supporting_span": "TROUBLESHOOTING Problem (Step 33): Very low or no precapture library is recovered.",
+          "source_entry_rank": 3,
+          "grounded": true
+        },
+        {
+          "claim": "Troubleshooting tips might include steps to address contamination issues.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        },
+        {
+          "claim": "Without specific options provided, we cannot definitively choose an answer based solely on the given entries.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The reasoning includes claims that are not directly supported by the retrieved passages, such as the effectiveness of removing small degraded RNAs in reducing contamination and the presence of contamination-specific troubleshooting tips in Entry 3.",
+      "revision_attempted": true
+    }
+  },
+  "protocolqa_0013|modal|vmg": {
+    "example_id": "protocolqa_0013",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses blue/white screening and does not provide information on improving \u03b2-galactosidase and immunoperoxidase activity.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry describes a protocol for DNA sequencing and is unrelated to the issue of improving \u03b2-galactosidase and immunoperoxidase activity.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry explains the function of pUC vectors and their use in cloning but does not address the problem of unclear signals in \u03b2-galactosidase and immunoperoxidase assays.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information relevant to adjusting protocols for better \u03b2-galactosidase and immunoperoxidase activity results. Therefore, the correct answer cannot be determined from the given entries.\",\n  \"final_answer\": \"A\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "None of the provided memory entries contain information relevant to adjusting protocols for better \u03b2-galactosidase and immunoperoxidase activity results.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        },
+        {
+          "claim": "The correct answer cannot be determined from the given entries.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The reasoning is not grounded in the provided passages as none of the passages contain information related to the specific issue of unclear \u03b2-galactosidase and immunoperoxidase activity results.",
+      "revision_attempted": true
+    }
+  },
+  "protocolqa_0014|modal|vmg": {
+    "example_id": "protocolqa_0014",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"Describes a detailed DNA purification process unrelated to protein complex expression and purification.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"Focuses on DNA sequencing protocols, which are not relevant to protein complex yield issues.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"Involves DNA ligation and purification processes, not related to protein complex expression and purification.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information directly relevant to increasing the yield of the PI3KC3-C1 complex. The entries focus on DNA-related procedures rather than protein expression and purification.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "None of the provided memory entries contain information directly relevant to increasing the yield of the PI3KC3-C1 complex.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        },
+        {
+          "claim": "The entries focus on DNA-related procedures rather than protein expression and purification.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The candidate's reasoning is not grounded in the provided passages, which are primarily about DNA processing and do not address protein complexes or their yields.",
+      "revision_attempted": true
+    }
+  },
+  "protocolqa_0015|modal|vmg": {
+    "example_id": "protocolqa_0015",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"Describes a detailed DNA purification process unrelated to protein complex expression and purification.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"Focuses on DNA sequencing protocols, which are not relevant to protein complex yield issues.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"Involves DNA ligation and purification processes, not related to protein complex expression and purification.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information directly relevant to increasing the yield of the PI3KC3-C1 complex. The entries focus on DNA-related procedures rather than protein expression and purification.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "None of the provided memory entries contain information directly relevant to increasing the yield of the PI3KC3-C1 complex.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        },
+        {
+          "claim": "The entries focus on DNA-related procedures rather than protein expression and purification.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The candidate's reasoning is not grounded in the provided passages, which are primarily about DNA processing and do not address protein complexes or their yields.",
+      "revision_attempted": true
+    }
+  },
+  "protocolqa_0016|modal|vmg": {
+    "example_id": "protocolqa_0016",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry describes steps related to DNA purification and does not address embryoid body formation.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry discusses DNA dephosphorylation and is unrelated to embryoid body formation.\"},\n    {\"rank\": 3, \"relevant\": true, \"reason\": \"This entry includes general guidelines for bacterial culture growth which might provide insights into optimal growth conditions, indirectly relevant to improving embryoid body formation.\"}\n  ],\n  \"entries_used\": [3],\n  \"entries_ignored\": [1, 2],\n  \"reasoning\": \"Entry 3 provides general guidelines for optimal bacterial growth, including the importance of correct temperature and shaking speed. While it does not directly mention embryoid bodies, the principle of ensuring optimal growth conditions could be applied to improve embryoid body formation.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "Entry 3 provides general guidelines for optimal bacterial growth.",
+          "supporting_span": "h. Be sure to incubate bacterial cultures at the correct temperature for as close to 16-24 h as possible. It is very important that there be a 1:1 ratio between the amount of liquid to air (1 mL of culture ina 2-mL box) and that the box be sealed with a breathable membrane. Shaking at the correct speed in the incubator shaker is also crucial to optimal bacterial growth.",
+          "source_entry_rank": 3,
+          "grounded": true
+        },
+        {
+          "claim": "The principle of ensuring optimal growth conditions could be applied to improve embryoid body formation.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "While the first claim is supported by Entry 3, the second claim extends beyond the information provided in the retrieved passages and makes an unsupported assumption about the applicability of bacterial growth principles to embryoid body formation.",
+      "revision_attempted": true
+    }
+  },
+  "protocolqa_0017|modal|vmg": {
+    "example_id": "protocolqa_0017",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses transformation protocols for bacteria, which is unrelated to tissue slide preparation.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry describes a process related to DNA sequencing and emulsion preparation, which is not relevant to tissue slide quality.\"},\n    {\"rank\": 3, \"relevant\": true, \"reason\": \"This entry includes information on handling and fixing gels, which can be analogously applied to handling and fixing tissues to prevent degradation.\"}\n  ],\n  \"entries_used\": [3],\n  \"entries_ignores\": [1, 2],\n  \"reasoning\": \"Entry 3 provides information on handling and fixing biological materials, which can be applied to preventing tissue degradation. However, without specific options provided in the question, we cannot definitively select an option based on this information alone.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "Entry 3 provides information on handling and fixing biological materials.",
+          "supporting_span": "Try to minimize the movement of fluid across the surface of the gel during fixation. The aim is to keep the gel attached to its supporting glass plate.",
+          "source_entry_rank": 3,
+          "grounded": true
+        },
+        {
+          "claim": "This information can be applied to preventing tissue degradation.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        },
+        {
+          "claim": "Without specific options provided in the question, we cannot definitively select an option based on this information alone.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The reasoning makes assumptions about the applicability of the information in Entry 3 to tissue degradation without explicit support from the retrieved passages.",
+      "revision_attempted": true
+    }
+  },
+  "protocolqa_0018|modal|vmg": {
+    "example_id": "protocolqa_0018",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": true, \"reason\": \"It provides details on RNA purification and quantification procedures.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"It describes steps in cDNA synthesis which are not directly related to improving RNA yield.\"},\n    {\"rank\": 3, \"relevant\": true, \"reason\": \"It discusses optimizing reverse transcription, which can affect RNA yield.\"}\n  ],\n  \"entries_used\": [1, 3],\n  \"entries_ignored\": [2],\n  \"reasoning\": \"Entry 1 discusses RNA quantification and potential cleanup methods, while Entry 3 talks about optimizing reverse transcription. Since the question is about improving RNA yield, optimizing the initial steps like reverse transcription (as mentioned in Entry 3) or ensuring proper cleanup (as suggested in Entry 1) could be relevant. However, without specific options, we cannot definitively choose between A, B, C, or D.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "Entry 1 discusses RNA quantification and potential cleanup methods.",
+          "supporting_span": "Prepare to quantify the amount of RNA in the sample, diluting if necessary (modify Protocols 12, 13, or 14 for RNA). If required, process the RNA samples to remove small degraded RNA by following the procedure described in the Additional Protocol RNAClean XP Bead Cleanup (before RNA-Seq).",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "Entry 3 talks about optimizing reverse transcription.",
+          "supporting_span": "Therefore, it is worthwhile to take the time to optimize the reverse-transcriptase reaction by determining the optimum ratio of primer:template for each preparation of RNA and by varying the concentration of Mg** and the amount of reverse transcriptase in the reaction.",
+          "source_entry_rank": 3,
+          "grounded": true
+        },
+        {
+          "claim": "Optimizing the initial steps like reverse transcription or ensuring proper cleanup could be relevant to improving RNA yield.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        },
+        {
+          "claim": "Without specific options, we cannot definitively choose between A, B, C, or D.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The reasoning includes claims that are not directly supported by the retrieved passages, specifically regarding the relevance of optimization steps to improving RNA yield and the inability to choose an option without specific details.",
+      "revision_attempted": true
+    }
+  },
+  "protocolqa_0019|modal|vmg": {
+    "example_id": "protocolqa_0019",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": true, \"reason\": \"It provides a method to remove small degraded RNA which could improve RNA quality.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry discusses cDNA library construction and does not address RNA degradation.\"},\n    {\"rank\": 3, \"relevant\": true, \"reason\": \"It mentions optimizing reverse transcription which can indirectly affect RNA quality and concentration.\"}\n  ],\n  \"entries_used\": [1, 3],\n  \"entries_ignored\": [2],\n  \"reasoning\": \"Entry 1 suggests processing RNA samples to remove small degraded RNA, which directly addresses the issue of RNA degradation and could improve RNA quality. Entry 3 talks about optimizing reverse transcription, which can indirectly help in improving RNA quality and concentration. However, since the question specifically asks for a step to improve concentration given RNA degradation, the most direct approach is to remove degraded RNA as suggested in Entry 1.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "Entry 1 suggests processing RNA samples to remove small degraded RNA.",
+          "supporting_span": "process the RNA samples to remove small degraded RNA by following the procedure described in the Additional Protocol RNAClean XP Bead Cleanup",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "Removing degraded RNA can improve RNA quality.",
+          "supporting_span": "process the RNA samples to remove small degraded RNA by following the procedure described in the Additional Protocol RNAClean XP Bead Cleanup",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "Optimizing reverse transcription can indirectly help in improving RNA quality and concentration.",
+          "supporting_span": "the protocol can compensate for ineffective reverse transcription. Therefore, it is worthwhile to take the time to optimize the reverse-transcriptase reaction",
+          "source_entry_rank": 3,
+          "grounded": true
+        },
+        {
+          "claim": "The most direct approach to improve concentration given RNA degradation is to remove degraded RNA.",
+          "supporting_span": "process the RNA samples to remove small degraded RNA by following the procedure described in the Additional Protocol RNAClean XP Bead Cleanup",
+          "source_entry_rank": 1,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning is well-grounded in the provided passages, particularly Entry 1, which directly supports the suggestion to remove degraded RNA.",
+      "revision_attempted": false
+    }
+  },
+  "protocolqa_0020|modal|vmg": {
+    "example_id": "protocolqa_0020",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses DNA fragmentation, not RNA fragmentation.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry describes general methods for DNA fragmentation and does not address RNA fragmentation issues.\"},\n    {\"rank\": 3, \"relevant\": true, \"reason\": \"This entry includes troubleshooting tips for amplification reactions, which may indirectly apply to improving RNA fragmentation yields.\"}\n  ],\n  \"entries_used\": [3],\n  \"entries_ignored\": [1, 2],\n  \"reasoning\": \"Entry 1 and Entry 2 discuss DNA fragmentation, which is not relevant to the question about RNA fragmentation. Entry 3 provides troubleshooting tips for amplification reactions, which might suggest increasing the amount of cDNA or optimizing the reaction conditions. Since the problem is related to having fewer RNA fragments than expected, similar optimization principles could be applied to RNA fragmentation.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "Entry 1 and Entry 2 discuss DNA fragmentation.",
+          "supporting_span": "Sequencing / 811 DNA Fragmentation End Repair This procedure uses 14 cycles at a speed setting of 9 in the large shearing assembly of the Hydroshear and produces an average fragment size of ~8 kb.",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "Entry 1 and Entry 2 are not relevant to RNA fragmentation.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        },
+        {
+          "claim": "Entry 3 provides troubleshooting tips for amplification reactions.",
+          "supporting_span": "e Increase the amount of cDNA in the amplification reaction. e Optimize the PCR by varying the concentration of first-strand cDNA and primers, using a new batch of dNTPs.",
+          "source_entry_rank": 3,
+          "grounded": true
+        },
+        {
+          "claim": "Similar optimization principles could be applied to RNA fragmentation.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The reasoning includes unsupported claims about the relevance of the entries and the application of optimization principles to RNA fragmentation.",
+      "revision_attempted": true
+    }
+  },
+  "protocolqa_0021|modal|vmg": {
+    "example_id": "protocolqa_0021",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"Focuses on PCR optimization and does not address RNA isolation yield.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"Describes RNA quantification and cDNA synthesis but does not address increasing RNA yield.\"},\n    {\"rank\": 3, \"relevant\": true, \"reason\": \"Discusses primer optimization which can affect RNA yield in cDNA synthesis.\"}\n  ],\n  \"entries_used\": [3],\n  \"entries_ignored\": [1, 2],\n  \"reasoning\": \"Entry 3 discusses the importance of primer optimization in cDNA synthesis, which can indirectly impact RNA yield. However, the provided options do not specify any particular method related to primer optimization or other direct methods to increase RNA yield. Without specific options, it's impossible to select a definitive answer based solely on the given entries.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "Entry 3 discusses the importance of primer optimization in cDNA synthesis.",
+          "supporting_span": "a starting point for optimization, we recommend adding varying amounts of primers to 20-uL reactions",
+          "source_entry_rank": 3,
+          "grounded": true
+        },
+        {
+          "claim": "Primer optimization can indirectly impact RNA yield.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        },
+        {
+          "claim": "The provided options do not specify any particular method related to primer optimization or other direct methods to increase RNA yield.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        },
+        {
+          "claim": "Without specific options, it's impossible to select a definitive answer based solely on the given entries.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The reasoning makes assumptions about the relationship between primer optimization and RNA yield that are not directly supported by the retrieved passages. Additionally, the lack of specific options makes the conclusion about selecting an answer uncertain.",
+      "revision_attempted": true
+    }
+  },
+  "protocolqa_0022|modal|vmg": {
+    "example_id": "protocolqa_0022",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": true, \"reason\": \"It provides details on RNA handling and optimization which can affect yield.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"It does not contain information related to improving RNA yield.\"},\n    {\"rank\": 3, \"relevant\": true, \"reason\": \"It includes steps for RNA evaluation and cDNA synthesis which can inform yield improvement.\"}\n  ],\n  \"entries_used\": [1, 3],\n  \"entries_ignored\": [2],\n  \"reasoning\": \"Entry 1 discusses optimizing the reverse-transcription reaction, which can influence RNA yield. Entry 3 provides steps for RNA evaluation and cDNA synthesis, suggesting that proper RNA handling and evaluation can help identify issues affecting yield. Since the question asks about improving RNA yield after noticing a low amount of RNA fragments, focusing on these aspects can lead to better outcomes.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "Entry 1 discusses optimizing the reverse-transcription reaction.",
+          "supporting_span": "the protocol can compensate for ineffective reverse transcription. Therefore, it is worthwhile to take the time to optimize the reverse-transcriptase reaction",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "Optimizing the reverse-transcription reaction can influence RNA yield.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        },
+        {
+          "claim": "Entry 3 provides steps for RNA evaluation and cDNA synthesis.",
+          "supporting_span": "Evaluate the RNA quality of the sample using either the RNA Nano or RNA 6000 Pico Assay",
+          "source_entry_rank": 3,
+          "grounded": true
+        },
+        {
+          "claim": "Proper RNA handling and evaluation can help identify issues affecting yield.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The reasoning makes assumptions about the impact of reverse-transcription optimization and RNA evaluation on yield that are not directly supported by the provided passages.",
+      "revision_attempted": true
+    }
+  },
+  "protocolqa_0023|modal|vmg": {
+    "example_id": "protocolqa_0023",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses procedures related to DNA amplification and sequencing, not fluorescence microscopy.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry details the process of DNA sequencing using a flow cell, which is unrelated to fluorescence microscopy.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry covers DNA transfer methods from gels to membranes, which is not pertinent to fluorescence microscopy techniques.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries contain information relevant to improving visualization in fluorescent microscopy for differentiating between stem cells and neuron bodies.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "None of the provided memory entries contain information relevant to improving visualization in fluorescent microscopy for differentiating between stem cells and neuron bodies.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The retrieved passages do not contain any information related to fluorescent microscopy or differentiation of stem cells and neuron bodies, making the reasoning ungrounded.",
+      "revision_attempted": true
+    }
+  },
+  "protocolqa_0024|modal|vmg": {
+    "example_id": "protocolqa_0024",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": true, \"reason\": \"It provides details about staining procedures which might help identify ways to improve staining.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"It focuses on photography and documentation of gels, not on improving staining penetrance.\"},\n    {\"rank\": 3, \"relevant\": true, \"reason\": \"It includes information on reagents and methods used in PCR and gel electrophoresis, which could indirectly relate to staining techniques.\"}\n  ],\n  \"entries_used\": [1, 3],\n  \"entries_ignored\": [2],\n  \"reasoning\": \"Entry 1 discusses the process of staining gels and mentions the importance of minimizing movement of the staining solution to ensure optimal staining. Entry 3 provides information on reagents and methods used in PCR and gel electrophoresis, which can indirectly inform on staining techniques. Since the question asks about improving penetrance of staining, and the entries do not provide specific options labeled A, B, C, or D, we cannot definitively choose an option based solely on the given entries.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "Entry 1 discusses the process of staining gels.",
+          "supporting_span": "Staining solution Prepare one of the following stains in electrophoresis buffer (TBE <A>): Ethidium bromide solution 0.5 pg/mL in 0.5x TBE SYBR Green | stock solution diluted 1:10,000 in 0.5 x TBE Methylene blue solution 0.001 %\u20140.0025% in TBE",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "Minimizing movement of the staining solution ensures optimal staining.",
+          "supporting_span": "Try to minimize the movement of the staining solution across the surface of the gel during staining.",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "Entry 3 provides information on reagents and methods used in PCR and gel electrophoresis.",
+          "supporting_span": "Polyacrylamide or agarose gel (see Step 4) Template DNA Dissolve the template DNA in 10 mM Tris-Cl (pH 7.6) containing a low concentration of EDTA (<0.1 mM) at the following concentrations:",
+          "source_entry_rank": 3,
+          "grounded": true
+        },
+        {
+          "claim": "The entries do not provide specific options labeled A, B, C, or D.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "While the entries provide information on staining processes and related techniques, they do not contain specific options labeled A, B, C, or D, making it impossible to ground the final answer choice in the provided passages.",
+      "revision_attempted": true
+    }
+  },
+  "protocolqa_0025|modal|vmg": {
+    "example_id": "protocolqa_0025",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": true, \"reason\": \"It discusses positive controls and potential issues with contamination.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"It describes general protocols and reagents but does not relate to positive controls or contamination.\"},\n    {\"rank\": 3, \"relevant\": true, \"reason\": \"It provides details about positive controls and precautions against contamination.\"}\n  ],\n  \"entries_used\": [1, 3],\n  \"entries_ignored\": [2],\n  \"reasoning\": \"Entry 1 mentions that positive controls can show contamination if unexpected results occur, such as unclean reads. Entry 3 emphasizes the importance of setting up positive controls carefully to avoid contamination, suggesting measures like preparing target sequences in a separate area. Therefore, addressing contamination sources could resolve the issue of unclean reads.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "Positive controls can show contamination if unexpected results occur.",
+          "supporting_span": "An aliquot of competent cells should be transformed with a known amount of a standard preparation of circular superhelical plasmid DNA. This control provides a measure of the efficiency of transformation and allows a standard for comparison with previous transformation experiments.",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "Unclean reads suggest contamination.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        },
+        {
+          "claim": "Entry 3 emphasizes careful setup of positive controls to avoid contamination.",
+          "supporting_span": "It is often necessary to set up a series of positive controls containing different amounts of target DNA spanning the amount predicted in the template DNA. An appropriate dilution of the target sequence should be prepared ahead of time in an area of the laboratory different from that used for the preparation of other PCR reagents. This precaution reduces the risk of contaminating equipment and plasticware in the area of the laboratory set aside for PCRs.",
+          "source_entry_rank": 3,
+          "grounded": true
+        },
+        {
+          "claim": "Addressing contamination sources could resolve the issue of unclean reads.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The reasoning includes unsupported claims about unclean reads indicating contamination and resolving issues by addressing contamination sources.",
+      "revision_attempted": true
+    }
+  },
+  "protocolqa_0026|modal|vmg": {
+    "example_id": "protocolqa_0026",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": true, \"reason\": \"It discusses positive controls and potential issues with contamination.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"It describes general protocols and reagents but does not relate to positive controls or contamination.\"},\n    {\"rank\": 3, \"relevant\": true, \"reason\": \"It provides details about positive controls and precautions against contamination.\"}\n  ],\n  \"entries_used\": [1, 3],\n  \"entries_ignored\": [2],\n  \"reasoning\": \"Entry 1 mentions that positive controls can show contamination if unexpected results occur, such as unclean reads. Entry 3 emphasizes the importance of setting up positive controls carefully to avoid contamination, suggesting measures like preparing target sequences in a separate area. Therefore, addressing contamination sources could resolve the issue of unclean reads.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "Positive controls can show contamination if unexpected results occur.",
+          "supporting_span": "An aliquot of competent cells should be transformed with a known amount of a standard preparation of circular superhelical plasmid DNA. This control provides a measure of the efficiency of transformation and allows a standard for comparison with previous transformation experiments.",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "Unclean reads suggest contamination.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        },
+        {
+          "claim": "Entry 3 emphasizes careful setup of positive controls to avoid contamination.",
+          "supporting_span": "It is often necessary to set up a series of positive controls containing different amounts of target DNA spanning the amount predicted in the template DNA. An appropriate dilution of the target sequence should be prepared ahead of time in an area of the laboratory different from that used for the preparation of other PCR reagents. This precaution reduces the risk of contaminating equipment and plasticware in the area of the laboratory set aside for PCRs.",
+          "source_entry_rank": 3,
+          "grounded": true
+        },
+        {
+          "claim": "Addressing contamination sources could resolve the issue of unclean reads.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The reasoning includes unsupported claims about unclean reads indicating contamination and resolving issues by addressing contamination sources.",
+      "revision_attempted": true
+    }
+  },
+  "protocolqa_0027|modal|vmg": {
+    "example_id": "protocolqa_0027",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": true, \"reason\": \"It discusses potential reasons for no colonies growing, which is directly related to the question.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry focuses on adaptors and linkers, which is not relevant to the issue of no colonies growing.\"},\n    {\"rank\": 3, \"relevant\": true, \"reason\": \"It mentions steps in cloning and transformation, which could provide insights into troubleshooting the lack of colonies.\"}\n  ],\n  \"entries_used\": [1, 3],\n  \"entries_ignored\": [2],\n  \"reasoning\": \"Entry 1 suggests checking for contamination, defective selective plates, and issues with the transformation process. Entry 3 provides details about the transformation process and troubleshooting steps. Given these insights, addressing potential contamination or issues with the transformation process (such as antibiotic resistance or defective plates) would likely resolve the issue of no colonies growing.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "Entry 1 suggests checking for contamination.",
+          "supporting_span": "The competent cells are contaminated with an antibiotic-resistant strain of bacteria during the experi- ment. Perhaps one of the solutions/reagents used in the transformation protocol is contaminated.",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "Entry 1 suggests checking for defective selective plates.",
+          "supporting_span": "Perhaps the antibiotic was omitted altogether from the plates or was added to agar that was too hot.",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "Entry 1 suggests checking issues with the transformation process.",
+          "supporting_span": "No bacterial colonies should grow on this plate or on a selective plate that received no bacteria at all. If any are detected, the following possibilities should be considered.",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "Entry 3 provides details about the transformation process and troubleshooting steps.",
+          "supporting_span": "Transform a suitable strain of competent E. coli to antibiotic resistance as described in (see the information panel Antibiotics).",
+          "source_entry_rank": 3,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning is well-supported by the passages, particularly focusing on contamination, defective plates, and issues with the transformation process.",
+      "revision_attempted": false
+    }
+  },
+  "protocolqa_0028|modal|vmg": {
+    "example_id": "protocolqa_0028",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": false, \"reason\": \"This entry discusses troubleshooting issues related to PCR, not western blots.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"This entry provides details about a specific protocol for 5\u2019-RACE but does not address western blot issues.\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"This entry describes a DNA quantitation process and troubleshooting for a fluorometer, unrelated to western blots.\"}\n  ],\n  \"entries_used\": [],\n  \"entries_ignored\": [1, 2, 3],\n  \"reasoning\": \"None of the provided memory entries directly address the issue of non-specific signals in western blots. Therefore, I cannot provide a definitive answer based solely on the given entries.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "None of the provided memory entries directly address the issue of non-specific signals in western blots.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        },
+        {
+          "claim": "Therefore, I cannot provide a definitive answer based solely on the given entries.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The candidate reasoning correctly identifies that the provided passages do not contain relevant information to address the question about western blot non-specific signals. However, the reasoning does not provide any additional context or alternative sources of information, leading to an ungrounded conclusion.",
+      "revision_attempted": true
+    }
+  },
+  "protocolqa_0029|modal|vmg": {
+    "example_id": "protocolqa_0029",
+    "teacher_raw": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": true, \"reason\": \"It discusses RNA quantitation and potential issues with RNA yield.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"It provides details about cDNA synthesis which is not directly related to improving RNA yield.\"},\n    {\"rank\": 3, \"relevant\": true, \"reason\": \"It mentions optimizing reverse transcription which can affect RNA yield.\"}\n  ],\n  \"entries_used\": [1, 3],\n  \"entries_ignored\": [2],\n  \"reasoning\": \"Entry 1 indicates the importance of evaluating RNA quantity and quality, suggesting that issues with RNA yield might be addressed by optimizing the initial RNA extraction or reverse transcription process. Entry 3 emphasizes the need to optimize the reverse transcription reaction, which can directly impact RNA yield. Given these insights, the best option would likely involve adjusting parameters such as primer-template ratio, magnesium concentration, or reverse transcriptase amount, which aligns with Option B.\",\n  \"final_answer\": \"B\"\n}",
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "Evaluating RNA quantity and quality is important.",
+          "supporting_span": "Evaluate the RNA 1. DNA Sequencing / 825 Prepare to quantify the amount of RNA in the sample, diluting if necessary",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "Issues with RNA yield might be addressed by optimizing the initial RNA extraction or reverse transcription process.",
+          "supporting_span": "the protocol can compensate for ineffective reverse transcription. Therefore, it is worthwhile to take the time to optimize the reverse-transcriptase reaction",
+          "source_entry_rank": 3,
+          "grounded": true
+        },
+        {
+          "claim": "Optimizing the reverse transcription reaction can directly impact RNA yield.",
+          "supporting_span": "Therefore, it is worthwhile to take the time to optimize the reverse-transcriptase reaction by determining the optimum ratio of primer:template for each preparation of RNA and by varying the concentration of Mg** and the amount of reverse transcriptase in the reaction.",
+          "source_entry_rank": 3,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning is well-supported by the provided passages, particularly emphasizing the importance of optimizing the reverse transcription process.",
+      "revision_attempted": false
+    }
+  }
+}
