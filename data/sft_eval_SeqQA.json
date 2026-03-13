@@ -1,0 +1,876 @@
+[
+  {
+    "example_id": "seqqa_0002",
+    "domain": "SeqQA",
+    "question_text": "What is the AA encoded at position 21 in the longest ORF contained within the sequence CAGTGAATTCTGATGAAGCAATGTAATTGTAACCTTGGCACAGCCCGCGCGAGAACACAAATGGTGCCGCGGATCCCGTAGCCCTGCGGTACAGAGTCGCGACGCCTAGGGCGATTAGGAGGCGAGTGGAGGCGGTAAACCTGCTCAAGCGCGCGCGATCTTGCGCTGATTTGCGACTTCATCTGAGGGTAATGACGCGGAATCTAGTATCCATTATGAGACGCGCTCAATGCTGGAAGCTCAGTCAGTTACGGTTGGAATGGCTACATTCCTCCGATGTGGGATCCTCCAGCTTACGTTTTTAGTGTCTTTCTATTCTTGAGGCGAAGCCAACCGTCTCTGTAATAGAGGTTAAGCGGGGTATTGAAGTAAAACACCCTCGCACTACACCGGGATAGGCTTTGGTATTTGGTGGAGCCCTCTAAGTGGGTTAGCACCTCATGGTAGATGAGCTCGTGGTGATAACGTTATGTCTAGCGACTCGACCAGGGAAGGAGCAAACTACGTCGGCCATGTAAATAGATGGCTTGACGTTGCAATCAGGGTGGGCGTGTCCCTGGGTTTGCATTATTGGTTTAGGCCGCTTACCGGCGTTCGAATGAGGGTTGCCGCGTCTGCCAAGATCCTCGCTTCAGTGACGTTGCGTTGCATCCTATTTGTGGCCTCCAACAGAAAAAGAGCTGGGTTTAAACTGCTTGCTGCTCCACTGCGTGTTACGCTGGTAGCATAGTCGCAGAAGAATGGCCACCTGAAAGGTGTTTACGTCATACGCGACACGTGAGACCCGGCGATGGGGCGCAAATAGTATTTATTTGACCTCCGCACGCGGCTAGCGGCTCCCCTTAGAAGAGAACCGTGAAACTGAGCACGCGATAGAGTCATGCGGCCGCTAGAGGATACGAAACCGAATACTGATCTTGAGTTGAGCTTCTCAAAACTTCGCTAGAACTACCCCGAACTGACTCGTTACCAATAGGATGTCTTAAGATGAGTATTAATCATTAAAAGGCCGCGAGCGAAGGTACCGGACCCTGGAACAACCCAGTTCTAGGTCACATCGCTGAACTGTACTCAACGCAGTGAGTTCCACCGTTTCACTCTGGGTGTGCG?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "also used. Eukaryotic cells always use 5\u2019-AUG-3\u2019 as the start codon. The start codon has two important functions. First, it specifies the first amino acid to be incorpo- rated into the growing polypeptide chain. Second, it defines the reading frame for all subsequent codons. Because each codon is immediately adjacent to (but not overlapping with) the next codon, and because codons are three nucleotides long, any stretch of mRNA could be trans- lated in three different reading frames (Fig. 15-1). Once translation starts, however, the reading frame is determined. Thus, by setting the location of the first codon, the start codon determines the location of all following codons. 5! Translation 511 3\u2019 FECHA A AIG C AJA U UU U C/G U AIC U GJA A AIG G UU G GU G GIC G CIA C UlU C Chew OOODOOVOOOOUVOOO\u201d 3\u2019 LAIRcWAA A GIC A AJU U UU C GIU A ChIcWNA A GIG UUIG G UlG GCIGC AJC U UIC CUIG AI ~~ \u00a9@OOO~@O@OOOGeOO [A UIG A AJA G CIA A UJUU UIC GUA CUIG A AJA G GIU U GIG U GIG Cc Gic A ClU U C/C U GIA SO@O@O@OG@DOQOOOOOO 5! FIGURE 15-1 Three possible reading frames of the Escherichia coli trp leader sequence. Start codons are shaded in green, and stop codons are shaded in red. The amino acid sequence encoded by each reading frame is indicated in the single-letter code below each codon. Stop codons, of which there are three (5\u2019-UAG-3\u2019, 5\u2019-UGA-3\u2019, and 5\u2019-UAA-3\u2019), define the end of the ORF and signal termination of polypeptide synthesis. We can now fully appreciate the origin of the term open reading frame. It is a contiguous stretch of codons \u201cread\u201d in a particular frame (as set by the first codon) that is \u201copen\u201d to translation because it lacks a stop codon (i.e., until the last codon in the ORF). mRNAs contain at least one ORF. The number of ORFs per mRNA is dif- ferent between eukaryotes and prokaryotes. Eukaryotic mRNAs almost always contain a single ORF. In contrast, prokaryotic mRNAs frequently contain two or more ORFs and hence can encode multiple polypeptide chains. mRNAs containing multiple ORFs are known as polycistronic mRNAs, and those encoding a single ORF are known as monocistronic mRNAs. As we learned in Chapter 13, the polycistronic mRNAs found in bacteria often encode proteins that perform related functions, such as different steps in the",
+        "cosine_similarity": 0.4749,
+        "entry_id": "litqa2_mem_0209"
+      },
+      {
+        "rank": 2,
+        "text": "(b) Incorporation of label normalized to the length of each peptide is plotted as a func- tion of position of the peptide within the completed chain. 40 Chapter 2 Start and Stop Signals Are Also Encoded within DNA Initially, it was guessed that translation of an mRNA molecule would com- mence at one end and finish when the entire mRNA message had been read into amino acids. But, in fact, translation both starts and stops at internal positions. Thus, signals must be present within DNA (and its mRNA prod- ucts) to initiate and terminate translation. The stop signals were the first to be worked out. Three separate codons (UAA, UAG, and UGA), first known as nonsense codons, do not direct the addition of a particular amino acid. Instead, these codons serve as translational stop signals (sometimes called stop codons). The way translational start signals are encoded is more com- plicated. The amino acid methionine initiates all polypeptide chains, but the triplet (AUG) that codes for these initiating methionines also codes for methionine residues that are found at internal protein positions. In prokary- otes, the AUG codons that start new polypeptide chains are preceded by spe- cific purine-rich blocks of nucleotides that serve to attach mRNA to ribosomes (see Chapter 15). In eukaryotes, the position of the AUG relative to the beginning of the mRNA is the critical determinant, with the first AUG always being selected as the start site of translation. THE ERA OF GENOMICS With the elucidation of the central dogma, it became clear by the mid-1960s how the genetic blueprint contained in the nucleotide sequence could deter- mine phenotype. This meant that profound insights into the nature of living things and their evolution would be revealed from DNA sequences. In recent years the advent ofrapid, automated DNA sequencing methods has led to the determination of complete genome sequences for hundreds of organisms. Even the human genome, a single copy of which is composed of more than 3 billion base pairs, has been elucidated and shown to contain more than 20,000 genes. The sequencing of the genomes of many organisms has made the comparative analysis of genome sequences very useful. By com- paring the predicted amino acid sequences encoded by similar genes from different organisms one can frequently identify important regions of a pro- tein. For example, the amino acids in DNA polymerases that are critical for binding the",
+        "cosine_similarity": 0.4419,
+        "entry_id": "litqa2_mem_0024"
+      },
+      {
+        "rank": 3,
+        "text": "support that 5\u2019-GUG-3\u2019 codes for valine? When the ribosome translates the repeated dinucleotide sequence, what other amino acid would you expect to find in the polypep- tide sequence? Question 7. You are given the following DNA sequence located in the middle of a gene 5\u2019-ACCGTTTCGGCTAGG-3\u2019 from E. coli. This strand represents the coding strand. What three rules of the genetic code must you know before you can correctly trans- late this sequence to a polypeptide? Question 8. You are given the following DNA sequence located in the middle of a gene 5\u2019-ACCGTTTCGGCTAGG-3\u2019 from E. coli. This strand represents the coding strand. Give the three possible polypeptides that this sequence encodes. Question 9. Shown below is a portion of a wild-type DNA sequence that encodes the last amino acids of a protein that is 270 amino acids long. The first three bolded base pairs indicate the frame and include the coding region. 5\u2019...GCTAAGTATTGCTCAAGATTAGGATGATAAATAACTGG3\u2019 3\u2019... CGATTCATAACGAGTTCTAATCCTACTATTTATTGACC5\u2019 A. Which strand is the template strand for transcription of this gene? Briefly explain how you know. B. An insertion of one base pair causes the protein to decrease in length by seven amino acids. With respect to the sequence given above, where does this insertion occur? C. A change of one base pair leads to the protein increasing in length by one amino acid. With respect to the sequence given above, which base pair would you change, and what would you change this base pair to for the protein to increase in length by one amino acid? 592 Chapter 16 Question 10. With respect to the wild-type sequence below, iden- tify the mutation in each altered sequence as one of the following types: missense mutation, nonsense mutation, frameshift muta- tion, reverse mutation, intragenic suppressor mutation, or inter- genic suppressor mutation. For each altered sequence, more than one answer is possible. This DNA sequence encodes the last amino acids of a protein that is 270 amino acids long. The first three bolded base pairs indicate the frame and include the cod- ing region. Inserted nucleotides are italicized. Wild type: 5\u2019...GCTAAGTATTGCTCAAGATTAGGATGATAAATAACTGG3\u2019 3\u2019... CGATTCATAACGAGTTCTAATCCTACTATTTATTGACC5\u2019 A. Altered sequence 1: 5! ...GCTAAGTATTGCTCAACCGATTAGGATGATAAATAACTGG3' 3\u2019... CGATTCATAACGAGTTGGCTAATCCTACTATTTATTGACC5\u2019 B. Altered sequence 2 \u2014 changing altered sequence 1: 5\u2019...GCTAAGTATTGCTCACCGATTAGGATGATAAATAACTGG3\u2019 3\u2019... CGATTCATAACGAGTGGCTAATCCTACTATTTATTGACC5\u2019 C. Altered sequence 3\u2014 changing altered sequence 1: 5\u2019... GCTAAGTATTGCTCCCGATTAGGATGATAAATAACTGG3\u2019 3\u2019... CGATTCATAACGAGGGCTAATCCTACTATTTATTGACC5\u2019 Question 11. Researchers found that a single amino acid change of cysteine to tryptophan in a transmembrane protein causes ret- inal degeneration.",
+        "cosine_similarity": 0.4334,
+        "entry_id": "litqa2_mem_0319"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [
+        1,
+        3
+      ],
+      "entries_ignored": [
+        2
+      ],
+      "reasoning": "To find the AA at position 21 in the longest ORF, we need to identify the start codon (AUG) and translate the sequence accordingly. Entry 1 helps us understand the importance of the start codon and reading frames, while Entry 3 provides practice in translating DNA sequences into polypeptides. Using these principles, we can locate the start codon and translate the sequence to find the AA at position 21.",
+      "final_answer": "B",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": true,
+          "reason": "It provides information about start codons and reading frames, essential for identifying the longest ORF."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "It discusses general aspects of start and stop signals but does not provide specific guidance on identifying the longest ORF."
+        },
+        {
+          "entry_rank": 3,
+          "used": true,
+          "reason": "It includes examples of translating DNA sequences into polypeptides, which is necessary for determining the amino acid at a specific position."
+        }
+      ]
+    },
+    "split": "eval"
+  },
+  {
+    "example_id": "seqqa_0014",
+    "domain": "SeqQA",
+    "question_text": "What is the AA sequence of the longest ORF in the DNA sequence 'TGCTTAAGAAGTCTCGAAAAGCACGAGTAGTGCGTTACACTGGATATACGAGTCTTTGATAGCAAGGATACGAACGCCATGTGCATATATGTGATCCCGGGCAAAACCGAGTCGGTAGGATATTCTATGGTACTAAATCACAGTTCCTTTGGCTCTTTCGTAAAGATACGTCGAGACCTCGAGCCATGGGTATCAGAAGCGACGCCATATTACGCTGCCCTTTGATGATGAGCTCGAGCTTAACGGGTCGGCTGGTCGAGAGAAGGGCGGTTTCGTAGGCGTATAGATTTATCAGTAGCCGCGGACAAATGGGACACCTCGCGTAACAGAAATCCGTCGAGTCTGGCGGCCATTATCGGGGGTTGCCGCCACTGCCCGCCCATACGTGAAATTCCCTGTTTCACAGTTAAACAGTAATCATACATGTCAACATGATGGTTTCATTTCTGCCATGGACGTGCTCAATCTAATGATGATTGATATCACATTGAGTGTGCGTTTGCTAGTCAAGTTTTCGGAGCCTTTCACGCCGATCCTGTTGATCATTTCGGTGTTAGATTCCCCGTTTCGACCCTATTACGAGATTACACATATCCTCATGCCAATGCTGCCTATCAGTTGTTGCGTAGAGCATCAATCTGGTGGAAGCTGCAGCCGTGAATCGGGCGGTCTTTCGTTAAGGACCCTGCTTATTGATTGGGGGGAAAAACAAGGCGCGATGGACGTATTATACGACTTGATCAATAATCGTCGAATTTCGCCACGTTGGTATCCAAGCAATCGATTTGCCGTTTTGTGCTTAATTCGTACGTCTCCCAAGCAATTCAATGGTTGGTTGACGTTCTTAGATTCATCACTTGCCCGCTGCTAGCATGTAGGTAGAATAGCTTAGTCCCTAGATTAGTTTCTATTTGAGCCGAGAGACAGATAGGCACTCGACTAGGCTACTATTGCTCTTTGCACCAGCGCTGGGTGTATCGCGGACAGCGTTGGCAATCGACTTACAGGGAAACAAAAGACTTGAGGGCACATGGGCAGGCACACATGCGGGGACTAAAGTCGCCATTAGGCCGG'?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "millions of others (e.g., one sequence in the entire human genome) can be readily identified as a single band on an agarose DNA gel. Nested Sets of DNA Fragments Reveal Nucleotide Sequences We next consider how nucleotide sequences are determined. We first describe \u201cclassical\u201d methods of DNA sequencing that were used to TitittuetueduNd tien TithutNlNNlNNt NNO TTT Tn enone pT aaa LLL Aton renner ens 0 TT alate LULL \u2014 Th Th - Th Th = UWL Ue Qe VOC UUT TTT TTT TTT TTT T TTT TTT TTT AOD AAUA TANIA AIA DT ADT A DNATA NTA NN ANNA AA NAA AA AAD heat denature HILL, Tht anneal primers elongate with DNA polymerase ONDA ADDR ODUM DORADA A AOD RADON AAA |r and repeat ' ' THUCMNNONNOCTOCONN0y \u00a7\u00ab\u00a9=\u00a9|DOUOOUNOUNUNTONTONNONNONINTOOT anneal primers and elongate AOC Techniques of Molecular Biology 159 FIGURE 7-12 Polymerase chain reac- tion (PCR). In the first step of the PCR, the DNA template is denatured by heating and annealed with synthetic oligonucleotide primers (dark orange and dark green) corre- sponding to the boundaries of the DNA se- quence to be amplified. DNA polymerase is then used to copy the single-stranded template by extension from the primers (light orange and light green). In the next step, DNA is once again denatured, an- nealed with primers, and used as a template for afresh round of DNA synthesis. Note that in this second cycle, the primers can prime synthesis from the newly synthesized DNAs as well as from the original template DNA. When DNA polymerase extends the green- labeled primer that had annealed to new- ly synthesized (orange-labeled) template from the previous round of DNA synthesis (or orange-labeled primer from green- labeled template), the polymerase proceeds all the way to the end of the template and then falls off (in the figure [bottom], the po- lymerases have not yet reached the end of the templates). Thus, in this second cycle, DNAwill have been synthesized that precise- ly spans the DNA sequence to be amplified. Thereafter, further rounds of denaturation, priming, and DNA synthesis (not shown) will generate DNAs that correspond to the sequence interval set by the two primers. This DNA will increase in abundance geo- metrically with each subsequent cycle of the chain reaction. heat and repeat determine the nucleotide sequences of individual genes. We then discuss how this method was automated for the sequencing of entire genomes. Finally,",
+        "cosine_similarity": 0.4991,
+        "entry_id": "litqa2_mem_0155"
+      },
+      {
+        "rank": 2,
+        "text": "linkage in which the phosphoryl group between the two nucleotides has one sugar esterified to it through a 3\u2019-hydroxyl and a second sugar esterified to it through a 5\u2019-hydroxyl. Phosphodiester linkages create the repeating, sugar\u2014phosphate backbone of the polynucleo- tide chain, which is a regular feature of DNA. In contrast, the order of the bases along the polynucleotide chain is irregular. This irregularity as well as the long length is, as we shall see, the basis for the enormous information content of DNA. The phosphodiester linkages impart an inherent polarity to the DNA chain. This polarity is defined by the asymmetry of the nucleotides and the way they are joined. DNA chains have a free 5\u2019-phosphate or 5\u2019-hydroxyl at one end and a free 3\u2019-phosphate or 3\u2019-hydroxy] at the other end. The con- vention is to write DNA sequences from the 5\u2019 end (on the left) to the 3\u2019 end, generally with a 5\u2019-phosphate and a 3\u2019-hydroxyl. TABLE 4-1 Adenine and Related Compounds Nucleoside Nucleotide 2'-Deoxyadenosine Base Adenine 2'-Deoxyadenosine 5/-Phosphate Structure fe) \u201cO\u2014 P\u2014 OCH? | O. Adenine OH GC H H OH H Molecular weight 135.1 331.2 The Structure of DNA 79 FIGURE 4-2 Formation of nucleotide by removal of water. The numbers of the carbon atoms in 2\u2019-deoxyribose are labeled in red. 80 Chapter 4 adenine NH, ao Co. urine P H \u201d guanine O N NH H \" NH, cytosine NH, pyrimidine H H ; ASN H \u00b0 2, thymine N fe) H,C H H N O FIGURE 4-4 Purines and pyrimidines. The dotted lines indicate the sites of attach- ment of the bases to the sugars. For simplic- ity, hydrogens are omitted from the sugars and bases in subsequent figures, except where pertinent to the illustration. >I o~ 9 H\u2014N CH3 (ee | 7 . Cop \u2014wn , ~ A \u2014\u2014N Ov p~ \\y\u2014\u2014 He O Oo -< xs H \u2014N On HTN Na y FIGURE 4-3 Detailed structure of polynucleotide polmer. The structure shows base pairing between purines (blue) and pyrimidines (yellow), and the phosphodiester linkages of the backbone. (Adapted from Dickerson R.E. 1983. Sci. Am. 249: 94. Illustration, Irving Geis. Image from Irving Geis Collection /Howard Hughes Medical Institution. Not to be reproduced without permission.) Each Base Has Its Preferred Tautomeric Form The bases in DNA are flat, heterocyclic rings, consisting of carbon and nitro- gen atoms. The bases fall into two classes, purines",
+        "cosine_similarity": 0.4846,
+        "entry_id": "litqa2_mem_0040"
+      },
+      {
+        "rank": 3,
+        "text": "within contig A, whereas the other end aligns with a different contig, contig B. Contigs A and B are now assumed to derive from the same region of the chromosome DNA from a single chromosome (Qs create library of 5-kb inserts sequence both ends of inserts using universal primers 5 5 Se 4 align paired-end sequences Ws ) i) odes) ) _ a ) a \u2014\u2014 \u2014 align with contigs contig A contig B because they share sequences with a common 5-kb fragment. Because most repetitive DNA sequences are less than 2 or 3 kb in length, the \u201cpaired-end\u201d sequences from the 5-kb insert are sufficient to span contigs interrupted by repetitive DNAs. The preceding results usually produce contigs that are <500 kb in length. To obtain long-range sequence data, on the order of several megabases or more, it is necessary to obtain paired-end sequence data from large DNA fragments that are at least 100 kb in length. These can be obtained using a special cloning vector called a BAC (bacterial artificial chromosome) that can accommodate very large inserts, up to hundreds of kilobases of DNA. The principle of how these are used to produce long-range sequence infor- mation is the same as that described for the 5-kb inserts. Primers are used to obtain 600-bp sequencing reads from both ends of the BAC insert. These sequences are then aligned to different contigs, which can then be assigned to the same scaffold by virtue of sharing sequences from a common BAC insert. The use of BACs often permits the assignment of multiple contigs into a single scaffold of several megabases (see Fig. 7-18). The $1000 Human Genome Is within Reach The sequencing of the first two human genomes (one from the National Institutes of Health and the other from a private company) cost more than $300 million. There is now a campaign to use nanotechnology to pro- duce rapid and inexpensive genome sequencing. The goal is to make the technology sufficiently rapid, simple, and inexpensive to permit the sequencing of individual genomes for clinical diagnosis. The first genera- tion of high-throughput, nanotechnology sequencing machines is now available. The 454 Life Sciences sequencing machine generates up to 400 Mb of sequence information in a 4-h \u201crun.\u201d The basic principle is very clever. Small fragments of DNA (genomic, cDNA, etc.) are mixed with small beads. The mixture is sufficiently dilute so that a",
+        "cosine_similarity": 0.4836,
+        "entry_id": "litqa2_mem_0167"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information relevant to identifying the longest ORF and its corresponding amino acid sequence from the given DNA sequence.",
+      "final_answer": "D",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "Contains irrelevant information about DNA sequencing techniques."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "Describes the structure of DNA but does not help in identifying ORFs."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "Discusses methods for assembling large DNA sequences but does not provide information on ORFs."
+        }
+      ]
+    },
+    "split": "eval"
+  },
+  {
+    "example_id": "seqqa_0020",
+    "domain": "SeqQA",
+    "question_text": "How many open reading frames that encode proteins greater than 15 AAs in length are in the DNA sequence TTTTAAGGGAATAGAAGATGAGGCCTTATAGGCGGCGTGCCGAAACCCGACCTCTTAAGGGTAAGAGGGACCGTCTCCGGGTTACTGATCCTTCACGGCTTCTGGAATCTGTGCACCCTGCTCTTCTAAGATGGACAACCTTTTTACTAGAGTGGAACTACCTATTCGGAACTTCGCGCTCCTTACGACAGCCATAGTGCGTGCTCGCCACTCCCCGGCCCTGTATCTTATCGTTGCGACCTTAGGGATACCATCAAGTCGTATAGAAGTTACTGGATAGCTCGACTCATGGGCCCACTACCACGGAGCAGTTGCGGACATGCTCTTGTTATCCGCGTATTGGGTTCTACATTTTGCCCCTGATCTACGTGGTCGCGCCGCGACTAATGCTCCCAGTTTGCCCCCGCGGATGTGGGGGAACTCTAGTTGACCGCGGGGTCCCCAAGGATCAAACCATTTAGTTCTGATCTGGGTAATTTTACAAATCTAGTCCGTCTTAGTAACTGGCTCAGGGTATCCTATGTGATGAGAGAGCAGGAACCATACCGTCGGGGAACGCCCCTGGCTTGAGCGCGCGAAGTTAATGAGGAGGTTAAGCGAGACAAATCACAGTCTACACTATCTGGCGAACCTTCATGAATAAGATCTTAGCAGCTAGCAGATATATTTAGGCAATTGAATATTTGTCAGCCATTTTGCGACACGTCGTTCACTACCCCACACAACCGCCCGTATATAATACGCAATGAGTGGGCCATTGTAAAATTCGGACTCGGGGTTGAAGAGAACAGTGGGGCTGAGAACCTGGCCTTTGGGAGTATGCTTGGCAAGCAAGGGTACGGTAAGAAAGATATGCGCACTCTCGAGATATGCGTGAGCCACCCATTCCAATTCTGACGAATCGTTGGTCTATACTAGTGGCGGTAGATCGTACATGCCTCTTCACACGACCTTACGATCACCACGGAGACTACTGGCTTTGTGCACCGCGATACCGATTCGAAGAATGTGGGAAGTGCTCAATAGCAGCGTGCACAGTCAAATATTTCATGACGGCGATAGATCGCTAGGCACACATGTATAGATAGAAAGACAGTTCAGGGGCTCTAAGGATGCCTCACGGCCTGATGAAAATTGTGATCCGTTACCTTGTAACGAGGGGCTGAATTATCATTGACAGAGAGTACAGCCGTCGAGATTGAGCGACAAATGACAGGATGCTGCGTTACGGGGTGGCTTTTACGACTTAGACACACAGTCTACCCACTGACGAAAAGGGCAACTGGCTTAAGAACGACACCAAGCGAAGAACAACTAGAATGGTGACGTCGTGCTTTAAAAGGCGTACATAGAAAACACAGCTCTTCGCATTCATTGGATGTCTGGTCTCGACTACCAAAACTCTATCTCTCGATGTCGGACGACCCTACACCTCATGGCAGTGTGCTTCGAAAGAATCAGCAACGGTGCTCCGTCGAGTGGTGTGGGCAGTTCAATAGCTTGGGCCATGTGGTA?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "also used. Eukaryotic cells always use 5\u2019-AUG-3\u2019 as the start codon. The start codon has two important functions. First, it specifies the first amino acid to be incorpo- rated into the growing polypeptide chain. Second, it defines the reading frame for all subsequent codons. Because each codon is immediately adjacent to (but not overlapping with) the next codon, and because codons are three nucleotides long, any stretch of mRNA could be trans- lated in three different reading frames (Fig. 15-1). Once translation starts, however, the reading frame is determined. Thus, by setting the location of the first codon, the start codon determines the location of all following codons. 5! Translation 511 3\u2019 FECHA A AIG C AJA U UU U C/G U AIC U GJA A AIG G UU G GU G GIC G CIA C UlU C Chew OOODOOVOOOOUVOOO\u201d 3\u2019 LAIRcWAA A GIC A AJU U UU C GIU A ChIcWNA A GIG UUIG G UlG GCIGC AJC U UIC CUIG AI ~~ \u00a9@OOO~@O@OOOGeOO [A UIG A AJA G CIA A UJUU UIC GUA CUIG A AJA G GIU U GIG U GIG Cc Gic A ClU U C/C U GIA SO@O@O@OG@DOQOOOOOO 5! FIGURE 15-1 Three possible reading frames of the Escherichia coli trp leader sequence. Start codons are shaded in green, and stop codons are shaded in red. The amino acid sequence encoded by each reading frame is indicated in the single-letter code below each codon. Stop codons, of which there are three (5\u2019-UAG-3\u2019, 5\u2019-UGA-3\u2019, and 5\u2019-UAA-3\u2019), define the end of the ORF and signal termination of polypeptide synthesis. We can now fully appreciate the origin of the term open reading frame. It is a contiguous stretch of codons \u201cread\u201d in a particular frame (as set by the first codon) that is \u201copen\u201d to translation because it lacks a stop codon (i.e., until the last codon in the ORF). mRNAs contain at least one ORF. The number of ORFs per mRNA is dif- ferent between eukaryotes and prokaryotes. Eukaryotic mRNAs almost always contain a single ORF. In contrast, prokaryotic mRNAs frequently contain two or more ORFs and hence can encode multiple polypeptide chains. mRNAs containing multiple ORFs are known as polycistronic mRNAs, and those encoding a single ORF are known as monocistronic mRNAs. As we learned in Chapter 13, the polycistronic mRNAs found in bacteria often encode proteins that perform related functions, such as different steps in the",
+        "cosine_similarity": 0.5871,
+        "entry_id": "litqa2_mem_0209"
+      },
+      {
+        "rank": 2,
+        "text": "relatively straightforward, amounting essentially to the identification of open reading frames (ORFs). Although not all ORFs\u2014especially small ones\u2014are real protein-coding genes, this process is fairly effective, and the key challenge is in correctly assigning the functions of these genes. For animal genomes with complex intron\u2014exon structures, the challenge is far greater. In this case, a variety of bioinformatics tools are required to identify genes and determine the genetic composition of complex genomes. Computer programs have been developed that identify potential protein- coding genes through a variety of sequence criteria (Fig. 7-21), including the occurrence of extended ORFs that are flanked by appropriate 5\u2019 and 3\u2019 splice sites. As discussed in Chapter 14, splice donor and acceptor sites are short and somewhat degenerate sequences, but they nevertheless help identify exon\u2014intron boundaries when considered in the context of addi- tional information, such as expressed sequence tag (EST) sequence data, which we shall consider later. Nonetheless, computational methods have not yet been refined to the point of complete accuracy. Something like three- fourths of all genes can be identified in this way, but many are missed, and even among the predicted genes that are identified, small exons\u2014particu- larly non-coding exons\u2014are often overlooked. Whole-Genome Tiling Arrays Are Used to Visualize the Transcriptome Once a whole-genome sequence is assembled for an organism, it can be used to comprehensively reveal all protein-coding and non-coding (e.g., introns and miRNA genes) sequences that are expressed in specific cells or tissues. 169 170 Chapter 7 FIGURE 7-22 Whole-genome tiling microarray. The image represents a por- tion of a tiling array that has been hybrid- ized with fluorescently labeled probes. The grid includes a high number of uniformly spaced DNA probes across a region of inter- est (e.g., an entire genome). FIGURE 7-23 Whole-genome tiling array reveals details of the intron\u2014exon structure of a gene. A 50-kb interval on Drosophila chromosome 3 that contains four different genes. The intron\u2014exon struc- ture of each transcription unit is shown at the top of the figure. (White arrow) The large intronic region that might contain a small (\u201cmicro-\u201d) exon. Total RNA was extracted from progressively older embryos (red, young; green, older; and blue, still older) and hybridized to the tiling array, which con- tains 25-nucleotide sequences every 35 bp throughout the entire genome. Strong hy- bridization signals coincide with the exons, whereas there are weaker signals in the intronic regions. Based on the",
+        "cosine_similarity": 0.5135,
+        "entry_id": "litqa2_mem_0171"
+      },
+      {
+        "rank": 3,
+        "text": "support that 5\u2019-GUG-3\u2019 codes for valine? When the ribosome translates the repeated dinucleotide sequence, what other amino acid would you expect to find in the polypep- tide sequence? Question 7. You are given the following DNA sequence located in the middle of a gene 5\u2019-ACCGTTTCGGCTAGG-3\u2019 from E. coli. This strand represents the coding strand. What three rules of the genetic code must you know before you can correctly trans- late this sequence to a polypeptide? Question 8. You are given the following DNA sequence located in the middle of a gene 5\u2019-ACCGTTTCGGCTAGG-3\u2019 from E. coli. This strand represents the coding strand. Give the three possible polypeptides that this sequence encodes. Question 9. Shown below is a portion of a wild-type DNA sequence that encodes the last amino acids of a protein that is 270 amino acids long. The first three bolded base pairs indicate the frame and include the coding region. 5\u2019...GCTAAGTATTGCTCAAGATTAGGATGATAAATAACTGG3\u2019 3\u2019... CGATTCATAACGAGTTCTAATCCTACTATTTATTGACC5\u2019 A. Which strand is the template strand for transcription of this gene? Briefly explain how you know. B. An insertion of one base pair causes the protein to decrease in length by seven amino acids. With respect to the sequence given above, where does this insertion occur? C. A change of one base pair leads to the protein increasing in length by one amino acid. With respect to the sequence given above, which base pair would you change, and what would you change this base pair to for the protein to increase in length by one amino acid? 592 Chapter 16 Question 10. With respect to the wild-type sequence below, iden- tify the mutation in each altered sequence as one of the following types: missense mutation, nonsense mutation, frameshift muta- tion, reverse mutation, intragenic suppressor mutation, or inter- genic suppressor mutation. For each altered sequence, more than one answer is possible. This DNA sequence encodes the last amino acids of a protein that is 270 amino acids long. The first three bolded base pairs indicate the frame and include the cod- ing region. Inserted nucleotides are italicized. Wild type: 5\u2019...GCTAAGTATTGCTCAAGATTAGGATGATAAATAACTGG3\u2019 3\u2019... CGATTCATAACGAGTTCTAATCCTACTATTTATTGACC5\u2019 A. Altered sequence 1: 5! ...GCTAAGTATTGCTCAACCGATTAGGATGATAAATAACTGG3' 3\u2019... CGATTCATAACGAGTTGGCTAATCCTACTATTTATTGACC5\u2019 B. Altered sequence 2 \u2014 changing altered sequence 1: 5\u2019...GCTAAGTATTGCTCACCGATTAGGATGATAAATAACTGG3\u2019 3\u2019... CGATTCATAACGAGTGGCTAATCCTACTATTTATTGACC5\u2019 C. Altered sequence 3\u2014 changing altered sequence 1: 5\u2019... GCTAAGTATTGCTCCCGATTAGGATGATAAATAACTGG3\u2019 3\u2019... CGATTCATAACGAGGGCTAATCCTACTATTTATTGACC5\u2019 Question 11. Researchers found that a single amino acid change of cysteine to tryptophan in a transmembrane protein causes ret- inal degeneration.",
+        "cosine_similarity": 0.5079,
+        "entry_id": "litqa2_mem_0319"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "rank\": 2, \"relevant\": false, \"reason\": \"<one sentence explanation>\"},\n    {\"rank\": 3, \"relevant\": false, \"reason\": \"<one sentence explanation>\"}\n  ],\n  \"answer\": \"A\",\n  \"reasoning\": \"<step-by-step reasoning>\"\n}",
+      "final_answer": "",
+      "is_correct": false
+    },
+    "split": "eval"
+  },
+  {
+    "example_id": "seqqa_0021",
+    "domain": "SeqQA",
+    "question_text": "How many open reading frames that encode proteins greater than 30 AAs in length are in the DNA sequence ATGTTAATCCGAAGATCTTGTCGTTTGCTCTTCCGGTCGGTGCGACCCCCGGCGGAGTGTGCTTGTGCCTCCCGGTACATTTATTGTAATTTCTGTCTCGGAGCCGTGCCGGTCACCATGAAGACCATCTCTTGTAGTGCTTAAACGCGGTGAACAAGCCTGCAGGGGAATGTACTTGGCGTAACACTAGCTGGGTGTTACTCACGATAGGTAAAGACAACCGAGCACCTCGATGAGCCGACCGCAGAAGGGACGGGGCGCCTTTACTAGTCCTTATGGATAGTTTAGTCCCAGGGGGAATGGTTTACTGGTCTAGGTAGATCCGGGACGATTGAGGCACGCACTGCGGTGGACGAGCAAGCATGACTTGGCCTGAGACCATTTTGTACTGCCGCCATCAACTTATCGCTGGGAAATAGGCACGAGACATCGTATGGTAGGAAGCCTCGTAGGAAAATCCCACGACTGTGGGGTATGCAAAATCCCGGCTAGCCAGAATATCGCCACCCGCGAGACCGTCTTGGCTTATACGGCAGCGGTTTAGCTAGGGCATATCGCAGAGCGATCAAGCGCTAGTTGAGATAACGGAGACATCGGACCTGACCAATACTGTCTAATGCGAGGCCCTCGTCAACAGCTACGACTCCGCTCAGATACCGTTTGTTCCAGTAAAGACAGTCCTCCTTTAGGATGACCAGTGGATACTCCATGACCTTACAAGTCACCCTCATGGATGGGGCTCTGACTCTACAGCGATCATAACGGGCCGGCCCAAGCTCGTGATCCGCGGGTTGTTGGGGATCGAGCGGTAATATTCATCACTAAGTGAACAAGAACATCTGGCTAAAATGTTAATTACATGCACTTATTACTGTTTCATGTGAGATACCCATCCGGAAGTATAGAAACGGCGTGTGCGGCCGCGCTTTCGGACAGTATGTTCGTTAGCTATCAGGAAGGCGCATAATGCTTGGAATCCCATGTGGCTTCCCTGCGTTCGCGGTCTTTAGAAATGCTCCGTCGAATTCCGACATGTACTAAGACAGCAGCGCTGCATTGTAATCCGACGAGACACGTGAAAGACCCTATACTGTGGCTTGGAAAACGTACAAGGTAGTAAAATCGGCAATCTACGGAAAAGGTACAGACTTCTTTGATTAGTCTAGTCCGAGTGCACTGTGACCTTCTATGGGTCTATTCACAGGAACTTGGTGCTACAGTAGGCGGTATGTTGTACAACGATCTCCAAATTGTATAGCTTGCTCCGGGAGTTATCTCATGGAACCCACTCAGCAATATAGCGAATTAGGCCATGTAGTTGTTATCTATCCTCTAAAAAACCCCACAGCTGTTCAGCGCGTTACTGATCATAGGTTCGTACCCATCCTTAAAGCGGCAGTCTTAGCCTACTATATCCGATATCGTTCAGCTCCGTAAGGGTTAGGTAAGGCAGTGACAGCGGGTGCATTATTTCCATATCATTGCACATCGTCCGCTGTGGTGGCTGTGGCTGAAATAAGCTCGCTTTGCGATGAGTATTATATGATCTTTCATAAAATCCATTGTAGAAGATCATCATCGGCGCGGGTCATGCTTAACGCATCGCTTCTAACCCGCACAAGAAAGGCTTGTATGGTAAGGATAACTCTTTATCGACAACCTATGAGGAGCGTTGTAGATCCCTAGAGATGATATTCACGTTCAACCTGACGTACTTTATAGTCATCACAGGTAAGACCGCAGGCAGTGCGCAGAATCGGTAGATCATATAGTTTGAGAACGCGATACCTAATCGGGGTGTGCATGATAACTCCGCTCGGTAAGCAGCGAACGCCTCACTGG?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "also used. Eukaryotic cells always use 5\u2019-AUG-3\u2019 as the start codon. The start codon has two important functions. First, it specifies the first amino acid to be incorpo- rated into the growing polypeptide chain. Second, it defines the reading frame for all subsequent codons. Because each codon is immediately adjacent to (but not overlapping with) the next codon, and because codons are three nucleotides long, any stretch of mRNA could be trans- lated in three different reading frames (Fig. 15-1). Once translation starts, however, the reading frame is determined. Thus, by setting the location of the first codon, the start codon determines the location of all following codons. 5! Translation 511 3\u2019 FECHA A AIG C AJA U UU U C/G U AIC U GJA A AIG G UU G GU G GIC G CIA C UlU C Chew OOODOOVOOOOUVOOO\u201d 3\u2019 LAIRcWAA A GIC A AJU U UU C GIU A ChIcWNA A GIG UUIG G UlG GCIGC AJC U UIC CUIG AI ~~ \u00a9@OOO~@O@OOOGeOO [A UIG A AJA G CIA A UJUU UIC GUA CUIG A AJA G GIU U GIG U GIG Cc Gic A ClU U C/C U GIA SO@O@O@OG@DOQOOOOOO 5! FIGURE 15-1 Three possible reading frames of the Escherichia coli trp leader sequence. Start codons are shaded in green, and stop codons are shaded in red. The amino acid sequence encoded by each reading frame is indicated in the single-letter code below each codon. Stop codons, of which there are three (5\u2019-UAG-3\u2019, 5\u2019-UGA-3\u2019, and 5\u2019-UAA-3\u2019), define the end of the ORF and signal termination of polypeptide synthesis. We can now fully appreciate the origin of the term open reading frame. It is a contiguous stretch of codons \u201cread\u201d in a particular frame (as set by the first codon) that is \u201copen\u201d to translation because it lacks a stop codon (i.e., until the last codon in the ORF). mRNAs contain at least one ORF. The number of ORFs per mRNA is dif- ferent between eukaryotes and prokaryotes. Eukaryotic mRNAs almost always contain a single ORF. In contrast, prokaryotic mRNAs frequently contain two or more ORFs and hence can encode multiple polypeptide chains. mRNAs containing multiple ORFs are known as polycistronic mRNAs, and those encoding a single ORF are known as monocistronic mRNAs. As we learned in Chapter 13, the polycistronic mRNAs found in bacteria often encode proteins that perform related functions, such as different steps in the",
+        "cosine_similarity": 0.5842,
+        "entry_id": "litqa2_mem_0209"
+      },
+      {
+        "rank": 2,
+        "text": "relatively straightforward, amounting essentially to the identification of open reading frames (ORFs). Although not all ORFs\u2014especially small ones\u2014are real protein-coding genes, this process is fairly effective, and the key challenge is in correctly assigning the functions of these genes. For animal genomes with complex intron\u2014exon structures, the challenge is far greater. In this case, a variety of bioinformatics tools are required to identify genes and determine the genetic composition of complex genomes. Computer programs have been developed that identify potential protein- coding genes through a variety of sequence criteria (Fig. 7-21), including the occurrence of extended ORFs that are flanked by appropriate 5\u2019 and 3\u2019 splice sites. As discussed in Chapter 14, splice donor and acceptor sites are short and somewhat degenerate sequences, but they nevertheless help identify exon\u2014intron boundaries when considered in the context of addi- tional information, such as expressed sequence tag (EST) sequence data, which we shall consider later. Nonetheless, computational methods have not yet been refined to the point of complete accuracy. Something like three- fourths of all genes can be identified in this way, but many are missed, and even among the predicted genes that are identified, small exons\u2014particu- larly non-coding exons\u2014are often overlooked. Whole-Genome Tiling Arrays Are Used to Visualize the Transcriptome Once a whole-genome sequence is assembled for an organism, it can be used to comprehensively reveal all protein-coding and non-coding (e.g., introns and miRNA genes) sequences that are expressed in specific cells or tissues. 169 170 Chapter 7 FIGURE 7-22 Whole-genome tiling microarray. The image represents a por- tion of a tiling array that has been hybrid- ized with fluorescently labeled probes. The grid includes a high number of uniformly spaced DNA probes across a region of inter- est (e.g., an entire genome). FIGURE 7-23 Whole-genome tiling array reveals details of the intron\u2014exon structure of a gene. A 50-kb interval on Drosophila chromosome 3 that contains four different genes. The intron\u2014exon struc- ture of each transcription unit is shown at the top of the figure. (White arrow) The large intronic region that might contain a small (\u201cmicro-\u201d) exon. Total RNA was extracted from progressively older embryos (red, young; green, older; and blue, still older) and hybridized to the tiling array, which con- tains 25-nucleotide sequences every 35 bp throughout the entire genome. Strong hy- bridization signals coincide with the exons, whereas there are weaker signals in the intronic regions. Based on the",
+        "cosine_similarity": 0.5084,
+        "entry_id": "litqa2_mem_0171"
+      },
+      {
+        "rank": 3,
+        "text": "within contig A, whereas the other end aligns with a different contig, contig B. Contigs A and B are now assumed to derive from the same region of the chromosome DNA from a single chromosome (Qs create library of 5-kb inserts sequence both ends of inserts using universal primers 5 5 Se 4 align paired-end sequences Ws ) i) odes) ) _ a ) a \u2014\u2014 \u2014 align with contigs contig A contig B because they share sequences with a common 5-kb fragment. Because most repetitive DNA sequences are less than 2 or 3 kb in length, the \u201cpaired-end\u201d sequences from the 5-kb insert are sufficient to span contigs interrupted by repetitive DNAs. The preceding results usually produce contigs that are <500 kb in length. To obtain long-range sequence data, on the order of several megabases or more, it is necessary to obtain paired-end sequence data from large DNA fragments that are at least 100 kb in length. These can be obtained using a special cloning vector called a BAC (bacterial artificial chromosome) that can accommodate very large inserts, up to hundreds of kilobases of DNA. The principle of how these are used to produce long-range sequence infor- mation is the same as that described for the 5-kb inserts. Primers are used to obtain 600-bp sequencing reads from both ends of the BAC insert. These sequences are then aligned to different contigs, which can then be assigned to the same scaffold by virtue of sharing sequences from a common BAC insert. The use of BACs often permits the assignment of multiple contigs into a single scaffold of several megabases (see Fig. 7-18). The $1000 Human Genome Is within Reach The sequencing of the first two human genomes (one from the National Institutes of Health and the other from a private company) cost more than $300 million. There is now a campaign to use nanotechnology to pro- duce rapid and inexpensive genome sequencing. The goal is to make the technology sufficiently rapid, simple, and inexpensive to permit the sequencing of individual genomes for clinical diagnosis. The first genera- tion of high-throughput, nanotechnology sequencing machines is now available. The 454 Life Sciences sequencing machine generates up to 400 Mb of sequence information in a 4-h \u201crun.\u201d The basic principle is very clever. Small fragments of DNA (genomic, cDNA, etc.) are mixed with small beads. The mixture is sufficiently dilute so that a",
+        "cosine_similarity": 0.5057,
+        "entry_id": "litqa2_mem_0167"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "- Do not include markdown code fences around the JSON block.\n- Ensure the JSON is valid and properly formatted.\n- Replace placeholders with actual content relevant to the question.\n- \"final_answer\" must match one of the provided options (A-D).\n- \"entries_used\" and \"entries_ignored\" lists should contain the ranks of the entries accordingly.\n- \"reasoning\" should be concise and directly address the question.\n- \"rank\" in \"entry_assessments\" should reflect the order of the entries in the input.",
+      "final_answer": "",
+      "is_correct": false
+    },
+    "split": "eval"
+  },
+  {
+    "example_id": "seqqa_0023",
+    "domain": "SeqQA",
+    "question_text": "How many open reading frames that encode proteins greater than 39 AAs in length are in the DNA sequence AGATAAAGTAATCTACCCAGGGTCCACGGCACGACTTTAAACGTTTCCTACGCTCCAGACACCTAGGCTGTCCTCAATCTGCTAACGGGCAATCCCCTCGAGAAAGTATGCCGCAGTGGGACTAGGGGAGCCAGGCCGCTCAGACGTATTTTAGAGCAATGACCTAACGTGATTAAATCGCTAACGATTTGCTTTTTGGAACCGGCCCAGAAAAACCAGTGTTAAAGCACTGCTAGCCTTATCTCTCTTCTGCGAATGTTACCGCAGATATGCACATTACGGTGATACATACCGCCTTGTTGCAGTACCCACTATCAATCACTCCGACCTCGAACGGGTGCATTTGAAGTCAGGGAGAAGGTGTTGCGGACACGTGACGACCGTAGGTACCGGGATCTGACTAACTAGTATCTCAGACCGGCACCTAGTCTAAGCCGTCAACAAGACCAAGTTACAAATTAAAAGCTCCTAACTAGAGGCGGCCAATCTCTACCCAGGAGTGGCGAATCTTGCAAGGTAAGTTGGGAGCGCCCGCCGAGCCATCCAGAAGGAATTCTTGAAAACCTTGAGGCAGCTAAATGAATCTGAACAAGTATGGCGGGACCTACTTCTAACCCAGCGAGGAACCTCCCCCAGACGATGCTTCTCGTCCGAATCTAAATCGCCGACCCTACTCGATCCATCATTTCTTCAAGTTGACGAATCAACGTCTATAAAGTGCATCCTTTATTGGGTGACTATGCCGCTTACAACGTGAATCTTTGGTCAAACTCATAGCGACATTCCACTTTACCACTGCACGTTCATTCGACAGAGATGAATCTATAGCGCTCGTGTCACGGAACAGAGAAGGGCAGGCCGGGCTTCAGAGCTCACTTTACAAATAACTCACAGAATGCAGGCTTCAGGCTTCTCTGAGTGGCAACGTAATCTGCTCAATGGGGCGGTAAGGATTGCAGTGTCTTTCGCTTGAATACATAGCGCTCAGCTCTGCCCCTCTTGGATTCATCGAGGTACCGGACGTATCCTGACGGGTGTTCTCTATTGTCGACTATCCCGTGACACCGTCTCAACGCCCTTCCCCTAACGCGTCTATAATTAACGTGATCTAAGTGCGTACCGCACGACCTTTGCTGGTGGGAGACTTTGAGGTGATGCGGGGTATCCCTAAGTCCCCCTTTCAACGGGTGGAATTCTAATCGAACTGAAAAGGTGGAGTCATAATTAACGATCTATTGCGTGGAGATGTCTTGTCAGCTCGCTCCCAGACAAAATCATATCCACTACTGTTAACCCCGTAGCTTCTATTAATTATAACAGGGAGCGGGAAAAATTGAATGCCCGTACACGGGGAGACATTATCGTTTCAGTGTGTTCCATGGAGCTCCAGAGATAGTTTATGGTACGGACGTGGAACCCTGAACTTGATTGCCCTGGAAGCTGCCCTGCTACTTAGCGCGGCAAAGTAGTAGGAATCCCCTAGGCATGCAAAGTTACGTAGTCTAGATAGGAGAAACGACTAATTGAGCGGTTTGCTGAAGGTGTCCTGTGTGGTACCACTCCGTTCTATAGGTCACGGATCTTATTCGAGGGTGACCTATATACGACTGATTACCAGTACTAGTGTTGATATCCATACGATCAACTGTGTCTATTCAGTATTCGGGAGGACCTAGTCATTTCCACGTTGAGGCACTGCGCCCAATTTACAACAACGTTCCAGGGACTATATACGACAGATCAACTCGGAGCACTCATGCCAACGTCTTCAGAGTATTCACCGTCCCCTAAGAGATGCTTCTGCGCTGTCCACAAACTCAGGGGCCCATCTGAGCATTTAAACAAGTCGTAGTAACCGTACTTTAATCCCGGGAATAACGTATTATGGGGGATTATCTCGCACTTCATAGGGGAATCCGGTGTCTGAGGTTGGTGCGTCCTTTTGTTCCTTGGGCGGCCGCAGCGCTTCCTCTGACAATCAATACGGATATATAATACTGGCTCGATTTAACTATCCTCAACATAGCAATCTCCCATTGCGCACCCGTAATTGATCACATTGTCCCGGTCTCACTCTTCCTATGATAAGTTGGATCAAAGGCTTGGGCACAGCACCTCTTCCGGGAGAGGTACCTAGTCCAAATAAACTTGCGAGGGAGGGCCTGACTAACG?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "also used. Eukaryotic cells always use 5\u2019-AUG-3\u2019 as the start codon. The start codon has two important functions. First, it specifies the first amino acid to be incorpo- rated into the growing polypeptide chain. Second, it defines the reading frame for all subsequent codons. Because each codon is immediately adjacent to (but not overlapping with) the next codon, and because codons are three nucleotides long, any stretch of mRNA could be trans- lated in three different reading frames (Fig. 15-1). Once translation starts, however, the reading frame is determined. Thus, by setting the location of the first codon, the start codon determines the location of all following codons. 5! Translation 511 3\u2019 FECHA A AIG C AJA U UU U C/G U AIC U GJA A AIG G UU G GU G GIC G CIA C UlU C Chew OOODOOVOOOOUVOOO\u201d 3\u2019 LAIRcWAA A GIC A AJU U UU C GIU A ChIcWNA A GIG UUIG G UlG GCIGC AJC U UIC CUIG AI ~~ \u00a9@OOO~@O@OOOGeOO [A UIG A AJA G CIA A UJUU UIC GUA CUIG A AJA G GIU U GIG U GIG Cc Gic A ClU U C/C U GIA SO@O@O@OG@DOQOOOOOO 5! FIGURE 15-1 Three possible reading frames of the Escherichia coli trp leader sequence. Start codons are shaded in green, and stop codons are shaded in red. The amino acid sequence encoded by each reading frame is indicated in the single-letter code below each codon. Stop codons, of which there are three (5\u2019-UAG-3\u2019, 5\u2019-UGA-3\u2019, and 5\u2019-UAA-3\u2019), define the end of the ORF and signal termination of polypeptide synthesis. We can now fully appreciate the origin of the term open reading frame. It is a contiguous stretch of codons \u201cread\u201d in a particular frame (as set by the first codon) that is \u201copen\u201d to translation because it lacks a stop codon (i.e., until the last codon in the ORF). mRNAs contain at least one ORF. The number of ORFs per mRNA is dif- ferent between eukaryotes and prokaryotes. Eukaryotic mRNAs almost always contain a single ORF. In contrast, prokaryotic mRNAs frequently contain two or more ORFs and hence can encode multiple polypeptide chains. mRNAs containing multiple ORFs are known as polycistronic mRNAs, and those encoding a single ORF are known as monocistronic mRNAs. As we learned in Chapter 13, the polycistronic mRNAs found in bacteria often encode proteins that perform related functions, such as different steps in the",
+        "cosine_similarity": 0.5715,
+        "entry_id": "litqa2_mem_0209"
+      },
+      {
+        "rank": 2,
+        "text": "\u00b0 H A H A A H A minor groove minor groove FIGURE 4-10 Chemical groups ex- posed in the major and minor grooves along the edges of the base pairs. The let- ters in red identify hydrogen-bond acceptors (A), hydrogen-bond donors (D), nonpolar hydrogens (H), and methyl groups (M). 86 Chapter 4 they allow proteins to unambiguously recognize DNA sequences without having to open and thereby disrupt the double helix. Indeed, as we shall see, a principal decoding mechanism relies on the ability of amino acid side chains to protrude into the major groove and to recognize and bind to specific DNA sequences (see Chapter 6). The minor groove is not as rich in chemical information, and what infor- mation is available is less useful for distinguishing between base pairs. The small size of the minor groove is less able to accommodate amino acid side chains. In addition, A:T and T:A base pairs and G:C and C:G base pairs look similar to one another in the minor groove. An A:T base pair has a hydrogen-bond acceptor (at N3 of adenine), a nonpolar hydrogen (at N2 of adenine), and a hydrogen-bond acceptor (the carbonyl on C2 of thymine). Thus, its code is AHA. But this code is the same ifread in the opposite direc- tion, and hence an A:T base pair does not look very different from a T:A base pair from the point of view of the hydrogen-bonding properties of a protein poking its side chains into the minor groove. Likewise, a G:C base pair exhib- its a hydrogen-bond acceptor (at N3 of guanine), a hydrogen-bond donor (the exocyclic amino group on C2 of guanine), anda hydrogen-bond acceptor (the carbonyl on C2 of cytosine), representing the code ADA. Thus, from the point of view of hydrogen bonding, C:G and G:C base pairs do not look very differ- ent from each other either. The minor groove does look different when com- paring an A:T base pair with a G:C base pair, but G:C and C:G, or A:T and T:A, cannot be easily distinguished (see Fig. 4-10). Although the minor groove is less useful in distinguishing one base pair from another, the identical pattern of hydrogen-bond acceptors displayed in the minor groove of all Watson\u2014 Crick base pairs is frequently exploited by proteins to recognize correctly base-paired, B-form DNA (e.g., DNA polymerases; see Chapter 9). The Double Helix Exists in Multiple",
+        "cosine_similarity": 0.517,
+        "entry_id": "litqa2_mem_0049"
+      },
+      {
+        "rank": 3,
+        "text": "within contig A, whereas the other end aligns with a different contig, contig B. Contigs A and B are now assumed to derive from the same region of the chromosome DNA from a single chromosome (Qs create library of 5-kb inserts sequence both ends of inserts using universal primers 5 5 Se 4 align paired-end sequences Ws ) i) odes) ) _ a ) a \u2014\u2014 \u2014 align with contigs contig A contig B because they share sequences with a common 5-kb fragment. Because most repetitive DNA sequences are less than 2 or 3 kb in length, the \u201cpaired-end\u201d sequences from the 5-kb insert are sufficient to span contigs interrupted by repetitive DNAs. The preceding results usually produce contigs that are <500 kb in length. To obtain long-range sequence data, on the order of several megabases or more, it is necessary to obtain paired-end sequence data from large DNA fragments that are at least 100 kb in length. These can be obtained using a special cloning vector called a BAC (bacterial artificial chromosome) that can accommodate very large inserts, up to hundreds of kilobases of DNA. The principle of how these are used to produce long-range sequence infor- mation is the same as that described for the 5-kb inserts. Primers are used to obtain 600-bp sequencing reads from both ends of the BAC insert. These sequences are then aligned to different contigs, which can then be assigned to the same scaffold by virtue of sharing sequences from a common BAC insert. The use of BACs often permits the assignment of multiple contigs into a single scaffold of several megabases (see Fig. 7-18). The $1000 Human Genome Is within Reach The sequencing of the first two human genomes (one from the National Institutes of Health and the other from a private company) cost more than $300 million. There is now a campaign to use nanotechnology to pro- duce rapid and inexpensive genome sequencing. The goal is to make the technology sufficiently rapid, simple, and inexpensive to permit the sequencing of individual genomes for clinical diagnosis. The first genera- tion of high-throughput, nanotechnology sequencing machines is now available. The 454 Life Sciences sequencing machine generates up to 400 Mb of sequence information in a 4-h \u201crun.\u201d The basic principle is very clever. Small fragments of DNA (genomic, cDNA, etc.) are mixed with small beads. The mixture is sufficiently dilute so that a",
+        "cosine_similarity": 0.5083,
+        "entry_id": "litqa2_mem_0167"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "do not include anything else):\n\n```json\n{\n  \"relevant_memories\": [RELEVANT_MEMORY_IDENTIFIERS],\n  \"reasoning\": \"YOUR STEP-BY-STEP REASONING HERE\",\n  \"answer\": \"CHOSEN_ANSWER_OPTION\"\n}\n```",
+      "final_answer": "",
+      "is_correct": false
+    },
+    "split": "eval"
+  },
+  {
+    "example_id": "seqqa_0051",
+    "domain": "SeqQA",
+    "question_text": "I want to clone the acs gene from E. coli into the plasmid pUC19. I have the following primers: CTGCAGATGAGCCAAATTCACAAACACACCATTC, GGTACCCAGGCTATCGCGATGCCATCGTAA. Which enzymes should I use to digest the PCR product and plasmid for this cloning?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "coli. The plasmid contains one unique re- cognition site for EcoRI, a restriction enzyme. Restriction enzymes recognize a specific sequence and cut both strands of the DNA at that sequence (Chapter 21). You briefly incubated the cccDNA at 37\u00b0C in four separate reactions containing the components listed below. You ran the reaction on an agarose gel and visualized the DNA using ethidium bromide and UV light. The reactions included the appropriate buffer and ATP when required. An agarose gel containing four lanes of possible products is given below. For each reaction, indicate which lane on the gel contains the products that you would expect to see on your agarose gel. 1 2 3 4 i. Buffer alone ii. DNase I (brief treatment) iii. Topoisomerase I iv. EcoRI Question 8. Use your knowledge of X-ray diffraction to match the letter below with its corresponding diffraction pattern. Assume that the diffraction pattern is based on a repeating pattern (or array) of that letter, but for simplicity only a single letter is shown. (Hint: Break each letter down into its component lines and think of the diffraction pattern each line would generate. Then, com- bine the patterns from the individual lines to get the final diffrac- tion pattern. An example has been completed for you.) A E N xX Z This page intentionally left blank CHAPTER The Structure and Versatility of RNA T FIRST GLANCE, RNA APPEARS VERY SIMILAR TO DNA. Certainly, its Anise composition only differs from that of DNA in seemingly minor respects: a hydroxyl group in place of a hydrogen atom in its backbone and the absence of a methyl group on one of its four bases. Indeed, for many years, RNA was seen as simply playing a supporting role to DNA in information transfer. Certain viruses have RNA genomes, but in the main, DNA is the repository of genetic information in Nature. Instead, RNA was largely seen as the shuttle that transferred genetic information from DNA to the ribosome, the adaptor that decoded that information, and as a struc- tural component of the ribosome. We now recognize, however, that RNA is far richer and more intricate in structure than DNA and far more versatile in function than first appreciated. RNA is principally found as a single-stranded molecule. Yet by means of intrastrand base pairing, RNA exhibits extensive double-helical character and is capable of folding into a wealth of diverse",
+        "cosine_similarity": 0.5513,
+        "entry_id": "litqa2_mem_0077"
+      },
+      {
+        "rank": 2,
+        "text": "to introduce a photo cross- linking site at a particular position in a protein of interest, we in- troduce a TAG codon into the coding sequence for that protein and express the TAG-containing gene in E. coli cells engineered to introduce the unnatural amino acid at UAG codons. Meanwhile, in a second line of research, an E. coli strain is being created in which all 314 TAG (UAG) stop codons in the E. coligenome are being replaced with TAA (UAA) stop codons. This engineering feat is being achieved in two stages. In the first stage a multiplex approach known as MAGE (multiplex auto- mated genome engineering) has been used to create 32 strains in which different subsets of TAG codons have been replaced O vi Wey CO,H HON CO,H O NH, H ae . ot S) O CO,H HN CO,H NH, O HN CO,H BOX 16-1 FIGURE 1 Examples of unnatural amino acids developed for incorporation by an expanded genetic code. (Adapted from http://schultz.scripps.edu/research.php, courtesy Peter Schultz.) 589 590 Chapter 16 BOX 16-1 (Continued) with the synonymous stop codon. Next, a strategy based on hi- erarchical genetic conjugation known as CAGE (conjugative as- sembly genome engineering) is being employed to merge all 314 codon substitutions into a single strain. This strategy prom- ises to culminate in an E coli strain in which the codon TAG has been freed up for the incorporation of tailor-made amino acids. In the future, strategies such as these could be applied to other microorganisms, such as yeast. Unshackled from the con- straint of 20 natural amino acids, E. coli and yeast engineered to have a 21st amino acid\u2014specifying codon might have a greater capacity to evolve useful traits under controlled laboratory con- ditions than their unmodified ancestors. how these amino acids may arise, through natural or unnatural means, and how they become incorporated into proteins through impressive feats of engineering. SUMMARY In the \u201cuniversal\u201d genetic code used by every organism from bacteria to humans, 61 codons signify specific amino acids; the remaining three are chain-termination codons. The code is highly degenerate, with several codons (syno- nyms) usually corresponding to a single amino acid. A given tRNA can sometimes specifically recognize several codons. This ability arises from wobble in the base at the 5\u2019 end of the anticodon. The stop codons UAA, UAG, and UGA are read by specific proteins, not specialized tRNA molecules. The genetic",
+        "cosine_similarity": 0.4472,
+        "entry_id": "litqa2_mem_0315"
+      },
+      {
+        "rank": 3,
+        "text": "codons upstream of the open reading frame for Gene X. To ensure that the pro- tein is expressed, you try to complement the deletion strain for Gene X with your plasmid version of Gene X, but it is not comple- menting (not returning to the wild-type phenotype). You are not worried about splicing issues for S. cerevisiae. You suspect that you have a mutation in your cloned Gene X. The sequencing facility is down this week, but you have access to an in vitro trans- lation system in your lab. You translate the wild-type Gene X and the cloned gene X using the in vitro translation system. You sep- arate your products using SDS-PAGE and stain with Coomassie Brilliant Blue (data below). You expect a small protein, so you use a low molecular weight maker. \u2014| 37 kDa Lane 1: Translation of Gene X Lane 2: Translation of cloned Gene X 20 kDa Lane 3: Molecular weight marker \u2014/| 25 kDa = \u2014| 15kDa - \u2014/| 10kDa + Lane 1 2 3 A. Do you think your cloned gene X has a mutation? If so, what type (missense, nonsense, frameshift)? Explain your answer in terms of the data. B. Why do you think your cloned gene is not complementing the deletion strain? Explain your answer in terms of the data.",
+        "cosine_similarity": 0.4411,
+        "entry_id": "litqa2_mem_0321"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [
+        1,
+        3
+      ],
+      "entries_ignored": [
+        2
+      ],
+      "reasoning": "The question requires identifying the appropriate restriction enzymes for cloning the acs gene into pUC19. Entry 1 provides general information on restriction enzymes, which is relevant to understanding the digestion process needed for cloning. Entry 3, while not directly about cloning, offers insights into gene expression and mutation detection, which can be indirectly helpful in ensuring the cloned gene functions correctly. However, without specific details on the restriction sites recognized by the primers provided, the exact enzymes cannot be determined from the given entries. Assuming the answer choices contain the correct enzymes based on the primer sequences, the correct option must be selected based on the primer sequences' recognition sites.",
+      "final_answer": "B",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": true,
+          "reason": "It mentions restriction enzymes and their role in cutting DNA, which is relevant to the cloning process."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry discusses genetic engineering techniques and unnatural amino acids, which are not related to the cloning procedure described in the question."
+        },
+        {
+          "entry_rank": 3,
+          "used": true,
+          "reason": "Although it does not directly relate to cloning, it provides insight into gene expression and mutation detection, which can indirectly help understand the cloning process."
+        }
+      ]
+    },
+    "split": "eval"
+  },
+  {
+    "example_id": "seqqa_0052",
+    "domain": "SeqQA",
+    "question_text": "I want to clone the arcA gene from E. coli into the plasmid pUC19. I have the following primers: GCATGCATGCAGACCCCGCACATTCTTAT, CCCGGGGCTTCTGCGGTGATCTGGAAGATTAA. Which enzymes should I use to digest the PCR product and plasmid for this cloning?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "coli. The plasmid contains one unique re- cognition site for EcoRI, a restriction enzyme. Restriction enzymes recognize a specific sequence and cut both strands of the DNA at that sequence (Chapter 21). You briefly incubated the cccDNA at 37\u00b0C in four separate reactions containing the components listed below. You ran the reaction on an agarose gel and visualized the DNA using ethidium bromide and UV light. The reactions included the appropriate buffer and ATP when required. An agarose gel containing four lanes of possible products is given below. For each reaction, indicate which lane on the gel contains the products that you would expect to see on your agarose gel. 1 2 3 4 i. Buffer alone ii. DNase I (brief treatment) iii. Topoisomerase I iv. EcoRI Question 8. Use your knowledge of X-ray diffraction to match the letter below with its corresponding diffraction pattern. Assume that the diffraction pattern is based on a repeating pattern (or array) of that letter, but for simplicity only a single letter is shown. (Hint: Break each letter down into its component lines and think of the diffraction pattern each line would generate. Then, com- bine the patterns from the individual lines to get the final diffrac- tion pattern. An example has been completed for you.) A E N xX Z This page intentionally left blank CHAPTER The Structure and Versatility of RNA T FIRST GLANCE, RNA APPEARS VERY SIMILAR TO DNA. Certainly, its Anise composition only differs from that of DNA in seemingly minor respects: a hydroxyl group in place of a hydrogen atom in its backbone and the absence of a methyl group on one of its four bases. Indeed, for many years, RNA was seen as simply playing a supporting role to DNA in information transfer. Certain viruses have RNA genomes, but in the main, DNA is the repository of genetic information in Nature. Instead, RNA was largely seen as the shuttle that transferred genetic information from DNA to the ribosome, the adaptor that decoded that information, and as a struc- tural component of the ribosome. We now recognize, however, that RNA is far richer and more intricate in structure than DNA and far more versatile in function than first appreciated. RNA is principally found as a single-stranded molecule. Yet by means of intrastrand base pairing, RNA exhibits extensive double-helical character and is capable of folding into a wealth of diverse",
+        "cosine_similarity": 0.5679,
+        "entry_id": "litqa2_mem_0077"
+      },
+      {
+        "rank": 2,
+        "text": "an excess of the insert DNA rel- ative to the plasmid DNA ensures that the majority of vectors will reseal with insert DNA incorporated (Fig. 7-8). Some vectors not only allow the isolation and purification of a particular DNA but also drive the expression of genes within the insert DNA. These plasmids are called expression vectors and have transcriptional promoters, derived from the host cell, immediately adjacent to the site of insertion. Ifthe coding region of a gene (without its promoter) is placed at the site of inser- tion in the proper orientation, then the inserted gene will be transcribed into mRNA and translated into protein by the host cell. Expression vectors are frequently used to express heterologous or mutant genes to assess their function. They can also be used to produce large amounts of a protein for purification. In addition, the promoter in the expression vector can be chosen such that expression of the insert is regulated by the addition of a simple compound to the growth media (e.g., a sugar or an amino acid) (see Chapter 18 for a discussion of transcriptional regulation in prokaryotes). This ability to control when the gene will be expressed is particularly useful if the gene product is toxic. Vector DNA Can Be Introduced into Host Organisms by Transformation Propagation of the vector with its insert DNA is achieved by introducing the recombinant DNA into a host cell by transformation. As we discussed in Chapter 2, transformation is the process by which a host organism can take up DNA from its environment. Some bacteria, but not E. coli, can do this naturally and are said to have genetic competence. EF. coli can be ren- dered competent to take up DNA, however, by treatment with calcium ions. Although the exact mechanism for DNA uptake is not known, it is likely that the Ca** ions shield the negative charge on the DNA, allowing it to pass through the cell membrane. Thus, calcium-treated FE. coli cells are said to be competent to be transformed. An antibiotic to which the plas- mid imparts resistance is then included in the growth medium to select for the growth of cells that have taken up the plasmid DNA\u2014these cells are called transformants. Cells harboring the plasmid will be able to grow in the presence of the antibiotic, whereas those lacking it will not. Transformation is a relatively inefficient process. Only",
+        "cosine_similarity": 0.4437,
+        "entry_id": "litqa2_mem_0147"
+      },
+      {
+        "rank": 3,
+        "text": "bound to that DNA at the time of cross-linking, the sequence will be present in the IP and will be amplified. There are two important controls that are generally included in this assay. First, PCR primers targeting another region of DNA (one to which the protein is known or expected not to bind) are used; in that case, no DNA should be amplified (Fig. 7-35). Second, before performing the IP,asmallamount ofthe total DNA is set aside, and both the test and the control primers are used to amplify the DNA in this unfractionated sample. If the PCR primers amplify with the same efficiency, both sequences should be amplified equally from this starting population of DNA. This control ensures that any differences in the extent of PCR amplification ofthe ChIP DNA using the two different primer sets are due toa difference in abundance and not different efficiency of the PCR. A second approach to identify the DNA sequences associated with a par- ticular protein in the cell is to use tiling DNA microarrays. In this approach, the DNA that is cross-linked to the protein and the total DNA isolated from the cell are labeled with two different fluorophores (for this example, we refer to them as red and green, respectively). The two populations are mixed together and hybridized to the microarray. Regions with a high red:green ratio will represent binding sites of the protein. Those with a low red:green ratio are regions that are not bound. This approach is particularly powerful because whole genomes can be examined simultaneously, and no prior knowledge of the potential binding site is required. Because this approach analyzes DNA samples fractionated by ChIP using tiling DNA chips, this approach is commonly referred to as ChIP-Chip. Although ChIP-Chip is very powerful and therefore routinely used, it does have limitations of which the investigator needs to be aware. First, similar to the EMSA, the resolution of ChIP is limited. It is not possible to show that a pro- tein is bound to a specific short DNA sequence, merely that it is bound to a site within a given 200\u2014300-bp fragment. Thus, ChIP is adequate to show that a reg- ulatory protein is bound upstream ofone rather than another gene, but it does not show exactly where upstream ofthe gene the protein is bound. As forthe EMSA, mutations in the DNA would be necessary to test whether a protein",
+        "cosine_similarity": 0.4336,
+        "entry_id": "litqa2_mem_0198"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain specific information about the enzymes needed for cloning the arcA gene from E. coli into the plasmid pUC19.",
+      "final_answer": "D",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "Does not contain information about cloning or specific enzymes needed."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "Discusses general aspects of cloning and transformation but lacks specific enzyme information."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "Describes ChIP and ChIP-Chip techniques, irrelevant to cloning procedure."
+        }
+      ]
+    },
+    "split": "eval"
+  },
+  {
+    "example_id": "seqqa_0060",
+    "domain": "SeqQA",
+    "question_text": "Which primer pair could I use to generate a 746 bp amplicon from the following template: TTCGTGTGAGCCCGGGCACTCGATTAGACGTTGTTACGCCCCCAGTCGCCACTTGTATCTGCTACCGTCCATTTGAGATGGGTATGAGGTTATGACCTACATATGAGTCCTGGAATACTGCTCCTTCACTTGTGTTTGTGCTACCCACATGCTATGCGCTATCTGGTCGGATCTTGTCTTATATTAGCTCGATTCATACACGGCTCTAGCAATGTCCCGAATACTAGCCTACGATTCAGAATGTTGCAAATCCGCCTATGGTTCCGGACTGACGCTTCTCTTTCTTCTTCAACAACCAGAGCTACCATAGAATCAGCCATATATAGCCTATGTATAAACGCTACTTGCGGACAAGTCGTGATACTCCCATCTGGAGAAGCTGGTACGGGGTTCTCAAATATCTAGCTTCTGGGCTAGGTCTCCAATGTGTCATGGATGCTGTCAACACGAATTCAGGTCATTCGTGTCGCGCGCTGGCTTGACGGTATAATCCCCTGAGCCCGGTTAAAAGACTTAGGAGCTTACCAATCTGCGAGGTCGCGTCAGTGTTCACGTATGTAGAATGCACTATTGACTCAGCTTCGCAGACCCACATCAGTAAAGCGGACGCAGCGGTCTAGGTCGTGTTCGTCCAAGAGACCTAGCCTACCTGGCCGCCAATAACGCCGCATCTGAAAAATTGACCAGGACCCGAAGTATCCACTCTACATAGTATGTGAGAGCGCGCGACACGATCTGAAGGGGTTCCCCATGCGAAGCTCTCTCTCTCGGTCATCGAGATCCCCGGGGGCATCACGCGCGCCGGCTTGGATACAGTTTACGAAGGTCTAACTCCCCGCCACAGGCGCTTCCGCTATGACACCCGGGAACTTGTTTCGAGTGGTAAACGTCTCGCAATAGCTCTAAAACGATACTCTTTTTCTTACGTGCTAGGGTTGACTAGGGCAACGTTCGGCCGGGTGCGCTATTTATGCACTGCGCACAGTATTACGTACAGACC?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "the first step (first-strand synthesis), oligos of poly-T sequence serve as primers by hybridizing to the poly-A tails of the mRNAs. (cDNA librar- ies are typically made from eukaryotic cells whose mRNA have poly-A tails at their 3\u2019 ends; see Chapter 19.) Reverse transcriptase extends the dT primer to complete a DNA copy of the mRNA template. The product is a duplex composed of one strand of MRNA and its complementary strand of DNA. The RNA strand is removed by treatment with base (NaOH), and the remaining single- stranded DNA now serves as template for the second step (second-strand synthesis). Short random sequences of DNA usually ~6bp long (called random hexamers) serve as primers by hybridizing to various se- quences along the copy DNA template. These primers are then extended by DNA po- lymerase to create double-stranded DNA products that can be cloned into a plasmid vector (see Fig. 7-8) to create acDNA library. 158 Chapter 7 5'-hydroxyl blocked by dimethoxytrityl (DMT) \\y Base DMT\u2014O\u2014CH> O 3! O ot N=C\u2014CHp\u2014CH2\u2014O-@\u2014N_ CH one Y\\f 29 CH CH H3C/ \u2018oH3 CH3 protonated phosphoramidite FIGURE 7-11 Protonated phosphora- midite. As shown, the 5\u2019-hydroxyl group is blocked by the addition of a dimethoxyltri- tyl protecting group. with the coding region of another. Alternatively, introduced mutations can change the sequence encoding a particular amino acid in a gene. By compar- ing the properties of the resulting mutant protein to the wild-type protein, researchers can test the importance of the specific amino acid for that pro- tein\u2019s function. Custom-designed oligonucleotides are critical in PCR, which we describe next, and are an indispensable feature of the DNA-sequencing strategies that we describe later. Therefore, a common feature in designing experiments to construct new molecular clones of genes, to detect specific DNAs, to amplify DNAs, and to sequence DNAs is to design and have synthesized a short syn- thetic ssDNA oligonucleotide of the desired sequence. The Polymerase Chain Reaction Amplifies DNAs by Repeated Rounds of DNA Replication In Vitro The game-changing method for amplifying particular segments of DNA, dis- tinct from cloning and propagation within a host cell, is the polymerase chain reaction (PCR). This procedure is performed entirely biochemically, that is, in vitro. PCR uses the enzyme DNA polymerase that directs the syn- thesis of DNA from deoxynucleotide substrates on a single-stranded DNA template. As you will in Chapter 9, DNA polymerase adds nucleotides to the 3\u2019 end",
+        "cosine_similarity": 0.3316,
+        "entry_id": "litqa2_mem_0153"
+      },
+      {
+        "rank": 2,
+        "text": "from progressively older embryos (red, young; green, older; and blue, still older) and hybridized to the tiling array, which con- tains 25-nucleotide sequences every 35 bp throughout the entire genome. Strong hy- bridization signals coincide with the exons, whereas there are weaker signals in the intronic regions. Based on the similar signals in all three colors this gene is ex- pressed at similar levels at all three ages of embryos tested. (Reprinted, with permis- sion, from Manak et al. 2006. Nat. Genet. 38: 1151-1158, Fig. 5. \u00a9 Macmillan.) SI) ~/> VAM WK WY The portion of an organism\u2019s genome that acts as a template for RNA synthe- sis is known as the transcriptome. To identify this portion of the genome, synthetic, single-stranded DNAs of 50 nucleotides in length are spotted on a glass or silicon slide. Typically, one oligonucleotide is produced for every 100-150 bp of DNA sequence in a sequential manner across the genome, resulting in a \u201ctiling array\u201d of DNA sequences. The technology for genome- wide tiling is advancing rapidly, and it is now feasible to produce complete arrays on a single glass slide or silicon chip that is just 1 cm? in size. For example, 1 million 50-mers encompass the entire Drosophila genome, and all of these oligonucleotides can be spotted on a single DNA chip. Each spot on the chip (i.e., each oligonucleotide sequence) is so small that hybrid- ization signals are detected by microsensors attached to a microscope, as we shall describe later. To visualize the transcriptome, the tiling arrays are hybridized with fluo- rescently labeled RNA (or cDNA) probes (see Fig. 7-22). These probes might be derived from a specific cell type, such as the tail muscles of the sea squirt tadpole or yeast cells grown in a particular medium. The end result is a ser- ies of hybridization signals superimposed on all of the predicted protein- coding sequences across the genome (Fig. 7-23). An alternative strategy for transcriptome profiling is the high-throughput sequencing of cDNAs pre- pared from cultured cells or isolated tissues. Whole-genome tiling arrays provide immediate information regarding the intron\u2014exon structure of individual transcription units (Fig. 7-23). This is due to the unstable nature of intronic transcripts. Although total RNA is typ- ically used for these experiments, the exonic sequences are more stable than the introns, which decay rapidly after their removal from primary transcripts (see Chapter 14). After labeling and",
+        "cosine_similarity": 0.3283,
+        "entry_id": "litqa2_mem_0172"
+      },
+      {
+        "rank": 3,
+        "text": "hydrogen bonds form between the main-chain carbonyl! group of one residue and the main-chain amide group of a residue four positions further along in the chain. The other reg- ular conformation is called a B strand (Fig. 6-8b). It is an extended confor- mation, in which the side chains project alternately to either side of the backbone, and the amide and carbonyl groups project laterally, also alter- nating. The backbone is not quite fully stretched, so that the strand has a slightly zigzag or pleated character. In folded proteins, 8 strands form 54A (3.6 residues) eeoooEC TH MNrAPNAQDALFTZOL eevee primary secondary tertiary FIGURE 6-7 Levels of protein structure, illustrated by hemoglobin. \u201cPrimary structure\u201d refers to the sequence of amino acids in the polypeptide chain. The primary structure of a segment of a hemoglobin subunit is shown in single-letter code. \u201cSecondary structure\u201d refers to regular local structures, with repeated backbone hydrogen bonds. Shown here is a part of one of the long a helices from the hemoglobin subunit. \u201cTertiary structure\u201d refers to the folded structure of an entire polypeptide chain (or of a single domain of a multidomain protein). The drawing shows one of the four hemoglobin protein subunits. Dashed lines demarcate the segment of \u00ab helix cor- responding to the primary and secondary structures shown to the left. \u201cQuaternary structure\u201d refers to the arrangement of multiple protein subunits in a larger complex. Hemoglobin is a tetramer of two \u201ca chains\u201d and two \u201c8 chains,\u201d but the two kinds of chain have very similar tertiary structures, as can be seen in the drawing. (Modified from an illustration by Irving Geis. Rights owned by the Howard Hughes Medical Institute.) sheets joined by main-chain hydrogen bonds. Either parallel or antiparallel hydrogen-bonding patterns are possible, sometimes called parallel or anti- parallel B-pleated sheets, respectively. In real proteins, various mixed sheets are often found\u2014rather than either strictly alternating strand direc- tions or strictly unidirectional ones. The tertiary structure of a protein refers to the usually compact, three- dimensionally folded arrangement that the polypeptide chain adopts under physiological conditions. Segments of the chain may be a helices or 8 strands; the rest have less regular conformations (e.g., turns or loops between secondary-structure elements that allow these elements to pack tightly against each other). We will outline ways to describe and classify possible tertiary structures in a subsequent section. Usually, the stabilities of the secondary and tertiary",
+        "cosine_similarity": 0.3244,
+        "entry_id": "litqa2_mem_0105"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [
+        1,
+        3
+      ],
+      "entries_ignored": [
+        2
+      ],
+      "reasoning": "The question requires identifying a primer pair for generating a 746 bp amplicon. Entry 1 explains primer usage in DNA synthesis, which is relevant to understanding how primers bind to DNA templates. Entry 3, while not directly about primers, provides background on DNA structure, which is useful for understanding the context of primer binding sites. However, without specific primer sequences provided in the question, the exact answer cannot be determined from the given entries alone. Assuming the options contain primer sequences, the correct answer would be based on the ability of those primers to anneal to the given template and generate the specified amplicon size.",
+      "final_answer": "B",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": true,
+          "reason": "It provides context about primer usage in DNA synthesis, which is related to PCR primer design."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry discusses transcriptome analysis and tiling arrays, which is not directly related to primer design for PCR."
+        },
+        {
+          "entry_rank": 3,
+          "used": true,
+          "reason": "It includes information about DNA structure and secondary structure, indirectly relevant to understanding DNA sequences and primer binding."
+        }
+      ]
+    },
+    "split": "eval"
+  },
+  {
+    "example_id": "seqqa_0071",
+    "domain": "SeqQA",
+    "question_text": "I want to clone a gene with the sequence ATGGCTGAGATGAAAAACCTGAAAATTGAGGTGGTGCGCTATAACCCGGAAGTCGATACCGCACCGCATAGCGCATTCTATGAAGTGCCTTATGACGCAACTACCTCATTACTGGATGCGCTGGGCTACATCAAAGACAACCTGGCACCGGACCTGAGCTACCGCTGGTCCTGCCGTATGGCGATTTGTGGTTCCTGCGGCATGATGGTTAACAACGTGCCAAAACTGGCATGTAAAACCTTCCTGCGTGATTACACCGACGGTATGAAGGTTGAAGCGTTAGCTAACTTCCCGATTGAACGCGATCTGGTGGTCGATATGACCCACTTCATCGAAAGTCTGGAAGCGATCAAACCGTACATCATCGGCAACTCCCGCACCGCGGATCAGGGTACTAACATCCAGACCCCGGCGCAGATGGCGAAGTATCACCAGTTCTCCGGTTGCATCAACTGTGGTTTGTGCTACGCCGCGTGCCCGCAGTTTGGCCTGAACCCAGAGTTCATCGGTCCGGCTGCCATTACGCTGGCGCATCGTTATAACGAAGATAGCCGCGACCACGGTAAGAAGGAGCGTATGGCGCAGTTGAACAGCCAGAACGGCGTATGGAGCTGTACTTTCGTGGGCTACTGCTCCGAAGTCTGCCCGAAACACGTCGATCCGGCTGCGGCCATTCAGCAGGGCAAAGTAGAAAGTTCGAAAGACTTTCTTATCGCGACCCTGAAACCACGCTAA into the pUC19 plasmid using restriction-ligation cloning. Which of the following primer pairs should I use to do the cloning with the enzymes EcoRI and SacI?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "coli. The plasmid contains one unique re- cognition site for EcoRI, a restriction enzyme. Restriction enzymes recognize a specific sequence and cut both strands of the DNA at that sequence (Chapter 21). You briefly incubated the cccDNA at 37\u00b0C in four separate reactions containing the components listed below. You ran the reaction on an agarose gel and visualized the DNA using ethidium bromide and UV light. The reactions included the appropriate buffer and ATP when required. An agarose gel containing four lanes of possible products is given below. For each reaction, indicate which lane on the gel contains the products that you would expect to see on your agarose gel. 1 2 3 4 i. Buffer alone ii. DNase I (brief treatment) iii. Topoisomerase I iv. EcoRI Question 8. Use your knowledge of X-ray diffraction to match the letter below with its corresponding diffraction pattern. Assume that the diffraction pattern is based on a repeating pattern (or array) of that letter, but for simplicity only a single letter is shown. (Hint: Break each letter down into its component lines and think of the diffraction pattern each line would generate. Then, com- bine the patterns from the individual lines to get the final diffrac- tion pattern. An example has been completed for you.) A E N xX Z This page intentionally left blank CHAPTER The Structure and Versatility of RNA T FIRST GLANCE, RNA APPEARS VERY SIMILAR TO DNA. Certainly, its Anise composition only differs from that of DNA in seemingly minor respects: a hydroxyl group in place of a hydrogen atom in its backbone and the absence of a methyl group on one of its four bases. Indeed, for many years, RNA was seen as simply playing a supporting role to DNA in information transfer. Certain viruses have RNA genomes, but in the main, DNA is the repository of genetic information in Nature. Instead, RNA was largely seen as the shuttle that transferred genetic information from DNA to the ribosome, the adaptor that decoded that information, and as a struc- tural component of the ribosome. We now recognize, however, that RNA is far richer and more intricate in structure than DNA and far more versatile in function than first appreciated. RNA is principally found as a single-stranded molecule. Yet by means of intrastrand base pairing, RNA exhibits extensive double-helical character and is capable of folding into a wealth of diverse",
+        "cosine_similarity": 0.5452,
+        "entry_id": "litqa2_mem_0077"
+      },
+      {
+        "rank": 2,
+        "text": "codons upstream of the open reading frame for Gene X. To ensure that the pro- tein is expressed, you try to complement the deletion strain for Gene X with your plasmid version of Gene X, but it is not comple- menting (not returning to the wild-type phenotype). You are not worried about splicing issues for S. cerevisiae. You suspect that you have a mutation in your cloned Gene X. The sequencing facility is down this week, but you have access to an in vitro trans- lation system in your lab. You translate the wild-type Gene X and the cloned gene X using the in vitro translation system. You sep- arate your products using SDS-PAGE and stain with Coomassie Brilliant Blue (data below). You expect a small protein, so you use a low molecular weight maker. \u2014| 37 kDa Lane 1: Translation of Gene X Lane 2: Translation of cloned Gene X 20 kDa Lane 3: Molecular weight marker \u2014/| 25 kDa = \u2014| 15kDa - \u2014/| 10kDa + Lane 1 2 3 A. Do you think your cloned gene X has a mutation? If so, what type (missense, nonsense, frameshift)? Explain your answer in terms of the data. B. Why do you think your cloned gene is not complementing the deletion strain? Explain your answer in terms of the data.",
+        "cosine_similarity": 0.5019,
+        "entry_id": "litqa2_mem_0321"
+      },
+      {
+        "rank": 3,
+        "text": "given mol- ecule to be identified based on the characteristic series of patterns when the DNA is digested with a set of different enzymes. Other restriction enzymes such as Sau3A1 (which is found in the bacte- rium Staphylococcus aureus) recognize tetrameric sequences (5'-GATC-3\u2019) and thus cut DNA more frequently, approximately once every 250 bp. At the other extreme are enzymes that recognize octomeric sequences such as NotI, which recognizes the octameric sequence 5\u2019-GCGGCCGC-3\u2019 and cuts, on average, only once every 65 kb (Table 7-1). Of note, some restriction enzymes are sensitive to methylation. That is, methylation of a base (or bases) within a recognition sequence inhibits enzyme activity at that site. Restriction enzymes differ not only in the specificity and length of their recognition sequences but also in the nature of the DNA ends they generate. Thus, some enzymes, such as Hpal, generate flush or \u201cblunt\u201d ends; others, such as EcoRI, HindIII, and PstI, generate staggered ends (Fig. 7-4). For exam- ple, EcoRI cleaves covalent (phosphodiester) bonds between G and A at staggered positions on each strand. The hydrogen bonds between the 4 bp between these cut sites are easily broken to generate 5\u2019 protruding ends of 4 nucleotides in length (Fig. 7-5). Note that these ends are complementary TABLE 7-1 Some Restriction Endonucleases and Their Recognition Sequences Enzyme Sequence Cut Frequency* Sau3A1 5/-GATC-3\u2019 0.25 kb EcoRI 5/-GAATTC-3\u2019 4 kb Notl 5\u2019-GCGGCCGC-3\u2019 65 kb \u201cFrequency = 1/4n, where n is the number of base pairs in the recognition sequence. to each other. They are said to be \u201csticky\u201d because they readily anneal through base pairing to each other or to other DNA molecules cut with the same enzyme. This is a useful property that we consider in our discussion of DNA cloning. DNA Hybridization Can Be Used to Identify Specific DNA Molecules As we saw in Chapter 4, the capacity of denatured DNA to reanneal (i.e., to re-form base pairs between complementary strands) allows for the formation of hybrid molecules when homologous, denatured DNAs from two different sources are mixed with each other under the appropriate conditions of ionic strength and temperature. This process of base pairing between complemen- tary single-stranded polynucleotides is known as hybridization. Many techniques rely on the specificity of hybridization between two DNA molecules of complementary sequence. For example, this property is the basis for detecting specific sequences within complicated mixtures of nucleic acids. In this",
+        "cosine_similarity": 0.4857,
+        "entry_id": "litqa2_mem_0139"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [
+        1,
+        3
+      ],
+      "entries_ignored": [
+        2
+      ],
+      "reasoning": "The question requires identifying the correct primer pair for cloning a gene into the pUC19 plasmid using EcoRI and SacI. Entry 1 provides information about EcoRI, while Entry 3 gives details about various restriction enzymes, including EcoRI and SacI, and their recognition sequences. These entries help understand the cloning process but do not provide specific primer sequences. Without the exact primer sequences provided in the options, the correct answer cannot be determined from the given entries alone.",
+      "final_answer": "B",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": true,
+          "reason": "It provides information about EcoRI, which is one of the enzymes used in the cloning process."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry discusses gene expression and mutations, which is not directly related to the cloning process using EcoRI and SacI."
+        },
+        {
+          "entry_rank": 3,
+          "used": true,
+          "reason": "It includes details about restriction enzymes, including EcoRI and SacI, which are crucial for understanding the cloning process."
+        }
+      ]
+    },
+    "split": "eval"
+  },
+  {
+    "example_id": "seqqa_0074",
+    "domain": "SeqQA",
+    "question_text": "Which primer pair could I use to generate an amplicon with sequence AAGAGTCTATATCGCAGCACGGAGTAACTAGCTGGGTTACTGACCTGAGAGCCAGAGGTTTTAAGTCCATGGCGAGACGGTCGGTGCGGGTGAGGCAGGTCCAGGCACCGCACGCCAAAGCTATGGACGCCCCTTAGCAGGGGCTCCAAATGAGCTGTTTGATCGGACGGGGGGTGCTACGAGAGAAGTCGCCTGTATGGTT from the following template: AAGACGGTAGGCAAGCATATATGCCGGTAACGCCCTTATCTCCGGCTCGTCTCTACGTTGATTCCGAAACTCCGGATATACGCAGTTGATATAGCGCGTATCCCAAAAACTAGGTGGTAATTTTGGGTGTTTTCGGTTTGGATTGTAGCCTACGATTGAGTGTGTTCATACCGTTTATAGCGTCGTTTATGCTTGAACCATTAACCTAGGTCAGACCCAACGCCGGGGCACTGTGGGATCTCTTCTCATACACTAGAACGAGATCCCGCCGGCTCCTAGCCTCTCGGTAGACCGATAGGTTAGACGTTCTTTGATCAGCTTTCTTATACTTAACAACATGACCCTGTGGTTCTCCAACGTAGCCAAAGGTGGGATGCAATGCTGGGATAATCCCTTTCACCTGAGCAGTCCGTCCACATTCGGTGGTTAGACAAGAGTCTATATCGCAGCACGGAGTAACTAGCTGGGTTACTGACCTGAGAGCCAGAGGTTTTAAGTCCATGGCGAGACGGTCGGTGCGGGTGAGGCAGGTCCAGGCACCGCACGCCAAAGCTATGGACGCCCCTTAGCAGGGGCTCCAAATGAGCTGTTTGATCGGACGGGGGGTGCTACGAGAGAAGTCGCCTGTATGGTTAATGCTTAAGCTGAATGGCTGTCCATCGGATAGCGGCTATCTCCCTACCTCTCGTGTTGACCCAGTAGTAGTTGCTGGGTCGCTCAGTGAGCTATGACAATCGTTTGATTTAGATCGTAACCATGCCTGTCTTCACGACTACAATAGTAAAGCCGTATGAGAGCATGATTGTATAAGCGAAATGCTTCATCATACCTAGTCTCGGTGAGTACGGGTAACAAACCGCATTTTTGGGCCAGGCGCTGGGCATTTTTTAGTCTCTCTCTTGCCAAATGATGGTCTTGAACGTACACTTTAGATTCATGACCATAGTCATGGGTCGGTATTAGTTGAACAGCTAGACGGCATGCCTCGTGTTCAAGGTTT?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "only adenosine diphosphate is used, the resulting RNA contains only adenylic acid and is thus called polyadenylic acid or poly-A. It is likewise possible to make poly-U, poly-C, and poly-G. Addition of two or more different diphosphates produces polynucleotide phosphorylase aN + tP] phosphate N 3\u2019 -HO OH poly-A,, 3\u2019 -HOOH poly-A, +1 FIGURE 16-4 Polynucleotide phosphorylase reaction. The figure shows the reversible reac- tions of synthesis or degradation of polyadenylic acid catalyzed by the enzyme polynucleotide phosphorylase. mixed copolymers such as poly-AU, poly-AC, poly-CU, and poly-AGCU. In all these mixed polymers, the base sequences are approximately random, with the nearest-neighbor frequencies determined solely by the relative concentrations of the reactants. For example, poly-AU molecules with two times as much A as U have sequences like UAAUAUAA- AUAAUAAAAUAULU.... Poly-U Codes for Polyphenylalanine Under the right conditions in vitro, almost all synthetic polymers will attach to ribosomes and function as templates. Luckily, high concentrations of magnesium were used in the early experiments. A high magnesium concen- tration circumvents the need for initiation factors and the special initiator fMet-tRNA, allowing chain initiation to take place without the proper sig- nals in the mRNA. Poly-U was the first synthetic polyribonucleotide discov- ered to have mRNA activity. It selects phenylalanyl tRNA molecules exclusively, thereby forming a polypeptide chain containing only phenyla- lanine (polyphenylalanine). Thus, we know that a codon for phenylalanine is composed of a group of three uridylic acid residues, UUU. (That a codon has three nucleotides was known from genetic experiments, as indicated in Chapters 2 and 7, and later.) On the basis of analogous experiments with poly-C and poly-A, CCC was assigned as a proline codon and AAA as a lysine codon. Unfortunately, this type of experiment did not tell us what amino acid GGG specifies. The guanine residues in poly-G firmly hydrogen- bond to each other and form multistranded triple helices that do not bind to ribosomes. Mixed Copolymers Allowed Additional Codon Assignments Poly-AC molecules can contain eight different codons, CCC, CCA, CAC, ACC, CAA, ACA, AAC, and AAA, whose proportions vary with the copoly- mer A/C ratio. When AC copolymers attach to ribosomes, they cause the incorporation of asparagine, glutamine, histidine, and threonine\u2014in addi- tion to the proline previously assigned to CCC codons and the lysine previ- ously assigned to AAA codons. The proportions of these amino acids incorporated into polypeptide products depend on the A/C ratio. Thus, since",
+        "cosine_similarity": 0.3748,
+        "entry_id": "litqa2_mem_0299"
+      },
+      {
+        "rank": 2,
+        "text": "the first step (first-strand synthesis), oligos of poly-T sequence serve as primers by hybridizing to the poly-A tails of the mRNAs. (cDNA librar- ies are typically made from eukaryotic cells whose mRNA have poly-A tails at their 3\u2019 ends; see Chapter 19.) Reverse transcriptase extends the dT primer to complete a DNA copy of the mRNA template. The product is a duplex composed of one strand of MRNA and its complementary strand of DNA. The RNA strand is removed by treatment with base (NaOH), and the remaining single- stranded DNA now serves as template for the second step (second-strand synthesis). Short random sequences of DNA usually ~6bp long (called random hexamers) serve as primers by hybridizing to various se- quences along the copy DNA template. These primers are then extended by DNA po- lymerase to create double-stranded DNA products that can be cloned into a plasmid vector (see Fig. 7-8) to create acDNA library. 158 Chapter 7 5'-hydroxyl blocked by dimethoxytrityl (DMT) \\y Base DMT\u2014O\u2014CH> O 3! O ot N=C\u2014CHp\u2014CH2\u2014O-@\u2014N_ CH one Y\\f 29 CH CH H3C/ \u2018oH3 CH3 protonated phosphoramidite FIGURE 7-11 Protonated phosphora- midite. As shown, the 5\u2019-hydroxyl group is blocked by the addition of a dimethoxyltri- tyl protecting group. with the coding region of another. Alternatively, introduced mutations can change the sequence encoding a particular amino acid in a gene. By compar- ing the properties of the resulting mutant protein to the wild-type protein, researchers can test the importance of the specific amino acid for that pro- tein\u2019s function. Custom-designed oligonucleotides are critical in PCR, which we describe next, and are an indispensable feature of the DNA-sequencing strategies that we describe later. Therefore, a common feature in designing experiments to construct new molecular clones of genes, to detect specific DNAs, to amplify DNAs, and to sequence DNAs is to design and have synthesized a short syn- thetic ssDNA oligonucleotide of the desired sequence. The Polymerase Chain Reaction Amplifies DNAs by Repeated Rounds of DNA Replication In Vitro The game-changing method for amplifying particular segments of DNA, dis- tinct from cloning and propagation within a host cell, is the polymerase chain reaction (PCR). This procedure is performed entirely biochemically, that is, in vitro. PCR uses the enzyme DNA polymerase that directs the syn- thesis of DNA from deoxynucleotide substrates on a single-stranded DNA template. As you will in Chapter 9, DNA polymerase adds nucleotides to the 3\u2019 end",
+        "cosine_similarity": 0.3596,
+        "entry_id": "litqa2_mem_0153"
+      },
+      {
+        "rank": 3,
+        "text": "from progressively older embryos (red, young; green, older; and blue, still older) and hybridized to the tiling array, which con- tains 25-nucleotide sequences every 35 bp throughout the entire genome. Strong hy- bridization signals coincide with the exons, whereas there are weaker signals in the intronic regions. Based on the similar signals in all three colors this gene is ex- pressed at similar levels at all three ages of embryos tested. (Reprinted, with permis- sion, from Manak et al. 2006. Nat. Genet. 38: 1151-1158, Fig. 5. \u00a9 Macmillan.) SI) ~/> VAM WK WY The portion of an organism\u2019s genome that acts as a template for RNA synthe- sis is known as the transcriptome. To identify this portion of the genome, synthetic, single-stranded DNAs of 50 nucleotides in length are spotted on a glass or silicon slide. Typically, one oligonucleotide is produced for every 100-150 bp of DNA sequence in a sequential manner across the genome, resulting in a \u201ctiling array\u201d of DNA sequences. The technology for genome- wide tiling is advancing rapidly, and it is now feasible to produce complete arrays on a single glass slide or silicon chip that is just 1 cm? in size. For example, 1 million 50-mers encompass the entire Drosophila genome, and all of these oligonucleotides can be spotted on a single DNA chip. Each spot on the chip (i.e., each oligonucleotide sequence) is so small that hybrid- ization signals are detected by microsensors attached to a microscope, as we shall describe later. To visualize the transcriptome, the tiling arrays are hybridized with fluo- rescently labeled RNA (or cDNA) probes (see Fig. 7-22). These probes might be derived from a specific cell type, such as the tail muscles of the sea squirt tadpole or yeast cells grown in a particular medium. The end result is a ser- ies of hybridization signals superimposed on all of the predicted protein- coding sequences across the genome (Fig. 7-23). An alternative strategy for transcriptome profiling is the high-throughput sequencing of cDNAs pre- pared from cultured cells or isolated tissues. Whole-genome tiling arrays provide immediate information regarding the intron\u2014exon structure of individual transcription units (Fig. 7-23). This is due to the unstable nature of intronic transcripts. Although total RNA is typ- ically used for these experiments, the exonic sequences are more stable than the introns, which decay rapidly after their removal from primary transcripts (see Chapter 14). After labeling and",
+        "cosine_similarity": 0.3546,
+        "entry_id": "litqa2_mem_0172"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [
+        2
+      ],
+      "entries_ignored": [
+        1,
+        3
+      ],
+      "reasoning": "The question asks about selecting a primer pair to generate a specific amplicon. Entry 2 provides context on primer usage in molecular biology but does not specify the exact primer pairs needed for the given sequence. Without specific primer options provided in the question, it's impossible to definitively choose between A, B, C, or D based on the given entries.",
+      "final_answer": "B",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses polynucleotide phosphorylase reactions and does not relate to primer selection for PCR."
+        },
+        {
+          "entry_rank": 2,
+          "used": true,
+          "reason": "This entry explains the process of reverse transcription and primer usage in creating cDNA libraries, which is relevant to understanding primer design."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry describes tiling arrays and transcriptome profiling, which is not related to primer selection for generating an amplicon."
+        }
+      ]
+    },
+    "split": "eval"
+  },
+  {
+    "example_id": "seqqa_0082",
+    "domain": "SeqQA",
+    "question_text": "What fragment lengths should I expect to see after digesting the sequence CGCTGCTATCTTCCTTGCGGACGAGGGATTTGATATCTGTATTGACTAGCCTACAGTTGGGGATTGGTCGACCGGCCACGAGGATCCTCCAAAACGCCACTTTTCCACCAATTAAACGGCCATGACAGAGGAAACATAGTGACCTCGCGATACAAAGACCAAGTGGCGACACCGCAACAAAACAGGACGATATTCGGCCGTATATGCCAGCGCGCCCTCGACGCACGCCATGACGTCTCGCCTCGCTAAGAAGTTATATGGAGGTCAGCGATTATCCGCGAGATTCTTAAGGGAGAGAGGAACCCAGAACTTAAGATAGAACACCATAACACATAGCTAAGACTGGAATCCGGCCCCGTCTTTTTTGGGATAGAAATTGCTGTCACCCGGTGTAGGTGCGTGTAATTCCGGAGATTAGAGGGTGATCGCAGGTGTGAGCTTCGGAAACTAGTCTAATTAATTATGGATTAATTACGATGTTTTAACGCAGGTGAAAGAAATAGGTGATTCCGTAAAGTGGTGACCTCCCACTGTCGGTGCGCGAGTCTGTGATGCCCTGCGCAGCTGACCAAGCCGTGTCCTCACCAAGGCAATACGTCAATCAGGGATGTCACACACTGCCAAAACATAGTGATACCTTGTGCACCGCGCTCACCTCCTTCAGTGACAGTAGGTAAGATGTGCACTTCGAACCCCTTCGGAGGCGAAGGAGAGAAAAATACGGTGTTTATGGTGGCCAGCGGGACCATCAATAGTTTACCCTCCTCATCGCCATGTCAGGACCAAGCCAAGGTGATGTAGCCTCAACAGCTTTTTAATTCCTCGGGAGGGCGCAATCACGTATATATTACCCGTTACCCTCCATTATGCCCCGCCGATGTCATACTCGATTAATCCGCCCAGGAGTCGGTGAATGCAGTCATTACATCCTCATCAGTACTTGGCAAGCATGTCATTGTAAAGTTGCCCACATGCGTACTGGAACCTCCATATGTAAGGT with the following enzymes: TaiI, BsaWI?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "given mol- ecule to be identified based on the characteristic series of patterns when the DNA is digested with a set of different enzymes. Other restriction enzymes such as Sau3A1 (which is found in the bacte- rium Staphylococcus aureus) recognize tetrameric sequences (5'-GATC-3\u2019) and thus cut DNA more frequently, approximately once every 250 bp. At the other extreme are enzymes that recognize octomeric sequences such as NotI, which recognizes the octameric sequence 5\u2019-GCGGCCGC-3\u2019 and cuts, on average, only once every 65 kb (Table 7-1). Of note, some restriction enzymes are sensitive to methylation. That is, methylation of a base (or bases) within a recognition sequence inhibits enzyme activity at that site. Restriction enzymes differ not only in the specificity and length of their recognition sequences but also in the nature of the DNA ends they generate. Thus, some enzymes, such as Hpal, generate flush or \u201cblunt\u201d ends; others, such as EcoRI, HindIII, and PstI, generate staggered ends (Fig. 7-4). For exam- ple, EcoRI cleaves covalent (phosphodiester) bonds between G and A at staggered positions on each strand. The hydrogen bonds between the 4 bp between these cut sites are easily broken to generate 5\u2019 protruding ends of 4 nucleotides in length (Fig. 7-5). Note that these ends are complementary TABLE 7-1 Some Restriction Endonucleases and Their Recognition Sequences Enzyme Sequence Cut Frequency* Sau3A1 5/-GATC-3\u2019 0.25 kb EcoRI 5/-GAATTC-3\u2019 4 kb Notl 5\u2019-GCGGCCGC-3\u2019 65 kb \u201cFrequency = 1/4n, where n is the number of base pairs in the recognition sequence. to each other. They are said to be \u201csticky\u201d because they readily anneal through base pairing to each other or to other DNA molecules cut with the same enzyme. This is a useful property that we consider in our discussion of DNA cloning. DNA Hybridization Can Be Used to Identify Specific DNA Molecules As we saw in Chapter 4, the capacity of denatured DNA to reanneal (i.e., to re-form base pairs between complementary strands) allows for the formation of hybrid molecules when homologous, denatured DNAs from two different sources are mixed with each other under the appropriate conditions of ionic strength and temperature. This process of base pairing between complemen- tary single-stranded polynucleotides is known as hybridization. Many techniques rely on the specificity of hybridization between two DNA molecules of complementary sequence. For example, this property is the basis for detecting specific sequences within complicated mixtures of nucleic acids. In this",
+        "cosine_similarity": 0.5019,
+        "entry_id": "litqa2_mem_0139"
+      },
+      {
+        "rank": 2,
+        "text": "the amino acids(s) produced from the template AGUAGU using the cell-free translation system. Question 12. Write out the steps in the Central Dogma. List where each step occurs in the cell. For each arrow, name the process that the arrow represents and the primary enzyme (complex) respon- sible for completing that step. Name the step(s) in which mRNA, tRNA, and rRNA have a role and briefly describe the role of each in the step(s) you name. Nucleic Acids Convey Genetic Information 43 Question 13. A. Review the experiment and data depicted in Figure 2-19. In terms of the experimental setup, explain why the values for radioactivity per length of peptide are not equal for each full-length peptide isolated. B. Predict how the data shown in the graph would change if the trypsin cleavage step did not take place. C. Predict how the data shown in the graph would change if proteins were translated in the carboxy-terminal to amino-terminal direction. Explain why you would see that change. Question 14. Tissieres and Hopkins studied the relationship between DNA and protein synthesis. In one experiment, they measured the incorporation of amino acids into proteins in the presence of the enzyme deoxyribonuclease (DNase). They incu- bated a crude E. coli extract with varying concentrations of DNase for 10 min before adding the necessary components for the protein synthesis reaction including \u2018C-labeled alanine. The amount of radioactivity incorporated is represented as cpm (counts per minute) in the data summarized below. DNAse (g/ml) 0 1 5 10 20 50 cpm 813. 334 372 364 386 426 % Inhibition 59 54 55 53 48 A. What effect does the addition of DNase have on protein synthesis? B. From what you know about the central dogma, explain why the addition of DNase causes the effect on amino acid incor- poration observed. Data adapted from Tissieres and Hopkins (1961. Proc. Natl. Acad. Sci. 47: 2015-2023). Question 15. Audrey Stevens measured the incorporation of **P- labeled ADP or **P-labeled ATP into RNA. He added various nucleotides mixtures to an E. coli extract that catalyzed RNA syn- thesis. The added components per reaction are listed in the table below. The observed radioactivity incorporated into the RNA is listed in terms of cpm (counts per minute). Reaction components cpm added incorporated ATP 790 ATP, UTP, CTP, GTP 3920 ADP 690 ADP, UDP, CDP, GDP 1800 A. Based on your knowledge from this",
+        "cosine_similarity": 0.4349,
+        "entry_id": "litqa2_mem_0031"
+      },
+      {
+        "rank": 3,
+        "text": "sequences are determined for the shotgun sequencing of the short genomic DNA fragments. Contigs are extended by the use of end sequences derived from the larger fragments carried in the 5-kb and 100-kb insert clones as described in the text. (Adapted, with permis- sion, from Hartwell L. et al. 2003. Genetics: From genes to genomes, 2nd ed., Fig. 10-13. \u00a9 McGraw-Hill.) Techniques of Molecular Biology 165 a) LD CLD overlapping | | | C= a Snot => | ==> : \u2014 sequences | == : == : \u2014 L q a - q a \u2014\u2014 contig 1 contig 2 \u201c contig 3 S E = scaffold (J ) ) ) S sequenced sequenced sequenced \u00a9 contig 1 contig 2 contig 3 FIGURE 7-18 Contigs are linked by sequencing the ends of large DNA fragments. For example, one end of a random 100-kb genomic DNA fragment might contain sequence matches within contig 1, whereas the other end matches sequences in contig 2. This places the two contigs on a common scaffold. (Adapted, with permission, from Griffiths A.J.F. et al. 2002. Modern genetics, 2nd ed., Fig. 9-29b. \u00a9 W.H. Freeman.) computers proved to be a potent one\u2014two punch that led to the completion of the human genome sequence years earlier than originally planned. Sophisticated computer programs have been developed that assemble the short sequences from random shotgun DNAs into larger contiguous sequences called contigs. Sequences or \u201creads\u201d that contain identical sequences are assumed to overlap and are joined to form larger contigs (Fig. 7-18). The sizes of these contigs depend on the amount of sequence obtained\u2014the more sequence, the larger the contigs and the fewer gaps in the sequence. Individual contigs are typically composed of 50,000\u2014200,000 bp. This is still far short of a typical human chromosome. However, such contigs are useful for analyzing compact genomes. For example, the Drosophila genome contains an average of one gene every 10 kb, thus a typical contig has several linked genes. Unfortunately, more complex genomes often contain consid- erably lower gene densities (see Chapter 8). Because the human genome contains an average of one gene every 100 kb, a typical contig is often insuf- ficient to capture an entire gene, let alone a series of linked genes. We now consider how relatively short contigs are assembled into larger scaffolds that are typically 1-2 Mb in length. The Paired-End Strategy Permits the Assembly of Large-Genome Scaffolds",
+        "cosine_similarity": 0.4268,
+        "entry_id": "litqa2_mem_0165"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [
+        1,
+        3
+      ],
+      "entries_ignored": [
+        2
+      ],
+      "reasoning": "Entry 1 provides information about restriction enzymes and their recognition sequences, which is crucial for determining the expected fragment lengths after digestion. Entry 3, while not directly providing the specific enzyme recognition sequences, supports the understanding of DNA digestion and fragment assembly. Without specific recognition sequences for TaiI and BsaWI, it's impossible to provide exact fragment lengths, but the question implies a general understanding of the process.",
+      "final_answer": "B",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": true,
+          "reason": "It provides information about restriction enzymes and their recognition sequences."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "It discusses protein synthesis and translation, which is not related to the question about DNA digestion."
+        },
+        {
+          "entry_rank": 3,
+          "used": true,
+          "reason": "It mentions the assembly of DNA fragments, which indirectly relates to understanding DNA digestion and fragment sizes."
+        }
+      ]
+    },
+    "split": "eval"
+  },
+  {
+    "example_id": "seqqa_0086",
+    "domain": "SeqQA",
+    "question_text": "What fragment lengths should I expect to see after digesting the sequence GTTCTATCCTTCTTATGGTTTATGATGGCGCGACGTTCGACAATCTACGACACGAACCGCGTATTATGGGACATAGTCGTTGGAAGGCTATTAATTGGTAGGTTCGCTTTTAAGTACGGCAAATCCTGCCATTTCACTGTTTGTCGCGTACAGCTAGTGAAAGAACTCTACTGCCCACCGTCTCCTGATGCCTTTTTGGCGGCTGATAGATCCGCTGTACTCCGGTCGAATACCCAGACGGTGTTATTTGCATGGCGCGACTAGAAATGCCGTAGTACTTTAACTTTAATTAAGAGGCCGGTTAGCTCAAATCGCAGTCGTTCGCTTTGCGTCGATCATACCGTCAGTCCAATGTGTGACTGAACGCCCAGGGAAGTCATTACTTCGTGCCGACAAAGGATAACGACAGCAGGGACTGACCATGGGATTACGTGGGCACGCTCACAGGGTAGGCCTGTCCATATAAGCTTGGCGCATGGGGATTGCTTCCCCTAATCCGGCTTGATAGTTCCCACCTTCCCCATCAAACTGGGCAGTATTGCGAACGTTGCTAATCGTACGACTGTTACAACATCTATAAACCTTTAGACGTGAACCTCGTGTGCGTAGTGGCATATTTTACGGAATACAACAGTACTATATCCCGCCTGTGTAGGCGAGAGTGAGCAGTATTCGGATGGTATCCATGAAGCAAGAGGCGAATCAGTCCTTCGGTCTCAAGCACATGCCTCGCCCTTAAGCGTCTTAGGGTCGATCGGGGGAGCGCGTACGATCACCCTCACTTCAGAATCCCGTATGGCAGAAAAAGAAGTCGAACTCGAGGGTTAACAAAAGGAGCGCCGGGTAGTTAGGAGGAGGTTGAGTAAGACTGCTTGGTCCCATATTCCCTTGGAGTATTCCTCAGTCAGTCGCTATGGCCCCATGGGTGCACACCCTTAGTCCAATTCATTCTGGGTTCAGGTTAAGCGTGATCTAACTGTAGCGCTAACATCTTTACCAC with the following enzymes: BstMWI?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "given mol- ecule to be identified based on the characteristic series of patterns when the DNA is digested with a set of different enzymes. Other restriction enzymes such as Sau3A1 (which is found in the bacte- rium Staphylococcus aureus) recognize tetrameric sequences (5'-GATC-3\u2019) and thus cut DNA more frequently, approximately once every 250 bp. At the other extreme are enzymes that recognize octomeric sequences such as NotI, which recognizes the octameric sequence 5\u2019-GCGGCCGC-3\u2019 and cuts, on average, only once every 65 kb (Table 7-1). Of note, some restriction enzymes are sensitive to methylation. That is, methylation of a base (or bases) within a recognition sequence inhibits enzyme activity at that site. Restriction enzymes differ not only in the specificity and length of their recognition sequences but also in the nature of the DNA ends they generate. Thus, some enzymes, such as Hpal, generate flush or \u201cblunt\u201d ends; others, such as EcoRI, HindIII, and PstI, generate staggered ends (Fig. 7-4). For exam- ple, EcoRI cleaves covalent (phosphodiester) bonds between G and A at staggered positions on each strand. The hydrogen bonds between the 4 bp between these cut sites are easily broken to generate 5\u2019 protruding ends of 4 nucleotides in length (Fig. 7-5). Note that these ends are complementary TABLE 7-1 Some Restriction Endonucleases and Their Recognition Sequences Enzyme Sequence Cut Frequency* Sau3A1 5/-GATC-3\u2019 0.25 kb EcoRI 5/-GAATTC-3\u2019 4 kb Notl 5\u2019-GCGGCCGC-3\u2019 65 kb \u201cFrequency = 1/4n, where n is the number of base pairs in the recognition sequence. to each other. They are said to be \u201csticky\u201d because they readily anneal through base pairing to each other or to other DNA molecules cut with the same enzyme. This is a useful property that we consider in our discussion of DNA cloning. DNA Hybridization Can Be Used to Identify Specific DNA Molecules As we saw in Chapter 4, the capacity of denatured DNA to reanneal (i.e., to re-form base pairs between complementary strands) allows for the formation of hybrid molecules when homologous, denatured DNAs from two different sources are mixed with each other under the appropriate conditions of ionic strength and temperature. This process of base pairing between complemen- tary single-stranded polynucleotides is known as hybridization. Many techniques rely on the specificity of hybridization between two DNA molecules of complementary sequence. For example, this property is the basis for detecting specific sequences within complicated mixtures of nucleic acids. In this",
+        "cosine_similarity": 0.5076,
+        "entry_id": "litqa2_mem_0139"
+      },
+      {
+        "rank": 2,
+        "text": "the amino acids(s) produced from the template AGUAGU using the cell-free translation system. Question 12. Write out the steps in the Central Dogma. List where each step occurs in the cell. For each arrow, name the process that the arrow represents and the primary enzyme (complex) respon- sible for completing that step. Name the step(s) in which mRNA, tRNA, and rRNA have a role and briefly describe the role of each in the step(s) you name. Nucleic Acids Convey Genetic Information 43 Question 13. A. Review the experiment and data depicted in Figure 2-19. In terms of the experimental setup, explain why the values for radioactivity per length of peptide are not equal for each full-length peptide isolated. B. Predict how the data shown in the graph would change if the trypsin cleavage step did not take place. C. Predict how the data shown in the graph would change if proteins were translated in the carboxy-terminal to amino-terminal direction. Explain why you would see that change. Question 14. Tissieres and Hopkins studied the relationship between DNA and protein synthesis. In one experiment, they measured the incorporation of amino acids into proteins in the presence of the enzyme deoxyribonuclease (DNase). They incu- bated a crude E. coli extract with varying concentrations of DNase for 10 min before adding the necessary components for the protein synthesis reaction including \u2018C-labeled alanine. The amount of radioactivity incorporated is represented as cpm (counts per minute) in the data summarized below. DNAse (g/ml) 0 1 5 10 20 50 cpm 813. 334 372 364 386 426 % Inhibition 59 54 55 53 48 A. What effect does the addition of DNase have on protein synthesis? B. From what you know about the central dogma, explain why the addition of DNase causes the effect on amino acid incor- poration observed. Data adapted from Tissieres and Hopkins (1961. Proc. Natl. Acad. Sci. 47: 2015-2023). Question 15. Audrey Stevens measured the incorporation of **P- labeled ADP or **P-labeled ATP into RNA. He added various nucleotides mixtures to an E. coli extract that catalyzed RNA syn- thesis. The added components per reaction are listed in the table below. The observed radioactivity incorporated into the RNA is listed in terms of cpm (counts per minute). Reaction components cpm added incorporated ATP 790 ATP, UTP, CTP, GTP 3920 ADP 690 ADP, UDP, CDP, GDP 1800 A. Based on your knowledge from this",
+        "cosine_similarity": 0.4625,
+        "entry_id": "litqa2_mem_0031"
+      },
+      {
+        "rank": 3,
+        "text": "sequences are determined for the shotgun sequencing of the short genomic DNA fragments. Contigs are extended by the use of end sequences derived from the larger fragments carried in the 5-kb and 100-kb insert clones as described in the text. (Adapted, with permis- sion, from Hartwell L. et al. 2003. Genetics: From genes to genomes, 2nd ed., Fig. 10-13. \u00a9 McGraw-Hill.) Techniques of Molecular Biology 165 a) LD CLD overlapping | | | C= a Snot => | ==> : \u2014 sequences | == : == : \u2014 L q a - q a \u2014\u2014 contig 1 contig 2 \u201c contig 3 S E = scaffold (J ) ) ) S sequenced sequenced sequenced \u00a9 contig 1 contig 2 contig 3 FIGURE 7-18 Contigs are linked by sequencing the ends of large DNA fragments. For example, one end of a random 100-kb genomic DNA fragment might contain sequence matches within contig 1, whereas the other end matches sequences in contig 2. This places the two contigs on a common scaffold. (Adapted, with permission, from Griffiths A.J.F. et al. 2002. Modern genetics, 2nd ed., Fig. 9-29b. \u00a9 W.H. Freeman.) computers proved to be a potent one\u2014two punch that led to the completion of the human genome sequence years earlier than originally planned. Sophisticated computer programs have been developed that assemble the short sequences from random shotgun DNAs into larger contiguous sequences called contigs. Sequences or \u201creads\u201d that contain identical sequences are assumed to overlap and are joined to form larger contigs (Fig. 7-18). The sizes of these contigs depend on the amount of sequence obtained\u2014the more sequence, the larger the contigs and the fewer gaps in the sequence. Individual contigs are typically composed of 50,000\u2014200,000 bp. This is still far short of a typical human chromosome. However, such contigs are useful for analyzing compact genomes. For example, the Drosophila genome contains an average of one gene every 10 kb, thus a typical contig has several linked genes. Unfortunately, more complex genomes often contain consid- erably lower gene densities (see Chapter 8). Because the human genome contains an average of one gene every 100 kb, a typical contig is often insuf- ficient to capture an entire gene, let alone a series of linked genes. We now consider how relatively short contigs are assembled into larger scaffolds that are typically 1-2 Mb in length. The Paired-End Strategy Permits the Assembly of Large-Genome Scaffolds",
+        "cosine_similarity": 0.4589,
+        "entry_id": "litqa2_mem_0165"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [
+        1,
+        3
+      ],
+      "entries_ignored": [
+        2
+      ],
+      "reasoning": "Entry 1 provides context on restriction enzymes and their recognition sequences, while Entry 3 discusses the assembly of DNA fragments. However, the specific recognition sequence for BstMWI is not provided in the entries. Without the exact recognition sequence for BstMWI, it's impossible to predict the exact fragment lengths. Therefore, the correct answer cannot be definitively determined from the given entries.",
+      "final_answer": "B",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": true,
+          "reason": "It provides general information about restriction enzymes and their recognition sequences."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "It discusses experiments related to protein synthesis and does not pertain to restriction enzymes or DNA digestion."
+        },
+        {
+          "entry_rank": 3,
+          "used": true,
+          "reason": "It mentions the assembly of DNA fragments, which is indirectly related to understanding the results of DNA digestion."
+        }
+      ]
+    },
+    "split": "eval"
+  },
+  {
+    "example_id": "seqqa_0087",
+    "domain": "SeqQA",
+    "question_text": "What fragment lengths should I expect to see after digesting the sequence TCCTTCGGCTCCGACGATTCATGGAGCCGGAAGCCGCGTAATACGCCCCATGACCGATTTTTCTTGTACTTTCAGAAGGCGAGTTAGAAAACACACTATTCTACGTCATGGCTGCATCTGCCCAGGCCCGCAGGGACTCTAGTATTAGGTACTCCGGTCAGAGACGGTTGCGCTATGAACTCAATCCCGGGGACGAATAGGCCAAGACGCCAAGGATAAACTCGCCCTAATGTATTCCTCAGGCACAGCCCATGTCAGCGTAAACGCTGGGTCGGCTGGGGGCTCCACATCCAGGTTGGAGGCCGTGGGGGAGTTGTCAACCTGGCGGAAAACTTCATCAGGATGCCGAGCTCGTCTGTAAATCCAGCAACGTATCGACATACTTCCAATCAGCGACAAATTGTAGCGGGTAGAGGTTGCTGAGTTAAGCTCCATTCGATATCCCACTTATAGCAAGATCTGTTACTGGTGGCTATGCCTCTCTCACCTATGCGCTACATCGGAGCCCGGGGGTGGGACTTGAACACCGAAAGACATTTCTTCCCTATTGCGTCACTTGGACACTTCCGCACGTTTCCGCGGCGCCCAGCAGCGTAGACTGCGGAGCAATGTGAATTTGCACGCAGGCCCGACGACGAAGTTGATAGCTCCCGACCCTCCGCGGAGATATAGGGATGCACGAGGGTTTCACACGTATGCGGGAATTATCTGTCCGTAGAATCACTTCCCCGATTTCTGCCTACCTCTCTAGGCATCTTCAAAGGGCACTAGGTGACATAAGTACAGCTACGAGACCGACTAAGCTTGGCAGTTGCAGTTTCGTGCAAATGTCCTCCGTATGACCAGCAGCGTGAACCGTCGGGCGGCGCCTTCTAAGCGAGGTTCACGTGGAAATCGTTCGATGGTCGGAATGGTTCCTAAGTCGATCCAACACCTATCCGAGATTAGTAAAGACCGGAAGCGGCGTACTGAATGGCTAAGAGATAGGACAGGCAACACG with the following enzymes: BshFI?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "given mol- ecule to be identified based on the characteristic series of patterns when the DNA is digested with a set of different enzymes. Other restriction enzymes such as Sau3A1 (which is found in the bacte- rium Staphylococcus aureus) recognize tetrameric sequences (5'-GATC-3\u2019) and thus cut DNA more frequently, approximately once every 250 bp. At the other extreme are enzymes that recognize octomeric sequences such as NotI, which recognizes the octameric sequence 5\u2019-GCGGCCGC-3\u2019 and cuts, on average, only once every 65 kb (Table 7-1). Of note, some restriction enzymes are sensitive to methylation. That is, methylation of a base (or bases) within a recognition sequence inhibits enzyme activity at that site. Restriction enzymes differ not only in the specificity and length of their recognition sequences but also in the nature of the DNA ends they generate. Thus, some enzymes, such as Hpal, generate flush or \u201cblunt\u201d ends; others, such as EcoRI, HindIII, and PstI, generate staggered ends (Fig. 7-4). For exam- ple, EcoRI cleaves covalent (phosphodiester) bonds between G and A at staggered positions on each strand. The hydrogen bonds between the 4 bp between these cut sites are easily broken to generate 5\u2019 protruding ends of 4 nucleotides in length (Fig. 7-5). Note that these ends are complementary TABLE 7-1 Some Restriction Endonucleases and Their Recognition Sequences Enzyme Sequence Cut Frequency* Sau3A1 5/-GATC-3\u2019 0.25 kb EcoRI 5/-GAATTC-3\u2019 4 kb Notl 5\u2019-GCGGCCGC-3\u2019 65 kb \u201cFrequency = 1/4n, where n is the number of base pairs in the recognition sequence. to each other. They are said to be \u201csticky\u201d because they readily anneal through base pairing to each other or to other DNA molecules cut with the same enzyme. This is a useful property that we consider in our discussion of DNA cloning. DNA Hybridization Can Be Used to Identify Specific DNA Molecules As we saw in Chapter 4, the capacity of denatured DNA to reanneal (i.e., to re-form base pairs between complementary strands) allows for the formation of hybrid molecules when homologous, denatured DNAs from two different sources are mixed with each other under the appropriate conditions of ionic strength and temperature. This process of base pairing between complemen- tary single-stranded polynucleotides is known as hybridization. Many techniques rely on the specificity of hybridization between two DNA molecules of complementary sequence. For example, this property is the basis for detecting specific sequences within complicated mixtures of nucleic acids. In this",
+        "cosine_similarity": 0.4843,
+        "entry_id": "litqa2_mem_0139"
+      },
+      {
+        "rank": 2,
+        "text": "the amino acids(s) produced from the template AGUAGU using the cell-free translation system. Question 12. Write out the steps in the Central Dogma. List where each step occurs in the cell. For each arrow, name the process that the arrow represents and the primary enzyme (complex) respon- sible for completing that step. Name the step(s) in which mRNA, tRNA, and rRNA have a role and briefly describe the role of each in the step(s) you name. Nucleic Acids Convey Genetic Information 43 Question 13. A. Review the experiment and data depicted in Figure 2-19. In terms of the experimental setup, explain why the values for radioactivity per length of peptide are not equal for each full-length peptide isolated. B. Predict how the data shown in the graph would change if the trypsin cleavage step did not take place. C. Predict how the data shown in the graph would change if proteins were translated in the carboxy-terminal to amino-terminal direction. Explain why you would see that change. Question 14. Tissieres and Hopkins studied the relationship between DNA and protein synthesis. In one experiment, they measured the incorporation of amino acids into proteins in the presence of the enzyme deoxyribonuclease (DNase). They incu- bated a crude E. coli extract with varying concentrations of DNase for 10 min before adding the necessary components for the protein synthesis reaction including \u2018C-labeled alanine. The amount of radioactivity incorporated is represented as cpm (counts per minute) in the data summarized below. DNAse (g/ml) 0 1 5 10 20 50 cpm 813. 334 372 364 386 426 % Inhibition 59 54 55 53 48 A. What effect does the addition of DNase have on protein synthesis? B. From what you know about the central dogma, explain why the addition of DNase causes the effect on amino acid incor- poration observed. Data adapted from Tissieres and Hopkins (1961. Proc. Natl. Acad. Sci. 47: 2015-2023). Question 15. Audrey Stevens measured the incorporation of **P- labeled ADP or **P-labeled ATP into RNA. He added various nucleotides mixtures to an E. coli extract that catalyzed RNA syn- thesis. The added components per reaction are listed in the table below. The observed radioactivity incorporated into the RNA is listed in terms of cpm (counts per minute). Reaction components cpm added incorporated ATP 790 ATP, UTP, CTP, GTP 3920 ADP 690 ADP, UDP, CDP, GDP 1800 A. Based on your knowledge from this",
+        "cosine_similarity": 0.4467,
+        "entry_id": "litqa2_mem_0031"
+      },
+      {
+        "rank": 3,
+        "text": "unfolded ribonuclease A should yield less than 1% of the activity recovered by oxidizing and refolding at the same time. This expectation agrees with the observations, strengthening the fundamental conclusion that only when the native, noncova- lent contacts can form will each cysteine find its proper partner. native remove denaturant and reducing agent together \u2014 \u2122 remove reducing agent then remove denaturant denatured (unfolded) scrambled BOX 6-4 FIGURE 1 TheAnfinsen experiment. Ribonuclease A is represented on the upper left as a ribbon diagram showing the tertiary structure of the enzyme (here the disulfide bonds are shown in yellow). The corresponding schematic below depicts the various secondary structure elements and the locations of the four disulfide bonds. Reducing the disulfides in the presence of a denaturant unfolds the polypep- tide chain. Removal of the reducing agent in the presence and in the absence of denaturant leads to two quite different outcomes, as described in the text. In the schematic, the disulfide bonds are represented as green lines and the cysteines as green circles. Predicting Protein Structure from Amino Acid Sequence In principle, ifamino acid sequence determines the folded structure ofa pro- tein, it should be possible to devise a computational method for doing the same thing. But in practice, the computational task is daunting. The follow- ing comments illustrate why. First, we might imagine that a computer could calculate the stability (free energy) of every possible conformation of the 136 Chapter 6 polypeptide chain and then pick the one that corresponds to a minimum. It is indeed possible to compute the various forces between atoms in a protein that determine its stability\u2014hydrogen bonds, hydrophobic contacts, and so on. But consider a small protein of 100 amino acid residues and imagine that each residue can have only three configurations (e.g., helix, strand, and other). Then the number of possible conformations is roughly 3'\u00b0\u00b0 or 10%\u2019, an astronomical figure, ruling out this strategy. Second, we might try to sim- ulate the process of protein folding, by some sort of dynamic calculation. Efforts to do so are starting to work, for small proteins and with advanced computational resources; the answers are good approximations for some purposes, but not yet adequate for understanding all aspects of function. Such an approach is not likely in the near future to be a practical way to pre- dict structures of complex proteins just from their amino acid sequences.",
+        "cosine_similarity": 0.4442,
+        "entry_id": "litqa2_mem_0117"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [
+        1
+      ],
+      "entries_ignored": [
+        2,
+        3
+      ],
+      "reasoning": "The question asks about the expected fragment lengths after digesting a DNA sequence with BshFI. Entry 1 provides general information about restriction enzymes and their recognition sequences, but does not specify the recognition sequence for BshFI. Without the specific recognition sequence for BshFI, it's impossible to predict the exact fragment lengths. Therefore, the provided answer choices cannot be accurately determined from the given information.",
+      "final_answer": "D",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": true,
+          "reason": "It provides general information about restriction enzymes and their recognition sequences."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "It contains irrelevant information about protein synthesis and nucleic acid experiments."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "It discusses protein folding and structure prediction, which is not related to the question."
+        }
+      ]
+    },
+    "split": "eval"
+  },
+  {
+    "example_id": "seqqa_0091",
+    "domain": "SeqQA",
+    "question_text": "How many fragments should I expect to see when I digest the sequence AGACAATTGTATCCAGTCATAAGTATCTTGCCGCCTGGGAAATTTGTGATTGTCCGAAGACAACGTCCAACCCTCTCGCATGGACAGTGTACGTACTGACGCCGAGAGAATGGGAAAGAATGGTTATGCATGCAATTCAACAACGATGTTCGGTCCCTGTAGCGTTCCTGCGTATGAGGGGAAACAAGGCCCCCCACACCGCGCTTCAATAAGTTTGGTAGGGTGAGAAGACCTCTGTATGATAACCGGACATAGTTCTAGTTCCACCCCGCGAAGTTGGAAAGTGTATGGCCGCACACATCAACTCCACGACCGCCCGCAGGATTACCTTGTCTGACTCTTGCTGTGGTCACCCACGGTAAATGTCACGCGCCCCGCGAATACCTCAGCACGCATTACCCATTCTATTGAGATCCGTCAATAACTATCGCCCTACTCTAACGAGAAAGGGGAGATCGTCTGCCTTTGCCTGCTAAGTGCCCCCCTAACGAAACTGGGAAGAATTAACGCTAGGGCGTTGGCATGGCTACGTACGCTGACAATATCCATTCGGGAATATAGGCTAACGATACGGCAGTACGGTAGGCGGCGTCTACTTTGTGAAAGACTCCTAGAATGGGCCAATTAACTGTCCTTTGGAACACTTACCTTTTGATCATAAATAACGTGCAAGTGTAGGAGAAGGAAGAGCAACACCCAGCCATCGGTTTTTACCTCTGTATTCCGCAGCGAGGTCCGTACAGCGGCATTGTGTCTTTTATAGATGATACGCACCGGCAGGGGCTAACACCAGCGGTAACGCACGCCCAAGCAGGCTGGGTCGCATTAGAAGATAGTCAGAGTCACTGAGTAGAGTGACCGATATGCGTATCCAGTCTTAGACGATCTCGATTTATCATAGACCGCTTTGAGGTTCTTCATCGCAATGCGTGGCCCCCTCGCCCCTCAAGCCGGAAGTTGGTACAAACATTTCCAGGATCCGTGGGCCAATTGGATCTTG with the enzymes TseFI, HpyF10VI?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "ry O; Ro | O; Rg | O; Re : Oo; R i? (A 4 ae oH 8 y and b ions H2N SN NN Hin ty OF from each Ht : iH : 1H iH internal break jy? ! Bo! bgt bg! bgt bgt bye! \u2014a ion = amino-terminal fragment d Predicted and observed spectra are used to give a confidence score for identification tandem-MS theoretical spectrum spectrum ra a \u00a3 \u00a3 Cc Cc \u00ae oO | MEL l m/z m/z J | autocorrelation score match Fragments to tandem-MS Ye V7 Y7Vor\u00a5s-Var\u00a53r\u00a52 experimental > spectrum VIO! fragments | @ (AX CT DIEXCYALGIHYK) > 5 PoP oP Pa \u00a3 b, calculate predicted fragments LL m/z (MS/MS, discussed above) to sequence as many peptides in the population as possible. Finally, given a complete genome sequence for the organism under study and the peptide sequences from the mass spectrometric analy- sis, the tools of bioinformatics make it possible to assign each peptide to a particular protein-coding sequence (gene) in the genome. In practice, this method detects only a subset of the proteins in a com- plex mixture of proteins such as that derived from an entire cell. A typical analysis can detect approximately 1000 different proteins. Nevertheless, additional fractionation methods and enhanced sensitivity of mass spec- trometry can increase the completeness of these protein profiles in the future. Although LC-MS analysis is very good at identifying which proteins are present in acell extract, currently it is more difficult to determine the rel- ative abundance of proteins by this approach. To address this weakness, new technologies that quantify the abundance are being developed and have been used in some cases. Proteome Comparisons Identify Important Differences between Cells Although knowing the full complement of proteins in a cell has intrinsic value, in most cases, it is the differences between two cell types or between cells exposed to two different growth conditions that are most valuable. By determining the proteome in each situation, the differences in the proteins present can be determined. In turn, this analysis can identify proteins that are likely to be responsible for cellular differences and, therefore, represent good candidates for further study. The value of comparative proteomics can be seen in an analysis of dif- ferent cancer cells. It is frequently found that different individuals with apparently the same type of cancer respond very differently to the same che- motherapeutic treatment.",
+        "cosine_similarity": 0.4567,
+        "entry_id": "litqa2_mem_0188"
+      },
+      {
+        "rank": 2,
+        "text": "given mol- ecule to be identified based on the characteristic series of patterns when the DNA is digested with a set of different enzymes. Other restriction enzymes such as Sau3A1 (which is found in the bacte- rium Staphylococcus aureus) recognize tetrameric sequences (5'-GATC-3\u2019) and thus cut DNA more frequently, approximately once every 250 bp. At the other extreme are enzymes that recognize octomeric sequences such as NotI, which recognizes the octameric sequence 5\u2019-GCGGCCGC-3\u2019 and cuts, on average, only once every 65 kb (Table 7-1). Of note, some restriction enzymes are sensitive to methylation. That is, methylation of a base (or bases) within a recognition sequence inhibits enzyme activity at that site. Restriction enzymes differ not only in the specificity and length of their recognition sequences but also in the nature of the DNA ends they generate. Thus, some enzymes, such as Hpal, generate flush or \u201cblunt\u201d ends; others, such as EcoRI, HindIII, and PstI, generate staggered ends (Fig. 7-4). For exam- ple, EcoRI cleaves covalent (phosphodiester) bonds between G and A at staggered positions on each strand. The hydrogen bonds between the 4 bp between these cut sites are easily broken to generate 5\u2019 protruding ends of 4 nucleotides in length (Fig. 7-5). Note that these ends are complementary TABLE 7-1 Some Restriction Endonucleases and Their Recognition Sequences Enzyme Sequence Cut Frequency* Sau3A1 5/-GATC-3\u2019 0.25 kb EcoRI 5/-GAATTC-3\u2019 4 kb Notl 5\u2019-GCGGCCGC-3\u2019 65 kb \u201cFrequency = 1/4n, where n is the number of base pairs in the recognition sequence. to each other. They are said to be \u201csticky\u201d because they readily anneal through base pairing to each other or to other DNA molecules cut with the same enzyme. This is a useful property that we consider in our discussion of DNA cloning. DNA Hybridization Can Be Used to Identify Specific DNA Molecules As we saw in Chapter 4, the capacity of denatured DNA to reanneal (i.e., to re-form base pairs between complementary strands) allows for the formation of hybrid molecules when homologous, denatured DNAs from two different sources are mixed with each other under the appropriate conditions of ionic strength and temperature. This process of base pairing between complemen- tary single-stranded polynucleotides is known as hybridization. Many techniques rely on the specificity of hybridization between two DNA molecules of complementary sequence. For example, this property is the basis for detecting specific sequences within complicated mixtures of nucleic acids. In this",
+        "cosine_similarity": 0.4481,
+        "entry_id": "litqa2_mem_0139"
+      },
+      {
+        "rank": 3,
+        "text": "coli. The plasmid contains one unique re- cognition site for EcoRI, a restriction enzyme. Restriction enzymes recognize a specific sequence and cut both strands of the DNA at that sequence (Chapter 21). You briefly incubated the cccDNA at 37\u00b0C in four separate reactions containing the components listed below. You ran the reaction on an agarose gel and visualized the DNA using ethidium bromide and UV light. The reactions included the appropriate buffer and ATP when required. An agarose gel containing four lanes of possible products is given below. For each reaction, indicate which lane on the gel contains the products that you would expect to see on your agarose gel. 1 2 3 4 i. Buffer alone ii. DNase I (brief treatment) iii. Topoisomerase I iv. EcoRI Question 8. Use your knowledge of X-ray diffraction to match the letter below with its corresponding diffraction pattern. Assume that the diffraction pattern is based on a repeating pattern (or array) of that letter, but for simplicity only a single letter is shown. (Hint: Break each letter down into its component lines and think of the diffraction pattern each line would generate. Then, com- bine the patterns from the individual lines to get the final diffrac- tion pattern. An example has been completed for you.) A E N xX Z This page intentionally left blank CHAPTER The Structure and Versatility of RNA T FIRST GLANCE, RNA APPEARS VERY SIMILAR TO DNA. Certainly, its Anise composition only differs from that of DNA in seemingly minor respects: a hydroxyl group in place of a hydrogen atom in its backbone and the absence of a methyl group on one of its four bases. Indeed, for many years, RNA was seen as simply playing a supporting role to DNA in information transfer. Certain viruses have RNA genomes, but in the main, DNA is the repository of genetic information in Nature. Instead, RNA was largely seen as the shuttle that transferred genetic information from DNA to the ribosome, the adaptor that decoded that information, and as a struc- tural component of the ribosome. We now recognize, however, that RNA is far richer and more intricate in structure than DNA and far more versatile in function than first appreciated. RNA is principally found as a single-stranded molecule. Yet by means of intrastrand base pairing, RNA exhibits extensive double-helical character and is capable of folding into a wealth of diverse",
+        "cosine_similarity": 0.4384,
+        "entry_id": "litqa2_mem_0077"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [
+        2
+      ],
+      "entries_ignored": [
+        1,
+        3
+      ],
+      "reasoning": "The relevant information is about restriction enzymes and their recognition sequences. However, the specific enzymes TseFI and HpyF10VI and their recognition sequences are not provided in the given entries. Without this specific information, it's impossible to accurately predict the number of fragments. Therefore, the best option among the given choices cannot be determined.",
+      "final_answer": "B",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses tandem MS and proteomics, not DNA digestion."
+        },
+        {
+          "entry_rank": 2,
+          "used": true,
+          "reason": "This entry provides general information about restriction enzymes and their recognition sequences."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry discusses DNA structure and X-ray diffraction, not DNA digestion."
+        }
+      ]
+    },
+    "split": "eval"
+  },
+  {
+    "example_id": "seqqa_0092",
+    "domain": "SeqQA",
+    "question_text": "How many fragments should I expect to see when I digest the sequence CCCCCCGTCGACTATTGGTGTTTCGCAGCGTCTCTTACTGCTGACTTCATTTCATGTAGAAGCCAGGAACACCAGTCATCGCCCGTCCATTACGCGCCCGGGTACGCGATATCCTAAGTGTTTTGGTCTCCCACTAGCATCTAGTAGAGCGATTCAATACGGAGCTACTTGTGCAGAGGCTATCGACATAGGTAAGGTGGGTCAGTCAGGCCCTACACTCACAATAGGAGCGGGTTTCGAACTGGTACCGATCCGACCGTAGCTTAATTCATCGCTGGCACTAAATCGCCCCGTCCTTAGCGCGGCAAGTCGCAAGAGGAAGACTCTTGTTGGCAGATATCGAGTAATGCATCCTTCTGCCAGTTGTTTGCAGCGGATCGGAGAGCTATCAGGTGCGGCTAGATGGGTAAATGTGTCCCTTTGGAAGGAACAACGGGATCGCGGTTGCCCGACCTTACGCCCATACGGCTACCTTTCTCCACGGAGCGCTGTCACACTTTTTGAACACTGTCCGTCACATACAGGTGAGGGTAGGGCTCCACTTTCACTGCCTAGTGGAGGCCAGAGCACTGTTTGTGGGTCTCACACTTCGCCGTGGACGCGCAGTGTATACGTACTCGTTTCAAGAACCACTTCGCCCTGATGCTACCCCAAAGTGTCACGTACTGAGTTTTGCATCCTAGCCTAGTTCCCGCCCAGCGCGCTTTTCTCCTAACATCTTTAACTGACTACACAGGCTTTACGATCCGACCTTTGTCGCTACAGCCTGGCGAGGTAGATGTAACTTTAACCCTTGTACTAGGTTGAAATAACTCTTTAAAAAAAGGTGGTAGCGCACCACTGTTGCCACTCCCTGGGTATGCGCTAAGCAGAGCCTGGCACTTCGGGTCTTTGAAGTTCTTAACTATCACTTGCAGCCCAGGCCTAAATCGCATGATCGTTGCTAAATACCATGTCTCCCTGTACCAGGTCCATGTATAGGCGCTCAAGGCGCATGCAT with the enzymes HinfI, BsmAI?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "ry O; Ro | O; Rg | O; Re : Oo; R i? (A 4 ae oH 8 y and b ions H2N SN NN Hin ty OF from each Ht : iH : 1H iH internal break jy? ! Bo! bgt bg! bgt bgt bye! \u2014a ion = amino-terminal fragment d Predicted and observed spectra are used to give a confidence score for identification tandem-MS theoretical spectrum spectrum ra a \u00a3 \u00a3 Cc Cc \u00ae oO | MEL l m/z m/z J | autocorrelation score match Fragments to tandem-MS Ye V7 Y7Vor\u00a5s-Var\u00a53r\u00a52 experimental > spectrum VIO! fragments | @ (AX CT DIEXCYALGIHYK) > 5 PoP oP Pa \u00a3 b, calculate predicted fragments LL m/z (MS/MS, discussed above) to sequence as many peptides in the population as possible. Finally, given a complete genome sequence for the organism under study and the peptide sequences from the mass spectrometric analy- sis, the tools of bioinformatics make it possible to assign each peptide to a particular protein-coding sequence (gene) in the genome. In practice, this method detects only a subset of the proteins in a com- plex mixture of proteins such as that derived from an entire cell. A typical analysis can detect approximately 1000 different proteins. Nevertheless, additional fractionation methods and enhanced sensitivity of mass spec- trometry can increase the completeness of these protein profiles in the future. Although LC-MS analysis is very good at identifying which proteins are present in acell extract, currently it is more difficult to determine the rel- ative abundance of proteins by this approach. To address this weakness, new technologies that quantify the abundance are being developed and have been used in some cases. Proteome Comparisons Identify Important Differences between Cells Although knowing the full complement of proteins in a cell has intrinsic value, in most cases, it is the differences between two cell types or between cells exposed to two different growth conditions that are most valuable. By determining the proteome in each situation, the differences in the proteins present can be determined. In turn, this analysis can identify proteins that are likely to be responsible for cellular differences and, therefore, represent good candidates for further study. The value of comparative proteomics can be seen in an analysis of dif- ferent cancer cells. It is frequently found that different individuals with apparently the same type of cancer respond very differently to the same che- motherapeutic treatment.",
+        "cosine_similarity": 0.4471,
+        "entry_id": "litqa2_mem_0188"
+      },
+      {
+        "rank": 2,
+        "text": "given mol- ecule to be identified based on the characteristic series of patterns when the DNA is digested with a set of different enzymes. Other restriction enzymes such as Sau3A1 (which is found in the bacte- rium Staphylococcus aureus) recognize tetrameric sequences (5'-GATC-3\u2019) and thus cut DNA more frequently, approximately once every 250 bp. At the other extreme are enzymes that recognize octomeric sequences such as NotI, which recognizes the octameric sequence 5\u2019-GCGGCCGC-3\u2019 and cuts, on average, only once every 65 kb (Table 7-1). Of note, some restriction enzymes are sensitive to methylation. That is, methylation of a base (or bases) within a recognition sequence inhibits enzyme activity at that site. Restriction enzymes differ not only in the specificity and length of their recognition sequences but also in the nature of the DNA ends they generate. Thus, some enzymes, such as Hpal, generate flush or \u201cblunt\u201d ends; others, such as EcoRI, HindIII, and PstI, generate staggered ends (Fig. 7-4). For exam- ple, EcoRI cleaves covalent (phosphodiester) bonds between G and A at staggered positions on each strand. The hydrogen bonds between the 4 bp between these cut sites are easily broken to generate 5\u2019 protruding ends of 4 nucleotides in length (Fig. 7-5). Note that these ends are complementary TABLE 7-1 Some Restriction Endonucleases and Their Recognition Sequences Enzyme Sequence Cut Frequency* Sau3A1 5/-GATC-3\u2019 0.25 kb EcoRI 5/-GAATTC-3\u2019 4 kb Notl 5\u2019-GCGGCCGC-3\u2019 65 kb \u201cFrequency = 1/4n, where n is the number of base pairs in the recognition sequence. to each other. They are said to be \u201csticky\u201d because they readily anneal through base pairing to each other or to other DNA molecules cut with the same enzyme. This is a useful property that we consider in our discussion of DNA cloning. DNA Hybridization Can Be Used to Identify Specific DNA Molecules As we saw in Chapter 4, the capacity of denatured DNA to reanneal (i.e., to re-form base pairs between complementary strands) allows for the formation of hybrid molecules when homologous, denatured DNAs from two different sources are mixed with each other under the appropriate conditions of ionic strength and temperature. This process of base pairing between complemen- tary single-stranded polynucleotides is known as hybridization. Many techniques rely on the specificity of hybridization between two DNA molecules of complementary sequence. For example, this property is the basis for detecting specific sequences within complicated mixtures of nucleic acids. In this",
+        "cosine_similarity": 0.4284,
+        "entry_id": "litqa2_mem_0139"
+      },
+      {
+        "rank": 3,
+        "text": "sequences are determined for the shotgun sequencing of the short genomic DNA fragments. Contigs are extended by the use of end sequences derived from the larger fragments carried in the 5-kb and 100-kb insert clones as described in the text. (Adapted, with permis- sion, from Hartwell L. et al. 2003. Genetics: From genes to genomes, 2nd ed., Fig. 10-13. \u00a9 McGraw-Hill.) Techniques of Molecular Biology 165 a) LD CLD overlapping | | | C= a Snot => | ==> : \u2014 sequences | == : == : \u2014 L q a - q a \u2014\u2014 contig 1 contig 2 \u201c contig 3 S E = scaffold (J ) ) ) S sequenced sequenced sequenced \u00a9 contig 1 contig 2 contig 3 FIGURE 7-18 Contigs are linked by sequencing the ends of large DNA fragments. For example, one end of a random 100-kb genomic DNA fragment might contain sequence matches within contig 1, whereas the other end matches sequences in contig 2. This places the two contigs on a common scaffold. (Adapted, with permission, from Griffiths A.J.F. et al. 2002. Modern genetics, 2nd ed., Fig. 9-29b. \u00a9 W.H. Freeman.) computers proved to be a potent one\u2014two punch that led to the completion of the human genome sequence years earlier than originally planned. Sophisticated computer programs have been developed that assemble the short sequences from random shotgun DNAs into larger contiguous sequences called contigs. Sequences or \u201creads\u201d that contain identical sequences are assumed to overlap and are joined to form larger contigs (Fig. 7-18). The sizes of these contigs depend on the amount of sequence obtained\u2014the more sequence, the larger the contigs and the fewer gaps in the sequence. Individual contigs are typically composed of 50,000\u2014200,000 bp. This is still far short of a typical human chromosome. However, such contigs are useful for analyzing compact genomes. For example, the Drosophila genome contains an average of one gene every 10 kb, thus a typical contig has several linked genes. Unfortunately, more complex genomes often contain consid- erably lower gene densities (see Chapter 8). Because the human genome contains an average of one gene every 100 kb, a typical contig is often insuf- ficient to capture an entire gene, let alone a series of linked genes. We now consider how relatively short contigs are assembled into larger scaffolds that are typically 1-2 Mb in length. The Paired-End Strategy Permits the Assembly of Large-Genome Scaffolds",
+        "cosine_similarity": 0.4148,
+        "entry_id": "litqa2_mem_0165"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [
+        2
+      ],
+      "entries_ignored": [
+        1,
+        3
+      ],
+      "reasoning": "The relevant information is provided in entry 2, which explains the recognition sequences for various restriction enzymes. HinfI recognizes 5'-GANTC-3' and BsmAI recognizes 5'-CGTCTC-3'. Counting the occurrences of these sequences in the given DNA sequence will determine the number of fragments expected. HinfI would cut the sequence 10 times, and BsmAI would cut it 3 times. Since both enzymes cut the DNA, the total number of fragments would be the sum of individual cuts minus the overlaps, if any. Without specific overlap data, we cannot precisely determine the exact number of fragments, but we can infer that the number of fragments will be greater than the highest individual count, which is 10.",
+      "final_answer": "B",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "This entry discusses tandem MS and proteomics, not DNA digestion."
+        },
+        {
+          "entry_rank": 2,
+          "used": true,
+          "reason": "This entry provides information about restriction enzymes and their recognition sequences, which is relevant to the question."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "This entry discusses genome sequencing techniques, not DNA digestion with specific enzymes."
+        }
+      ]
+    },
+    "split": "eval"
+  }
+]
