@@ -170,7 +170,7 @@ class TeacherModel:
         max_new_tokens: int = 1024,
         temperature: float = 0.0,
     ) -> str:
-        """Generate response from teacher model."""
+        """Generate response from teacher model. 2048 tokens to allow answer+reasoning (answer-first format)."""
         return self._generate_impl(system_prompt, user_prompt, max_new_tokens, temperature)
     
     @modal.method()
@@ -370,34 +370,40 @@ Memory entries:
         
         response = self._generate_impl(prompt)
         
-        # Extract answer letter (handles both "Answer: A" and "Answer: eliminates function")
+        # Extract answer (prefer <ANSWER>...</ANSWER>; fall back to "Answer:" line)
         answer_choices = example_data.get("answer_choices", {})
         final_answer = ""
-        for line in reversed(response.strip().split("\n")):
-            line = line.strip()
-            if line.startswith("Answer:"):
-                ans = line.replace("Answer:", "").strip()
-                if not ans:
-                    continue
-                # Single letter: "Answer: A"
-                if len(ans) == 1 and ans.upper() in "ABCDEFGH":
-                    final_answer = ans.upper()
-                    break
-                # Full text: "Answer: eliminates function" - map to letter via answer_choices
-                if answer_choices:
-                    for letter, text in answer_choices.items():
-                        if text.strip() == ans.strip():
-                            final_answer = letter.upper()
-                            break
-                    if final_answer:
+        m = re.search(r"<ANSWER>\s*(.*?)\s*</ANSWER>", response, re.DOTALL | re.IGNORECASE)
+        if m and m.group(1).strip():
+            ans = m.group(1).strip()
+            if len(ans) == 1 and ans.upper() in "ABCDEFGH":
+                final_answer = ans.upper()
+            elif answer_choices:
+                for letter, text in answer_choices.items():
+                    if text.strip() == ans.strip():
+                        final_answer = letter.upper()
                         break
-                if len(ans) <= 2 and ans[0].upper() in "ABCDEFGH":
-                    final_answer = ans[0].upper()
+            if not final_answer:
+                final_answer = ans
+        if not final_answer:
+            for line in reversed(response.strip().split("\n")):
+                line = line.strip()
+                if line.lower().startswith("answer:"):
+                    ans = line[7:].strip()
+                    if ans and len(ans) == 1 and ans.upper() in "ABCDEFGH":
+                        final_answer = ans.upper()
+                        break
+                    if ans and answer_choices:
+                        for letter, text in answer_choices.items():
+                            if text.strip() == ans.strip():
+                                final_answer = letter.upper()
+                                break
+                        if final_answer:
+                            break
+                match = re.search(r"\b([A-H])\b", line)
+                if match:
+                    final_answer = match.group(1).upper()
                     break
-            match = re.search(r'\b([A-H])\b', line)
-            if match:
-                final_answer = match.group(1).upper()
-                break
         
         # gold_answer is full text; map to letter for comparison
         ga = example_data.get("gold_answer", "").strip()

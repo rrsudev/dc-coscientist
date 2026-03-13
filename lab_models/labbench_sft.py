@@ -42,6 +42,18 @@ from transformers import (
 )
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+try:
+    from semantic_answer_utils import (
+        extract_answer_text_for_similarity,
+        is_correct_semantic,
+        load_ideal_by_question,
+    )
+except ImportError:
+    extract_answer_text_for_similarity = None
+    is_correct_semantic = None
+    load_ideal_by_question = None
 
 
 # ============================================================
@@ -209,11 +221,12 @@ class SFTExample:
     example_id: str
     domain: str
     question_text: str
-    answer_choices: Dict[str, str]
-    gold_answer: str
+    answer_choices: Dict[str, str]  # Always empty—we use ideal + semantic comparison
+    gold_answer: str  # Deprecated; use ideal
     retrieved_entries: List[RetrievedEntry]
     teacher_output: TeacherOutput
     split: str
+    ideal: Optional[str] = None  # Required for semantic matching
 
     @classmethod
     def from_dict(cls, data: Dict[str, Any]) -> "SFTExample":
@@ -253,11 +266,12 @@ class SFTExample:
             example_id=data["example_id"],
             domain=data["domain"],
             question_text=data["question_text"],
-            answer_choices=data["answer_choices"],
-            gold_answer=data["gold_answer"],
+            answer_choices=data.get("answer_choices", {}),
+            gold_answer=data.get("gold_answer", ""),
             retrieved_entries=retrieved,
             teacher_output=teacher,
             split=data["split"],
+            ideal=data.get("ideal"),
         )
 
 
@@ -382,7 +396,7 @@ Answer choices:
 Retrieved memory entries:
 {entries_str}
 
-Reason step by step, then output your final answer as a single letter on the last line."""
+Reason step by step, then output your final answer wrapped in <ANSWER>...</ANSWER>."""
     
     return system, user
 
@@ -408,7 +422,7 @@ Entry [1]: <relevant/not relevant> — <one sentence reason>
 Entry [2]: <relevant/not relevant> — <one sentence reason>
 Entry [3]: <relevant/not relevant> — <one sentence reason>
 
-Then reason step by step and output your final answer as a single letter on the last line."""
+Then reason step by step and output your final answer wrapped in <ANSWER>...</ANSWER>."""
     
     user = base_user.rsplit("\n", 1)[0] + rationale_instruction
     
@@ -435,7 +449,6 @@ def format_student_input(
         (system_turn, user_turn, assistant_turn)
     """
     question = example.question_text
-    choices = example.answer_choices
     entries = example.retrieved_entries
     teacher = example.teacher_output
     
@@ -473,40 +486,33 @@ def format_student_input(
                 entry_id=entry.entry_id,
             ))
     
-    choices_str = "\n".join(f"{k}: {v}" for k, v in sorted(choices.items()))
-    
+    # No answer choices—we use ideal + semantic comparison
     entries_str = "\n".join(
         f"[{e.rank}] {e.text}" for e in sorted(entries, key=lambda x: x.rank)
     )
-    
-    system = SYSTEM_PROMPT
-    
-    user = f"""Question: {question}
 
-Answer choices:
-{choices_str}
+    system = SYSTEM_PROMPT
+
+    user = f"""Question: {question}
 
 Memory entries:
 {entries_str}"""
-    
-    # Build assistant turn based on variant
-    if variant == SFTVariant.RATIONALE:
-        if teacher.retrieval_rationale:
-            rationale_lines = []
-            for r in sorted(teacher.retrieval_rationale, key=lambda x: x.entry_rank):
-                relevance = "relevant" if r.used else "not relevant"
-                rationale_lines.append(f"Entry [{r.entry_rank}]: {relevance} — {r.reason}")
-            rationale_str = "\n".join(rationale_lines)
-            assistant = f"""{rationale_str}
 
-{teacher.reasoning}
-Answer: {example.gold_answer}"""
-        else:
-            assistant = f"""{teacher.reasoning}
-Answer: {example.gold_answer}"""
+    answer_target = example.ideal or example.gold_answer
+
+    # Build assistant turn based on variant (use <ANSWER> tag)
+    assistant_suffix = f"""
+<ANSWER>
+{answer_target}
+</ANSWER>"""
+    if variant == SFTVariant.RATIONALE and teacher.retrieval_rationale:
+        rationale_lines = [
+            f"Entry [{r.entry_rank}]: {'relevant' if r.used else 'not relevant'} — {r.reason}"
+            for r in sorted(teacher.retrieval_rationale, key=lambda x: x.entry_rank)
+        ]
+        assistant = "\n".join(rationale_lines) + "\n\n" + teacher.reasoning + assistant_suffix
     else:
-        assistant = f"""{teacher.reasoning}
-Answer: {example.gold_answer}"""
+        assistant = teacher.reasoning + assistant_suffix
     
     return system, user, assistant
 
@@ -710,33 +716,42 @@ def extract_answer(
     answer_choices: Optional[Dict[str, str]] = None,
 ) -> str:
     """
-    Extract final answer letter from model output.
+    Extract final answer from model output.
 
-    If answer_choices is provided and the model outputs full answer text
-    (e.g. "Answer: eliminates function"), maps that text to the correct letter.
-    Otherwise treats single-letter answers and standalone A-H as the answer.
+    Prefers <ANSWER>...</ANSWER> tag; falls back to "Answer:" line.
+    If answer_choices is provided and model outputs full text, maps to letter.
     """
-    lines = output.strip().split("\n")
+    output_stripped = output.strip()
+    # <ANSWER>...</ANSWER> (canonical)
+    m = re.search(r"<ANSWER>\s*(.*?)\s*</ANSWER>", output_stripped, re.DOTALL | re.IGNORECASE)
+    if m and m.group(1).strip():
+        ans = m.group(1).strip()
+        if len(ans) == 1 and ans.upper() in "ABCDEFGH":
+            return ans.upper()
+        if answer_choices:
+            for letter, text in answer_choices.items():
+                if text.strip() == ans.strip():
+                    return letter.upper()
+        return ans
+    # Legacy: "Answer:" line
+    lines = output_stripped.split("\n")
     for line in reversed(lines):
         line = line.strip()
-        if line.startswith("Answer:"):
-            ans = line.replace("Answer:", "").strip()
+        if line.lower().startswith("answer:"):
+            ans = line[7:].strip()
             if not ans:
                 continue
-            # Single letter: "Answer: A" or "Answer: B"
             if len(ans) == 1 and ans.upper() in "ABCDEFGH":
                 return ans.upper()
-            # Full text: "Answer: eliminates function" - map to letter if we have choices
             if answer_choices:
                 for letter, text in answer_choices.items():
                     if text.strip() == ans.strip():
                         return letter.upper()
-            # Fallback: first char only if single-letter context (e.g. "Answer: A.")
             if len(ans) <= 2 and ans[0].upper() in "ABCDEFGH":
                 return ans[0].upper()
         if len(line) == 1 and line.upper() in "ABCDEFGH":
             return line.upper()
-        match = re.search(r'\b([A-H])\b', line)
+        match = re.search(r"\b([A-H])\b", line)
         if match:
             return match.group(1).upper()
     return ""
@@ -900,7 +915,7 @@ def evaluate_model(
                 max_tokens=config.max_new_tokens,
             )
         elif backend == ModelBackend.MOCK:
-            generated = _mock_inference_response(example.gold_answer)
+            generated = _mock_inference_response(example.ideal or example.gold_answer)
         else:
             generated = call_model_local(
                 model=model,
@@ -923,18 +938,23 @@ def evaluate_model(
 
         correct_list = []
         for ex, out in pairs:
-            pred = extract_answer(out, ex.answer_choices)
-            # gold_answer is usually full text; find its letter from answer_choices
-            gold_letter = ""
-            ga = ex.gold_answer.strip()
-            if len(ga) == 1 and ga.upper() in "ABCDEFGH" and ga.upper() in ex.answer_choices:
-                gold_letter = ga.upper()  # v1 data: gold_answer is already a letter
+            # Always use ideal + semantic comparison
+            if ex.ideal and is_correct_semantic and extract_answer_text_for_similarity:
+                pred_text = extract_answer_text_for_similarity(out)
+                correct_list.append(is_correct_semantic(pred_text, ex.ideal))
             else:
-                for letter, text in ex.answer_choices.items():
-                    if text.strip() == ga:
-                        gold_letter = letter.upper()
-                        break
-            correct_list.append(pred == gold_letter)
+                # Fallback for legacy data without ideal
+                pred = extract_answer(out, ex.answer_choices)
+                ga = ex.gold_answer.strip()
+                gold_letter = ""
+                if len(ga) == 1 and ga.upper() in "ABCDEFGH" and ga.upper() in ex.answer_choices:
+                    gold_letter = ga.upper()
+                else:
+                    for letter, text in ex.answer_choices.items():
+                        if text.strip() == ga:
+                            gold_letter = letter.upper()
+                            break
+                correct_list.append(pred == gold_letter)
 
         accuracy = np.mean(correct_list) * 100.0
         avg_k = compute_avg_k(
@@ -956,7 +976,7 @@ def evaluate_model(
     return results
 
 
-def _mock_inference_response(gold_answer: str) -> str:
+def _mock_inference_response(answer_target: str) -> str:
     """Generate mock inference response for testing."""
     return f"""Based on the memory entries provided, I can determine the answer.
 
@@ -964,7 +984,9 @@ Entry [1] is relevant and provides key information.
 Entry [2] is not directly applicable.
 Entry [3] supports the conclusion.
 
-Answer: {gold_answer}"""
+<ANSWER>
+{answer_target}
+</ANSWER>"""
 
 
 # ============================================================
@@ -1394,9 +1416,6 @@ def run_dc_bank_sft_policy_inference(
         ex = SFTExample.from_dict(record)
         
         original_input = ex.question_text
-        for choice_key, choice_val in sorted(ex.answer_choices.items()):
-            original_input += f"\n({choice_key}) {choice_val}"
-        
         dc_retrieved_texts = dc_memory_bank.retrieve_top_k(original_input, k=3)
         
         query_emb = dc_memory_bank.get_embedding(original_input)

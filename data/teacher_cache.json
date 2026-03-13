@@ -1,0 +1,14 @@
+{
+  "cloningscenarios_0000|mock": {
+    "example_id": "cloningscenarios_0000",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": true, \"reason\": \"Contains the experimental protocol directly relevant to the question.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"Describes a different organism and is not applicable here.\"},\n    {\"rank\": 3, \"relevant\": true, \"reason\": \"Provides the buffer concentration referenced in answer choice B.\"}\n  ],\n  \"entries_used\": [1, 3],\n  \"entries_ignored\": [2],\n  \"reasoning\": \"Based on the experimental protocol in entry [1], the cloning step requires a specific buffer concentration. Entry [3] confirms that the buffer concentration is 50mM Tris-HCl, which matches answer choice B.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "mock",
+    "model": "moonshot-v1-8k"
+  },
+  "cloningscenarios_0001|mock": {
+    "example_id": "cloningscenarios_0001",
+    "teacher_response": "{\n  \"entry_assessments\": [\n    {\"rank\": 1, \"relevant\": true, \"reason\": \"Contains the experimental protocol directly relevant to the question.\"},\n    {\"rank\": 2, \"relevant\": false, \"reason\": \"Describes a different organism and is not applicable here.\"},\n    {\"rank\": 3, \"relevant\": true, \"reason\": \"Provides the buffer concentration referenced in answer choice B.\"}\n  ],\n  \"entries_used\": [1, 3],\n  \"entries_ignored\": [2],\n  \"reasoning\": \"Based on the experimental protocol in entry [1], the cloning step requires a specific buffer concentration. Entry [3] confirms that the buffer concentration is 50mM Tris-HCl, which matches answer choice B.\",\n  \"final_answer\": \"B\"\n}",
+    "backend": "mock",
+    "model": "moonshot-v1-8k"
+  }
+}

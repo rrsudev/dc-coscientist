@@ -48,6 +48,11 @@ from labbench_litqa2_components import LitQA2EmbeddingMemory
 
 # Import DC utilities
 from dynamic_cheatsheet.utils.extractor import extract_answer, extract_cheatsheet
+from semantic_answer_utils import (
+    load_ideal_by_question,
+    extract_answer_text_for_similarity,
+    is_correct_semantic,
+)
 
 
 # ============================================================
@@ -167,10 +172,9 @@ def parse_labbench_input(input_text: str) -> Tuple[str, Dict[str, str]]:
     return question, choices
 
 
-def build_input_txt(question_text: str, answer_choices: Dict[str, str]) -> str:
-    """Build full input string for DC (question + choices)."""
-    choices_str = "\n".join(f"{k}: {v}" for k, v in sorted(answer_choices.items()))
-    return f"Question: {question_text}\n\nAnswer choices:\n{choices_str}"
+def build_input_txt(question_text: str) -> str:
+    """Build input string for DC. No answer choices—we use ideal + semantic comparison."""
+    return f"Question: {question_text}"
 
 
 # ============================================================
@@ -356,20 +360,18 @@ def generate_sft_dataset_dc_rs(config: TeacherConfigDC) -> Tuple[List[Dict[str, 
     generator_outputs_so_far: List[str] = []
     current_cheatsheet: str = ""
 
+    # Load ideal answers from HF for all tasks—we use ideal + semantic comparison, no answer choices
+    ideal_by_question: Optional[Dict[str, str]] = load_ideal_by_question(config.dataset_path)
+    if ideal_by_question:
+        print(f"Loaded {len(ideal_by_question)} ideal answers for semantic matching")
+
     for idx, (input_text, target) in enumerate(tqdm(zip(inputs, targets), total=len(inputs))):
         stats["total"] += 1
         example_id = f"{config.domain.lower()}_{idx:04d}"
         cache_key = get_cache_key(example_id, config)
 
-        question_text, answer_choices = parse_labbench_input(input_text)
-        input_txt = build_input_txt(question_text, answer_choices)
-
-        gold_answer = target.strip().upper()
-        if gold_answer.startswith("'") and gold_answer.endswith("'"):
-            gold_answer = gold_answer[1:-1]
-        if gold_answer.startswith("(") and gold_answer.endswith(")"):
-            gold_answer = gold_answer[1:-1]
-        gold_answer = gold_answer[0] if gold_answer else "A"
+        question_text, _ = parse_labbench_input(input_text)
+        input_txt = build_input_txt(question_text)
 
         # Retrieve from memory bank
         top_k_texts = memory_bank.retrieve_top_k(input_text, config.top_k)
@@ -472,7 +474,10 @@ def generate_sft_dataset_dc_rs(config: TeacherConfigDC) -> Tuple[List[Dict[str, 
         else:
             stats["parse_failures"].append({"example_id": example_id, "raw_output": reasoning[:500]})
 
-        is_correct = final_answer == gold_answer
+        ideal = ideal_by_question.get(question_text.strip()) if ideal_by_question else None
+        pred_text = extract_answer_text_for_similarity(reasoning)
+        is_correct = is_correct_semantic(pred_text, ideal) if ideal else False
+
         if is_correct:
             stats["correct"] += 1
 
@@ -488,8 +493,9 @@ def generate_sft_dataset_dc_rs(config: TeacherConfigDC) -> Tuple[List[Dict[str, 
             "example_id": example_id,
             "domain": config.domain,
             "question_text": question_text,
-            "answer_choices": answer_choices,
-            "gold_answer": gold_answer,
+            "answer_choices": {},
+            "gold_answer": "",
+            "ideal": ideal,
             "retrieved_entries": retrieved_entries,
             "teacher_output": teacher_output,
             "split": "train",
