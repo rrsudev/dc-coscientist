@@ -325,6 +325,10 @@ class SFTConfig:
     # Data filtering: if True, only train on examples where teacher was correct
     filter_correct_only: bool = False
 
+    # Eval sampling: if eval has > max_eval_per_subtask examples, subsample with eval_seed
+    max_eval_per_subtask: int = 100
+    eval_seed: int = 42
+
 
 # ============================================================
 # 3. Leakage Prevention
@@ -1064,6 +1068,10 @@ def train_sft(config: SFTConfig) -> Dict[str, Any]:
     with open(config.eval_data_path, "r") as f:
         eval_raw = json.load(f)
     eval_examples = [SFTExample.from_dict(r) for r in eval_raw]
+    if len(eval_examples) > config.max_eval_per_subtask:
+        rng = random.Random(config.eval_seed)
+        eval_examples = rng.sample(eval_examples, config.max_eval_per_subtask)
+        print(f"  Subsampled eval to {config.max_eval_per_subtask} (seed={config.eval_seed})")
     
     metrics_by_domain = evaluate_model(
         model, tokenizer, eval_examples, config, config.variant
@@ -1153,8 +1161,10 @@ def train_sft_modal(config: SFTConfig) -> Dict[str, Any]:
     with open(eval_path) as f:
         eval_data = f.read()
 
-    variant_slug = config.variant.value.lower().replace("-", "_").replace("sft_", "")
-    output_subdir = f"checkpoints_{variant_slug}"
+    # Use output_dir basename + model slug so each run gets its own checkpoint/results (e.g. sft_vmg_SeqQA_qwen2.5-7b)
+    base_name = Path(config.output_dir).name or f"checkpoints_{config.variant.value.lower().replace('-', '_').replace('sft_', '')}"
+    model_slug = config.model_name.split("/")[-1].lower().replace(" ", "-")
+    output_subdir = f"{base_name}_{model_slug}"
 
     config_dict = {
         "model_name": config.model_name,
@@ -1184,7 +1194,7 @@ def train_sft_modal(config: SFTConfig) -> Dict[str, Any]:
     )
 
     print("\nTraining complete. To download checkpoint:")
-    print(f"  modal volume get sft-training-output /output/{output_subdir} ./checkpoints/{variant_slug}")
+    print(f"  modal volume get sft-training-output /{output_subdir} ./checkpoints/{output_subdir}")
 
     return results
 

@@ -525,6 +525,198 @@ class BaselineModel:
 
 
 # =============================================================================
+# MCQ Baseline - Same as baseline but MCQ prompt + exact-match eval
+# =============================================================================
+
+def _build_mcq_prompt(example: dict) -> str:
+    """Build MCQ-format prompt (question + choices + memory entries)."""
+    question = (example.get("question_text") or example.get("question", "")).strip()
+    choices = example.get("answer_choices") or {}
+    entries = example.get("retrieved_entries", [])
+
+    parts = [
+        "You are a biology research assistant. Use the memory entries to answer the question.",
+        "",
+        f"Question: {question}",
+    ]
+    if choices:
+        parts.append("")
+        parts.append("Answer choices:")
+        for k, v in sorted(choices.items()):
+            parts.append(f"  {k}: {v}")
+    parts.append("")
+    parts.append("Memory entries:")
+    for e in sorted(entries, key=lambda x: x.get("rank", 0)):
+        parts.append(f"  [{e.get('rank', '?')}] {e.get('text', '')}")
+    parts.append("")
+    parts.append("Answer with the letter (A/B/C/D) or exact answer text. Wrap in <ANSWER>...</ANSWER>.")
+    return "\n".join(parts)
+
+
+@app.cls(
+    image=image,
+    gpu=BASELINE_GPU,
+    timeout=3600,
+    volumes={"/cache": model_cache},
+    secrets=[modal.Secret.from_dotenv()],
+)
+class MCQBaselineModel:
+    """Qwen2.5 base (7B or 32B) for MCQ-format baseline with exact-match eval."""
+
+    def __init__(self, model_name: str = BASELINE_MODEL):
+        self.model_name = model_name
+
+    @modal.enter()
+    def load_model(self):
+        import os
+        import torch
+        from transformers import AutoModelForCausalLM, AutoTokenizer
+
+        os.environ["HF_HOME"] = "/cache/huggingface"
+        os.environ["TRANSFORMERS_CACHE"] = "/cache/huggingface"
+        hf_token = os.environ.get("HF_TOKEN")
+
+        print(f"Loading MCQ baseline model: {self.model_name}")
+        self.tokenizer = AutoTokenizer.from_pretrained(
+            self.model_name,
+            cache_dir="/cache/huggingface",
+            token=hf_token,
+        )
+        if self.tokenizer.pad_token is None:
+            self.tokenizer.pad_token = self.tokenizer.eos_token
+        self.model = AutoModelForCausalLM.from_pretrained(
+            self.model_name,
+            cache_dir="/cache/huggingface",
+            torch_dtype=torch.bfloat16,
+            device_map="auto",
+            token=hf_token,
+        )
+        self.model.eval()
+        print("MCQ baseline model loaded!")
+
+    @modal.method()
+    def generate_batch(
+        self,
+        examples: list[dict],
+        max_new_tokens: int = 256,
+    ) -> list[str]:
+        """Generate answers for multiple examples (batch remote call for speed)."""
+        import torch
+
+        outputs = []
+        for ex in examples:
+            prompt = _build_mcq_prompt(ex)
+            inputs = self.tokenizer(
+                prompt,
+                return_tensors="pt",
+                truncation=True,
+                max_length=2048 - max_new_tokens,
+            ).to(self.model.device)
+            with torch.no_grad():
+                output_ids = self.model.generate(
+                    **inputs,
+                    max_new_tokens=max_new_tokens,
+                    do_sample=False,
+                    pad_token_id=self.tokenizer.pad_token_id,
+                )
+            full_text = self.tokenizer.decode(output_ids[0], skip_special_tokens=True)
+            outputs.append(full_text[len(prompt) :].strip())
+        return outputs
+
+
+def _extract_answer_mcq(output: str, choices: dict | None) -> str:
+    """Extract answer for exact-match scoring (inlined from mcq_version evaluator)."""
+    import re
+    output = (output or "").strip()
+    if not output:
+        return ""
+    m = re.search(r"<ANSWER>\s*(.*?)\s*</ANSWER>", output, re.DOTALL | re.IGNORECASE)
+    if m and m.group(1).strip():
+        ans = m.group(1).strip().split("\n")[0].strip()
+        if len(ans) == 1 and ans.upper() in "ABCDEFGH":
+            return ans.upper()
+        if choices:
+            for letter, text in (choices or {}).items():
+                if text.strip() == ans:
+                    return letter.upper()
+        return ans
+    for line in output.split("\n"):
+        line = line.strip()
+        if line.lower().startswith("answer:"):
+            ans = line[7:].strip()
+            if ans and len(ans) == 1 and ans.upper() in "ABCDEFGH":
+                return ans.upper()
+            return ans
+    last = output.split("\n")[-1].strip()
+    if len(last) == 1 and last.upper() in "ABCDEFGH":
+        return last.upper()
+    match = re.search(r"\b([A-H])\b", last)
+    return match.group(1).upper() if match else ""
+
+
+def _is_correct_mcq(pred: str, gold: str, ideal: str | None, _choices: dict) -> bool:
+    """Exact-match correctness (inlined)."""
+    pred, gold, ideal = (pred or "").strip(), (gold or "").strip(), (ideal or "").strip()
+    if not pred:
+        return False
+    if len(gold) == 1 and gold.upper() in "ABCDEFGH":
+        return pred.upper() == gold.upper()
+    if ideal:
+        pn = " ".join(pred.split()).lower()
+        in_ = " ".join(ideal.split()).lower()
+        return pn == in_ or in_ in pn or pn in in_
+    return pred.lower() == gold.lower()
+
+
+@app.function(
+    image=image,
+    gpu=BASELINE_GPU,
+    timeout=3600,
+    volumes={"/cache": model_cache},
+    secrets=[modal.Secret.from_dotenv()],
+)
+def run_mcq_baseline_one_file(
+    eval_data: list[dict],
+    model_name: str,
+    file_stem: str,
+    max_new_tokens: int = 256,
+    batch_size: int = 16,
+) -> dict:
+    """Process one eval file on Modal GPU; batch inference for speed."""
+    baseline = MCQBaselineModel(model_name=model_name)
+    all_outputs = []
+    for i in range(0, len(eval_data), batch_size):
+        batch = eval_data[i : i + batch_size]
+        outs = baseline.generate_batch.remote(batch, max_new_tokens=max_new_tokens)
+        all_outputs.extend(outs)
+    correct = 0
+    results = []
+    for ex, out in zip(eval_data, all_outputs):
+        choices = ex.get("answer_choices") or {}
+        gold = (ex.get("gold_answer") or "").strip()
+        ideal = ex.get("ideal")
+        pred = _extract_answer_mcq(out, choices)
+        is_ok = _is_correct_mcq(pred, gold, ideal, choices)
+        if is_ok:
+            correct += 1
+        results.append({
+            "example_id": ex.get("example_id"),
+            "model_output": out,
+            "gold_answer": gold,
+            "ideal": ideal,
+        })
+    total = len(eval_data)
+    acc = (correct / total * 100.0) if total else 0.0
+    return {
+        "file_stem": file_stem,
+        "accuracy": round(acc, 2),
+        "correct": correct,
+        "total": total,
+        "results": results,
+    }
+
+
+# =============================================================================
 # SFT Training - Runs on Modal GPU
 # =============================================================================
 
@@ -589,7 +781,7 @@ def run_sft_training(
     os.makedirs(output_dir, exist_ok=True)
     results_dir = "/output/results"
     os.makedirs(results_dir, exist_ok=True)
-    results_path = f"{results_dir}/sft_{output_subdir.replace('checkpoints_', '')}.json"
+    results_path = f"{results_dir}/{output_subdir}.json"
 
     config = SFTConfig(
         train_data_path=train_path,
@@ -883,3 +1075,75 @@ def run_baseline_modal(
             json.dump(results, f, indent=2)
         print(f"Wrote {out_file}\n")
     print("Baseline completed.")
+
+
+@app.local_entrypoint()
+def run_baseline_mcq_modal(
+    inputs: str = "data/sft_eval_LitQA2.json data/sft_eval_DbQA.json data/sft_eval_ProtocolQA.json data/sft_eval_SeqQA.json data/sft_eval_CloningScenarios.json",
+    output_dir: str = "results/baseline_mcq_7b",
+    model_name: str = "Qwen/Qwen2.5-7B",
+    max_per_subtask: int = 100,
+    seed: int = 42,
+    max_new_tokens: int = 256,
+    batch_size: int = 16,
+):
+    """
+    Run MCQ baseline on Modal (A100-80GB). Processes all subtasks in parallel for speed.
+    If subtask has > max_per_subtask examples, subsamples with seed for reproducibility.
+
+    Usage (from repo root):
+        modal run lab_models/modal_inference.py::run_baseline_mcq_modal
+
+    32B:
+        modal run lab_models/modal_inference.py::run_baseline_mcq_modal --model-name Qwen/Qwen2.5-32B --output-dir results/baseline_mcq_32b
+    """
+    import json
+    import random
+    from pathlib import Path
+
+    def sample_examples(exs, max_n, rng_seed):
+        rng = random.Random(rng_seed)
+        if len(exs) <= max_n:
+            return exs
+        return rng.sample(exs, max_n)
+
+    repo_root = Path(__file__).resolve().parent.parent
+    input_paths = [repo_root / p.strip() for p in inputs.split()]
+    output_path = (repo_root / output_dir).resolve()
+    output_path.mkdir(parents=True, exist_ok=True)
+
+    tasks = []
+    for in_path in input_paths:
+        if not in_path.exists():
+            print(f"SKIP (not found): {in_path}")
+            continue
+        with in_path.open("r") as f:
+            data = json.load(f)
+        if not isinstance(data, list):
+            print(f"SKIP (not a list): {in_path}")
+            continue
+        eval_data = sample_examples(data, max_per_subtask, seed)
+        tasks.append((eval_data, model_name, in_path.stem, max_new_tokens, batch_size))
+
+    if not tasks:
+        print("No valid input files.")
+        return
+
+    print(f"Running MCQ baseline on Modal: {len(tasks)} files in parallel...")
+    results = list(run_mcq_baseline_one_file.starmap(tasks))
+
+    model_tag = "32b" if "32" in model_name else "7b"
+    total_correct, total_examples = 0, 0
+
+    for r in results:
+        stem = r["file_stem"]
+        out_file = output_path / f"baseline_mcq_qwen{model_tag}_{stem}.json"
+        with out_file.open("w") as f:
+            json.dump({"metrics": {k: r[k] for k in ("accuracy", "correct", "total")}, "outputs": r["results"]}, f, indent=2)
+        print(f"  {stem}: {r['accuracy']:.1f}% ({r['correct']}/{r['total']})")
+        total_correct += r["correct"]
+        total_examples += r["total"]
+
+    overall = (total_correct / total_examples * 100) if total_examples else 0
+    print(f"\nOverall: {overall:.1f}% ({total_correct}/{total_examples})")
+    print(f"Outputs: {output_path}")
