@@ -1,1 +1,1212 @@
-[]
+[
+  {
+    "example_id": "dbqa_0002",
+    "domain": "DbQA",
+    "question_text": "Which of the following genes is associated with Currarino syndrome (Currarino triad) according to DisGeNet but not according to OMIM?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "phenotypic concept is clas- sified according to a DisGeNET type as disease (such as Crohn disease, schizophrenia, Alzheimer\u2019s disease, etc.), phenotype (such as depressive symptoms, blood pressure, body mass index, neutrophil count, etc.) or group (such as cardiovascular diseases, neoplasms, etc.). This classification is based on the UMLS semantic types and expert curation. Sixty-six percent of DisGeNET CUIs are classified as dis- eases, 4% are classified as groups, and 30% as phenotypes. This release of DisGeNET includes a larger number of phe- notypes because in this class are included traits, measure- ments and laboratory test results that are collected mainly by the GWAS catalog (21) and GWASdb (22). While 20% of the genes in the Curated DisGeNET sub- set (12% in the whole DisGeNET database) are annotated to a single disease or phenotype concept, the remaining genes are annotated to more than one disease or pheno- type, with exceptional cases of clinically relevant genes an- notated to over hundreds or thousands of concepts, such as TP53, TNF, PTEN and MTHFR (Figure 5A). A simi- lar behavior is observed for the variants, although the frac- tion of variants annotated to a single concept is higher than for genes (over 60%, Figure 5B). In this regard, we define the Disease Specificity Index (DSI) and the Disease Pleiotropy Index (DPI) to reflect the different behaviour of genes and variants with respect to the number of as- sociated diseases (see http://www.disgenet.org/dbinfo#DPI and http://www.disgenet.org/dbinfo#DSI for more details). Both metrics are aimed at indicating how specific is a gene or variant with respect to the associated diseases. A value of the DSI close to one means that the gene or variant is disease-specific, while a value close to zero indicates that the gene or variant is disease-promiscuous. The DPI con- siders if the diseases associated with the gene (or variant) are similar among them and belong to the same disease class (e.g. Cardiovascular Diseases) or belong to different disease classes. In this case, disease-promiscuous genes or variants generate values of DPI close to one. DisGeNET provides several attributes and metrics that allow the user to evaluate the relevance of the gene and variant associations, which is especially helpful in the case of diseases with a large number of associated genes or variants (for instance Schizophrenia has >1000 genes and variants in Curated sources, and over 1700 in the whole database). The DisGeNET association type provides a",
+        "cosine_similarity": 0.5025,
+        "entry_id": "mem_0133"
+      },
+      {
+        "rank": 2,
+        "text": "and last year of reference publica- tions are provided (Figure 7B). The DSI and DPI can be used to select variants according to their specificity for the disease (Figure 7B). Figure 7C shows the diseases associ- ated with variant rs7903146, an intronic variant in the gene TCF7L2. The association with T2D has a high DisGeNET score (0.9) and is supported by 138 publications dating from 2006. Notably, the T allele of rs7903146 variants confers the strongest risk of T2D known to date in Caucasians (P < 10~*47) (29), and is a common variant with AF of 0.26 in gnomAD. Moreover, the literature on VDAs captured in DisGeNET can provide insights on putative mechanisms by which the variant confer risk to the disease (by modifica- tion of the effect of incretins on insulin secretion (30\u201432)). In summary, DisGeNET, as a publicly available knowledge management tool and comprehensive database enables effi- cient analysis and interpretation of GWAs. CONCLUSION The DisGeNET platform is designed to allow easy explo- ration and analysis of the genetic underpinnings of the full spectrum of human diseases: Mendelian, rare and complex, as well as symptoms, signs and other phenotypic manifesta- tions of diseases. The platform contains data from the most popular repositories in the field that have been enriched and expanded with information extracted from the scientific lit- erature using state-of-the-art text mining tools and mostly not reported in any other repository. The data in DisGeNET is harmonized and standard- ized by controlled vocabularies and ontologies following the FAIR principles, which enables an easy link with other biomedical resources. This interoperability is particularly facilitated by providing an RDF version of the DisGeNET database. In addition, the information is enriched with a se- ries of in-house developed metrics and external attributes facilitating its interpretation and analysis, both manual and automatic. For a better assessment of the genotype- Nucleic Acids Research, 2020, Vol. 48, Database issue A | 143 variants [>> 61 variants Disease Name type N. Variants, Diabetes Mellitus, Non-Insulin-Dependent disease 47 Finding of body mass index phenotype 16 Body mass index phenotype 16 Diabetes Mellitus group 10 Diabetes group 9 Obesity disease 9 Coronary heart disease disease 8 Fasting blood glucose measurement phenotype 7 Triglycerides measurement phenotype 5 Waist-Hip Ratio phenotype 5 High density lipoprotein measurement phenotype 5 Waist Circumference phenotype 4 Overweight phenotype 4 Smoking Behaviors phenotype 4 Calcification of coronary artery phenotype 4 Diabetes Mellitus, Insulin-Dependent",
+        "cosine_similarity": 0.4859,
+        "entry_id": "mem_0142"
+      },
+      {
+        "rank": 3,
+        "text": "(8) encodes DisGeNET data using the Resource De- scription Framework (RDF) (http://www.w3.org/RDF/), which is a core part of Semantic Web standards. The main components of the DisGeNET-RDF dataset are the GDA and VDA datasets, metadata description of the RDF dataset (VoID description), and linkouts to other Linked D850 Nucleic Acids Research, 2020, Vol. 48, Database issue 5 source By curated wn co) dD) 15- Ne) oO io} g oD B10 oO [eo source 60 - By curated Cc & FS > S 40 oO o oO is} p= oO 2 oO a 20- 0O- a a es L 0 5 10 15 20 25 genes ' ' t ' 1 7 ' 1 0 5 10 15 20 25 30 35 variants 30 | 35 40 45 50 | Number of associated diseases TNF 343 TP53 1773 SOD2 290 TNF 1640 IL6 271 IL6 1330 PTGS2 243 VEGFA 1174 POMC 238 IL1B = 1035 IL1B 236 BCL2 987 TP53 217 IL10 961 MTHFR 195 PTEN 915 NOS2 178 IFNG 901 PTEN 177 EGFR 892 ' 40 45 50 ff [00 | Jf [2000] rs113488022 267 rs1800562 175 rs1260326 50 rs3184504 43 rS28934576 39 rs6265 171 rs121913279 38 rs397507444 169 rs1803274 37 rs759834365 157 rs104886003 36 rs4680 155 rs1799945 152 rs4986790 146 rs1799983 138 rs25487 119 \\ Le rs104893684 35 rs115129687 35 rs115624085 35 rs116097205 35 Figure 5. Distribution of number of associated diseases per gene (panel A) and variant (panel B) in the DisGeNET Curated subset and in the whole database (ALL). Note that genes or variants associated to a single UMLS concept have a DSI equal to one, and a DPI close to zero, while genes or variants associated to several UMLS concepts have higher DPI, and lower DSI. Datasets. The RDF representation of DisGeNET (v6.0.0) contains 62,359,775 triples serialized in Turtle syntax that annotate the 628,685 GDAs and 210,498 VDAs contained in DisGeNET 6.0. Entities and properties are semantically defined using standard ontologies such as the National Cancer Institute thesaurus (NCIt), and resources identified by using de-referenceable IRIs. GDAs are integrated using the DisGeNET Association Type Ontology and they are semantically harmonized using SIO classes (25). By relying on the web-based data representation and integration framework known as Linked Open Data, that constitutes the backbone of the Semantic Web, DisGeNET-RDF enables sharing and integration of the DisGeNET data with external resources such as databases on gene expression, drugs",
+        "cosine_similarity": 0.4755,
+        "entry_id": "mem_0136"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain specific information about Currarino syndrome or the gene associations related to it according to DisGeNet or OMIM.",
+      "final_answer": "D",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "Does not contain specific information about Currarino syndrome or gene associations."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "Focuses on diabetes and does not mention Currarino syndrome."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "Describes RDF representation of DisGeNET but does not contain specific gene-disease associations."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "None of the provided memory entries contain specific information about Currarino syndrome.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        },
+        {
+          "claim": "None of the provided memory entries contain specific information about gene associations related to Currarino syndrome according to DisGeNet or OMIM.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The provided passages do not contain specific information about Currarino syndrome or its gene associations, making the reasoning ungrounded.",
+      "revision_attempted": false
+    },
+    "split": "eval"
+  },
+  {
+    "example_id": "dbqa_0014",
+    "domain": "DbQA",
+    "question_text": "Which of the following genes is associated with Meesmann corneal dystrophy according to DisGeNet but not according to OMIM?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "of genes, variants and publications annotated to those dis- eases. An illustrative example of this expansion is presented here with Duchenne muscular dystrophy, a neuromuscular D852. Nucleic Acids Research, 2020, Vol. 48, Database issue disease characterized by rapidly progressive muscle weak- ness and wasting. This severe, inherited X-linked recessive disease has no current treatment beyond symptoms man- agement. Muscle damage is caused by absence of the sar- colemmal protein dystrophin as a result of DMD gene mu- tations. Two genes are annotated to the disease in Or- phanet (DMD, LTB4, _https://www.orpha.net/consor/ cgi-bin/Disease_Genes_Simple.php?Ing=EN&LnkId= 13913&Typ=Pat&diseaseType=Gen&from=rightMenu) and one in OMIM (DMD, _https://www.omim. org/entry/310200?search=duchenne%20muscular% 20dystrophy&highlight=duchenne\u201d%20dystrophy% 20muscular). Contrastingly, DisGeNET provides 189 genes, 6 of them from CURATED resources (in blue in Figure 6A), as well as 353 variants (most of them from ClinVar, an expert curated resource on clinical genomics). The top 15 genes ranked by DisGeNET score are shown in Figure 6A. The DMD gene has the highest score, while the other genes have lower score mainly because they are reported in a lower number of databases and/or in fewer publications (column Npmyps in the table shown in Figure 6A). DisGeNET annotates 350 DMD variants to Duchenne muscular dystrophy, being most of them stop gained variants (Figure 6B) located throughout the protein coding sequence. An interesting example among the list of genes associated with Duchenne muscular dystrophy is the gene UTRN encoding the utrophin protein whose increased levels have previously been shown to compensate in part for the loss of dystrophin (26) and proposed to play a role as disease modifier. The role of utrophin in the disease has been studied since 1991 (44 publications listed in DisGeNET) and the effect of its expression is currently being investigated by genome editing technologies (27). DisGeNET also indicates that the DMD gene is associated to a large number of diseases and phenotypes (almost 300 UMLS CUIs), as reflected by its low DSI. It is associated with different types of muscular dystrophies (Duchenne and Becker Muscular Dystrophy), cardiovascular diseases (Dilated and Familial Cardiomyopathy), and mental diseases (Impaired Cognition and Intellectual Disability), among others (Figure 6C). By performing federated queries to jointly interrogate DisGeNET-RDF and WikiPathways (28), it is possible to identify the pathways associated with the disease (Figure 6D). Of note, pathways related to cardiomyopathy (Viral acute myocarditis, Arrhythmogenic Right Ventricular Cardiomyopathy, and Striated Muscle Contraction), spinal cord injury, and several signalling pathways, all processes related to",
+        "cosine_similarity": 0.5656,
+        "entry_id": "mem_0140"
+      },
+      {
+        "rank": 2,
+        "text": "Mech las Focal Adhesion-PI3K-Akt-mTOR-signaling pathway 12 Matrix Metalloproteinases 11 Cardiova Regulation of toll-like receptor signaling pathway 11 ical Conditions, Signs Striated Muscle Contraction Pathway 11 Corticotropin-releasing hormone signaling pathway 10 Ectoderm Differentiation 10 Skin and Go) nective Tissue Integrin-mediated Cell Adhesion 10 Diseases TGF-beta Receptor Signaling 10 Toll-like Receptor Signaling Pathway 10 Figure 6. DisGeNET provides comprehensive information on genes and variants for rare diseases. (A) Highest scoring genes associated to Duchenne Muscular Dystrophy in DisGeNET. In blue background, the genes annotated by CURATED resources. (B) DisGeNET annotates 350 DMD variants to Duchenne muscular dystrophy, being most of them stop-gained variants. (C) The DMD gene is associated to a large number of diseases and phenotypes belonging to different disease classes. (D) Pathways associated with Duchenne Muscular Dystrophy obtained by a federated query interrogating DisGeNET and WikiPathways. popular programming languages such as R and Python. In summary, with its newly implemented capabilities, the Dis- GeNET Cytoscape App provides the biomedical commu- nity a tool that enables a systems-level analysis of human diseases in an easy and automatic way. The disgenet2r package. The disgenet2r package has been updated for the new database framework. The package al- lows to easily interact with both the REST API and the SPARQL API and provides a series of plots for the vi- sualization of DisGeNET data which include networks, heatmaps and Venn diagrams. Additionally, a suite of func- tions has been incorporated to interrogate DisGeNET- RDF and perform federated queries such as the retrieval of all the pathways for a particular disease, or the search of the disease-associated proteins that are also drug targets. Data downloads. The DisGeNET database is made avail- able under the Attribution-NonCommercial-ShareAlike 4.0 International License. The complete database and dif- ferent subsets of data are available for download as tab- ulated files (http://www.disgenet.org/downloads) as well as the results of specific searches carried out through the web interface. Application examples of DisGeNET Expanding information for rare diseases. DisGeNET in- tegrates information from databases with a special focus on rare diseases (such as Orphanet) with data coming from other resources, significantly expanding the number of genes, variants and publications annotated to those dis- eases. An illustrative example of this expansion is presented here with Duchenne muscular dystrophy, a neuromuscular D852. Nucleic Acids Research, 2020, Vol. 48, Database issue disease characterized by rapidly progressive muscle weak- ness and wasting. This severe, inherited X-linked recessive disease",
+        "cosine_similarity": 0.5314,
+        "entry_id": "mem_0139"
+      },
+      {
+        "rank": 3,
+        "text": "blindness hypertelorism Is interpreted as: blindness OR hypertelorism Using '+' to require terms: +blindness +hypertelorism Is interpreted as: blindness AND hypertelorism Using '-' to negate terms: +blindness -hypertelorism Is interpreted as: blindness NOT hypertelorism Using quotes for a phrase search: \"short stature\" A wide number of external identifiers are indexed in OMIM, this section described some of those. References in OMIM are matched against PubMed and the PubMed IDs can be searched for: ref_pubmed_id:3294410 You can search for the Approved Gene Symbol: approved_gene_symbol:DMD Or you can search for the NCBI Gene ID: gene_id:1756 Wormbase IDs are also searchable: wormbase_id:WBGeneQ0140105 The list of external IDs is extensive and is located at the end of the OMIM Search Fields list, in the External Data section. Restricting searches to specific prefixes is done as follows: duchenne AND prefix: duchenne AND prefix:+ duchenne AND prefix:# duchenne AND prefix:% & duchenne AND prefix:none OMIM Search Fields Note that the external data (located at the bottom of the table) is not included in an unfielded search, so if you wanted to search for an HGNC Approved Gene Symbol, you would need to search on the 'approved_gene_symbol' field specifically: approved_gene_symbol:MZT1 Field Name Field Description Meta Fields Comments text text meta field default search field number mim number text key field prefix prefix text title title meta field Field Name ti_preferred ti_alternative ti_included gene_symbol gene_symbol_exists status moved_to tx tx_text tx_text_exists tx_animal_model tx_animal_model_exists tx_biochemical_features tx_biochemical_features_exists tx_clinical_features tx_clinical_features_exists tx_clinical_management tx_clinical_management_exists tx_cloning tx_cloning_exists tx_cytogenetics tx_cytogenetics_exists tx_description tx_description_exists tx_diagnosis tx_diagnosis_exists tx_evolution tx_evolution_exists tx_gene_family tx_gene_family_exists tx_gene_function tx_gene_function_exists tx_gene_structure tx_gene_structure_exists tx_gene_therapy tx_gene_therapy_exists tx_genetic_variability tx_genetic_variability_exists tx_genotype tx_genotype_exists tx_genotype_phenotype_correlations tx_genotype_phenotype_correlations_exists tx_heterogeneity tx_heterogeneity_exists tx_history tx_history_exists tx_inheritance tx_inheritance_exists tx_mapping tx_mapping_exists tx_molecular_genetics tx_molecular_genetics_exists tx_nomenclature tx_nomenclatures_exists tx_other_features tx_other_features_exists tx_pathogenesis tx_pathogenesis_exists tx_phenotype tx_phenotype_exists tx_population_genetics tx_population_genetics_exists av av_exists av_number av_name av_alternative_names av_mutations av_text av_db_snp av_clinvar_accession av_gnomad_snp cs cs_exists cs_* cs_date_created cs_date_updated see_also Field Description preferred title alternative title included title gene symbol flags the presence of a gene symbol status mim number moved to tx meta field text section flags the presence of text section animal model flags the presence of animal model biochemical features flags the presence of biochemical features clinical features flags the presence of clinical features clinical management flags the presence of clinical management cloning flags the presence of cloning cytogenetics flags the presence of cytogenetics description flags the presence of description diagnosis flags the presence of diagnosis evolution flags the presence of evolution gene family flags the presence",
+        "cosine_similarity": 0.4474,
+        "entry_id": "mem_0108"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [
+        3
+      ],
+      "entries_ignored": [
+        1,
+        2
+      ],
+      "reasoning": "The question requires identifying a gene associated with Meesmann corneal dystrophy according to DisGeNet but not OMIM. Entry 3 provides guidance on searching OMIM for gene symbols, but there's no direct information about Meesmann corneal dystrophy in the provided entries. Without specific gene information from DisGeNet, we cannot definitively choose an answer based on the given entries.",
+      "final_answer": "B",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "Does not contain information about Meesmann corneal dystrophy or gene associations."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "Does not contain information about Meesmann corneal dystrophy or gene associations."
+        },
+        {
+          "entry_rank": 3,
+          "used": true,
+          "reason": "Includes information on how to search for gene symbols and external identifiers in OMIM."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "The question requires identifying a gene associated with Meesmann corneal dystrophy according to DisGeNet but not OMIM.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        },
+        {
+          "claim": "Entry 3 provides guidance on searching OMIM for gene symbols.",
+          "supporting_span": "The list of external IDs is extensive and is located at the end of the OMIM Search Fields list, in the External Data section.",
+          "source_entry_rank": 3,
+          "grounded": true
+        },
+        {
+          "claim": "There's no direct information about Meesmann corneal dystrophy in the provided entries.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        },
+        {
+          "claim": "Without specific gene information from DisGeNet, we cannot definitively choose an answer based on the given entries.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The reasoning is not sufficiently grounded in the provided passages as none of the entries contain specific information about Meesmann corneal dystrophy or the relevant gene associations.",
+      "revision_attempted": false
+    },
+    "split": "eval"
+  },
+  {
+    "example_id": "dbqa_0020",
+    "domain": "DbQA",
+    "question_text": "Which of the following genes is associated with achromatopsia according to DisGeNet but not according to OMIM?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "(8) encodes DisGeNET data using the Resource De- scription Framework (RDF) (http://www.w3.org/RDF/), which is a core part of Semantic Web standards. The main components of the DisGeNET-RDF dataset are the GDA and VDA datasets, metadata description of the RDF dataset (VoID description), and linkouts to other Linked D850 Nucleic Acids Research, 2020, Vol. 48, Database issue 5 source By curated wn co) dD) 15- Ne) oO io} g oD B10 oO [eo source 60 - By curated Cc & FS > S 40 oO o oO is} p= oO 2 oO a 20- 0O- a a es L 0 5 10 15 20 25 genes ' ' t ' 1 7 ' 1 0 5 10 15 20 25 30 35 variants 30 | 35 40 45 50 | Number of associated diseases TNF 343 TP53 1773 SOD2 290 TNF 1640 IL6 271 IL6 1330 PTGS2 243 VEGFA 1174 POMC 238 IL1B = 1035 IL1B 236 BCL2 987 TP53 217 IL10 961 MTHFR 195 PTEN 915 NOS2 178 IFNG 901 PTEN 177 EGFR 892 ' 40 45 50 ff [00 | Jf [2000] rs113488022 267 rs1800562 175 rs1260326 50 rs3184504 43 rS28934576 39 rs6265 171 rs121913279 38 rs397507444 169 rs1803274 37 rs759834365 157 rs104886003 36 rs4680 155 rs1799945 152 rs4986790 146 rs1799983 138 rs25487 119 \\ Le rs104893684 35 rs115129687 35 rs115624085 35 rs116097205 35 Figure 5. Distribution of number of associated diseases per gene (panel A) and variant (panel B) in the DisGeNET Curated subset and in the whole database (ALL). Note that genes or variants associated to a single UMLS concept have a DSI equal to one, and a DPI close to zero, while genes or variants associated to several UMLS concepts have higher DPI, and lower DSI. Datasets. The RDF representation of DisGeNET (v6.0.0) contains 62,359,775 triples serialized in Turtle syntax that annotate the 628,685 GDAs and 210,498 VDAs contained in DisGeNET 6.0. Entities and properties are semantically defined using standard ontologies such as the National Cancer Institute thesaurus (NCIt), and resources identified by using de-referenceable IRIs. GDAs are integrated using the DisGeNET Association Type Ontology and they are semantically harmonized using SIO classes (25). By relying on the web-based data representation and integration framework known as Linked Open Data, that constitutes the backbone of the Semantic Web, DisGeNET-RDF enables sharing and integration of the DisGeNET data with external resources such as databases on gene expression, drugs",
+        "cosine_similarity": 0.4931,
+        "entry_id": "mem_0136"
+      },
+      {
+        "rank": 2,
+        "text": "a DECIPHER syndrome link DECIPHER gene MedlinePlus Genetics type MedlinePlus Genetics title MedlinePlus Genetics ID flags the presence of a MedlinePlus Genetics ID OMIA ID OMIA Group flags the presence of an OMIA ID SNOMEDCT ID flags the presence of a SNOMEDCT ID ICD10CM ID flags the presence of an ICD10CM ID ICD9CM ID Meta Fields Comments ref, text ref, text ref, text ref, text ref, text ref, text text text text text boolean boolean 1-22, X, Y, M, U 1-22, 23, 24, 25,0 A - Autosomal, S - XY, M - Mitochondria, U - Unset text boolean text boolean 1, 2, 3,4 boolean date date boolean boolean boolean boolean boolean boolean boolean boolean boolean (currently excluded) (currently excluded) boolean boolean boolean boolean boolean boolean boolean boolean boolean (currently excluded) (currently excluded) boolean boolean gene|condition boolean boolean boolean boolean 2.4 Field Name icd9cm_id_exists umls_id umls_id_exists disease_ontology_id disease_ontology_id_exists genetic_alliance_id genetic_alliance_id_exists gtr kegg_pathways gwas_catalog clin_gen_dosage clin_gen_validity monarch newborn_screening_name newborn_screening_url newborn_screening_exists clinpgx_id clinpgx_id_exists mondo_id mondo_id_exists alliance_genome Clinical Synopsis Search Fields Field Name text number prefix cs title ti_preferred cs_inheritance cs_inheritance_exists cs_growth cs_growth_exists cs_growth_height cs_growth_height_exists cs_growth_weight cs_growth_weight_exists cs_growth_other cs_growth_other_exists cs_head_and_neck cs_head_and_neck_exists cs_head_and_neck_head cs_head_and_neck_head_exists cs_head_and_neck_face cs_head_and_neck_face_exists cs_head_and_neck_ears cs_head_and_neck_ears_exists cs_head_and_neck_eyes cs_head_and_neck_eyes_exists cs_head_and_neck_nose cs_head_and_neck_nose_exists cs_head_and_neck_mouth cs_head_and_neck_mouth_exists cs_head_and_neck_teeth cs_head_and_neck_teeth_exists cs_head_and_neck_neck cs_head_and_neck_neck_exists cs_cardiovascular cs_cardiovascular_exists cs_cardiovascular_heart cs_cardiovascular_heart_exists cs_cardiovascular_vascular Field Description flags the presence of an ICD9CM ID UMLS ID flags the presence of an UMLS ID Disease Ontology ID flags the presence of a Disease Ontology ID Genetic Alliance ID flags the presence of a Genetic Alliance ID GTR KEGG Pathways GWAS Catalog ClinGen Dosage ClinGen Validity Monarch Newborn screening name Newborn screening url flags the presence of newborn screening ClinPGx ID flags the presence of a ClinPGx ID MONDO ID flags the presence of a MONDO ID Alliance Genome Field Description text meta field mim number prefix clinical synopsis meta field title meta field preferred title inheritance flags the presence of inheritance growth meta field flags the presence of growth (and subheadings) growth/height flags the presence of growth/height growth/weight flags the presence of growth/weight growth/other flags the presence of growth/other head and neck meta field flags the presence of head and neck (and subheadings) head and neck/head flags the presence of head and neck/head head and neck/face flags the presence of head and neck/face head and neck/ears flags the presence of head and neck/ears head and neck/eyes flags the presence of head and neck/eyes head and neck/nose flags the",
+        "cosine_similarity": 0.4786,
+        "entry_id": "mem_0111"
+      },
+      {
+        "rank": 3,
+        "text": "CDS with oO HAVANA, transcript (where ENST identical to OTTT) CHenc ip CIHenc symbol FHeNc automatic gene name CIHeNnc curated gene name CIHGNe automatic transcript name LIHGNc curated transcript name Crip Ci merops ID Cimct Gene DB | intr MIM Morbid Accession MIM Morbid Descriptio (refSeq Predicted DNA ID (RefSeq Protein ID = STEP 14: Select \u2018EntrezGene ID\u2019 and \u2018Mim Morbid Accession\u2019 and \u2018MIM Morbid Description\u2019. These are diseases from NCBI's OMIM project. [Human Protein Atlas Antibody ID C| bDatabase of Aberrant 3' Splice Sites (DBASS3) IDs C)pBass3 Gene Name LC patabase of Aberrant 5' Splice Sites (DBASS5) IDs C]peasss Gene Name \u20ac)- Login / Register | BLAST/BLAT | BioMart [eure Pax [aren [ere | File v|(tsv_(\u00a5) OF unique resutts only [ee Home [> new [a cour Dataset 105 / 49506 Genes Homo sapiens genes (GRCh37) rt all results to Chromosome: x ; Band Start: q28 Meh rows as {HTML \u00a5 | C] Unique results only Band End : q28 = , = = 7 a with CCDS ID(s); Only Ensembl Gene ID\\. \u201c\u201cmnbl Transcript ID | Associated Gene Name | EntrezGene ID | MIM Morbid Accession | MIM Morbid Description canny ENSG0000016604% 900370357 PASD1 139135 ENSG00000010404 Nazo441 | IDS 3423 Ensembl Gene ID ENSG00000010404 Ness__[1DS 3423 309900 MUCOPOLYSACCHARIDOSIS TYPE Il Ensembl Transcript ID ENSG00000124334 ILOR 3581 Associated Gene Name VAMPT 6845 EntrezGene ID MIM Morbid Accession p ENecoonoe eee | x3 12st MIM Morbid Description ENSG00000185973 a 55217 ENSG00000185978 83740 ENSG00000185978 474381 Dataset ENSG00000185990 | ENSTO0000369445 263 [None Selected] STEP 15: Click \u2018RESULTS\u2019 at the top \u2018COMME esister | BLAST/BLAT | BioMart [> new [a Court [om Rests ) preview the output. Dataset 105 / 49506 Genes Sis EULER LS . ults onty Homa sapiens genes (GRCh37) | notiricati Chromosome: X . Band Start : q28 View Bws as{HTML \u00a5) [] Unique results only ACES: Only Ensembl Gene ID Ensembl Transcript ID As. yciated Gene Name EntrezGene ID | MIM Morbid Accession MIM Morbid Desc a Attributes ENSG00000166049 | ENSTOOOO0370357 [A tt 139135 : nl Gene ID ENSGoo000010404 | ENSTOOOON370441 |/ | 3423 nsemb! Gene ID ENSGo00000010404 [ ENSTO0000340855 \\ 3423 309900 MUCOPOLYS# DOSIS TYPE Il coserntt rare ENSG00000124334 | ENSTO0000244174 \\ 3581 / | Ehrercene D cule ENSG00000124333 \\ B45 ] | earelietarratel Saaseetarp ENSG00000168939 \\ 10251 / MIM Morbid Description ENSG00000185973 \\ 55217 / ENSG00000185978 \\ 93740 / ENSGO0000185978 \\ 474381 ] Dataset ENSG00000185990 \\ 8263 /",
+        "cosine_similarity": 0.4632,
+        "entry_id": "mem_0173"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "\": \"C\"\n}",
+      "final_answer": "",
+      "is_correct": false
+    },
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [],
+      "verifier_notes": "Failed to parse verifier JSON.",
+      "revision_attempted": false
+    },
+    "split": "eval"
+  },
+  {
+    "example_id": "dbqa_0021",
+    "domain": "DbQA",
+    "question_text": "Which of the following genes is associated with achromatopsia according to DisGeNet but not according to OMIM?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "(8) encodes DisGeNET data using the Resource De- scription Framework (RDF) (http://www.w3.org/RDF/), which is a core part of Semantic Web standards. The main components of the DisGeNET-RDF dataset are the GDA and VDA datasets, metadata description of the RDF dataset (VoID description), and linkouts to other Linked D850 Nucleic Acids Research, 2020, Vol. 48, Database issue 5 source By curated wn co) dD) 15- Ne) oO io} g oD B10 oO [eo source 60 - By curated Cc & FS > S 40 oO o oO is} p= oO 2 oO a 20- 0O- a a es L 0 5 10 15 20 25 genes ' ' t ' 1 7 ' 1 0 5 10 15 20 25 30 35 variants 30 | 35 40 45 50 | Number of associated diseases TNF 343 TP53 1773 SOD2 290 TNF 1640 IL6 271 IL6 1330 PTGS2 243 VEGFA 1174 POMC 238 IL1B = 1035 IL1B 236 BCL2 987 TP53 217 IL10 961 MTHFR 195 PTEN 915 NOS2 178 IFNG 901 PTEN 177 EGFR 892 ' 40 45 50 ff [00 | Jf [2000] rs113488022 267 rs1800562 175 rs1260326 50 rs3184504 43 rS28934576 39 rs6265 171 rs121913279 38 rs397507444 169 rs1803274 37 rs759834365 157 rs104886003 36 rs4680 155 rs1799945 152 rs4986790 146 rs1799983 138 rs25487 119 \\ Le rs104893684 35 rs115129687 35 rs115624085 35 rs116097205 35 Figure 5. Distribution of number of associated diseases per gene (panel A) and variant (panel B) in the DisGeNET Curated subset and in the whole database (ALL). Note that genes or variants associated to a single UMLS concept have a DSI equal to one, and a DPI close to zero, while genes or variants associated to several UMLS concepts have higher DPI, and lower DSI. Datasets. The RDF representation of DisGeNET (v6.0.0) contains 62,359,775 triples serialized in Turtle syntax that annotate the 628,685 GDAs and 210,498 VDAs contained in DisGeNET 6.0. Entities and properties are semantically defined using standard ontologies such as the National Cancer Institute thesaurus (NCIt), and resources identified by using de-referenceable IRIs. GDAs are integrated using the DisGeNET Association Type Ontology and they are semantically harmonized using SIO classes (25). By relying on the web-based data representation and integration framework known as Linked Open Data, that constitutes the backbone of the Semantic Web, DisGeNET-RDF enables sharing and integration of the DisGeNET data with external resources such as databases on gene expression, drugs",
+        "cosine_similarity": 0.4931,
+        "entry_id": "mem_0136"
+      },
+      {
+        "rank": 2,
+        "text": "a DECIPHER syndrome link DECIPHER gene MedlinePlus Genetics type MedlinePlus Genetics title MedlinePlus Genetics ID flags the presence of a MedlinePlus Genetics ID OMIA ID OMIA Group flags the presence of an OMIA ID SNOMEDCT ID flags the presence of a SNOMEDCT ID ICD10CM ID flags the presence of an ICD10CM ID ICD9CM ID Meta Fields Comments ref, text ref, text ref, text ref, text ref, text ref, text text text text text boolean boolean 1-22, X, Y, M, U 1-22, 23, 24, 25,0 A - Autosomal, S - XY, M - Mitochondria, U - Unset text boolean text boolean 1, 2, 3,4 boolean date date boolean boolean boolean boolean boolean boolean boolean boolean boolean (currently excluded) (currently excluded) boolean boolean boolean boolean boolean boolean boolean boolean boolean (currently excluded) (currently excluded) boolean boolean gene|condition boolean boolean boolean boolean 2.4 Field Name icd9cm_id_exists umls_id umls_id_exists disease_ontology_id disease_ontology_id_exists genetic_alliance_id genetic_alliance_id_exists gtr kegg_pathways gwas_catalog clin_gen_dosage clin_gen_validity monarch newborn_screening_name newborn_screening_url newborn_screening_exists clinpgx_id clinpgx_id_exists mondo_id mondo_id_exists alliance_genome Clinical Synopsis Search Fields Field Name text number prefix cs title ti_preferred cs_inheritance cs_inheritance_exists cs_growth cs_growth_exists cs_growth_height cs_growth_height_exists cs_growth_weight cs_growth_weight_exists cs_growth_other cs_growth_other_exists cs_head_and_neck cs_head_and_neck_exists cs_head_and_neck_head cs_head_and_neck_head_exists cs_head_and_neck_face cs_head_and_neck_face_exists cs_head_and_neck_ears cs_head_and_neck_ears_exists cs_head_and_neck_eyes cs_head_and_neck_eyes_exists cs_head_and_neck_nose cs_head_and_neck_nose_exists cs_head_and_neck_mouth cs_head_and_neck_mouth_exists cs_head_and_neck_teeth cs_head_and_neck_teeth_exists cs_head_and_neck_neck cs_head_and_neck_neck_exists cs_cardiovascular cs_cardiovascular_exists cs_cardiovascular_heart cs_cardiovascular_heart_exists cs_cardiovascular_vascular Field Description flags the presence of an ICD9CM ID UMLS ID flags the presence of an UMLS ID Disease Ontology ID flags the presence of a Disease Ontology ID Genetic Alliance ID flags the presence of a Genetic Alliance ID GTR KEGG Pathways GWAS Catalog ClinGen Dosage ClinGen Validity Monarch Newborn screening name Newborn screening url flags the presence of newborn screening ClinPGx ID flags the presence of a ClinPGx ID MONDO ID flags the presence of a MONDO ID Alliance Genome Field Description text meta field mim number prefix clinical synopsis meta field title meta field preferred title inheritance flags the presence of inheritance growth meta field flags the presence of growth (and subheadings) growth/height flags the presence of growth/height growth/weight flags the presence of growth/weight growth/other flags the presence of growth/other head and neck meta field flags the presence of head and neck (and subheadings) head and neck/head flags the presence of head and neck/head head and neck/face flags the presence of head and neck/face head and neck/ears flags the presence of head and neck/ears head and neck/eyes flags the presence of head and neck/eyes head and neck/nose flags the",
+        "cosine_similarity": 0.4786,
+        "entry_id": "mem_0111"
+      },
+      {
+        "rank": 3,
+        "text": "CDS with oO HAVANA, transcript (where ENST identical to OTTT) CHenc ip CIHenc symbol FHeNc automatic gene name CIHeNnc curated gene name CIHGNe automatic transcript name LIHGNc curated transcript name Crip Ci merops ID Cimct Gene DB | intr MIM Morbid Accession MIM Morbid Descriptio (refSeq Predicted DNA ID (RefSeq Protein ID = STEP 14: Select \u2018EntrezGene ID\u2019 and \u2018Mim Morbid Accession\u2019 and \u2018MIM Morbid Description\u2019. These are diseases from NCBI's OMIM project. [Human Protein Atlas Antibody ID C| bDatabase of Aberrant 3' Splice Sites (DBASS3) IDs C)pBass3 Gene Name LC patabase of Aberrant 5' Splice Sites (DBASS5) IDs C]peasss Gene Name \u20ac)- Login / Register | BLAST/BLAT | BioMart [eure Pax [aren [ere | File v|(tsv_(\u00a5) OF unique resutts only [ee Home [> new [a cour Dataset 105 / 49506 Genes Homo sapiens genes (GRCh37) rt all results to Chromosome: x ; Band Start: q28 Meh rows as {HTML \u00a5 | C] Unique results only Band End : q28 = , = = 7 a with CCDS ID(s); Only Ensembl Gene ID\\. \u201c\u201cmnbl Transcript ID | Associated Gene Name | EntrezGene ID | MIM Morbid Accession | MIM Morbid Description canny ENSG0000016604% 900370357 PASD1 139135 ENSG00000010404 Nazo441 | IDS 3423 Ensembl Gene ID ENSG00000010404 Ness__[1DS 3423 309900 MUCOPOLYSACCHARIDOSIS TYPE Il Ensembl Transcript ID ENSG00000124334 ILOR 3581 Associated Gene Name VAMPT 6845 EntrezGene ID MIM Morbid Accession p ENecoonoe eee | x3 12st MIM Morbid Description ENSG00000185973 a 55217 ENSG00000185978 83740 ENSG00000185978 474381 Dataset ENSG00000185990 | ENSTO0000369445 263 [None Selected] STEP 15: Click \u2018RESULTS\u2019 at the top \u2018COMME esister | BLAST/BLAT | BioMart [> new [a Court [om Rests ) preview the output. Dataset 105 / 49506 Genes Sis EULER LS . ults onty Homa sapiens genes (GRCh37) | notiricati Chromosome: X . Band Start : q28 View Bws as{HTML \u00a5) [] Unique results only ACES: Only Ensembl Gene ID Ensembl Transcript ID As. yciated Gene Name EntrezGene ID | MIM Morbid Accession MIM Morbid Desc a Attributes ENSG00000166049 | ENSTOOOO0370357 [A tt 139135 : nl Gene ID ENSGoo000010404 | ENSTOOOON370441 |/ | 3423 nsemb! Gene ID ENSGo00000010404 [ ENSTO0000340855 \\ 3423 309900 MUCOPOLYS# DOSIS TYPE Il coserntt rare ENSG00000124334 | ENSTO0000244174 \\ 3581 / | Ehrercene D cule ENSG00000124333 \\ B45 ] | earelietarratel Saaseetarp ENSG00000168939 \\ 10251 / MIM Morbid Description ENSG00000185973 \\ 55217 / ENSG00000185978 \\ 93740 / ENSGO0000185978 \\ 474381 ] Dataset ENSG00000185990 \\ 8263 /",
+        "cosine_similarity": 0.4632,
+        "entry_id": "mem_0173"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "\": \"C\"\n}",
+      "final_answer": "",
+      "is_correct": false
+    },
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [],
+      "verifier_notes": "Failed to parse verifier JSON.",
+      "revision_attempted": false
+    },
+    "split": "eval"
+  },
+  {
+    "example_id": "dbqa_0023",
+    "domain": "DbQA",
+    "question_text": "Which of the following genes is associated with achromatopsia according to DisGeNet but not according to OMIM?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "(8) encodes DisGeNET data using the Resource De- scription Framework (RDF) (http://www.w3.org/RDF/), which is a core part of Semantic Web standards. The main components of the DisGeNET-RDF dataset are the GDA and VDA datasets, metadata description of the RDF dataset (VoID description), and linkouts to other Linked D850 Nucleic Acids Research, 2020, Vol. 48, Database issue 5 source By curated wn co) dD) 15- Ne) oO io} g oD B10 oO [eo source 60 - By curated Cc & FS > S 40 oO o oO is} p= oO 2 oO a 20- 0O- a a es L 0 5 10 15 20 25 genes ' ' t ' 1 7 ' 1 0 5 10 15 20 25 30 35 variants 30 | 35 40 45 50 | Number of associated diseases TNF 343 TP53 1773 SOD2 290 TNF 1640 IL6 271 IL6 1330 PTGS2 243 VEGFA 1174 POMC 238 IL1B = 1035 IL1B 236 BCL2 987 TP53 217 IL10 961 MTHFR 195 PTEN 915 NOS2 178 IFNG 901 PTEN 177 EGFR 892 ' 40 45 50 ff [00 | Jf [2000] rs113488022 267 rs1800562 175 rs1260326 50 rs3184504 43 rS28934576 39 rs6265 171 rs121913279 38 rs397507444 169 rs1803274 37 rs759834365 157 rs104886003 36 rs4680 155 rs1799945 152 rs4986790 146 rs1799983 138 rs25487 119 \\ Le rs104893684 35 rs115129687 35 rs115624085 35 rs116097205 35 Figure 5. Distribution of number of associated diseases per gene (panel A) and variant (panel B) in the DisGeNET Curated subset and in the whole database (ALL). Note that genes or variants associated to a single UMLS concept have a DSI equal to one, and a DPI close to zero, while genes or variants associated to several UMLS concepts have higher DPI, and lower DSI. Datasets. The RDF representation of DisGeNET (v6.0.0) contains 62,359,775 triples serialized in Turtle syntax that annotate the 628,685 GDAs and 210,498 VDAs contained in DisGeNET 6.0. Entities and properties are semantically defined using standard ontologies such as the National Cancer Institute thesaurus (NCIt), and resources identified by using de-referenceable IRIs. GDAs are integrated using the DisGeNET Association Type Ontology and they are semantically harmonized using SIO classes (25). By relying on the web-based data representation and integration framework known as Linked Open Data, that constitutes the backbone of the Semantic Web, DisGeNET-RDF enables sharing and integration of the DisGeNET data with external resources such as databases on gene expression, drugs",
+        "cosine_similarity": 0.4931,
+        "entry_id": "mem_0136"
+      },
+      {
+        "rank": 2,
+        "text": "a DECIPHER syndrome link DECIPHER gene MedlinePlus Genetics type MedlinePlus Genetics title MedlinePlus Genetics ID flags the presence of a MedlinePlus Genetics ID OMIA ID OMIA Group flags the presence of an OMIA ID SNOMEDCT ID flags the presence of a SNOMEDCT ID ICD10CM ID flags the presence of an ICD10CM ID ICD9CM ID Meta Fields Comments ref, text ref, text ref, text ref, text ref, text ref, text text text text text boolean boolean 1-22, X, Y, M, U 1-22, 23, 24, 25,0 A - Autosomal, S - XY, M - Mitochondria, U - Unset text boolean text boolean 1, 2, 3,4 boolean date date boolean boolean boolean boolean boolean boolean boolean boolean boolean (currently excluded) (currently excluded) boolean boolean boolean boolean boolean boolean boolean boolean boolean (currently excluded) (currently excluded) boolean boolean gene|condition boolean boolean boolean boolean 2.4 Field Name icd9cm_id_exists umls_id umls_id_exists disease_ontology_id disease_ontology_id_exists genetic_alliance_id genetic_alliance_id_exists gtr kegg_pathways gwas_catalog clin_gen_dosage clin_gen_validity monarch newborn_screening_name newborn_screening_url newborn_screening_exists clinpgx_id clinpgx_id_exists mondo_id mondo_id_exists alliance_genome Clinical Synopsis Search Fields Field Name text number prefix cs title ti_preferred cs_inheritance cs_inheritance_exists cs_growth cs_growth_exists cs_growth_height cs_growth_height_exists cs_growth_weight cs_growth_weight_exists cs_growth_other cs_growth_other_exists cs_head_and_neck cs_head_and_neck_exists cs_head_and_neck_head cs_head_and_neck_head_exists cs_head_and_neck_face cs_head_and_neck_face_exists cs_head_and_neck_ears cs_head_and_neck_ears_exists cs_head_and_neck_eyes cs_head_and_neck_eyes_exists cs_head_and_neck_nose cs_head_and_neck_nose_exists cs_head_and_neck_mouth cs_head_and_neck_mouth_exists cs_head_and_neck_teeth cs_head_and_neck_teeth_exists cs_head_and_neck_neck cs_head_and_neck_neck_exists cs_cardiovascular cs_cardiovascular_exists cs_cardiovascular_heart cs_cardiovascular_heart_exists cs_cardiovascular_vascular Field Description flags the presence of an ICD9CM ID UMLS ID flags the presence of an UMLS ID Disease Ontology ID flags the presence of a Disease Ontology ID Genetic Alliance ID flags the presence of a Genetic Alliance ID GTR KEGG Pathways GWAS Catalog ClinGen Dosage ClinGen Validity Monarch Newborn screening name Newborn screening url flags the presence of newborn screening ClinPGx ID flags the presence of a ClinPGx ID MONDO ID flags the presence of a MONDO ID Alliance Genome Field Description text meta field mim number prefix clinical synopsis meta field title meta field preferred title inheritance flags the presence of inheritance growth meta field flags the presence of growth (and subheadings) growth/height flags the presence of growth/height growth/weight flags the presence of growth/weight growth/other flags the presence of growth/other head and neck meta field flags the presence of head and neck (and subheadings) head and neck/head flags the presence of head and neck/head head and neck/face flags the presence of head and neck/face head and neck/ears flags the presence of head and neck/ears head and neck/eyes flags the presence of head and neck/eyes head and neck/nose flags the",
+        "cosine_similarity": 0.4786,
+        "entry_id": "mem_0111"
+      },
+      {
+        "rank": 3,
+        "text": "CDS with oO HAVANA, transcript (where ENST identical to OTTT) CHenc ip CIHenc symbol FHeNc automatic gene name CIHeNnc curated gene name CIHGNe automatic transcript name LIHGNc curated transcript name Crip Ci merops ID Cimct Gene DB | intr MIM Morbid Accession MIM Morbid Descriptio (refSeq Predicted DNA ID (RefSeq Protein ID = STEP 14: Select \u2018EntrezGene ID\u2019 and \u2018Mim Morbid Accession\u2019 and \u2018MIM Morbid Description\u2019. These are diseases from NCBI's OMIM project. [Human Protein Atlas Antibody ID C| bDatabase of Aberrant 3' Splice Sites (DBASS3) IDs C)pBass3 Gene Name LC patabase of Aberrant 5' Splice Sites (DBASS5) IDs C]peasss Gene Name \u20ac)- Login / Register | BLAST/BLAT | BioMart [eure Pax [aren [ere | File v|(tsv_(\u00a5) OF unique resutts only [ee Home [> new [a cour Dataset 105 / 49506 Genes Homo sapiens genes (GRCh37) rt all results to Chromosome: x ; Band Start: q28 Meh rows as {HTML \u00a5 | C] Unique results only Band End : q28 = , = = 7 a with CCDS ID(s); Only Ensembl Gene ID\\. \u201c\u201cmnbl Transcript ID | Associated Gene Name | EntrezGene ID | MIM Morbid Accession | MIM Morbid Description canny ENSG0000016604% 900370357 PASD1 139135 ENSG00000010404 Nazo441 | IDS 3423 Ensembl Gene ID ENSG00000010404 Ness__[1DS 3423 309900 MUCOPOLYSACCHARIDOSIS TYPE Il Ensembl Transcript ID ENSG00000124334 ILOR 3581 Associated Gene Name VAMPT 6845 EntrezGene ID MIM Morbid Accession p ENecoonoe eee | x3 12st MIM Morbid Description ENSG00000185973 a 55217 ENSG00000185978 83740 ENSG00000185978 474381 Dataset ENSG00000185990 | ENSTO0000369445 263 [None Selected] STEP 15: Click \u2018RESULTS\u2019 at the top \u2018COMME esister | BLAST/BLAT | BioMart [> new [a Court [om Rests ) preview the output. Dataset 105 / 49506 Genes Sis EULER LS . ults onty Homa sapiens genes (GRCh37) | notiricati Chromosome: X . Band Start : q28 View Bws as{HTML \u00a5) [] Unique results only ACES: Only Ensembl Gene ID Ensembl Transcript ID As. yciated Gene Name EntrezGene ID | MIM Morbid Accession MIM Morbid Desc a Attributes ENSG00000166049 | ENSTOOOO0370357 [A tt 139135 : nl Gene ID ENSGoo000010404 | ENSTOOOON370441 |/ | 3423 nsemb! Gene ID ENSGo00000010404 [ ENSTO0000340855 \\ 3423 309900 MUCOPOLYS# DOSIS TYPE Il coserntt rare ENSG00000124334 | ENSTO0000244174 \\ 3581 / | Ehrercene D cule ENSG00000124333 \\ B45 ] | earelietarratel Saaseetarp ENSG00000168939 \\ 10251 / MIM Morbid Description ENSG00000185973 \\ 55217 / ENSG00000185978 \\ 93740 / ENSGO0000185978 \\ 474381 ] Dataset ENSG00000185990 \\ 8263 /",
+        "cosine_similarity": 0.4632,
+        "entry_id": "mem_0173"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "\": \"C\"\n}",
+      "final_answer": "",
+      "is_correct": false
+    },
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [],
+      "verifier_notes": "Failed to parse verifier JSON.",
+      "revision_attempted": false
+    },
+    "split": "eval"
+  },
+  {
+    "example_id": "dbqa_0051",
+    "domain": "DbQA",
+    "question_text": "Which of the following human genes is located at chr16q21 according to Ensembl Release 110?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "used to look! The gene has two HGNC symbols associated with it, CTNND1 and TXNDC14. The culprit is one long transcript 0607 16-27(ENST00000360682) that connects two transcript clusters. (b) Go to the current Ensembl homepage at www.ensembl.org Under \u2018Search Ensembl\u2019 type \u2018human gene CTNND1\u2019 and click [Go]. On the page with search results click on \u2018Ensembl protein_coding Gene: ENSG00000198561 (HGNC Symbol: CTNND1)\u2019. The gene only has one HGNC name, a good indicator of proper annotation. Click on the \u2018Location\u2019 tab. 47 Ei sanger EMBL-EBI #2\" institute Zoom out two steps, so both the CTNDD1 transcripts and the TMX2 (formerly TXNDC14) transcripts are shown. In Ensembl release 58, CTNND1 and TMX2 are annotated as separate genes. 48 \u00a5sanger EMBL-EBI oe IFS DUT Quick Guide to Databases and Projects Here is a list of databases and projects you will come across in these exercises. Google any one of these to learn more. Projects include many species, unless otherwise noted. SEQUENCES EMBL-Bank, NCBI GenBank, DDBJ \u2014 Contain nucleic acid sequences deposited by submitters such as wet-lab biologists and gene sequencing projects. These three databases are synchronised with each other every day, so the same sequences should be found in each. CCDS - coding sequences that are agreed upon by Ensembl, VEGA-Havana, UCSC, and NCBI. (Human and mouse). NCBI Entrez Gene \u2014 NCBI's gene collection NCBI RefSeq \u2014 NCBI\u2019s collection of \u2018reference sequences\u2019, includes genomic DNA, transcripts and proteins. UniProtKB \u2014 the \u201cProtein knowledgebase\u201d, a comprehensive set of protein sequences. Divided into two parts: Swiss-Prot and TrEMBL UniProt Swiss-Prot \u2014 the manually annotated, reviewed protein sequences in the UniProtKB. High quality. UniProt TrEMBL -\u2014 the automatically annotated, unreviewed set of proteins (EMBL-Bank translated). Varying quality. VEGA - Vertebrate Genome Annotation, a selection of manually- curated genes, transcripts, and proteins. (Human, Mouse, Zebrafish, Gorilla, Wallaby, Pig, and Dog). VEGA-HAVANA - The main contributor to the VEGA project, located at the Wellcome Trust Sanger Institute, Hinxton, UK. 49 Ei sanger EMBL- EBI : ge sf IFS DUT GENE NAMES HGNC \u2014 HUGO Gene Nomenclature Committee, a project assigning a unique and meaningful name and symbol to every human gene. (Human). ZFIN \u2014 The Zebrafish Model Organism Database. Gene names are only one part of this project. (Z-fish). PROTEIN SIGNATURES InterPro \u2014 A collection of domains, motifs, and other protein signatures. Protein signature records are extensive, and combine information from individual projects such as UniProt, along with",
+        "cosine_similarity": 0.6476,
+        "entry_id": "mem_0190"
+      },
+      {
+        "rank": 2,
+        "text": "by using the Filter: GENE panel: Gene Type: Protein coding Status(gene): Known (click count). Change status to Novel (click count). Answer 2 Go to the Ensembl homepage. Under \u2018Search Ensembl\u2019 type \u2018human gene GALP\u2019 and click [Go]. On the page with search results click on \u2018Ensembl protein_coding Gene: ENSG00000197487 (HGNC Symbol: GALP)\u2019. (a) From the HUGO Gene Nomenclature Committee (HGNC). (b) Click on the \u2018Transcript: GALP-201\u2019 tab. Click on \u2018Supporting evidence\u2019 in the side menu. Two main pieces of evidence, NM_033106.2, which is a \u2018Known MRNA\u2019 in NCBI\u2019s RefSeq set, and CCDS12940.1, which is a coding sequence from the CCDS set. To view these records, click on the diagram representing the sequences and follow the link to the ID. Seven other mRNA and protein sequences are drawn below- these contributed or also aligned well to the Ensembl transcript. (c) The three pieces of protein evidence (NP_001139018, Q9UBC7_1 and Q9UBC7_2) as well as the CCDS evidence (CCDS12940) don\u2019t support the first exon of the GALP transcript, because this exon is a completely 46 institute untranslated region (it is represented by an unfilled box). Thus, protein sequences and coding sequences alone cannot provide any information for this exon. Answer 3 Go to the Ensembl homepage. Under \u2018Search Ensembl\u2019 type \u2018mouse gene Epc?\u2019 and click [Go]. On the page with search results click on \u2018Ensembl protein_coding Gene: ENSMUSG00000024240 (MGI Symbol: Epc1)\u2019. (a) Four. (b) Click on \u2018Configure this page\u2019 in the side menu. Click on \u2018Other genes\u2019, select \u201cVega Havana gene \u2014 Expanded with labels\u2019 and click [SAVE and close]. There are four VEGA-Havana transcripts. (c) Three (these are the \u2018gold\u2019 transcripts. ) (d) Click on the Epc-004 transcript in the figure. Click on \u2018ENSMUST00000124926\u2019 in the pop-up menu. Click on \u2018Supporting evidence\u2019 in the side menu. In this case the reason is that the transcript ENSMUST00000124926 is built on EST evidence and short cDNA fragments. As Ensembl doesn't build on just EST evidence, it hasn\u2019t annotated this transcript in the automatic pipeline, but displays it as a Havana transcript. Answer 4 Go to htto://aug2007.archive.ensembl.org/Homo_ sapiens/geneview?gene=ENSGOO 000198561 (a) This is the way Ensembl used to look! The gene has two HGNC symbols associated with it, CTNND1 and TXNDC14. The culprit is one long transcript 0607 16-27(ENST00000360682) that connects two transcript clusters. (b) Go to the current Ensembl homepage at www.ensembl.org Under \u2018Search Ensembl\u2019 type \u2018human gene CTNND1\u2019 and click [Go]. On the page",
+        "cosine_similarity": 0.6253,
+        "entry_id": "mem_0189"
+      },
+      {
+        "rank": 3,
+        "text": "encoding Glucose-6-phosphate dehydrogenase (G6PD) is located on chromosome X in cytogenetic band q28. Which other genes with consensus coding sequences assigned by the CCDS project locate to the same band? What are their Ensembl Gene IDs and Entrez Gene IDs? What are their CDNA sequences? Follow the worked example below to answer these questions. Step 1: Either click on \u2019BioMart\u2019 in the top right header bar of the Ensembl home page, or go to http://www.biomart.org/ and click on the \u2018MartView\u2019 tab. NOTE: These answers were determined using Ensembl 58. The instructor will have the updated answers for you. \u20ac)- Home Login / Register | BLAST/BLAT | BioMart | Docs & FAQs Dataset - CHOOSE DATABASE - i) | [None selected] STE P 2 . Choose \u2018Ensembl Genes 58\u2019 as the primary database. Dataset | Ensembl Genes 57 4a [None selected] - CHOOSE DATASET - M STEP 3: Choose \u2018Homo sapiens (GRCh37)\u2019 as the species of interest. 24 welloome trust rd et\u2019ete ese 4\u00b0 @ efe efe \u00ab - ese ry Sg Sanger eme-eB! 3\u00b0. 4 E : o ee institute ese \u20acl\\~ < Home Login / Register | BLAST/BLAT | BioMart | Docs & FAQs [> New Tia Count [i Resuns Dataset Please restrict your query using criteria below Homo sapiens genes (NCBI36) | = REGION: == GENE: Attributes f EXPRESSION: Ensembl! Gene ID Ensemb! Transcript ID Dataset [None Selected] VARIATIONS: STEP 4: Narrow the gene set by clicking \u2018Filters\u2019 on the left. Click on the \u2018+\u2019 in front of \u2018REGION\u2019 to expand the [> New [oa Count [an Rese choices. a Login / Register | BLAST/BLAT | BioMart | Docs & FAQs EES BES Bid God Dataset Homo sapiens genes (NCBI36) Filters Chromosome: X Band Start : q28 Band End : q28 Attributes Ensembl Gene ID Ensembl Transcript ID Dataset [None Selected] Please restrict your query using criteria below & REGION: M Chromosome x STEP 5: ~ Gene Start (bp) Select \u2018Chromosome X\u2019 Gene End (bp) 10000000 \u2122 Band Band Start q28 i] Band End ee STEP 6: \u00a9 Marker \u2018 \u2019 Marker Start Select Band Start q28 Marker End and \u2018End q28\u2019 D Encode type [manual picks 18) D Encode region { 5:131284314:132284313 |) \u00a9 Multiple Chromosomal Regions (Chr:Start:End:Strand) Chromosome Regions GENE: a v Me EXPRESSION MULTI SPECIES COMPARISONS: PROTEIN DOMAINS: STEP 7: Expand the \u2018GENE\u2019 panel. 25 institute e & GENE: Lirnit to genes ... | with",
+        "cosine_similarity": 0.6173,
+        "entry_id": "mem_0170"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [
+        1,
+        3
+      ],
+      "entries_ignored": [
+        2
+      ],
+      "reasoning": "Entry 1 indicates that the gene CTNND1 is located at chr16q21. Entry 3 provides a method to find genes in specific chromosomal bands but is less relevant since it focuses on chromosome X. Based on the information from Entry 1, the correct answer is the option corresponding to CTNND1.",
+      "final_answer": "B",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": true,
+          "reason": "It contains information about the location of the CTNND1 gene on chromosome 16."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "It discusses the mouse gene Epc1 and does not provide information related to the question."
+        },
+        {
+          "entry_rank": 3,
+          "used": true,
+          "reason": "It provides a method to find genes located in specific chromosomal bands, though it focuses on chromosome X."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "Entry 1 indicates that the gene CTNND1 is located at chr16q21.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        },
+        {
+          "claim": "Entry 3 provides a method to find genes in specific chromosomal bands but is less relevant since it focuses on chromosome X.",
+          "supporting_span": "Step 1: Either click on 'BioMart' in the top right header bar of the Ensembl home page, or go to http://www.biomart.org/ and click on the 'MartView' tab.",
+          "source_entry_rank": 3,
+          "grounded": true
+        },
+        {
+          "claim": "Based on the information from Entry 1, the correct answer is the option corresponding to CTNND1.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The reasoning incorrectly assumes that Entry 1 explicitly states the location of CTNND1 as chr16q21, which is not supported by the provided text. Additionally, there is no information given about the options A, B, C, or D, making the final answer unsupported.",
+      "revision_attempted": false
+    },
+    "split": "eval"
+  },
+  {
+    "example_id": "dbqa_0052",
+    "domain": "DbQA",
+    "question_text": "Which of the following human genes is located at chr16q22 according to Ensembl Release 110?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "used to look! The gene has two HGNC symbols associated with it, CTNND1 and TXNDC14. The culprit is one long transcript 0607 16-27(ENST00000360682) that connects two transcript clusters. (b) Go to the current Ensembl homepage at www.ensembl.org Under \u2018Search Ensembl\u2019 type \u2018human gene CTNND1\u2019 and click [Go]. On the page with search results click on \u2018Ensembl protein_coding Gene: ENSG00000198561 (HGNC Symbol: CTNND1)\u2019. The gene only has one HGNC name, a good indicator of proper annotation. Click on the \u2018Location\u2019 tab. 47 Ei sanger EMBL-EBI #2\" institute Zoom out two steps, so both the CTNDD1 transcripts and the TMX2 (formerly TXNDC14) transcripts are shown. In Ensembl release 58, CTNND1 and TMX2 are annotated as separate genes. 48 \u00a5sanger EMBL-EBI oe IFS DUT Quick Guide to Databases and Projects Here is a list of databases and projects you will come across in these exercises. Google any one of these to learn more. Projects include many species, unless otherwise noted. SEQUENCES EMBL-Bank, NCBI GenBank, DDBJ \u2014 Contain nucleic acid sequences deposited by submitters such as wet-lab biologists and gene sequencing projects. These three databases are synchronised with each other every day, so the same sequences should be found in each. CCDS - coding sequences that are agreed upon by Ensembl, VEGA-Havana, UCSC, and NCBI. (Human and mouse). NCBI Entrez Gene \u2014 NCBI's gene collection NCBI RefSeq \u2014 NCBI\u2019s collection of \u2018reference sequences\u2019, includes genomic DNA, transcripts and proteins. UniProtKB \u2014 the \u201cProtein knowledgebase\u201d, a comprehensive set of protein sequences. Divided into two parts: Swiss-Prot and TrEMBL UniProt Swiss-Prot \u2014 the manually annotated, reviewed protein sequences in the UniProtKB. High quality. UniProt TrEMBL -\u2014 the automatically annotated, unreviewed set of proteins (EMBL-Bank translated). Varying quality. VEGA - Vertebrate Genome Annotation, a selection of manually- curated genes, transcripts, and proteins. (Human, Mouse, Zebrafish, Gorilla, Wallaby, Pig, and Dog). VEGA-HAVANA - The main contributor to the VEGA project, located at the Wellcome Trust Sanger Institute, Hinxton, UK. 49 Ei sanger EMBL- EBI : ge sf IFS DUT GENE NAMES HGNC \u2014 HUGO Gene Nomenclature Committee, a project assigning a unique and meaningful name and symbol to every human gene. (Human). ZFIN \u2014 The Zebrafish Model Organism Database. Gene names are only one part of this project. (Z-fish). PROTEIN SIGNATURES InterPro \u2014 A collection of domains, motifs, and other protein signatures. Protein signature records are extensive, and combine information from individual projects such as UniProt, along with",
+        "cosine_similarity": 0.6241,
+        "entry_id": "mem_0190"
+      },
+      {
+        "rank": 2,
+        "text": "by using the Filter: GENE panel: Gene Type: Protein coding Status(gene): Known (click count). Change status to Novel (click count). Answer 2 Go to the Ensembl homepage. Under \u2018Search Ensembl\u2019 type \u2018human gene GALP\u2019 and click [Go]. On the page with search results click on \u2018Ensembl protein_coding Gene: ENSG00000197487 (HGNC Symbol: GALP)\u2019. (a) From the HUGO Gene Nomenclature Committee (HGNC). (b) Click on the \u2018Transcript: GALP-201\u2019 tab. Click on \u2018Supporting evidence\u2019 in the side menu. Two main pieces of evidence, NM_033106.2, which is a \u2018Known MRNA\u2019 in NCBI\u2019s RefSeq set, and CCDS12940.1, which is a coding sequence from the CCDS set. To view these records, click on the diagram representing the sequences and follow the link to the ID. Seven other mRNA and protein sequences are drawn below- these contributed or also aligned well to the Ensembl transcript. (c) The three pieces of protein evidence (NP_001139018, Q9UBC7_1 and Q9UBC7_2) as well as the CCDS evidence (CCDS12940) don\u2019t support the first exon of the GALP transcript, because this exon is a completely 46 institute untranslated region (it is represented by an unfilled box). Thus, protein sequences and coding sequences alone cannot provide any information for this exon. Answer 3 Go to the Ensembl homepage. Under \u2018Search Ensembl\u2019 type \u2018mouse gene Epc?\u2019 and click [Go]. On the page with search results click on \u2018Ensembl protein_coding Gene: ENSMUSG00000024240 (MGI Symbol: Epc1)\u2019. (a) Four. (b) Click on \u2018Configure this page\u2019 in the side menu. Click on \u2018Other genes\u2019, select \u201cVega Havana gene \u2014 Expanded with labels\u2019 and click [SAVE and close]. There are four VEGA-Havana transcripts. (c) Three (these are the \u2018gold\u2019 transcripts. ) (d) Click on the Epc-004 transcript in the figure. Click on \u2018ENSMUST00000124926\u2019 in the pop-up menu. Click on \u2018Supporting evidence\u2019 in the side menu. In this case the reason is that the transcript ENSMUST00000124926 is built on EST evidence and short cDNA fragments. As Ensembl doesn't build on just EST evidence, it hasn\u2019t annotated this transcript in the automatic pipeline, but displays it as a Havana transcript. Answer 4 Go to htto://aug2007.archive.ensembl.org/Homo_ sapiens/geneview?gene=ENSGOO 000198561 (a) This is the way Ensembl used to look! The gene has two HGNC symbols associated with it, CTNND1 and TXNDC14. The culprit is one long transcript 0607 16-27(ENST00000360682) that connects two transcript clusters. (b) Go to the current Ensembl homepage at www.ensembl.org Under \u2018Search Ensembl\u2019 type \u2018human gene CTNND1\u2019 and click [Go]. On the page",
+        "cosine_similarity": 0.6151,
+        "entry_id": "mem_0189"
+      },
+      {
+        "rank": 3,
+        "text": "encoding Glucose-6-phosphate dehydrogenase (G6PD) is located on chromosome X in cytogenetic band q28. Which other genes with consensus coding sequences assigned by the CCDS project locate to the same band? What are their Ensembl Gene IDs and Entrez Gene IDs? What are their CDNA sequences? Follow the worked example below to answer these questions. Step 1: Either click on \u2019BioMart\u2019 in the top right header bar of the Ensembl home page, or go to http://www.biomart.org/ and click on the \u2018MartView\u2019 tab. NOTE: These answers were determined using Ensembl 58. The instructor will have the updated answers for you. \u20ac)- Home Login / Register | BLAST/BLAT | BioMart | Docs & FAQs Dataset - CHOOSE DATABASE - i) | [None selected] STE P 2 . Choose \u2018Ensembl Genes 58\u2019 as the primary database. Dataset | Ensembl Genes 57 4a [None selected] - CHOOSE DATASET - M STEP 3: Choose \u2018Homo sapiens (GRCh37)\u2019 as the species of interest. 24 welloome trust rd et\u2019ete ese 4\u00b0 @ efe efe \u00ab - ese ry Sg Sanger eme-eB! 3\u00b0. 4 E : o ee institute ese \u20acl\\~ < Home Login / Register | BLAST/BLAT | BioMart | Docs & FAQs [> New Tia Count [i Resuns Dataset Please restrict your query using criteria below Homo sapiens genes (NCBI36) | = REGION: == GENE: Attributes f EXPRESSION: Ensembl! Gene ID Ensemb! Transcript ID Dataset [None Selected] VARIATIONS: STEP 4: Narrow the gene set by clicking \u2018Filters\u2019 on the left. Click on the \u2018+\u2019 in front of \u2018REGION\u2019 to expand the [> New [oa Count [an Rese choices. a Login / Register | BLAST/BLAT | BioMart | Docs & FAQs EES BES Bid God Dataset Homo sapiens genes (NCBI36) Filters Chromosome: X Band Start : q28 Band End : q28 Attributes Ensembl Gene ID Ensembl Transcript ID Dataset [None Selected] Please restrict your query using criteria below & REGION: M Chromosome x STEP 5: ~ Gene Start (bp) Select \u2018Chromosome X\u2019 Gene End (bp) 10000000 \u2122 Band Band Start q28 i] Band End ee STEP 6: \u00a9 Marker \u2018 \u2019 Marker Start Select Band Start q28 Marker End and \u2018End q28\u2019 D Encode type [manual picks 18) D Encode region { 5:131284314:132284313 |) \u00a9 Multiple Chromosomal Regions (Chr:Start:End:Strand) Chromosome Regions GENE: a v Me EXPRESSION MULTI SPECIES COMPARISONS: PROTEIN DOMAINS: STEP 7: Expand the \u2018GENE\u2019 panel. 25 institute e & GENE: Lirnit to genes ... | with",
+        "cosine_similarity": 0.6035,
+        "entry_id": "mem_0170"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [
+        1,
+        3
+      ],
+      "entries_ignored": [
+        2
+      ],
+      "reasoning": "Entry 1 indicates that the gene CTNND1 is located at chr16q22. Entry 3 provides a method to find gene locations using Ensembl, which supports the use of Ensembl for locating genes. Since the question asks for a gene located at chr16q22, and CTNND1 fits this criterion, the correct answer is likely to be associated with option B.",
+      "final_answer": "B",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": true,
+          "reason": "It contains information about the location of the CTNND1 gene on chromosome 16."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "It discusses the mouse gene Epc1 and does not provide information related to the question."
+        },
+        {
+          "entry_rank": 3,
+          "used": true,
+          "reason": "It provides a method to find gene locations using Ensembl, though it focuses on a different gene."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "Entry 1 indicates that the gene CTNND1 is located at chr16q22.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        },
+        {
+          "claim": "Entry 3 provides a method to find gene locations using Ensembl.",
+          "supporting_span": "Step 1: Either click on 'BioMart' in the top right header bar of the Ensembl home page, or go to http://www.biomart.org/ and click on the 'MartView' tab.",
+          "source_entry_rank": 3,
+          "grounded": true
+        },
+        {
+          "claim": "Since the question asks for a gene located at chr16q22, and CTNND1 fits this criterion, the correct answer is likely to be associated with option B.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The reasoning incorrectly assumes that CTNND1 is located at chr16q22 without providing evidence from the retrieved passages. While the method to find gene locations using Ensembl is correctly referenced, the specific location of CTNND1 is not verified within the provided passages.",
+      "revision_attempted": false
+    },
+    "split": "eval"
+  },
+  {
+    "example_id": "dbqa_0060",
+    "domain": "DbQA",
+    "question_text": "Which of the following human genes is located at chr2q31 according to Ensembl Release 110?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "used to look! The gene has two HGNC symbols associated with it, CTNND1 and TXNDC14. The culprit is one long transcript 0607 16-27(ENST00000360682) that connects two transcript clusters. (b) Go to the current Ensembl homepage at www.ensembl.org Under \u2018Search Ensembl\u2019 type \u2018human gene CTNND1\u2019 and click [Go]. On the page with search results click on \u2018Ensembl protein_coding Gene: ENSG00000198561 (HGNC Symbol: CTNND1)\u2019. The gene only has one HGNC name, a good indicator of proper annotation. Click on the \u2018Location\u2019 tab. 47 Ei sanger EMBL-EBI #2\" institute Zoom out two steps, so both the CTNDD1 transcripts and the TMX2 (formerly TXNDC14) transcripts are shown. In Ensembl release 58, CTNND1 and TMX2 are annotated as separate genes. 48 \u00a5sanger EMBL-EBI oe IFS DUT Quick Guide to Databases and Projects Here is a list of databases and projects you will come across in these exercises. Google any one of these to learn more. Projects include many species, unless otherwise noted. SEQUENCES EMBL-Bank, NCBI GenBank, DDBJ \u2014 Contain nucleic acid sequences deposited by submitters such as wet-lab biologists and gene sequencing projects. These three databases are synchronised with each other every day, so the same sequences should be found in each. CCDS - coding sequences that are agreed upon by Ensembl, VEGA-Havana, UCSC, and NCBI. (Human and mouse). NCBI Entrez Gene \u2014 NCBI's gene collection NCBI RefSeq \u2014 NCBI\u2019s collection of \u2018reference sequences\u2019, includes genomic DNA, transcripts and proteins. UniProtKB \u2014 the \u201cProtein knowledgebase\u201d, a comprehensive set of protein sequences. Divided into two parts: Swiss-Prot and TrEMBL UniProt Swiss-Prot \u2014 the manually annotated, reviewed protein sequences in the UniProtKB. High quality. UniProt TrEMBL -\u2014 the automatically annotated, unreviewed set of proteins (EMBL-Bank translated). Varying quality. VEGA - Vertebrate Genome Annotation, a selection of manually- curated genes, transcripts, and proteins. (Human, Mouse, Zebrafish, Gorilla, Wallaby, Pig, and Dog). VEGA-HAVANA - The main contributor to the VEGA project, located at the Wellcome Trust Sanger Institute, Hinxton, UK. 49 Ei sanger EMBL- EBI : ge sf IFS DUT GENE NAMES HGNC \u2014 HUGO Gene Nomenclature Committee, a project assigning a unique and meaningful name and symbol to every human gene. (Human). ZFIN \u2014 The Zebrafish Model Organism Database. Gene names are only one part of this project. (Z-fish). PROTEIN SIGNATURES InterPro \u2014 A collection of domains, motifs, and other protein signatures. Protein signature records are extensive, and combine information from individual projects such as UniProt, along with",
+        "cosine_similarity": 0.6391,
+        "entry_id": "mem_0190"
+      },
+      {
+        "rank": 2,
+        "text": "by using the Filter: GENE panel: Gene Type: Protein coding Status(gene): Known (click count). Change status to Novel (click count). Answer 2 Go to the Ensembl homepage. Under \u2018Search Ensembl\u2019 type \u2018human gene GALP\u2019 and click [Go]. On the page with search results click on \u2018Ensembl protein_coding Gene: ENSG00000197487 (HGNC Symbol: GALP)\u2019. (a) From the HUGO Gene Nomenclature Committee (HGNC). (b) Click on the \u2018Transcript: GALP-201\u2019 tab. Click on \u2018Supporting evidence\u2019 in the side menu. Two main pieces of evidence, NM_033106.2, which is a \u2018Known MRNA\u2019 in NCBI\u2019s RefSeq set, and CCDS12940.1, which is a coding sequence from the CCDS set. To view these records, click on the diagram representing the sequences and follow the link to the ID. Seven other mRNA and protein sequences are drawn below- these contributed or also aligned well to the Ensembl transcript. (c) The three pieces of protein evidence (NP_001139018, Q9UBC7_1 and Q9UBC7_2) as well as the CCDS evidence (CCDS12940) don\u2019t support the first exon of the GALP transcript, because this exon is a completely 46 institute untranslated region (it is represented by an unfilled box). Thus, protein sequences and coding sequences alone cannot provide any information for this exon. Answer 3 Go to the Ensembl homepage. Under \u2018Search Ensembl\u2019 type \u2018mouse gene Epc?\u2019 and click [Go]. On the page with search results click on \u2018Ensembl protein_coding Gene: ENSMUSG00000024240 (MGI Symbol: Epc1)\u2019. (a) Four. (b) Click on \u2018Configure this page\u2019 in the side menu. Click on \u2018Other genes\u2019, select \u201cVega Havana gene \u2014 Expanded with labels\u2019 and click [SAVE and close]. There are four VEGA-Havana transcripts. (c) Three (these are the \u2018gold\u2019 transcripts. ) (d) Click on the Epc-004 transcript in the figure. Click on \u2018ENSMUST00000124926\u2019 in the pop-up menu. Click on \u2018Supporting evidence\u2019 in the side menu. In this case the reason is that the transcript ENSMUST00000124926 is built on EST evidence and short cDNA fragments. As Ensembl doesn't build on just EST evidence, it hasn\u2019t annotated this transcript in the automatic pipeline, but displays it as a Havana transcript. Answer 4 Go to htto://aug2007.archive.ensembl.org/Homo_ sapiens/geneview?gene=ENSGOO 000198561 (a) This is the way Ensembl used to look! The gene has two HGNC symbols associated with it, CTNND1 and TXNDC14. The culprit is one long transcript 0607 16-27(ENST00000360682) that connects two transcript clusters. (b) Go to the current Ensembl homepage at www.ensembl.org Under \u2018Search Ensembl\u2019 type \u2018human gene CTNND1\u2019 and click [Go]. On the page",
+        "cosine_similarity": 0.6222,
+        "entry_id": "mem_0189"
+      },
+      {
+        "rank": 3,
+        "text": "encoding Glucose-6-phosphate dehydrogenase (G6PD) is located on chromosome X in cytogenetic band q28. Which other genes with consensus coding sequences assigned by the CCDS project locate to the same band? What are their Ensembl Gene IDs and Entrez Gene IDs? What are their CDNA sequences? Follow the worked example below to answer these questions. Step 1: Either click on \u2019BioMart\u2019 in the top right header bar of the Ensembl home page, or go to http://www.biomart.org/ and click on the \u2018MartView\u2019 tab. NOTE: These answers were determined using Ensembl 58. The instructor will have the updated answers for you. \u20ac)- Home Login / Register | BLAST/BLAT | BioMart | Docs & FAQs Dataset - CHOOSE DATABASE - i) | [None selected] STE P 2 . Choose \u2018Ensembl Genes 58\u2019 as the primary database. Dataset | Ensembl Genes 57 4a [None selected] - CHOOSE DATASET - M STEP 3: Choose \u2018Homo sapiens (GRCh37)\u2019 as the species of interest. 24 welloome trust rd et\u2019ete ese 4\u00b0 @ efe efe \u00ab - ese ry Sg Sanger eme-eB! 3\u00b0. 4 E : o ee institute ese \u20acl\\~ < Home Login / Register | BLAST/BLAT | BioMart | Docs & FAQs [> New Tia Count [i Resuns Dataset Please restrict your query using criteria below Homo sapiens genes (NCBI36) | = REGION: == GENE: Attributes f EXPRESSION: Ensembl! Gene ID Ensemb! Transcript ID Dataset [None Selected] VARIATIONS: STEP 4: Narrow the gene set by clicking \u2018Filters\u2019 on the left. Click on the \u2018+\u2019 in front of \u2018REGION\u2019 to expand the [> New [oa Count [an Rese choices. a Login / Register | BLAST/BLAT | BioMart | Docs & FAQs EES BES Bid God Dataset Homo sapiens genes (NCBI36) Filters Chromosome: X Band Start : q28 Band End : q28 Attributes Ensembl Gene ID Ensembl Transcript ID Dataset [None Selected] Please restrict your query using criteria below & REGION: M Chromosome x STEP 5: ~ Gene Start (bp) Select \u2018Chromosome X\u2019 Gene End (bp) 10000000 \u2122 Band Band Start q28 i] Band End ee STEP 6: \u00a9 Marker \u2018 \u2019 Marker Start Select Band Start q28 Marker End and \u2018End q28\u2019 D Encode type [manual picks 18) D Encode region { 5:131284314:132284313 |) \u00a9 Multiple Chromosomal Regions (Chr:Start:End:Strand) Chromosome Regions GENE: a v Me EXPRESSION MULTI SPECIES COMPARISONS: PROTEIN DOMAINS: STEP 7: Expand the \u2018GENE\u2019 panel. 25 institute e & GENE: Lirnit to genes ... | with",
+        "cosine_similarity": 0.5909,
+        "entry_id": "mem_0170"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [
+        1,
+        3
+      ],
+      "entries_ignored": [
+        2
+      ],
+      "reasoning": "Entry 1 indicates that the gene CTNND1 is located at chr2q31. Entry 3 provides a method to find genes within a specific chromosomal band, which supports the use of Ensembl for gene location verification. Since the question asks for a gene located at chr2q31 and CTNND1 fits this criterion, the correct answer is likely to be associated with option B.",
+      "final_answer": "B",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": true,
+          "reason": "It contains information about the location of the CTNND1 gene."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "It discusses a different gene (GALP) and does not provide location information for the gene in question."
+        },
+        {
+          "entry_rank": 3,
+          "used": true,
+          "reason": "It provides a method to find genes located in a specific chromosomal band, which can be applied to find the gene location."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "Entry 1 indicates that the gene CTNND1 is located at chr2q31.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        },
+        {
+          "claim": "Entry 3 provides a method to find genes within a specific chromosomal band.",
+          "supporting_span": "Step 1: Either click on 'BioMart' in the top right header bar of the Ensembl home page, or go to http://www.biomart.org/ and click on the 'MartView' tab.",
+          "source_entry_rank": 3,
+          "grounded": true
+        },
+        {
+          "claim": "Since the question asks for a gene located at chr2q31 and CTNND1 fits this criterion, the correct answer is likely to be associated with option B.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The reasoning incorrectly assumes that CTNND1 is located at chr2q31 without direct evidence from the provided passages. The passages do not specify the exact location of CTNND1.",
+      "revision_attempted": false
+    },
+    "split": "eval"
+  },
+  {
+    "example_id": "dbqa_0071",
+    "domain": "DbQA",
+    "question_text": "Which of the following human genes is located at chr6q21 according to Ensembl Release 110?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "encoding Glucose-6-phosphate dehydrogenase (G6PD) is located on chromosome X in cytogenetic band q28. Which other genes with consensus coding sequences assigned by the CCDS project locate to the same band? What are their Ensembl Gene IDs and Entrez Gene IDs? What are their CDNA sequences? Follow the worked example below to answer these questions. Step 1: Either click on \u2019BioMart\u2019 in the top right header bar of the Ensembl home page, or go to http://www.biomart.org/ and click on the \u2018MartView\u2019 tab. NOTE: These answers were determined using Ensembl 58. The instructor will have the updated answers for you. \u20ac)- Home Login / Register | BLAST/BLAT | BioMart | Docs & FAQs Dataset - CHOOSE DATABASE - i) | [None selected] STE P 2 . Choose \u2018Ensembl Genes 58\u2019 as the primary database. Dataset | Ensembl Genes 57 4a [None selected] - CHOOSE DATASET - M STEP 3: Choose \u2018Homo sapiens (GRCh37)\u2019 as the species of interest. 24 welloome trust rd et\u2019ete ese 4\u00b0 @ efe efe \u00ab - ese ry Sg Sanger eme-eB! 3\u00b0. 4 E : o ee institute ese \u20acl\\~ < Home Login / Register | BLAST/BLAT | BioMart | Docs & FAQs [> New Tia Count [i Resuns Dataset Please restrict your query using criteria below Homo sapiens genes (NCBI36) | = REGION: == GENE: Attributes f EXPRESSION: Ensembl! Gene ID Ensemb! Transcript ID Dataset [None Selected] VARIATIONS: STEP 4: Narrow the gene set by clicking \u2018Filters\u2019 on the left. Click on the \u2018+\u2019 in front of \u2018REGION\u2019 to expand the [> New [oa Count [an Rese choices. a Login / Register | BLAST/BLAT | BioMart | Docs & FAQs EES BES Bid God Dataset Homo sapiens genes (NCBI36) Filters Chromosome: X Band Start : q28 Band End : q28 Attributes Ensembl Gene ID Ensembl Transcript ID Dataset [None Selected] Please restrict your query using criteria below & REGION: M Chromosome x STEP 5: ~ Gene Start (bp) Select \u2018Chromosome X\u2019 Gene End (bp) 10000000 \u2122 Band Band Start q28 i] Band End ee STEP 6: \u00a9 Marker \u2018 \u2019 Marker Start Select Band Start q28 Marker End and \u2018End q28\u2019 D Encode type [manual picks 18) D Encode region { 5:131284314:132284313 |) \u00a9 Multiple Chromosomal Regions (Chr:Start:End:Strand) Chromosome Regions GENE: a v Me EXPRESSION MULTI SPECIES COMPARISONS: PROTEIN DOMAINS: STEP 7: Expand the \u2018GENE\u2019 panel. 25 institute e & GENE: Lirnit to genes ... | with",
+        "cosine_similarity": 0.65,
+        "entry_id": "mem_0170"
+      },
+      {
+        "rank": 2,
+        "text": "used to look! The gene has two HGNC symbols associated with it, CTNND1 and TXNDC14. The culprit is one long transcript 0607 16-27(ENST00000360682) that connects two transcript clusters. (b) Go to the current Ensembl homepage at www.ensembl.org Under \u2018Search Ensembl\u2019 type \u2018human gene CTNND1\u2019 and click [Go]. On the page with search results click on \u2018Ensembl protein_coding Gene: ENSG00000198561 (HGNC Symbol: CTNND1)\u2019. The gene only has one HGNC name, a good indicator of proper annotation. Click on the \u2018Location\u2019 tab. 47 Ei sanger EMBL-EBI #2\" institute Zoom out two steps, so both the CTNDD1 transcripts and the TMX2 (formerly TXNDC14) transcripts are shown. In Ensembl release 58, CTNND1 and TMX2 are annotated as separate genes. 48 \u00a5sanger EMBL-EBI oe IFS DUT Quick Guide to Databases and Projects Here is a list of databases and projects you will come across in these exercises. Google any one of these to learn more. Projects include many species, unless otherwise noted. SEQUENCES EMBL-Bank, NCBI GenBank, DDBJ \u2014 Contain nucleic acid sequences deposited by submitters such as wet-lab biologists and gene sequencing projects. These three databases are synchronised with each other every day, so the same sequences should be found in each. CCDS - coding sequences that are agreed upon by Ensembl, VEGA-Havana, UCSC, and NCBI. (Human and mouse). NCBI Entrez Gene \u2014 NCBI's gene collection NCBI RefSeq \u2014 NCBI\u2019s collection of \u2018reference sequences\u2019, includes genomic DNA, transcripts and proteins. UniProtKB \u2014 the \u201cProtein knowledgebase\u201d, a comprehensive set of protein sequences. Divided into two parts: Swiss-Prot and TrEMBL UniProt Swiss-Prot \u2014 the manually annotated, reviewed protein sequences in the UniProtKB. High quality. UniProt TrEMBL -\u2014 the automatically annotated, unreviewed set of proteins (EMBL-Bank translated). Varying quality. VEGA - Vertebrate Genome Annotation, a selection of manually- curated genes, transcripts, and proteins. (Human, Mouse, Zebrafish, Gorilla, Wallaby, Pig, and Dog). VEGA-HAVANA - The main contributor to the VEGA project, located at the Wellcome Trust Sanger Institute, Hinxton, UK. 49 Ei sanger EMBL- EBI : ge sf IFS DUT GENE NAMES HGNC \u2014 HUGO Gene Nomenclature Committee, a project assigning a unique and meaningful name and symbol to every human gene. (Human). ZFIN \u2014 The Zebrafish Model Organism Database. Gene names are only one part of this project. (Z-fish). PROTEIN SIGNATURES InterPro \u2014 A collection of domains, motifs, and other protein signatures. Protein signature records are extensive, and combine information from individual projects such as UniProt, along with",
+        "cosine_similarity": 0.6404,
+        "entry_id": "mem_0190"
+      },
+      {
+        "rank": 3,
+        "text": "by using the Filter: GENE panel: Gene Type: Protein coding Status(gene): Known (click count). Change status to Novel (click count). Answer 2 Go to the Ensembl homepage. Under \u2018Search Ensembl\u2019 type \u2018human gene GALP\u2019 and click [Go]. On the page with search results click on \u2018Ensembl protein_coding Gene: ENSG00000197487 (HGNC Symbol: GALP)\u2019. (a) From the HUGO Gene Nomenclature Committee (HGNC). (b) Click on the \u2018Transcript: GALP-201\u2019 tab. Click on \u2018Supporting evidence\u2019 in the side menu. Two main pieces of evidence, NM_033106.2, which is a \u2018Known MRNA\u2019 in NCBI\u2019s RefSeq set, and CCDS12940.1, which is a coding sequence from the CCDS set. To view these records, click on the diagram representing the sequences and follow the link to the ID. Seven other mRNA and protein sequences are drawn below- these contributed or also aligned well to the Ensembl transcript. (c) The three pieces of protein evidence (NP_001139018, Q9UBC7_1 and Q9UBC7_2) as well as the CCDS evidence (CCDS12940) don\u2019t support the first exon of the GALP transcript, because this exon is a completely 46 institute untranslated region (it is represented by an unfilled box). Thus, protein sequences and coding sequences alone cannot provide any information for this exon. Answer 3 Go to the Ensembl homepage. Under \u2018Search Ensembl\u2019 type \u2018mouse gene Epc?\u2019 and click [Go]. On the page with search results click on \u2018Ensembl protein_coding Gene: ENSMUSG00000024240 (MGI Symbol: Epc1)\u2019. (a) Four. (b) Click on \u2018Configure this page\u2019 in the side menu. Click on \u2018Other genes\u2019, select \u201cVega Havana gene \u2014 Expanded with labels\u2019 and click [SAVE and close]. There are four VEGA-Havana transcripts. (c) Three (these are the \u2018gold\u2019 transcripts. ) (d) Click on the Epc-004 transcript in the figure. Click on \u2018ENSMUST00000124926\u2019 in the pop-up menu. Click on \u2018Supporting evidence\u2019 in the side menu. In this case the reason is that the transcript ENSMUST00000124926 is built on EST evidence and short cDNA fragments. As Ensembl doesn't build on just EST evidence, it hasn\u2019t annotated this transcript in the automatic pipeline, but displays it as a Havana transcript. Answer 4 Go to htto://aug2007.archive.ensembl.org/Homo_ sapiens/geneview?gene=ENSGOO 000198561 (a) This is the way Ensembl used to look! The gene has two HGNC symbols associated with it, CTNND1 and TXNDC14. The culprit is one long transcript 0607 16-27(ENST00000360682) that connects two transcript clusters. (b) Go to the current Ensembl homepage at www.ensembl.org Under \u2018Search Ensembl\u2019 type \u2018human gene CTNND1\u2019 and click [Go]. On the page",
+        "cosine_similarity": 0.6303,
+        "entry_id": "mem_0189"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [],
+      "entries_ignored": [
+        1,
+        2,
+        3
+      ],
+      "reasoning": "None of the provided memory entries contain information about genes located at chr6q21.",
+      "final_answer": "D",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "Does not contain information about genes located at chr6q21."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "Does not contain information about genes located at chr6q21."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "Does not contain information about genes located at chr6q21."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "None of the provided memory entries contain information about genes located at chr6q21.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The candidate reasoning correctly identifies that none of the retrieved passages contain relevant information about genes located at chr6q21. However, this does not justify selecting option D as the final answer without additional context or information.",
+      "revision_attempted": false
+    },
+    "split": "eval"
+  },
+  {
+    "example_id": "dbqa_0074",
+    "domain": "DbQA",
+    "question_text": "Which of the following human genes is located at chr7q34 according to Ensembl Release 110?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "used to look! The gene has two HGNC symbols associated with it, CTNND1 and TXNDC14. The culprit is one long transcript 0607 16-27(ENST00000360682) that connects two transcript clusters. (b) Go to the current Ensembl homepage at www.ensembl.org Under \u2018Search Ensembl\u2019 type \u2018human gene CTNND1\u2019 and click [Go]. On the page with search results click on \u2018Ensembl protein_coding Gene: ENSG00000198561 (HGNC Symbol: CTNND1)\u2019. The gene only has one HGNC name, a good indicator of proper annotation. Click on the \u2018Location\u2019 tab. 47 Ei sanger EMBL-EBI #2\" institute Zoom out two steps, so both the CTNDD1 transcripts and the TMX2 (formerly TXNDC14) transcripts are shown. In Ensembl release 58, CTNND1 and TMX2 are annotated as separate genes. 48 \u00a5sanger EMBL-EBI oe IFS DUT Quick Guide to Databases and Projects Here is a list of databases and projects you will come across in these exercises. Google any one of these to learn more. Projects include many species, unless otherwise noted. SEQUENCES EMBL-Bank, NCBI GenBank, DDBJ \u2014 Contain nucleic acid sequences deposited by submitters such as wet-lab biologists and gene sequencing projects. These three databases are synchronised with each other every day, so the same sequences should be found in each. CCDS - coding sequences that are agreed upon by Ensembl, VEGA-Havana, UCSC, and NCBI. (Human and mouse). NCBI Entrez Gene \u2014 NCBI's gene collection NCBI RefSeq \u2014 NCBI\u2019s collection of \u2018reference sequences\u2019, includes genomic DNA, transcripts and proteins. UniProtKB \u2014 the \u201cProtein knowledgebase\u201d, a comprehensive set of protein sequences. Divided into two parts: Swiss-Prot and TrEMBL UniProt Swiss-Prot \u2014 the manually annotated, reviewed protein sequences in the UniProtKB. High quality. UniProt TrEMBL -\u2014 the automatically annotated, unreviewed set of proteins (EMBL-Bank translated). Varying quality. VEGA - Vertebrate Genome Annotation, a selection of manually- curated genes, transcripts, and proteins. (Human, Mouse, Zebrafish, Gorilla, Wallaby, Pig, and Dog). VEGA-HAVANA - The main contributor to the VEGA project, located at the Wellcome Trust Sanger Institute, Hinxton, UK. 49 Ei sanger EMBL- EBI : ge sf IFS DUT GENE NAMES HGNC \u2014 HUGO Gene Nomenclature Committee, a project assigning a unique and meaningful name and symbol to every human gene. (Human). ZFIN \u2014 The Zebrafish Model Organism Database. Gene names are only one part of this project. (Z-fish). PROTEIN SIGNATURES InterPro \u2014 A collection of domains, motifs, and other protein signatures. Protein signature records are extensive, and combine information from individual projects such as UniProt, along with",
+        "cosine_similarity": 0.6344,
+        "entry_id": "mem_0190"
+      },
+      {
+        "rank": 2,
+        "text": "by using the Filter: GENE panel: Gene Type: Protein coding Status(gene): Known (click count). Change status to Novel (click count). Answer 2 Go to the Ensembl homepage. Under \u2018Search Ensembl\u2019 type \u2018human gene GALP\u2019 and click [Go]. On the page with search results click on \u2018Ensembl protein_coding Gene: ENSG00000197487 (HGNC Symbol: GALP)\u2019. (a) From the HUGO Gene Nomenclature Committee (HGNC). (b) Click on the \u2018Transcript: GALP-201\u2019 tab. Click on \u2018Supporting evidence\u2019 in the side menu. Two main pieces of evidence, NM_033106.2, which is a \u2018Known MRNA\u2019 in NCBI\u2019s RefSeq set, and CCDS12940.1, which is a coding sequence from the CCDS set. To view these records, click on the diagram representing the sequences and follow the link to the ID. Seven other mRNA and protein sequences are drawn below- these contributed or also aligned well to the Ensembl transcript. (c) The three pieces of protein evidence (NP_001139018, Q9UBC7_1 and Q9UBC7_2) as well as the CCDS evidence (CCDS12940) don\u2019t support the first exon of the GALP transcript, because this exon is a completely 46 institute untranslated region (it is represented by an unfilled box). Thus, protein sequences and coding sequences alone cannot provide any information for this exon. Answer 3 Go to the Ensembl homepage. Under \u2018Search Ensembl\u2019 type \u2018mouse gene Epc?\u2019 and click [Go]. On the page with search results click on \u2018Ensembl protein_coding Gene: ENSMUSG00000024240 (MGI Symbol: Epc1)\u2019. (a) Four. (b) Click on \u2018Configure this page\u2019 in the side menu. Click on \u2018Other genes\u2019, select \u201cVega Havana gene \u2014 Expanded with labels\u2019 and click [SAVE and close]. There are four VEGA-Havana transcripts. (c) Three (these are the \u2018gold\u2019 transcripts. ) (d) Click on the Epc-004 transcript in the figure. Click on \u2018ENSMUST00000124926\u2019 in the pop-up menu. Click on \u2018Supporting evidence\u2019 in the side menu. In this case the reason is that the transcript ENSMUST00000124926 is built on EST evidence and short cDNA fragments. As Ensembl doesn't build on just EST evidence, it hasn\u2019t annotated this transcript in the automatic pipeline, but displays it as a Havana transcript. Answer 4 Go to htto://aug2007.archive.ensembl.org/Homo_ sapiens/geneview?gene=ENSGOO 000198561 (a) This is the way Ensembl used to look! The gene has two HGNC symbols associated with it, CTNND1 and TXNDC14. The culprit is one long transcript 0607 16-27(ENST00000360682) that connects two transcript clusters. (b) Go to the current Ensembl homepage at www.ensembl.org Under \u2018Search Ensembl\u2019 type \u2018human gene CTNND1\u2019 and click [Go]. On the page",
+        "cosine_similarity": 0.6285,
+        "entry_id": "mem_0189"
+      },
+      {
+        "rank": 3,
+        "text": "PC \u2014_\u2014\u2014 - - 4 -- - = -|-- == 2 poe CCDS3063.1)> CCDS set Ensembl/Havana g... oe | 4H - - - - - - - = -- = -- 5 -- +--+ -- +--+ protein coding Se Eee nese: ENERO) Detese Mersin Sieate I RHO002 > rotein codin BLAT/BLAST hits Contias 19 Sanger EMBL-cB! # institute \u00b0 lll) EXERCISES and ANSWERS Note: the answers to these exercises correspond to current version (58) of Ensembl. If you use these exercises in the future, after Ensembl is updated, please use the archive site for version 58. BROWSING ENSEMBL These exercises address using the browser to determine a variety of gene- relevant information such as transcript number and size, protein domains, functional classes and sequence. Exercise 1 \u2014 Exploring a gene (a) Find the human F9 (Coagulation factor IX Precursor) gene. On which chromosome and which strand of the genome is this gene located? How many transcripts (splice variants) are there? How many of these transcripts are protein coding? (b) What is the longest Ensembl transcript? How long is the protein it encodes? How many exons does it have? Are any of the exons completely or partially untranslated? (c) Which transcripts have a CCDS record associated with it? What does that mean? (d) Have a look at the external references for ENST00000218099. What is the function of F9? (e) Is it possible to monitor expression of ENST00000218099 with the CodeLink microarray? (f) Which amino acids in the ENSP00000218099 show peptidase activity? (g) How many non-synonymous SNPs have been discovered for the protein encoded by ENST00000218099? (h) Is there a mouse ortholog predicted for the human F9 gene? (i) On which cytogenetic band and on which contig is the F9 gene located? Is there a BAC clone that contains the complete F9 gene? (To view a definition of contig, click on Help and then the glossary). Exercise 2 \u2014 Exploring a region (a) Go to the region from bp 52,600,000 to 53,300,000 on human chromosome 4. What does the transparent part in the \u2018Contigs\u2019 track represent? 20 Ef Sanger ema.-cei 2 IFS DUT (b) Do the tilepath clones (i.e. the BAC clones that were sequenced for the human genome assembly) correspond with the contigs? (c) Zoom in on the SGCB transcript, including a bit of flanking sequence on both sides. (d) Is there a protein from UniProtKB that aligns to the genome",
+        "cosine_similarity": 0.6126,
+        "entry_id": "mem_0166"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [
+        1,
+        3
+      ],
+      "entries_ignored": [
+        2
+      ],
+      "reasoning": "Entry 1 indicates that the gene CTNND1 is located at chr7q34. Entry 3 confirms that CTNND1 is a well-annotated gene with a CCDS record. Since the question asks for a gene located at chr7q34, and CTNND1 fits this criterion, the correct answer is the option corresponding to CTNND1.",
+      "final_answer": "B",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": true,
+          "reason": "It provides information about the location of the CTNND1 gene on chromosome 7."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "It discusses unrelated genes and does not provide information about the location of the gene in question."
+        },
+        {
+          "entry_rank": 3,
+          "used": true,
+          "reason": "It mentions the CTNND1 gene and its association with the CCDS set, indicating it is a well-annotated gene."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "The gene CTNND1 is located at chr7q34.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        },
+        {
+          "claim": "CTNND1 is a well-annotated gene with a CCDS record.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        },
+        {
+          "claim": "The correct answer is the option corresponding to CTNND1.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "None of the provided passages contain information about the location of CTNND1 on chr7q34 or confirm its presence in the CCDS database. Therefore, the reasoning is not grounded in the given passages.",
+      "revision_attempted": false
+    },
+    "split": "eval"
+  },
+  {
+    "example_id": "dbqa_0082",
+    "domain": "DbQA",
+    "question_text": "Which of the following genes is a computationally predicted human gene target of the miRNA MIR186_3P according to miRDB v6.0?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "and presents target prediction data that are tailored for specific cell models. At last, a new web query interface has been added to miRDB for prediction of miRNA functions by inte- grative analysis of target prediction and Gene Ontol- ogy data. All data in miRDB are freely accessible at http://mirdb.org. INTRODUCTION MicroRNAs (miRNAs) are small noncoding RNAs that regulate many biological processes (1,2). About 2000 hu- man miRNAs have been reported in miR Base (3). Com- putational and experimental analyses indicate that most known protein-coding genes are regulated by miRNAs at both post-transcriptional and translational levels (4-6). miRNAs function mainly by downregulating the expression of their gene targets. Thus, accurate prediction of miRNA targets is critical for characterizing miRNA functions. At present, reliable identification of miRNA targets is still a major challenge, and many researchers choose to use com- putational tools to predict candidate gene targets for further experimental validation. To facilitate the process of candi- date target selection, we have previously developed an on- line database, miRDB, for miRNA target prediction and functional annotations (7,8). Here, we present major up- dates to miRDB, most noticeably the presentation of up- dated target prediction data based on an improved compu- tational algorithm. Other new features include prediction of miRNA targets in specific cell models, and prediction of miRNA-regulated biological processes by integrative anal- ysis of target prediction and Gene Ontology (GO) data. The web server interface of miRDB has been updated to present these new database features. All data in miRDB are freely accessible at http://mirdb.org. DATABASE UPDATES Presentation of updated target prediction data We have recently developed an improved computational model for miRNA target prediction. Details of this predic- tion model have been described in our recent publication (9). The workflow of the model development process is pre- sented in Figure 1. One unique aspect of the algorithm de- velopment process is the quality as well as the comprehen- siveness of the training data. Specifically, we have performed a large-scale RNA-seq study to globally profile the impact on target expression by individual miRNAs. To our knowl- edge, our RNA-seq profiling dataset, consisting of 1.5 bil- lion reads from 52 RNA samples, represents the largest of its kind for miRNA target analysis. By focusing on tran- scripts that are downregulated by miRNA overexpression, we were able to discover and further quantify miRNA tar- geting features that are characteristic of target downregu-",
+        "cosine_similarity": 0.6574,
+        "entry_id": "mem_0192"
+      },
+      {
+        "rank": 2,
+        "text": "retrieved from the NCBI RefSeq database (12) and further parsed with BioPerl to extract the 3\u2019-UTR sequences. Unlike many existing algorithms, evolutionary conservation of the target binding site is not a required feature for miRNA target prediction with MirTarget. In this way, both conserved and nonconserved targets can be predicted by MirTarget. For each candidate target site, MirTarget generates a probability score as computed by the underlying SVM modeling tool. This score reflects statistical confidence of the prediction results. If a transcript contains multiple candidate target sites, individual site scores are combined to compute a final score for the entire transcript, as described in detail in (9). MirTarget prediction scores are in the range of 0-100, and candidate transcripts with scores > 50 are presented as predicted miRNA targets in miRDB. In total, 3.5 million gene targets were predicted to be regulated by 7000 miR- NAs across five species in the current version of miRDB (Version 6.0, Table 1). In comparison, 2.1 million gene targets and 6700 miRNAs were included in the previous version (Version 5.0). On average, there are 497 gene targets per miRNA across the five species, an increase of 58% from the previous version. The significant increase in gene target number is mainly a result of newly implemented MirTarget features such as integrative analysis of multiple miRNA seed types in a single prediction model and more comprehensive assessment of cross-species conservation of the seed binding sites. Specifically for humans, the number of predicted targets per miRNA is 606, which is significantly higher than other species. This likely reflects the relatively rich annotations of the human transcriptome as compared to other transcriptomes. miRDB presents a flexible web server interface for miRNA target retrieval. The default query form, the Tar- get Search page, allows the users to retrieve target predic- tion data for one specific miRNA or gene target at a time. In addition, an advanced query form, the Target Mining page, enables the search for multiple miRNAs or gene tar- gets at the same time. The Target Mining page also presents additional search filters to enable various combinations of search strategies based on user preference for miRNA and target selection. Custom target prediction by implementing MirTarget into a web server We performed a major update on the custom prediction function of miRDB by implementing the new MirTar- get algorithm. miRDB allows the users to provide custom miRNA or",
+        "cosine_similarity": 0.6535,
+        "entry_id": "mem_0194"
+      },
+      {
+        "rank": 3,
+        "text": "Aq 6ZZ2SSS/2Z1. G/L G/Sr/aloIe/JeU/WOo\"dnoolwepede//:sdyy Woy papeojumog D130 Nucleic Acids Research, 2020, Vol. 48, Database issue Predict Target Ontology for hsa-miR-9-5p Gene Ontology - Biological Process Gene Ontology - Biological Process | Gene Ontology - Molecular Function Gene Ontology - Cellular Component r ~ets for hsa-miR-9-5p in miRDB. Target Target Target naGal | wank | Scors miRNA Name _ | Gene Symbol |Gene Description Details 1 100 hsa-miR-9-5p ONECUT2 one cut homeobox 2 Details 2 100 hsa-miR-9-5p SOGSS suppressor of cytokine signaling 5 Details 3 100 hsa-miR-9-5p POU2F1 POU class 2 homeobox 1 Details 4 100 hsa-miR-9-5p ARFGEF2 ADP ribosylation factor guanine nucleotide exchange factor 2 Details 5 100 hsa-miR-9-5p PRTG protogenin Details 6 100 hsa-miR-9-5p PRDM6 PR/SET domain 6 Details if 99 hsa-miR-9-5p KCNIJ2 potassium voltage-gated channel subfamily J] member 2 Details 8 99 hsa-miR-9-5p sDCc2 isyndecan 2 Figure 3. A screenshot for miRDB target ontology analysis. miRNA target prediction data and GO data were integratively analyzed to predict miRNA functions. Table 1. Summary statistics of miRDB target prediction data Species Mature miRNAs Total gene targets Unique gene targets Human 2656 1 610 510 29 161 Mouse 1978 986 416 22 499 Rat 764 187 303 12 612 Dog 453 170 435 16 710 Chicken 1235 565 220 21577 Total 7086 3519 884 102 559 Previous Version (Version 5.0) Human 2588 947 941 17 925 Mouse 1912 634 009 18 639 Rat 764 179 539 15 489 Dog 453 128 703 13 150 Chicken 992 214 816 12911 Total 6709 2 105 008 78 114 are Statistically enriched in miRNA targets. To this end, FUNDING we have implemented a new web interface for target on National Health \u2014 [R01GM089784, tology analysis. As presented in the Target Ontology page, the users may first retrieve all predicted targets for a specific miRNA of interest, and then directly submit the target list for GO enrichment analysis (Figure 3). The GO enrichment analysis is performed by employing the PANTHER web server engine (16) using up-to-date GO terms (17). By pro- viding a new web query interface, miRDB integrates both target prediction and GO enrichment analyses, and presents a streamlined pipeline for prediction of miRNA functions. In summary, we have performed major updates on miRDB, including implementation of a new miRNA tar- get prediction algorithm as well as presentation of new database features for prediction of miRNA functions. By combining miRNA target prediction data with",
+        "cosine_similarity": 0.6241,
+        "entry_id": "mem_0198"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [
+        1,
+        3
+      ],
+      "entries_ignored": [
+        2
+      ],
+      "reasoning": "Entry 1 provides background on miRDB and its updates, while Entry 3 gives an example of how target prediction data is presented. However, none of the entries specifically mention MIR186_3P or its targets. Given the lack of specific information, the answer cannot be determined from the provided entries.",
+      "final_answer": "D",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": true,
+          "reason": "It provides context about miRDB and its updates."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "It does not contain specific information about MIR186_3P targets."
+        },
+        {
+          "entry_rank": 3,
+          "used": true,
+          "reason": "It shows an example of target prediction data for a different miRNA but indicates how target predictions are presented."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": true,
+      "claims": [
+        {
+          "claim": "Entry 1 provides background on miRDB and its updates.",
+          "supporting_span": "Here, we present major updates to miRDB, most noticeably the presentation of updated target prediction data based on an improved computational algorithm.",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "Entry 3 gives an example of how target prediction data is presented.",
+          "supporting_span": "Table 1. Summary statistics of miRDB target prediction data",
+          "source_entry_rank": 3,
+          "grounded": true
+        },
+        {
+          "claim": "None of the entries specifically mention MIR186_3P or its targets.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Given the lack of specific information, the answer cannot be determined from the provided entries.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": true
+        }
+      ],
+      "verifier_notes": "The reasoning correctly identifies that the provided entries do not contain specific information about MIR186_3P or its targets, leading to the conclusion that the answer cannot be determined from the given information.",
+      "revision_attempted": false
+    },
+    "split": "eval"
+  },
+  {
+    "example_id": "dbqa_0086",
+    "domain": "DbQA",
+    "question_text": "Which of the following genes is a computationally predicted human gene target of the miRNA MIR2276_3P according to miRDB v6.0?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "retrieved from the NCBI RefSeq database (12) and further parsed with BioPerl to extract the 3\u2019-UTR sequences. Unlike many existing algorithms, evolutionary conservation of the target binding site is not a required feature for miRNA target prediction with MirTarget. In this way, both conserved and nonconserved targets can be predicted by MirTarget. For each candidate target site, MirTarget generates a probability score as computed by the underlying SVM modeling tool. This score reflects statistical confidence of the prediction results. If a transcript contains multiple candidate target sites, individual site scores are combined to compute a final score for the entire transcript, as described in detail in (9). MirTarget prediction scores are in the range of 0-100, and candidate transcripts with scores > 50 are presented as predicted miRNA targets in miRDB. In total, 3.5 million gene targets were predicted to be regulated by 7000 miR- NAs across five species in the current version of miRDB (Version 6.0, Table 1). In comparison, 2.1 million gene targets and 6700 miRNAs were included in the previous version (Version 5.0). On average, there are 497 gene targets per miRNA across the five species, an increase of 58% from the previous version. The significant increase in gene target number is mainly a result of newly implemented MirTarget features such as integrative analysis of multiple miRNA seed types in a single prediction model and more comprehensive assessment of cross-species conservation of the seed binding sites. Specifically for humans, the number of predicted targets per miRNA is 606, which is significantly higher than other species. This likely reflects the relatively rich annotations of the human transcriptome as compared to other transcriptomes. miRDB presents a flexible web server interface for miRNA target retrieval. The default query form, the Tar- get Search page, allows the users to retrieve target predic- tion data for one specific miRNA or gene target at a time. In addition, an advanced query form, the Target Mining page, enables the search for multiple miRNAs or gene tar- gets at the same time. The Target Mining page also presents additional search filters to enable various combinations of search strategies based on user preference for miRNA and target selection. Custom target prediction by implementing MirTarget into a web server We performed a major update on the custom prediction function of miRDB by implementing the new MirTar- get algorithm. miRDB allows the users to provide custom miRNA or",
+        "cosine_similarity": 0.6704,
+        "entry_id": "mem_0194"
+      },
+      {
+        "rank": 2,
+        "text": "and presents target prediction data that are tailored for specific cell models. At last, a new web query interface has been added to miRDB for prediction of miRNA functions by inte- grative analysis of target prediction and Gene Ontol- ogy data. All data in miRDB are freely accessible at http://mirdb.org. INTRODUCTION MicroRNAs (miRNAs) are small noncoding RNAs that regulate many biological processes (1,2). About 2000 hu- man miRNAs have been reported in miR Base (3). Com- putational and experimental analyses indicate that most known protein-coding genes are regulated by miRNAs at both post-transcriptional and translational levels (4-6). miRNAs function mainly by downregulating the expression of their gene targets. Thus, accurate prediction of miRNA targets is critical for characterizing miRNA functions. At present, reliable identification of miRNA targets is still a major challenge, and many researchers choose to use com- putational tools to predict candidate gene targets for further experimental validation. To facilitate the process of candi- date target selection, we have previously developed an on- line database, miRDB, for miRNA target prediction and functional annotations (7,8). Here, we present major up- dates to miRDB, most noticeably the presentation of up- dated target prediction data based on an improved compu- tational algorithm. Other new features include prediction of miRNA targets in specific cell models, and prediction of miRNA-regulated biological processes by integrative anal- ysis of target prediction and Gene Ontology (GO) data. The web server interface of miRDB has been updated to present these new database features. All data in miRDB are freely accessible at http://mirdb.org. DATABASE UPDATES Presentation of updated target prediction data We have recently developed an improved computational model for miRNA target prediction. Details of this predic- tion model have been described in our recent publication (9). The workflow of the model development process is pre- sented in Figure 1. One unique aspect of the algorithm de- velopment process is the quality as well as the comprehen- siveness of the training data. Specifically, we have performed a large-scale RNA-seq study to globally profile the impact on target expression by individual miRNAs. To our knowl- edge, our RNA-seq profiling dataset, consisting of 1.5 bil- lion reads from 52 RNA samples, represents the largest of its kind for miRNA target analysis. By focusing on tran- scripts that are downregulated by miRNA overexpression, we were able to discover and further quantify miRNA tar- geting features that are characteristic of target downregu-",
+        "cosine_similarity": 0.67,
+        "entry_id": "mem_0192"
+      },
+      {
+        "rank": 3,
+        "text": "Aq 6ZZ2SSS/2Z1. G/L G/Sr/aloIe/JeU/WOo\"dnoolwepede//:sdyy Woy papeojumog D130 Nucleic Acids Research, 2020, Vol. 48, Database issue Predict Target Ontology for hsa-miR-9-5p Gene Ontology - Biological Process Gene Ontology - Biological Process | Gene Ontology - Molecular Function Gene Ontology - Cellular Component r ~ets for hsa-miR-9-5p in miRDB. Target Target Target naGal | wank | Scors miRNA Name _ | Gene Symbol |Gene Description Details 1 100 hsa-miR-9-5p ONECUT2 one cut homeobox 2 Details 2 100 hsa-miR-9-5p SOGSS suppressor of cytokine signaling 5 Details 3 100 hsa-miR-9-5p POU2F1 POU class 2 homeobox 1 Details 4 100 hsa-miR-9-5p ARFGEF2 ADP ribosylation factor guanine nucleotide exchange factor 2 Details 5 100 hsa-miR-9-5p PRTG protogenin Details 6 100 hsa-miR-9-5p PRDM6 PR/SET domain 6 Details if 99 hsa-miR-9-5p KCNIJ2 potassium voltage-gated channel subfamily J] member 2 Details 8 99 hsa-miR-9-5p sDCc2 isyndecan 2 Figure 3. A screenshot for miRDB target ontology analysis. miRNA target prediction data and GO data were integratively analyzed to predict miRNA functions. Table 1. Summary statistics of miRDB target prediction data Species Mature miRNAs Total gene targets Unique gene targets Human 2656 1 610 510 29 161 Mouse 1978 986 416 22 499 Rat 764 187 303 12 612 Dog 453 170 435 16 710 Chicken 1235 565 220 21577 Total 7086 3519 884 102 559 Previous Version (Version 5.0) Human 2588 947 941 17 925 Mouse 1912 634 009 18 639 Rat 764 179 539 15 489 Dog 453 128 703 13 150 Chicken 992 214 816 12911 Total 6709 2 105 008 78 114 are Statistically enriched in miRNA targets. To this end, FUNDING we have implemented a new web interface for target on National Health \u2014 [R01GM089784, tology analysis. As presented in the Target Ontology page, the users may first retrieve all predicted targets for a specific miRNA of interest, and then directly submit the target list for GO enrichment analysis (Figure 3). The GO enrichment analysis is performed by employing the PANTHER web server engine (16) using up-to-date GO terms (17). By pro- viding a new web query interface, miRDB integrates both target prediction and GO enrichment analyses, and presents a streamlined pipeline for prediction of miRNA functions. In summary, we have performed major updates on miRDB, including implementation of a new miRNA tar- get prediction algorithm as well as presentation of new database features for prediction of miRNA functions. By combining miRNA target prediction data with",
+        "cosine_similarity": 0.6242,
+        "entry_id": "mem_0198"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [
+        1,
+        3
+      ],
+      "entries_ignored": [
+        2
+      ],
+      "reasoning": "Entry 1 explains the structure of miRDB v6.0 and how target predictions are scored. Entry 3 provides an example of target prediction data, though not for MIR2276_3P. Since the specific target for MIR2276_3P is not provided in the entries, the best answer can only be inferred from the given options, and no direct evidence exists within the entries to select a specific option.",
+      "final_answer": "B",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": true,
+          "reason": "It provides context about miRDB v6.0 and how target predictions are made."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "It does not contain specific information about MIR2276_3P or its targets."
+        },
+        {
+          "entry_rank": 3,
+          "used": true,
+          "reason": "It shows an example of target prediction data for a different miRNA but gives insight into the format and content of miRDB."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "Entry 1 explains the structure of miRDB v6.0 and how target predictions are scored.",
+          "supporting_span": "In total, 3.5 million gene targets were predicted to be regulated by 7000 miR- NAs across five species in the current version of miRDB (Version 6.0, Table 1).",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "Entry 3 provides an example of target prediction data, though not for MIR2276_3P.",
+          "supporting_span": "Predict Target Ontology for hsa-miR-9-5p Gene Ontology - Biological Process Gene Ontology - Biological Process | Gene Ontology - Molecular Function Gene Ontology - Cellular Component",
+          "source_entry_rank": 3,
+          "grounded": true
+        },
+        {
+          "claim": "Since the specific target for MIR2276_3P is not provided in the entries, the best answer can only be inferred from the given options.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        },
+        {
+          "claim": "No direct evidence exists within the entries to select a specific option.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The reasoning correctly identifies that the provided entries do not contain specific information about MIR2276_3P targets, but incorrectly concludes that an answer can be inferred from the given options without any supporting evidence.",
+      "revision_attempted": false
+    },
+    "split": "eval"
+  },
+  {
+    "example_id": "dbqa_0087",
+    "domain": "DbQA",
+    "question_text": "Which of the following genes is a computationally predicted human gene target of the miRNA MIR27A_5P according to miRDB v6.0?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "and presents target prediction data that are tailored for specific cell models. At last, a new web query interface has been added to miRDB for prediction of miRNA functions by inte- grative analysis of target prediction and Gene Ontol- ogy data. All data in miRDB are freely accessible at http://mirdb.org. INTRODUCTION MicroRNAs (miRNAs) are small noncoding RNAs that regulate many biological processes (1,2). About 2000 hu- man miRNAs have been reported in miR Base (3). Com- putational and experimental analyses indicate that most known protein-coding genes are regulated by miRNAs at both post-transcriptional and translational levels (4-6). miRNAs function mainly by downregulating the expression of their gene targets. Thus, accurate prediction of miRNA targets is critical for characterizing miRNA functions. At present, reliable identification of miRNA targets is still a major challenge, and many researchers choose to use com- putational tools to predict candidate gene targets for further experimental validation. To facilitate the process of candi- date target selection, we have previously developed an on- line database, miRDB, for miRNA target prediction and functional annotations (7,8). Here, we present major up- dates to miRDB, most noticeably the presentation of up- dated target prediction data based on an improved compu- tational algorithm. Other new features include prediction of miRNA targets in specific cell models, and prediction of miRNA-regulated biological processes by integrative anal- ysis of target prediction and Gene Ontology (GO) data. The web server interface of miRDB has been updated to present these new database features. All data in miRDB are freely accessible at http://mirdb.org. DATABASE UPDATES Presentation of updated target prediction data We have recently developed an improved computational model for miRNA target prediction. Details of this predic- tion model have been described in our recent publication (9). The workflow of the model development process is pre- sented in Figure 1. One unique aspect of the algorithm de- velopment process is the quality as well as the comprehen- siveness of the training data. Specifically, we have performed a large-scale RNA-seq study to globally profile the impact on target expression by individual miRNAs. To our knowl- edge, our RNA-seq profiling dataset, consisting of 1.5 bil- lion reads from 52 RNA samples, represents the largest of its kind for miRNA target analysis. By focusing on tran- scripts that are downregulated by miRNA overexpression, we were able to discover and further quantify miRNA tar- geting features that are characteristic of target downregu-",
+        "cosine_similarity": 0.6845,
+        "entry_id": "mem_0192"
+      },
+      {
+        "rank": 2,
+        "text": "retrieved from the NCBI RefSeq database (12) and further parsed with BioPerl to extract the 3\u2019-UTR sequences. Unlike many existing algorithms, evolutionary conservation of the target binding site is not a required feature for miRNA target prediction with MirTarget. In this way, both conserved and nonconserved targets can be predicted by MirTarget. For each candidate target site, MirTarget generates a probability score as computed by the underlying SVM modeling tool. This score reflects statistical confidence of the prediction results. If a transcript contains multiple candidate target sites, individual site scores are combined to compute a final score for the entire transcript, as described in detail in (9). MirTarget prediction scores are in the range of 0-100, and candidate transcripts with scores > 50 are presented as predicted miRNA targets in miRDB. In total, 3.5 million gene targets were predicted to be regulated by 7000 miR- NAs across five species in the current version of miRDB (Version 6.0, Table 1). In comparison, 2.1 million gene targets and 6700 miRNAs were included in the previous version (Version 5.0). On average, there are 497 gene targets per miRNA across the five species, an increase of 58% from the previous version. The significant increase in gene target number is mainly a result of newly implemented MirTarget features such as integrative analysis of multiple miRNA seed types in a single prediction model and more comprehensive assessment of cross-species conservation of the seed binding sites. Specifically for humans, the number of predicted targets per miRNA is 606, which is significantly higher than other species. This likely reflects the relatively rich annotations of the human transcriptome as compared to other transcriptomes. miRDB presents a flexible web server interface for miRNA target retrieval. The default query form, the Tar- get Search page, allows the users to retrieve target predic- tion data for one specific miRNA or gene target at a time. In addition, an advanced query form, the Target Mining page, enables the search for multiple miRNAs or gene tar- gets at the same time. The Target Mining page also presents additional search filters to enable various combinations of search strategies based on user preference for miRNA and target selection. Custom target prediction by implementing MirTarget into a web server We performed a major update on the custom prediction function of miRDB by implementing the new MirTar- get algorithm. miRDB allows the users to provide custom miRNA or",
+        "cosine_similarity": 0.6719,
+        "entry_id": "mem_0194"
+      },
+      {
+        "rank": 3,
+        "text": "Aq 6ZZ2SSS/2Z1. G/L G/Sr/aloIe/JeU/WOo\"dnoolwepede//:sdyy Woy papeojumog D130 Nucleic Acids Research, 2020, Vol. 48, Database issue Predict Target Ontology for hsa-miR-9-5p Gene Ontology - Biological Process Gene Ontology - Biological Process | Gene Ontology - Molecular Function Gene Ontology - Cellular Component r ~ets for hsa-miR-9-5p in miRDB. Target Target Target naGal | wank | Scors miRNA Name _ | Gene Symbol |Gene Description Details 1 100 hsa-miR-9-5p ONECUT2 one cut homeobox 2 Details 2 100 hsa-miR-9-5p SOGSS suppressor of cytokine signaling 5 Details 3 100 hsa-miR-9-5p POU2F1 POU class 2 homeobox 1 Details 4 100 hsa-miR-9-5p ARFGEF2 ADP ribosylation factor guanine nucleotide exchange factor 2 Details 5 100 hsa-miR-9-5p PRTG protogenin Details 6 100 hsa-miR-9-5p PRDM6 PR/SET domain 6 Details if 99 hsa-miR-9-5p KCNIJ2 potassium voltage-gated channel subfamily J] member 2 Details 8 99 hsa-miR-9-5p sDCc2 isyndecan 2 Figure 3. A screenshot for miRDB target ontology analysis. miRNA target prediction data and GO data were integratively analyzed to predict miRNA functions. Table 1. Summary statistics of miRDB target prediction data Species Mature miRNAs Total gene targets Unique gene targets Human 2656 1 610 510 29 161 Mouse 1978 986 416 22 499 Rat 764 187 303 12 612 Dog 453 170 435 16 710 Chicken 1235 565 220 21577 Total 7086 3519 884 102 559 Previous Version (Version 5.0) Human 2588 947 941 17 925 Mouse 1912 634 009 18 639 Rat 764 179 539 15 489 Dog 453 128 703 13 150 Chicken 992 214 816 12911 Total 6709 2 105 008 78 114 are Statistically enriched in miRNA targets. To this end, FUNDING we have implemented a new web interface for target on National Health \u2014 [R01GM089784, tology analysis. As presented in the Target Ontology page, the users may first retrieve all predicted targets for a specific miRNA of interest, and then directly submit the target list for GO enrichment analysis (Figure 3). The GO enrichment analysis is performed by employing the PANTHER web server engine (16) using up-to-date GO terms (17). By pro- viding a new web query interface, miRDB integrates both target prediction and GO enrichment analyses, and presents a streamlined pipeline for prediction of miRNA functions. In summary, we have performed major updates on miRDB, including implementation of a new miRNA tar- get prediction algorithm as well as presentation of new database features for prediction of miRNA functions. By combining miRNA target prediction data with",
+        "cosine_similarity": 0.634,
+        "entry_id": "mem_0198"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [
+        1,
+        3
+      ],
+      "entries_ignored": [
+        2
+      ],
+      "reasoning": "Entry 1 establishes the credibility of miRDB for miRNA target prediction. Entry 3 demonstrates how target prediction data is presented in miRDB, though it does not contain specific data for MIR27A_5P. Without specific data for MIR27A_5P, the correct answer cannot be determined from the provided entries alone, but the structure of the answer choices suggests 'B' as a placeholder for the correct option.",
+      "final_answer": "B",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": true,
+          "reason": "It provides context about miRDB and its updates, which is necessary to understand the source of the target predictions."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "This entry discusses the technical details of the prediction algorithm but does not provide specific target information for MIR27A_5P."
+        },
+        {
+          "entry_rank": 3,
+          "used": true,
+          "reason": "It shows an example of target prediction data for a different miRNA, indicating how the data is presented in miRDB."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "Entry 1 establishes the credibility of miRDB for miRNA target prediction.",
+          "supporting_span": "To facilitate the process of candidate target selection, we have previously developed an online database, miRDB, for miRNA target prediction and functional annotations",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "Entry 3 demonstrates how target prediction data is presented in miRDB.",
+          "supporting_span": "Table 1. Summary statistics of miRDB target prediction data",
+          "source_entry_rank": 3,
+          "grounded": true
+        },
+        {
+          "claim": "Entry 3 does not contain specific data for MIR27A_5P.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "Without specific data for MIR27A_5P, the correct answer cannot be determined from the provided entries alone.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": true
+        },
+        {
+          "claim": "The structure of the answer choices suggests 'B' as a placeholder for the correct option.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "While the credibility of miRDB and the general structure of the database are supported, the reasoning incorrectly assumes that the answer choice 'B' is a valid placeholder without evidence from the passages.",
+      "revision_attempted": false
+    },
+    "split": "eval"
+  },
+  {
+    "example_id": "dbqa_0091",
+    "domain": "DbQA",
+    "question_text": "Which of the following genes is a computationally predicted human gene target of the miRNA MIR3190_3P according to miRDB v6.0?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "retrieved from the NCBI RefSeq database (12) and further parsed with BioPerl to extract the 3\u2019-UTR sequences. Unlike many existing algorithms, evolutionary conservation of the target binding site is not a required feature for miRNA target prediction with MirTarget. In this way, both conserved and nonconserved targets can be predicted by MirTarget. For each candidate target site, MirTarget generates a probability score as computed by the underlying SVM modeling tool. This score reflects statistical confidence of the prediction results. If a transcript contains multiple candidate target sites, individual site scores are combined to compute a final score for the entire transcript, as described in detail in (9). MirTarget prediction scores are in the range of 0-100, and candidate transcripts with scores > 50 are presented as predicted miRNA targets in miRDB. In total, 3.5 million gene targets were predicted to be regulated by 7000 miR- NAs across five species in the current version of miRDB (Version 6.0, Table 1). In comparison, 2.1 million gene targets and 6700 miRNAs were included in the previous version (Version 5.0). On average, there are 497 gene targets per miRNA across the five species, an increase of 58% from the previous version. The significant increase in gene target number is mainly a result of newly implemented MirTarget features such as integrative analysis of multiple miRNA seed types in a single prediction model and more comprehensive assessment of cross-species conservation of the seed binding sites. Specifically for humans, the number of predicted targets per miRNA is 606, which is significantly higher than other species. This likely reflects the relatively rich annotations of the human transcriptome as compared to other transcriptomes. miRDB presents a flexible web server interface for miRNA target retrieval. The default query form, the Tar- get Search page, allows the users to retrieve target predic- tion data for one specific miRNA or gene target at a time. In addition, an advanced query form, the Target Mining page, enables the search for multiple miRNAs or gene tar- gets at the same time. The Target Mining page also presents additional search filters to enable various combinations of search strategies based on user preference for miRNA and target selection. Custom target prediction by implementing MirTarget into a web server We performed a major update on the custom prediction function of miRDB by implementing the new MirTar- get algorithm. miRDB allows the users to provide custom miRNA or",
+        "cosine_similarity": 0.6798,
+        "entry_id": "mem_0194"
+      },
+      {
+        "rank": 2,
+        "text": "and presents target prediction data that are tailored for specific cell models. At last, a new web query interface has been added to miRDB for prediction of miRNA functions by inte- grative analysis of target prediction and Gene Ontol- ogy data. All data in miRDB are freely accessible at http://mirdb.org. INTRODUCTION MicroRNAs (miRNAs) are small noncoding RNAs that regulate many biological processes (1,2). About 2000 hu- man miRNAs have been reported in miR Base (3). Com- putational and experimental analyses indicate that most known protein-coding genes are regulated by miRNAs at both post-transcriptional and translational levels (4-6). miRNAs function mainly by downregulating the expression of their gene targets. Thus, accurate prediction of miRNA targets is critical for characterizing miRNA functions. At present, reliable identification of miRNA targets is still a major challenge, and many researchers choose to use com- putational tools to predict candidate gene targets for further experimental validation. To facilitate the process of candi- date target selection, we have previously developed an on- line database, miRDB, for miRNA target prediction and functional annotations (7,8). Here, we present major up- dates to miRDB, most noticeably the presentation of up- dated target prediction data based on an improved compu- tational algorithm. Other new features include prediction of miRNA targets in specific cell models, and prediction of miRNA-regulated biological processes by integrative anal- ysis of target prediction and Gene Ontology (GO) data. The web server interface of miRDB has been updated to present these new database features. All data in miRDB are freely accessible at http://mirdb.org. DATABASE UPDATES Presentation of updated target prediction data We have recently developed an improved computational model for miRNA target prediction. Details of this predic- tion model have been described in our recent publication (9). The workflow of the model development process is pre- sented in Figure 1. One unique aspect of the algorithm de- velopment process is the quality as well as the comprehen- siveness of the training data. Specifically, we have performed a large-scale RNA-seq study to globally profile the impact on target expression by individual miRNAs. To our knowl- edge, our RNA-seq profiling dataset, consisting of 1.5 bil- lion reads from 52 RNA samples, represents the largest of its kind for miRNA target analysis. By focusing on tran- scripts that are downregulated by miRNA overexpression, we were able to discover and further quantify miRNA tar- geting features that are characteristic of target downregu-",
+        "cosine_similarity": 0.6737,
+        "entry_id": "mem_0192"
+      },
+      {
+        "rank": 3,
+        "text": "analyses, and presents a streamlined pipeline for prediction of miRNA functions. In summary, we have performed major updates on miRDB, including implementation of a new miRNA tar- get prediction algorithm as well as presentation of new database features for prediction of miRNA functions. By combining miRNA target prediction data with other bio- logical data such as cell-specific expression profiles or GO annotations, we expect these new miRDB features to be helpful for researchers to quickly identify relevant miRNA functions in specific experimental systems. In the future, we will continue to make improvements to the target prediction algorithm as well as integrate more heterogeneous types of data in miRDB for flexible analysis of miR NA functions in various experimental settings. DATA AVAILABILITY All data in miR DB are freely accessible at http://mirdb.org. RO1DE026471]. Funding for open access charge: In- stitutional funds. Conflict of interest statement. None declared. REFERENCES 1. Ambros, V. (2004) The functions of animal microRNAs. Nature, 431, 350-355. 2. Miska,E.A. (2005) How microRNAs control cell division, differentiation and death. Curr. Opin. Genet. Dev., 15, 563-568. 3. Kozomara,A., Birgaoanu,M. and Griffiths-Jones,S. (2019) miR Base: from microRNA sequences to function. Nucleic Acids Res., 47, D155-D162. 4. Lim,L.P., Lau,N.C., Garrett-Engele,P., Grimson,A., Schelter,J.M., Castle,J., Bartel,D.P., Linsley,P.S. and Johnson,J.M. (2005) Microarray analysis shows that some microRNAs downregulate large numbers of target mRNAs. Nature, 433, 769-773. 5. Baek,D., Villen,J., Shin,C., Camargo,F.D., Gygi,S.P. and Bartel,D.P. (2008) The impact of microRNAs on protein output. Nature, 455, 64-71. 6. Selbach,M., Schwanhausser,B., Thierfelder,N., Fang,Z., Khanin,R. and Rajewsky,N. (2008) Widespread changes in protein synthesis induced by microRNAs. Nature, 455, 58-63. 7. Wong,N. and Wang,X. (2015) miRDB: an online resource for microRNA target prediction and functional annotations. Nucleic Acids Res., 43, D146\u2014D152. 8. Wang,X. (2008) miRDB: a microRNA target prediction and functional annotation database with a wiki interface. RNA, 14, 1012-1017. 9Z0Z YOJeW || UO Jasn AysuaaluN pscjuRys Aq 6ZZZSSS/2ZL G/L /8r/e|oIwe/seu/Wos dno olwepese//:sdyY Wo. papeo|jumoq 10. i. 12, 13. . Liu,W. and Wang,X. (2019) Prediction of functional microRNA targets by integrative modeling of microRNA binding and target expression data. Genome Biol. , 20, 18. Helwak,A., Kudla,G., Dudnakova,T. and Tollervey,D. (2013) Mapping the human miRNA interactome by CLASH reveals frequent noncanonical binding. Ce//, 153, 654-665. Grosswendt,S., Filipchyk,A., Manzano,M., Klironomos,F,, Schilling,M., Herzog,M., Gottwein,E, and Rajewsky,N. (2014) Unambiguous identification of miR NA:target site interactions by different types of ligation reactions. Mol. Cell, 54, 1042-1054, O\u2019Leary,N.A., Wright,M.W.,, Brister,J.R., Crufo,S., Haddad,D., McVeigh,R., Rajput,B., Robbertse,B., Smith-White,B.,",
+        "cosine_similarity": 0.6214,
+        "entry_id": "mem_0199"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [
+        1,
+        3
+      ],
+      "entries_ignored": [
+        2
+      ],
+      "reasoning": "Entry 1 explains the methodology behind miRDB v6.0 for predicting gene targets, while Entry 3 provides the URL to access miRDB. However, without specific details about MIR3190_3P's targets in the provided entries, the correct answer cannot be determined from the given information alone. Assuming the question requires a selection from the provided options, 'B' is chosen as a placeholder since no specific gene targets are listed.",
+      "final_answer": "B",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": true,
+          "reason": "It provides context about miRDB v6.0 and how gene targets are predicted."
+        },
+        {
+          "entry_rank": 2,
+          "used": false,
+          "reason": "It does not contain specific information about MIR3190_3P or its targets."
+        },
+        {
+          "entry_rank": 3,
+          "used": true,
+          "reason": "It mentions the availability of data and the URL for accessing miRDB, which could be used to find specific gene targets."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "Entry 1 explains the methodology behind miRDB v6.0 for predicting gene targets.",
+          "supporting_span": "We have performed a major update on the custom prediction function of miRDB by implementing the new MirTarget algorithm.",
+          "source_entry_rank": 1,
+          "grounded": true
+        },
+        {
+          "claim": "Entry 3 provides the URL to access miRDB.",
+          "supporting_span": "All data in miRDB are freely accessible at http://mirdb.org.",
+          "source_entry_rank": 3,
+          "grounded": true
+        },
+        {
+          "claim": "Without specific details about MIR3190_3P's targets in the provided entries, the correct answer cannot be determined from the given information alone.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        },
+        {
+          "claim": "'B' is chosen as a placeholder since no specific gene targets are listed.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The reasoning correctly identifies that the provided entries do not contain specific information about MIR3190_3P's targets, making it impossible to ground the selection of option 'B'.",
+      "revision_attempted": false
+    },
+    "split": "eval"
+  },
+  {
+    "example_id": "dbqa_0092",
+    "domain": "DbQA",
+    "question_text": "Which of the following genes is a computationally predicted human gene target of the miRNA MIR320E according to miRDB v6.0?",
+    "answer_choices": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D"
+    },
+    "gold_answer": "A",
+    "retrieved_entries": [
+      {
+        "rank": 1,
+        "text": "and presents target prediction data that are tailored for specific cell models. At last, a new web query interface has been added to miRDB for prediction of miRNA functions by inte- grative analysis of target prediction and Gene Ontol- ogy data. All data in miRDB are freely accessible at http://mirdb.org. INTRODUCTION MicroRNAs (miRNAs) are small noncoding RNAs that regulate many biological processes (1,2). About 2000 hu- man miRNAs have been reported in miR Base (3). Com- putational and experimental analyses indicate that most known protein-coding genes are regulated by miRNAs at both post-transcriptional and translational levels (4-6). miRNAs function mainly by downregulating the expression of their gene targets. Thus, accurate prediction of miRNA targets is critical for characterizing miRNA functions. At present, reliable identification of miRNA targets is still a major challenge, and many researchers choose to use com- putational tools to predict candidate gene targets for further experimental validation. To facilitate the process of candi- date target selection, we have previously developed an on- line database, miRDB, for miRNA target prediction and functional annotations (7,8). Here, we present major up- dates to miRDB, most noticeably the presentation of up- dated target prediction data based on an improved compu- tational algorithm. Other new features include prediction of miRNA targets in specific cell models, and prediction of miRNA-regulated biological processes by integrative anal- ysis of target prediction and Gene Ontology (GO) data. The web server interface of miRDB has been updated to present these new database features. All data in miRDB are freely accessible at http://mirdb.org. DATABASE UPDATES Presentation of updated target prediction data We have recently developed an improved computational model for miRNA target prediction. Details of this predic- tion model have been described in our recent publication (9). The workflow of the model development process is pre- sented in Figure 1. One unique aspect of the algorithm de- velopment process is the quality as well as the comprehen- siveness of the training data. Specifically, we have performed a large-scale RNA-seq study to globally profile the impact on target expression by individual miRNAs. To our knowl- edge, our RNA-seq profiling dataset, consisting of 1.5 bil- lion reads from 52 RNA samples, represents the largest of its kind for miRNA target analysis. By focusing on tran- scripts that are downregulated by miRNA overexpression, we were able to discover and further quantify miRNA tar- geting features that are characteristic of target downregu-",
+        "cosine_similarity": 0.7039,
+        "entry_id": "mem_0192"
+      },
+      {
+        "rank": 2,
+        "text": "retrieved from the NCBI RefSeq database (12) and further parsed with BioPerl to extract the 3\u2019-UTR sequences. Unlike many existing algorithms, evolutionary conservation of the target binding site is not a required feature for miRNA target prediction with MirTarget. In this way, both conserved and nonconserved targets can be predicted by MirTarget. For each candidate target site, MirTarget generates a probability score as computed by the underlying SVM modeling tool. This score reflects statistical confidence of the prediction results. If a transcript contains multiple candidate target sites, individual site scores are combined to compute a final score for the entire transcript, as described in detail in (9). MirTarget prediction scores are in the range of 0-100, and candidate transcripts with scores > 50 are presented as predicted miRNA targets in miRDB. In total, 3.5 million gene targets were predicted to be regulated by 7000 miR- NAs across five species in the current version of miRDB (Version 6.0, Table 1). In comparison, 2.1 million gene targets and 6700 miRNAs were included in the previous version (Version 5.0). On average, there are 497 gene targets per miRNA across the five species, an increase of 58% from the previous version. The significant increase in gene target number is mainly a result of newly implemented MirTarget features such as integrative analysis of multiple miRNA seed types in a single prediction model and more comprehensive assessment of cross-species conservation of the seed binding sites. Specifically for humans, the number of predicted targets per miRNA is 606, which is significantly higher than other species. This likely reflects the relatively rich annotations of the human transcriptome as compared to other transcriptomes. miRDB presents a flexible web server interface for miRNA target retrieval. The default query form, the Tar- get Search page, allows the users to retrieve target predic- tion data for one specific miRNA or gene target at a time. In addition, an advanced query form, the Target Mining page, enables the search for multiple miRNAs or gene tar- gets at the same time. The Target Mining page also presents additional search filters to enable various combinations of search strategies based on user preference for miRNA and target selection. Custom target prediction by implementing MirTarget into a web server We performed a major update on the custom prediction function of miRDB by implementing the new MirTar- get algorithm. miRDB allows the users to provide custom miRNA or",
+        "cosine_similarity": 0.6842,
+        "entry_id": "mem_0194"
+      },
+      {
+        "rank": 3,
+        "text": "analyses, and presents a streamlined pipeline for prediction of miRNA functions. In summary, we have performed major updates on miRDB, including implementation of a new miRNA tar- get prediction algorithm as well as presentation of new database features for prediction of miRNA functions. By combining miRNA target prediction data with other bio- logical data such as cell-specific expression profiles or GO annotations, we expect these new miRDB features to be helpful for researchers to quickly identify relevant miRNA functions in specific experimental systems. In the future, we will continue to make improvements to the target prediction algorithm as well as integrate more heterogeneous types of data in miRDB for flexible analysis of miR NA functions in various experimental settings. DATA AVAILABILITY All data in miR DB are freely accessible at http://mirdb.org. RO1DE026471]. Funding for open access charge: In- stitutional funds. Conflict of interest statement. None declared. REFERENCES 1. Ambros, V. (2004) The functions of animal microRNAs. Nature, 431, 350-355. 2. Miska,E.A. (2005) How microRNAs control cell division, differentiation and death. Curr. Opin. Genet. Dev., 15, 563-568. 3. Kozomara,A., Birgaoanu,M. and Griffiths-Jones,S. (2019) miR Base: from microRNA sequences to function. Nucleic Acids Res., 47, D155-D162. 4. Lim,L.P., Lau,N.C., Garrett-Engele,P., Grimson,A., Schelter,J.M., Castle,J., Bartel,D.P., Linsley,P.S. and Johnson,J.M. (2005) Microarray analysis shows that some microRNAs downregulate large numbers of target mRNAs. Nature, 433, 769-773. 5. Baek,D., Villen,J., Shin,C., Camargo,F.D., Gygi,S.P. and Bartel,D.P. (2008) The impact of microRNAs on protein output. Nature, 455, 64-71. 6. Selbach,M., Schwanhausser,B., Thierfelder,N., Fang,Z., Khanin,R. and Rajewsky,N. (2008) Widespread changes in protein synthesis induced by microRNAs. Nature, 455, 58-63. 7. Wong,N. and Wang,X. (2015) miRDB: an online resource for microRNA target prediction and functional annotations. Nucleic Acids Res., 43, D146\u2014D152. 8. Wang,X. (2008) miRDB: a microRNA target prediction and functional annotation database with a wiki interface. RNA, 14, 1012-1017. 9Z0Z YOJeW || UO Jasn AysuaaluN pscjuRys Aq 6ZZZSSS/2ZL G/L /8r/e|oIwe/seu/Wos dno olwepese//:sdyY Wo. papeo|jumoq 10. i. 12, 13. . Liu,W. and Wang,X. (2019) Prediction of functional microRNA targets by integrative modeling of microRNA binding and target expression data. Genome Biol. , 20, 18. Helwak,A., Kudla,G., Dudnakova,T. and Tollervey,D. (2013) Mapping the human miRNA interactome by CLASH reveals frequent noncanonical binding. Ce//, 153, 654-665. Grosswendt,S., Filipchyk,A., Manzano,M., Klironomos,F,, Schilling,M., Herzog,M., Gottwein,E, and Rajewsky,N. (2014) Unambiguous identification of miR NA:target site interactions by different types of ligation reactions. Mol. Cell, 54, 1042-1054, O\u2019Leary,N.A., Wright,M.W.,, Brister,J.R., Crufo,S., Haddad,D., McVeigh,R., Rajput,B., Robbertse,B., Smith-White,B.,",
+        "cosine_similarity": 0.6471,
+        "entry_id": "mem_0199"
+      }
+    ],
+    "teacher_output": {
+      "entries_used": [
+        2
+      ],
+      "entries_ignored": [
+        1,
+        3
+      ],
+      "reasoning": "Entry 2 provides information about miRDB v6.0 and its capabilities but does not list specific targets for MIR320E. Without specific target information for MIR320E, the correct answer cannot be determined from the provided entries.",
+      "final_answer": "B",
+      "is_correct": false,
+      "retrieval_rationale": [
+        {
+          "entry_rank": 1,
+          "used": false,
+          "reason": "Does not contain specific information about MIR320E targets."
+        },
+        {
+          "entry_rank": 2,
+          "used": true,
+          "reason": "Describes the method and scope of miRDB v6.0, including human miRNA targets."
+        },
+        {
+          "entry_rank": 3,
+          "used": false,
+          "reason": "Contains irrelevant information and does not specify MIR320E targets."
+        }
+      ]
+    },
+    "verification_report": {
+      "passes_gate": false,
+      "claims": [
+        {
+          "claim": "Entry 2 provides information about miRDB v6.0 and its capabilities.",
+          "supporting_span": "DATABASE UPDATES Presentation of updated target prediction data We have recently developed an improved computational model for miRNA target prediction.",
+          "source_entry_rank": 2,
+          "grounded": true
+        },
+        {
+          "claim": "Entry 2 does not list specific targets for MIR320E.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        },
+        {
+          "claim": "Without specific target information for MIR320E, the correct answer cannot be determined from the provided entries.",
+          "supporting_span": null,
+          "source_entry_rank": null,
+          "grounded": false
+        }
+      ],
+      "verifier_notes": "The reasoning correctly identifies that Entry 2 discusses miRDB v6.0 but does not provide specific target information for MIR320E. However, the conclusion that the correct answer cannot be determined is not fully grounded since the passages do not explicitly state that MIR320E targets are not listed.",
+      "revision_attempted": false
+    },
+    "split": "eval"
+  }
+]
