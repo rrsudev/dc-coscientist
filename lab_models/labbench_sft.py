@@ -322,6 +322,9 @@ class SFTConfig:
     # avg-k measurement
     avg_k_min_overlap_tokens: int = 10
 
+    # Data filtering: if True, only train on examples where teacher was correct
+    filter_correct_only: bool = False
+
 
 # ============================================================
 # 3. Leakage Prevention
@@ -1026,7 +1029,7 @@ def train_sft(config: SFTConfig) -> Dict[str, Any]:
         model.gradient_checkpointing_enable()
 
     print("Step 3: Preparing datasets...")
-    train_dataset = SFTDataset(config.train_data_path, tokenizer, config)
+    train_dataset = SFTDataset(config.train_data_path, tokenizer, config, filter_correct_only=config.filter_correct_only)
     eval_dataset = SFTDataset(config.eval_data_path, tokenizer, config, filter_correct_only=False)
     
     print("Step 4: Training...")
@@ -1163,6 +1166,7 @@ def train_sft_modal(config: SFTConfig) -> Dict[str, Any]:
         "weight_decay": config.weight_decay,
         "warmup_ratio": config.warmup_ratio,
         "max_seq_length": config.max_seq_length,
+        "filter_correct_only": config.filter_correct_only,
     }
 
     print(f"Running SFT training on Modal (variant={config.variant.value})")
@@ -1258,6 +1262,7 @@ def run_all_ablations(
             results_path=f"results/sft_{variant.value.lower().replace('-', '_')}.json",
             device=base_config.device,
             avg_k_min_overlap_tokens=base_config.avg_k_min_overlap_tokens,
+            filter_correct_only=base_config.filter_correct_only,
         )
 
         results = _train(variant_config)
@@ -1539,6 +1544,10 @@ if __name__ == "__main__":
         "--dc_memory_bank", type=str, default="embeddings/dc_memory_bank.csv",
         help="Path to DC-constructed memory bank CSV (for --dc_bank_inference)"
     )
+    parser.add_argument(
+        "--filter_correct_only", action="store_true",
+        help="Only train on examples where teacher was correct (default: train on all)"
+    )
     
     args = parser.parse_args()
     
@@ -1589,6 +1598,7 @@ if __name__ == "__main__":
         num_epochs=args.epochs,
         learning_rate=args.lr,
         output_dir=args.output_dir,
+        filter_correct_only=args.filter_correct_only,
     )
 
     train_fn = "modal" if args.modal else "local"

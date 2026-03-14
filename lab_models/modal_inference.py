@@ -604,6 +604,7 @@ def run_sft_training(
         max_seq_length=config_dict.get("max_seq_length", 2048),
         output_dir=output_dir,
         results_path=results_path,
+        filter_correct_only=config_dict.get("filter_correct_only", False),
     )
 
     os.environ["HF_HOME"] = "/cache/huggingface"
