@@ -51,6 +51,7 @@ image = (
         "huggingface_hub",
         "sentencepiece",
         "protobuf",
+        "sentence-transformers",
     )
     # Flash attention for faster inference (optional)
     .run_commands("pip install flash-attn --no-build-isolation || true")
