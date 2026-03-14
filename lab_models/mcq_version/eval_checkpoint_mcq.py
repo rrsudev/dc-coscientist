@@ -2,7 +2,9 @@
 """
 Evaluate a checkpointed SFT model using MCQ format and exact-match scoring.
 
-Uses the same eval sampling as baselines: ≤100 use all, >100 subsample 100 with seed 42.
+- Prompt: letter-only (matches non-instruct MCQ baseline) unless --no-letter-only
+- Sampling: full set if <100, else 100 with seed 42
+- Evaluation: direct/exact match
 
 Usage:
   python eval_checkpoint_mcq.py --checkpoint checkpoints/sft_dc_rs_DbQA_qwen2.5-7b \\
@@ -88,6 +90,12 @@ def main():
         "--max-new-tokens",
         type=int,
         default=512,
+        help="Max tokens (used only with --no-letter-only; letter-only uses 8)",
+    )
+    parser.add_argument(
+        "--no-letter-only",
+        action="store_true",
+        help="Use original MCQ prompt with <ANSWER> tag (default: letter-only prompt)",
     )
     args = parser.parse_args()
 
@@ -132,7 +140,8 @@ def main():
         print(f"  Evaluating {eval_path.name}: {len(eval_examples)} examples")
 
         metrics = evaluate_model_mcq(
-            model, tokenizer, eval_examples, config, SFTVariant.BASE
+            model, tokenizer, eval_examples, config, SFTVariant.BASE,
+            use_letter_only_prompt=not args.no_letter_only,
         )
         for domain, m in metrics.items():
             all_metrics[f"{eval_path.stem}/{domain}"] = m

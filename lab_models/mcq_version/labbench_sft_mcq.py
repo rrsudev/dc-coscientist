@@ -62,6 +62,41 @@ from evaluator import (
 
 SYSTEM_PROMPT_MCQ = """You are a biology research assistant. Given a question, answer choices (when provided), and retrieved memory entries, use only relevant entries to answer. Output your final answer in <ANSWER>...</ANSWER>. Use the letter (A/B/C/D) or exact answer text as appropriate."""
 
+# Letter-only inference prompt (matches non-instruct MCQ baseline)
+BASE_SYSTEM_LETTER_ONLY = (
+    "You are answering a multiple-choice biology question. "
+    "Return ONLY the single letter of the correct option (A, B, C, D …). "
+    "No explanation. No punctuation. Just one letter."
+)
+MEMORY_SYSTEM_LETTER_ONLY = (
+    "You are answering a multiple-choice biology question. "
+    "A memory cheatsheet with potentially relevant facts is provided — use it if helpful. "
+    "Return ONLY the single letter of the correct option (A, B, C, D …). "
+    "No explanation. No punctuation. Just one letter."
+)
+
+
+def format_inference_prompt_letter_only(example: SFTExample) -> Tuple[str, str]:
+    """Build (system, user) for inference matching MCQ baseline (letter-only output)."""
+    question = (example.question_text or "").strip()
+    choices = example.answer_choices or {}
+    entries = example.retrieved_entries or []
+
+    choice_list = [v for _, v in sorted(choices.items())] if choices else []
+    letters = [chr(ord("A") + i) for i in range(len(choice_list))]
+    choice_block = "\n".join(f"{L}. {c}" for L, c in zip(letters, choice_list))
+    user_content = f"{question}\n\n{choice_block}\n\nAnswer:" if choice_block else f"{question}\n\nAnswer:"
+
+    if entries:
+        mem_block = "\n".join(
+            f"- {e.text}" for e in sorted(entries, key=lambda x: x.rank)
+        )
+        user_content = f"[MEMORY CHEATSHEET]\n{mem_block}\n\n[QUESTION]\n{user_content}"
+        system = MEMORY_SYSTEM_LETTER_ONLY
+    else:
+        system = BASE_SYSTEM_LETTER_ONLY
+    return system, user_content
+
 
 def format_student_input_mcq(
     example: SFTExample,
@@ -196,9 +231,11 @@ def evaluate_model_mcq(
     examples: List[SFTExample],
     config: SFTConfig,
     variant: SFTVariant,
+    use_letter_only_prompt: bool = True,
 ) -> Dict[str, Any]:
     """
     Evaluate model using exact-match scoring (no semantic similarity).
+    When use_letter_only_prompt=True, uses MCQ baseline style (letter-only output, max 8 tokens).
     """
     backend = getattr(config, "inference_backend", "local")
     if backend == ModelBackend.LOCAL and (model is None or tokenizer is None):
@@ -206,11 +243,16 @@ def evaluate_model_mcq(
     if model is not None:
         model.eval()
 
+    max_tokens = 8 if use_letter_only_prompt else config.max_new_tokens
+
     by_domain: Dict[str, List[Tuple[SFTExample, str]]] = {}
 
     for example in examples:
-        shuffle_seed = None
-        system, user, _ = format_student_input_mcq(example, variant, shuffle_seed)
+        if use_letter_only_prompt:
+            system, user = format_inference_prompt_letter_only(example)
+        else:
+            shuffle_seed = None
+            system, user, _ = format_student_input_mcq(example, variant, shuffle_seed)
         prompt = f"""<|system|>
 {system}
 
@@ -225,18 +267,18 @@ def evaluate_model_mcq(
                 prompt=prompt,
                 model_name=config.model_name,
                 temperature=config.temperature,
-                max_tokens=config.max_new_tokens,
+                max_tokens=max_tokens,
             )
         elif backend == ModelBackend.MOCK:
             target = example.ideal or example.gold_answer
-            generated = f"<ANSWER>\n{target}\n</ANSWER>"
+            generated = (target or "A")[:1] if use_letter_only_prompt else f"<ANSWER>\n{target}\n</ANSWER>"
         else:
             generated = call_model_local(
                 model=model,
                 tokenizer=tokenizer,
                 prompt=prompt,
                 temperature=config.temperature,
-                max_new_tokens=config.max_new_tokens,
+                max_new_tokens=max_tokens,
             )
 
         if example.domain not in by_domain:
