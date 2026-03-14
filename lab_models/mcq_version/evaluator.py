@@ -31,25 +31,42 @@ def extract_answer_for_exact_match(output: str, choices: Optional[Dict[str, str]
     """
     Extract model answer for exact-match scoring.
 
-    Prefers <ANSWER>...</ANSWER> tag; falls back to Answer: line or trailing letter.
+    Uses extract_letter style (memory_policy_benchmark): first valid letter in response.
+    Falls back to <ANSWER> tag or "Answer:" line for backwards compatibility.
     Returns normalized string: letter (A/B/C/D) or raw answer text.
     """
     output = output.strip()
     if not output:
         return ""
 
+    n_choices = len(choices) if choices else 8
+
+    # extract_letter style (primary for letter-only prompts)
+    t = output.strip()
+    letter = None
+    if len(t) == 1 and t.isalpha():
+        letter = t.upper()
+    elif re.match(r"^[A-Za-z][\.\)\:\-\s]", t):
+        letter = t[0].upper()
+    else:
+        m = re.search(r"(?<![A-Za-z])([A-Za-z])(?![A-Za-z])", t)
+        letter = m.group(1).upper() if m else None
+    if letter and "A" <= letter <= chr(ord("A") + n_choices - 1):
+        return letter
+    if letter:
+        return letter
+
     # <ANSWER>...</ANSWER>
     m = re.search(r"<ANSWER>\s*(.*?)\s*</ANSWER>", output, re.DOTALL | re.IGNORECASE)
     if m and m.group(1).strip():
-        ans = m.group(1).strip()
-        ans_clean = ans.split("\n")[0].strip()
-        if len(ans_clean) == 1 and ans_clean.upper() in "ABCDEFGH":
-            return ans_clean.upper()
+        ans = m.group(1).strip().split("\n")[0].strip()
+        if len(ans) == 1 and ans.upper() in "ABCDEFGH":
+            return ans.upper()
         if choices:
-            for letter, text in choices.items():
-                if text.strip() == ans_clean:
-                    return letter.upper()
-        return ans_clean
+            for ltr, text in choices.items():
+                if text.strip() == ans:
+                    return ltr.upper()
+        return ans
 
     # "Answer:" line
     for line in output.split("\n"):
@@ -61,19 +78,18 @@ def extract_answer_for_exact_match(output: str, choices: Optional[Dict[str, str]
             if len(ans) == 1 and ans.upper() in "ABCDEFGH":
                 return ans.upper()
             if choices:
-                for letter, text in choices.items():
+                for ltr, text in choices.items():
                     if text.strip() == ans:
-                        return letter.upper()
+                        return ltr.upper()
             return ans
 
     # Trailing single letter
-    if output:
-        last_line = output.split("\n")[-1].strip()
-        if len(last_line) == 1 and last_line.upper() in "ABCDEFGH":
-            return last_line.upper()
-        match = re.search(r"\b([A-H])\b", last_line)
-        if match:
-            return match.group(1).upper()
+    last_line = output.split("\n")[-1].strip()
+    if len(last_line) == 1 and last_line.upper() in "ABCDEFGH":
+        return last_line.upper()
+    match = re.search(r"\b([A-H])\b", last_line)
+    if match:
+        return match.group(1).upper()
 
     return ""
 
@@ -138,6 +154,63 @@ def load_eval_examples(path: str) -> List[AgentInput]:
     return examples
 
 
+def score_agent_from_outputs(
+    examples: List[AgentInput],
+    outputs: List[str],
+) -> Dict[str, float]:
+    """Score pre-computed outputs (extracts <ANSWER>, exact match). For traceability: save responses before calling."""
+    correct = 0
+    total = len(examples)
+    by_domain: Dict[str, List[bool]] = {}
+    for ex, out in zip(examples, outputs):
+        pred = extract_answer_for_exact_match(out, ex.choices)
+        is_correct = is_correct_exact(pred, ex.gold_answer, ex.ideal, ex.choices)
+        if is_correct:
+            correct += 1
+        domain = ex.domain or "unknown"
+        for prefix in ["litqa2", "dbqa", "protocolqa", "seqqa", "cloningscenarios"]:
+            if prefix in (ex.example_id or "").lower():
+                domain = prefix
+                break
+        if domain not in by_domain:
+            by_domain[domain] = []
+        by_domain[domain].append(is_correct)
+    acc = (correct / total * 100.0) if total else 0.0
+    result = {"accuracy": round(acc, 2), "correct": correct, "total": total}
+    if by_domain:
+        result["by_domain"] = {d: round(sum(v) / len(v) * 100.0, 2) for d, v in by_domain.items()}
+    return result
+
+
+def score_agent_from_examples(
+    agent_fn: Callable[[AgentInput], str],
+    examples: List[AgentInput],
+) -> Dict[str, float]:
+    """Run agent on example list; return metrics (exact-match accuracy)."""
+    correct = 0
+    total = len(examples)
+    by_domain: Dict[str, List[bool]] = {}
+    for ex in examples:
+        output = agent_fn(ex)
+        pred = extract_answer_for_exact_match(output, ex.choices)
+        is_correct = is_correct_exact(pred, ex.gold_answer, ex.ideal, ex.choices)
+        if is_correct:
+            correct += 1
+        domain = ex.domain or "unknown"
+        for prefix in ["litqa2", "dbqa", "protocolqa", "seqqa", "cloningscenarios"]:
+            if prefix in (ex.example_id or "").lower():
+                domain = prefix
+                break
+        if domain not in by_domain:
+            by_domain[domain] = []
+        by_domain[domain].append(is_correct)
+    acc = (correct / total * 100.0) if total else 0.0
+    result = {"accuracy": round(acc, 2), "correct": correct, "total": total}
+    if by_domain:
+        result["by_domain"] = {d: round(sum(v) / len(v) * 100.0, 2) for d, v in by_domain.items()}
+    return result
+
+
 def score_agent(
     agent_fn: Callable[[AgentInput], str],
     eval_path: str,
@@ -153,36 +226,4 @@ def score_agent(
         Dict with "accuracy", "correct", "total", and optionally "by_domain".
     """
     examples = load_eval_examples(eval_path)
-    correct = 0
-    total = len(examples)
-    by_domain: Dict[str, List[bool]] = {}
-
-    for ex in examples:
-        output = agent_fn(ex)
-        pred = extract_answer_for_exact_match(output, ex.choices)
-        is_correct = is_correct_exact(
-            pred, ex.gold_answer, ex.ideal, ex.choices
-        )
-        if is_correct:
-            correct += 1
-
-        domain = ex.domain or "unknown"
-        for prefix in ["litqa2", "dbqa", "protocolqa", "seqqa", "cloningscenarios"]:
-            if prefix in (ex.example_id or "").lower():
-                domain = prefix
-                break
-        if domain not in by_domain:
-            by_domain[domain] = []
-        by_domain[domain].append(is_correct)
-
-    acc = (correct / total * 100.0) if total else 0.0
-    result = {
-        "accuracy": round(acc, 2),
-        "correct": correct,
-        "total": total,
-    }
-    if by_domain:
-        result["by_domain"] = {
-            d: round(sum(v) / len(v) * 100.0, 2) for d, v in by_domain.items()
-        }
-    return result
+    return score_agent_from_examples(agent_fn, examples)

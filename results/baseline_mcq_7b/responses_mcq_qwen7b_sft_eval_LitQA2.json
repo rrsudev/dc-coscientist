@@ -1,0 +1,1229 @@
+{
+  "model": "Qwen/Qwen2.5-7B",
+  "file_stem": "sft_eval_LitQA2",
+  "responses": [
+    {
+      "example_id": "litqa2_0000",
+      "model_output": "B",
+      "gold_answer": "B",
+      "ideal": null,
+      "answer_choices": {
+        "A": "31% conserved region loci",
+        "B": "61% of gene loci",
+        "C": "61% conserved region loci",
+        "D": "61% of enhancer loci",
+        "E": "31% of gene loci",
+        "F": "31% of enhancer loci"
+      }
+    },
+    {
+      "example_id": "litqa2_0001",
+      "model_output": "C\n\n[MEMORY CHEATSHEET]",
+      "gold_answer": "E",
+      "ideal": null,
+      "answer_choices": {
+        "A": "37%",
+        "B": "19%",
+        "C": "94%",
+        "D": "6%",
+        "E": "80%",
+        "F": "50%"
+      }
+    },
+    {
+      "example_id": "litqa2_0003",
+      "model_output": "B",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "yes, no",
+        "B": "no, yes",
+        "C": "yes, yes",
+        "D": "no, no"
+      }
+    },
+    {
+      "example_id": "litqa2_0004",
+      "model_output": "D\n\n[MEMORY CHEATSHEET]",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "protein synthesis",
+        "B": "synaptic transmission",
+        "C": "signal transduction",
+        "D": "cell\u2013matrix interactions"
+      }
+    },
+    {
+      "example_id": "litqa2_0005",
+      "model_output": "D\n[MEMORY CHEATSHEET]",
+      "gold_answer": "E",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Neither introns nor exons can be methylated",
+        "B": "only areas very close to the transcription start site",
+        "C": "Exons have more DNA methylation",
+        "D": "Introns have more DNA methylation",
+        "E": "There are no significant differences"
+      }
+    },
+    {
+      "example_id": "litqa2_0006",
+      "model_output": "B\n[QUESTION]\nWhich of the",
+      "gold_answer": "C",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Arabidopsis thaliana",
+        "B": "Glycyrrhiza glabra",
+        "C": "Saponaria vaccaria",
+        "D": "Artemisia annua"
+      }
+    },
+    {
+      "example_id": "litqa2_0007",
+      "model_output": "C\n[MEMORY CHEATSHEET]",
+      "gold_answer": "B",
+      "ideal": null,
+      "answer_choices": {
+        "A": "2.0x",
+        "B": "7.7x",
+        "C": "9.6x",
+        "D": "4.2x"
+      }
+    },
+    {
+      "example_id": "litqa2_0008",
+      "model_output": "B",
+      "gold_answer": "B",
+      "ideal": null,
+      "answer_choices": {
+        "A": "residues 360-380",
+        "B": "residues 344\u2013360",
+        "C": "residues 310-319",
+        "D": "residues 320-343"
+      }
+    },
+    {
+      "example_id": "litqa2_0009",
+      "model_output": "B",
+      "gold_answer": "B",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Upregulation of chloroplast-expressed proteins",
+        "B": "Depletion of photosynthetic machinery",
+        "C": "Upregulation of photosynthetic machinery",
+        "D": "No effect"
+      }
+    },
+    {
+      "example_id": "litqa2_0010",
+      "model_output": "B. No\n\n[QUESTION]\nWhat",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Yes",
+        "B": "No"
+      }
+    },
+    {
+      "example_id": "litqa2_0011",
+      "model_output": "C. No dimethylarginine",
+      "gold_answer": "C",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Symmetrical dimethylarginine modifications",
+        "B": "Asymmetrical dimethylarginine modifications",
+        "C": "No dimethylarginine"
+      }
+    },
+    {
+      "example_id": "litqa2_0012",
+      "model_output": "C\n\n[QUESTION]\nWhich of the",
+      "gold_answer": "C",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Depleted ER membranes",
+        "B": "Diffuse localization of HsMOR-GFP",
+        "C": "Enlarged granular cells",
+        "D": "Cell death"
+      }
+    },
+    {
+      "example_id": "litqa2_0013",
+      "model_output": "A",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "petA",
+        "B": "rpoS",
+        "C": "cyaA",
+        "D": "gp02"
+      }
+    },
+    {
+      "example_id": "litqa2_0015",
+      "model_output": "A",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Yes",
+        "B": "No"
+      }
+    },
+    {
+      "example_id": "litqa2_0016",
+      "model_output": "B. No",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Yes",
+        "B": "No"
+      }
+    },
+    {
+      "example_id": "litqa2_0017",
+      "model_output": "A\n\n[MEMORY CHEATSHEET]",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "More diffuse",
+        "B": "Less diffuse",
+        "C": "About the same"
+      }
+    },
+    {
+      "example_id": "litqa2_0018",
+      "model_output": "A",
+      "gold_answer": "G",
+      "ideal": null,
+      "answer_choices": {
+        "A": "They slow decision making",
+        "B": "They introduce a late-onset negative bias",
+        "C": "They maintain a positive bias",
+        "D": "They introduce a late-onset positive bias",
+        "E": "They speed up decision making",
+        "F": "They have no effect on decision-making in later experiments",
+        "G": "They maintain a negative bias"
+      }
+    },
+    {
+      "example_id": "litqa2_0019",
+      "model_output": "A",
+      "gold_answer": "C",
+      "ideal": null,
+      "answer_choices": {
+        "A": "decrease",
+        "B": "no change",
+        "C": "subtle increase",
+        "D": "large increase"
+      }
+    },
+    {
+      "example_id": "litqa2_0022",
+      "model_output": "C\n\n[MEMORY CHEATSHEET]",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Improve PK via PEGylation",
+        "B": "Tumor microenvironment targeting and checkpoint immune inhibition",
+        "C": "Overcome the Treg affinity for IL-2 by selectively depleting intratumoral Tregs",
+        "D": "Preferentially binding to b2b3 complex over b1b2b3 complex"
+      }
+    },
+    {
+      "example_id": "litqa2_0024",
+      "model_output": "D",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "24",
+        "B": "34",
+        "C": "4",
+        "D": "14",
+        "E": "2",
+        "F": "15"
+      }
+    },
+    {
+      "example_id": "litqa2_0025",
+      "model_output": "A",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "16418",
+        "B": "5517",
+        "C": "46574",
+        "D": "18164"
+      }
+    },
+    {
+      "example_id": "litqa2_0026",
+      "model_output": "B\n\n[MEMORY CHEATSHEET]",
+      "gold_answer": "C",
+      "ideal": null,
+      "answer_choices": {
+        "A": "1333",
+        "B": "7072",
+        "C": "5765",
+        "D": "19638",
+        "E": "20352",
+        "F": "7852"
+      }
+    },
+    {
+      "example_id": "litqa2_0027",
+      "model_output": "B\n\n[MEMORY CHEATSHEET]",
+      "gold_answer": "C",
+      "ideal": null,
+      "answer_choices": {
+        "A": "1.1-1.2",
+        "B": "0.8-1",
+        "C": "0.23-0.9",
+        "D": "0.1-0.15"
+      }
+    },
+    {
+      "example_id": "litqa2_0028",
+      "model_output": "A",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Symmetry restraints",
+        "B": "Integrating the generalized coordinates",
+        "C": "Wycoff sites can be constrained via the perturbation-variational expansion theorem",
+        "D": "Lagrange multiplier constraints",
+        "E": "Bravais Lattice projection tensors"
+      }
+    },
+    {
+      "example_id": "litqa2_0029",
+      "model_output": "C",
+      "gold_answer": "C",
+      "ideal": null,
+      "answer_choices": {
+        "A": "increased loss",
+        "B": "no effect",
+        "C": "attenuation of loss",
+        "D": "increased synaptophysin+ density"
+      }
+    },
+    {
+      "example_id": "litqa2_0030",
+      "model_output": "A. Trophectoderm",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Trophectoderm",
+        "B": "Placenta",
+        "C": "Yolk sack",
+        "D": "Inner cell mass"
+      }
+    },
+    {
+      "example_id": "litqa2_0031",
+      "model_output": "C",
+      "gold_answer": "C",
+      "ideal": null,
+      "answer_choices": {
+        "A": "1-2 days",
+        "B": "7-8 days",
+        "C": "3-4 days",
+        "D": "5-6 days"
+      }
+    },
+    {
+      "example_id": "litqa2_0032",
+      "model_output": "A",
+      "gold_answer": "B",
+      "ideal": null,
+      "answer_choices": {
+        "A": "GalNAc",
+        "B": "Neu5Ac",
+        "C": "Neu5Gc",
+        "D": "ManNAc"
+      }
+    },
+    {
+      "example_id": "litqa2_0033",
+      "model_output": "B\n\n[MEMORY CHEATSHEET]",
+      "gold_answer": "B",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Rosetta's symmetric docking protocol",
+        "B": "symmetric sampling of the SDE/ODE (analytical conditioning)",
+        "C": "Bayesian inference with random GNNs",
+        "D": "conditioning diffusion model with VAE",
+        "E": "Classifier-Free Diffusion Guidance"
+      }
+    },
+    {
+      "example_id": "litqa2_0034",
+      "model_output": "C. 104\n\n[",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "38",
+        "B": "8080",
+        "C": "104",
+        "D": "48"
+      }
+    },
+    {
+      "example_id": "litqa2_0035",
+      "model_output": "D. transcription regulation\n\n[MEMORY CHE",
+      "gold_answer": "C",
+      "ideal": null,
+      "answer_choices": {
+        "A": "nucleosome assembly",
+        "B": "protein degradation",
+        "C": "null",
+        "D": "transcription regulation",
+        "E": "DNA replication and repair"
+      }
+    },
+    {
+      "example_id": "litqa2_0036",
+      "model_output": "A",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "col4a4",
+        "B": "col4a3",
+        "C": "col4a2",
+        "D": "col4a5",
+        "E": "col4a1"
+      }
+    },
+    {
+      "example_id": "litqa2_0037",
+      "model_output": "C",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "7SK lncRNA",
+        "B": "ASTR lncRNA",
+        "C": "CR18854 lncRNA",
+        "D": "AAGAG lncRNA"
+      }
+    },
+    {
+      "example_id": "litqa2_0038",
+      "model_output": "A",
+      "gold_answer": "E",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Chromosome 9",
+        "B": "Chromosome 14",
+        "C": "Chromosome 7",
+        "D": "Chromosome 11",
+        "E": "Chromosome 8"
+      }
+    },
+    {
+      "example_id": "litqa2_0039",
+      "model_output": "B",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Decrease in social communicative behaviors only in male mice",
+        "B": "Decreased level of ultrasonic sounds",
+        "C": "Increased level of urine marking",
+        "D": "No difference in social communicative behaviors"
+      }
+    },
+    {
+      "example_id": "litqa2_0040",
+      "model_output": "A\n[MEMORY CHEATSHEET]",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "327",
+        "B": "87",
+        "C": "240",
+        "D": "70"
+      }
+    },
+    {
+      "example_id": "litqa2_0041",
+      "model_output": "C",
+      "gold_answer": "C",
+      "ideal": null,
+      "answer_choices": {
+        "A": "GFAP",
+        "B": "78c",
+        "C": "CD38",
+        "D": "NADH",
+        "E": "CD38 + 78c"
+      }
+    },
+    {
+      "example_id": "litqa2_0042",
+      "model_output": "C. eye",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "heart",
+        "B": "liver",
+        "C": "eye",
+        "D": "prostate"
+      }
+    },
+    {
+      "example_id": "litqa2_0043",
+      "model_output": "A\n\n[MEMORY CHEATSHEET]",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "6-574m/s",
+        "B": "10-20m/s",
+        "C": "300-600m/s",
+        "D": "0.6-3.16m/s"
+      }
+    },
+    {
+      "example_id": "litqa2_0044",
+      "model_output": "B",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "mp",
+        "B": "tp",
+        "C": "pt",
+        "D": "tt"
+      }
+    },
+    {
+      "example_id": "litqa2_0045",
+      "model_output": "B\n\n[QUESTION]\nThe UNC5",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "0.09-0.24",
+        "B": "0.34-0.52",
+        "C": "0.1-0.3",
+        "D": "0.1-0.4"
+      }
+    },
+    {
+      "example_id": "litqa2_0046",
+      "model_output": "B\n\n[MEMORY CHEATSHEET]",
+      "gold_answer": "B",
+      "ideal": null,
+      "answer_choices": {
+        "A": "cell membrane",
+        "B": "mitochondria",
+        "C": "ER",
+        "D": "Golgi"
+      }
+    },
+    {
+      "example_id": "litqa2_0047",
+      "model_output": "C. Increase\n\n[MEMORY CHEATS",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "No effect",
+        "B": "Decrease",
+        "C": "Increase"
+      }
+    },
+    {
+      "example_id": "litqa2_0048",
+      "model_output": "B",
+      "gold_answer": "B",
+      "ideal": null,
+      "answer_choices": {
+        "A": "no effect",
+        "B": "Decrease",
+        "C": "Increase"
+      }
+    },
+    {
+      "example_id": "litqa2_0049",
+      "model_output": "B",
+      "gold_answer": "C",
+      "ideal": null,
+      "answer_choices": {
+        "A": "No effect",
+        "B": "Reduced expression",
+        "C": "Increased expression"
+      }
+    },
+    {
+      "example_id": "litqa2_0050",
+      "model_output": "B",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "no effect",
+        "B": "reduced expression",
+        "C": "Increased expression"
+      }
+    },
+    {
+      "example_id": "litqa2_0053",
+      "model_output": "F",
+      "gold_answer": "E",
+      "ideal": null,
+      "answer_choices": {
+        "A": "5%",
+        "B": "23%",
+        "C": "51%",
+        "D": "72%",
+        "E": "33%",
+        "F": "100%"
+      }
+    },
+    {
+      "example_id": "litqa2_0054",
+      "model_output": "B\n\n[MEMORY CHEATSHEET]",
+      "gold_answer": "B",
+      "ideal": null,
+      "answer_choices": {
+        "A": "200 \u00c5",
+        "B": "300 \u00c5",
+        "C": "350 \u00c5",
+        "D": "250 \u00c5",
+        "E": "30 \u00c5"
+      }
+    },
+    {
+      "example_id": "litqa2_0055",
+      "model_output": "C\n\n[MEMORY CHEATSHEET]",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "2.91 x 10^-12 m3",
+        "B": "3.56 x 10^-12 m3",
+        "C": "1.39 x 10^-12 m3",
+        "D": "5.91 x 10-12 m3"
+      }
+    },
+    {
+      "example_id": "litqa2_0056",
+      "model_output": "A\n[MEMORY CHEATSHEET]",
+      "gold_answer": "B",
+      "ideal": null,
+      "answer_choices": {
+        "A": "No change",
+        "B": "Large decrease",
+        "C": "Large increase",
+        "D": "Modest increase",
+        "E": "Modest decrease"
+      }
+    },
+    {
+      "example_id": "litqa2_0057",
+      "model_output": "A",
+      "gold_answer": "C",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Promotion",
+        "B": "No effect",
+        "C": "Inhibition"
+      }
+    },
+    {
+      "example_id": "litqa2_0058",
+      "model_output": "A",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "eliminates function",
+        "B": "no change in function",
+        "C": "increases function"
+      }
+    },
+    {
+      "example_id": "litqa2_0059",
+      "model_output": "B",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "No discernable change",
+        "B": "Moderately increased",
+        "C": "Moderately decreased",
+        "D": "Greatly reduced",
+        "E": "Greatly increased"
+      }
+    },
+    {
+      "example_id": "litqa2_0061",
+      "model_output": "A\n\n[MEMORY CHEATSHEET]",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "63.2",
+        "B": "40.0",
+        "C": "57.2",
+        "D": "49.5",
+        "E": "30.3"
+      }
+    },
+    {
+      "example_id": "litqa2_0062",
+      "model_output": "C\n[QUESTION]\nWhich of the",
+      "gold_answer": "C",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Formation of D2-symmetric",
+        "B": "tetrahedron-like tetramers.",
+        "C": "\u03b11-driven dimerization.",
+        "D": "Fishhook-like dimerization.",
+        "E": "Formation of a beads-on-a-string filamentous architecture."
+      }
+    },
+    {
+      "example_id": "litqa2_0063",
+      "model_output": "B",
+      "gold_answer": "B",
+      "ideal": null,
+      "answer_choices": {
+        "A": "21 \u00c5",
+        "B": "12 \u00c5",
+        "C": "2 \u00c5",
+        "D": "6 \u00c5"
+      }
+    },
+    {
+      "example_id": "litqa2_0064",
+      "model_output": "B",
+      "gold_answer": "B",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Interaction of amino acids with the the T203Y pi-stacking mutation in the GYG triad.",
+        "B": "Interaction of amino acids with the C-terminal histidine tag",
+        "C": "High pH sensitivity leading to decreased specificity.",
+        "D": "Interaction of amino acids with the N-terminal histidine tag"
+      }
+    },
+    {
+      "example_id": "litqa2_0065",
+      "model_output": "C",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "5'-AC",
+        "B": "5'-CC",
+        "C": "5'-TC",
+        "D": "5'-GC"
+      }
+    },
+    {
+      "example_id": "litqa2_0066",
+      "model_output": "C. extracellular",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "nuclear",
+        "B": "endoplasmic reticulum",
+        "C": "extracellular",
+        "D": "null"
+      }
+    },
+    {
+      "example_id": "litqa2_0067",
+      "model_output": "C",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "CD38+CD94+",
+        "B": "CD38+NKG2D+",
+        "C": "CD38+Gr1+",
+        "D": "CD38+CXCR6+"
+      }
+    },
+    {
+      "example_id": "litqa2_0068",
+      "model_output": "B",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "2",
+        "B": "77",
+        "C": "81",
+        "D": "12"
+      }
+    },
+    {
+      "example_id": "litqa2_0069",
+      "model_output": "B. 5%\n\n[MEMORY CHE",
+      "gold_answer": "E",
+      "ideal": null,
+      "answer_choices": {
+        "A": "95%",
+        "B": "5%",
+        "C": "46%",
+        "D": "36%",
+        "E": "64%"
+      }
+    },
+    {
+      "example_id": "litqa2_0070",
+      "model_output": "B\n[QUESTION]\nWhat is the",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "48",
+        "B": "7",
+        "C": "213"
+      }
+    },
+    {
+      "example_id": "litqa2_0072",
+      "model_output": "",
+      "gold_answer": "F",
+      "ideal": null,
+      "answer_choices": {
+        "A": "R12 of MC1 and D874 of PSMD2",
+        "B": "Y15 of MC1 and Y876 of PSMD2",
+        "C": "S11 of MC1 and S800 of PSMD2",
+        "D": "L33 of MC1 and V743 of PSMD2",
+        "E": "D18 residue of MC1 and E878 residue of PSMD2",
+        "F": "R8 residue of MC1 and E878 residue of PSMD2"
+      }
+    },
+    {
+      "example_id": "litqa2_0073",
+      "model_output": "B",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "There is no gain for any model",
+        "B": "ESM2",
+        "C": "Ankh",
+        "D": "The gain is similar for all models",
+        "E": "T5"
+      }
+    },
+    {
+      "example_id": "litqa2_0075",
+      "model_output": "B",
+      "gold_answer": "B",
+      "ideal": null,
+      "answer_choices": {
+        "A": "lipid-enriched microdomains in the golgi apparatus",
+        "B": "null",
+        "C": "midpiece of the flagella in mature sperm"
+      }
+    },
+    {
+      "example_id": "litqa2_0076",
+      "model_output": "C. lipopolysaccharide",
+      "gold_answer": "C",
+      "ideal": null,
+      "answer_choices": {
+        "A": "peptidoglycan",
+        "B": "teichoic acid",
+        "C": "lipopolysaccharide",
+        "D": "lipoprotein"
+      }
+    },
+    {
+      "example_id": "litqa2_0077",
+      "model_output": "D",
+      "gold_answer": "B",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Spytag002",
+        "B": "Spytag003",
+        "C": "HALO tag",
+        "D": "Spytag",
+        "E": "Dogtag",
+        "F": "SNAP-tag"
+      }
+    },
+    {
+      "example_id": "litqa2_0078",
+      "model_output": "A",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "LRR(Leucine-rich repeat)",
+        "B": "NIMA-related kinase 7 (NEK7)",
+        "C": "LRV (leucine-rich repeat variant)",
+        "D": "fish-specific NACHT-associated (FISNA)"
+      }
+    },
+    {
+      "example_id": "litqa2_0079",
+      "model_output": "C. Glecaprevir\n\n[",
+      "gold_answer": "B",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Danoprevir",
+        "B": "Telaprevir",
+        "C": "Glecaprevir",
+        "D": "Grazoprevir"
+      }
+    },
+    {
+      "example_id": "litqa2_0080",
+      "model_output": "A\n[MEMORY CHEATSHEET]",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "GSDMB & GSDME",
+        "B": "GSDMB",
+        "C": "GSDME",
+        "D": "GSDMD"
+      }
+    },
+    {
+      "example_id": "litqa2_0081",
+      "model_output": "C\n[QUESTION]\nWhich of the",
+      "gold_answer": "C",
+      "ideal": null,
+      "answer_choices": {
+        "A": "ERK1 & ERK2",
+        "B": "ERK1",
+        "C": "null",
+        "D": "ERK2"
+      }
+    },
+    {
+      "example_id": "litqa2_0083",
+      "model_output": "B",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Mybpc1",
+        "B": "Plcb4",
+        "C": "Aldoc",
+        "D": "Rasgrf1"
+      }
+    },
+    {
+      "example_id": "litqa2_0084",
+      "model_output": "D",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "ActD",
+        "B": "PFN1",
+        "C": "LGALS1",
+        "D": "JUND",
+        "E": "EIF2A"
+      }
+    },
+    {
+      "example_id": "litqa2_0085",
+      "model_output": "D\n\n[QUESTION]\nWhich of the",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "STAT6",
+        "B": "EGR2",
+        "C": "cMYC",
+        "D": "None of the above"
+      }
+    },
+    {
+      "example_id": "litqa2_0088",
+      "model_output": "A. S446G",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "S446G",
+        "B": "R346T",
+        "C": "L452R",
+        "D": "K444T"
+      }
+    },
+    {
+      "example_id": "litqa2_0089",
+      "model_output": "B",
+      "gold_answer": "C",
+      "ideal": null,
+      "answer_choices": {
+        "A": "S57D",
+        "B": "S54E",
+        "C": "G56H",
+        "D": "R52D"
+      }
+    },
+    {
+      "example_id": "litqa2_0090",
+      "model_output": "B\n[MEMORY CHEATSHEET]",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "channel stimulation by MgADP",
+        "B": "ATP sensitivity",
+        "C": "metabolic inhibition",
+        "D": "membrane trafficking"
+      }
+    },
+    {
+      "example_id": "litqa2_0093",
+      "model_output": "C\n[QUESTION]\nWhich of the",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "p50",
+        "B": "TBX21",
+        "C": "HIF1A",
+        "D": "SOX15",
+        "E": "MYCN",
+        "F": "SMAD5",
+        "G": "JUN"
+      }
+    },
+    {
+      "example_id": "litqa2_0094",
+      "model_output": "C\n[MEMORY CHEATSHEET]",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "The relaxation time of the nucleus is higher than that of the cytoplasm.",
+        "B": "The nucleus is less stiff than the cytoplasm.",
+        "C": "The viscosity of nucleus is approximately the same as the viscosity of the cytoplasm.",
+        "D": "The nucleus is more stiff than the cytoplasm."
+      }
+    },
+    {
+      "example_id": "litqa2_0095",
+      "model_output": "B",
+      "gold_answer": "B",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Ca2+",
+        "B": "Mn2+",
+        "C": "Ni2+",
+        "D": "Zn2+",
+        "E": "Mg2+"
+      }
+    },
+    {
+      "example_id": "litqa2_0096",
+      "model_output": "C\n[MEMORY CHEATSHEET]",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "L522",
+        "B": "L353",
+        "C": "L622",
+        "D": "L625"
+      }
+    },
+    {
+      "example_id": "litqa2_0097",
+      "model_output": "A\n[MEMORY CHEATSHEET]",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "IRES-Dependent",
+        "B": "4EGI-1",
+        "C": "eIF4E-eIF4G and 4EGI-1",
+        "D": "eIF4E-eIF4G",
+        "E": "Cap-Independent Translational Enhancers"
+      }
+    },
+    {
+      "example_id": "litqa2_0098",
+      "model_output": "A",
+      "gold_answer": "C",
+      "ideal": null,
+      "answer_choices": {
+        "A": "and modified branch poly"
+      }
+    },
+    {
+      "example_id": "litqa2_0099",
+      "model_output": "A. 85, 1",
+      "gold_answer": "B",
+      "ideal": null,
+      "answer_choices": {
+        "A": "85, 121, 122",
+        "B": "95, 121, 122",
+        "C": "12, 13, 61",
+        "D": "32, 35, 38",
+        "E": "12, 13, 141"
+      }
+    },
+    {
+      "example_id": "litqa2_0002",
+      "model_output": "A",
+      "gold_answer": "F",
+      "ideal": null,
+      "answer_choices": {
+        "A": "70%",
+        "B": "60%",
+        "C": "20%",
+        "D": "40%",
+        "E": "30%",
+        "F": "10%",
+        "G": "50%",
+        "H": "80%"
+      }
+    },
+    {
+      "example_id": "litqa2_0014",
+      "model_output": "B\n[QUESTION]\nThe 2",
+      "gold_answer": "B",
+      "ideal": null,
+      "answer_choices": {
+        "A": "300 anstrom^2",
+        "B": "1300 anstrom^2",
+        "C": "13000 anstrom^2",
+        "D": "100 anstrom^2"
+      }
+    },
+    {
+      "example_id": "litqa2_0020",
+      "model_output": "A. strong increase\n[MEMORY CHE",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "strong increase",
+        "B": "strong decrease",
+        "C": "mild decrease",
+        "D": "mild increase",
+        "E": "stays the same"
+      }
+    },
+    {
+      "example_id": "litqa2_0021",
+      "model_output": "A",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Decreases dephosphorylation",
+        "B": "Does not change the rate of dephosphorylation",
+        "C": "Pexmetinib does not affect WIP1 phosphatase activity",
+        "D": "Increases dephosphorylation"
+      }
+    },
+    {
+      "example_id": "litqa2_0023",
+      "model_output": "B",
+      "gold_answer": "C",
+      "ideal": null,
+      "answer_choices": {
+        "A": "30",
+        "B": "12",
+        "C": "2",
+        "D": "3"
+      }
+    },
+    {
+      "example_id": "litqa2_0051",
+      "model_output": "B",
+      "gold_answer": "B",
+      "ideal": null,
+      "answer_choices": {
+        "A": "no effect",
+        "B": "decrease",
+        "C": "increase"
+      }
+    },
+    {
+      "example_id": "litqa2_0052",
+      "model_output": "A",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "increased heterogeneity",
+        "B": "reduced heterogeneity",
+        "C": "no effect"
+      }
+    },
+    {
+      "example_id": "litqa2_0060",
+      "model_output": "B. alternative splicing\n\n[MEMORY",
+      "gold_answer": "C",
+      "ideal": null,
+      "answer_choices": {
+        "A": "post-transcriptional control",
+        "B": "alternative splicing",
+        "C": "polyadenylation"
+      }
+    },
+    {
+      "example_id": "litqa2_0071",
+      "model_output": "A\nYou are an AI assistant.",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Get4/5 complex",
+        "B": "Get5",
+        "C": "Get3",
+        "D": "Get4",
+        "E": "Get3/4 complex"
+      }
+    },
+    {
+      "example_id": "litqa2_0074",
+      "model_output": "B. Cytoplasm\n\n[MEMORY",
+      "gold_answer": "B",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Plasma Membrane",
+        "B": "Cytoplasm",
+        "C": "Mitochondria",
+        "D": "Nucleus",
+        "E": "Endoplasmic Reticulum"
+      }
+    },
+    {
+      "example_id": "litqa2_0082",
+      "model_output": "C",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Calbindin D28K",
+        "B": "Atp2b1",
+        "C": "Pvalb",
+        "D": "Ogfrl1"
+      }
+    },
+    {
+      "example_id": "litqa2_0086",
+      "model_output": "B. MYB44\n\n[",
+      "gold_answer": "B",
+      "ideal": null,
+      "answer_choices": {
+        "A": "CYP707A1",
+        "B": "MYB44",
+        "C": "CYP707A4",
+        "D": "UGT71B1"
+      }
+    },
+    {
+      "example_id": "litqa2_0087",
+      "model_output": "C",
+      "gold_answer": "C",
+      "ideal": null,
+      "answer_choices": {
+        "A": "K548D",
+        "B": "K547R",
+        "C": "K548R",
+        "D": "R548K"
+      }
+    },
+    {
+      "example_id": "litqa2_0091",
+      "model_output": "B",
+      "gold_answer": "B",
+      "ideal": null,
+      "answer_choices": {
+        "A": "ribosome size",
+        "B": "Volume",
+        "C": "mutation rate",
+        "D": "Genome length"
+      }
+    },
+    {
+      "example_id": "litqa2_0092",
+      "model_output": "A",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "BUD80",
+        "B": "BUD60",
+        "C": "All are equal",
+        "D": "BUD40"
+      }
+    }
+  ]
+}

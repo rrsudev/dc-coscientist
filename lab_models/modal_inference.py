@@ -525,32 +525,51 @@ class BaselineModel:
 
 
 # =============================================================================
-# MCQ Baseline - Same as baseline but MCQ prompt + exact-match eval
+# MCQ Baseline - Same prompt style as memory_policy_benchmark.ipynb
+# (letter-only output, max_tokens=8, extract_letter parsing)
 # =============================================================================
 
-def _build_mcq_prompt(example: dict) -> str:
-    """Build MCQ-format prompt (question + choices + memory entries)."""
+BASE_SYSTEM_MCQ = (
+    "You are answering a multiple-choice biology question. "
+    "Return ONLY the single letter of the correct option (A, B, C, D …). "
+    "No explanation. No punctuation. Just one letter."
+)
+
+MEMORY_SYSTEM_MCQ = (
+    "You are answering a multiple-choice biology question. "
+    "A memory cheatsheet with potentially relevant facts is provided — use it if helpful. "
+    "Return ONLY the single letter of the correct option (A, B, C, D …). "
+    "No explanation. No punctuation. Just one letter."
+)
+
+
+def _build_mcq_messages(example: dict) -> tuple[str, str]:
+    """Build (system, user) messages in memory_policy_benchmark style."""
     question = (example.get("question_text") or example.get("question", "")).strip()
     choices = example.get("answer_choices") or {}
     entries = example.get("retrieved_entries", [])
 
-    parts = [
-        "You are a biology research assistant. Use the memory entries to answer the question.",
-        "",
-        f"Question: {question}",
-    ]
-    if choices:
-        parts.append("")
-        parts.append("Answer choices:")
-        for k, v in sorted(choices.items()):
-            parts.append(f"  {k}: {v}")
-    parts.append("")
-    parts.append("Memory entries:")
-    for e in sorted(entries, key=lambda x: x.get("rank", 0)):
-        parts.append(f"  [{e.get('rank', '?')}] {e.get('text', '')}")
-    parts.append("")
-    parts.append("Answer with the letter (A/B/C/D) or exact answer text. Wrap in <ANSWER>...</ANSWER>.")
-    return "\n".join(parts)
+    # Choices as A. text, B. text, ...
+    choice_list = [v for _, v in sorted(choices.items())] if choices else []
+    letters = [chr(ord("A") + i) for i in range(len(choice_list))]
+    choice_block = "\n".join(f"{L}. {c}" for L, c in zip(letters, choice_list))
+
+    user_content = f"{question}\n\n{choice_block}\n\nAnswer:" if choice_block else f"{question}\n\nAnswer:"
+
+    if entries:
+        mem_block = "\n".join(f"- {e.get('text', '')}" for e in sorted(entries, key=lambda x: x.get("rank", 0)))
+        user_content = f"[MEMORY CHEATSHEET]\n{mem_block}\n\n[QUESTION]\n{user_content}"
+        system = MEMORY_SYSTEM_MCQ
+    else:
+        system = BASE_SYSTEM_MCQ
+
+    return system, user_content
+
+
+def _build_mcq_plain_prompt(example: dict) -> str:
+    """Plain-text prompt for base models (no chat template). Avoids echo/repetition."""
+    system, user = _build_mcq_messages(example)
+    return f"{system}\n\n{user}"
 
 
 @app.cls(
@@ -598,60 +617,82 @@ class MCQBaselineModel:
     def generate_batch(
         self,
         examples: list[dict],
-        max_new_tokens: int = 256,
+        max_new_tokens: int = 8,
+        temperature: float = 0.3,
     ) -> list[str]:
-        """Generate answers for multiple examples (batch remote call for speed)."""
+        """Generate answers (letter-only, benchmark style). Base models use plain prompt to avoid echo."""
         import torch
 
+        use_chat_template = "Instruct" in (self.model_name or "")
+        do_sample = temperature > 0
         outputs = []
         for ex in examples:
-            prompt = _build_mcq_prompt(ex)
+            if use_chat_template:
+                system, user = _build_mcq_messages(ex)
+                messages = [
+                    {"role": "system", "content": system},
+                    {"role": "user", "content": user},
+                ]
+                prompt = self.tokenizer.apply_chat_template(
+                    messages,
+                    tokenize=False,
+                    add_generation_prompt=True,
+                )
+            else:
+                prompt = _build_mcq_plain_prompt(ex)
             inputs = self.tokenizer(
                 prompt,
                 return_tensors="pt",
                 truncation=True,
                 max_length=2048 - max_new_tokens,
             ).to(self.model.device)
+            input_length = inputs["input_ids"].shape[1]
             with torch.no_grad():
                 output_ids = self.model.generate(
                     **inputs,
                     max_new_tokens=max_new_tokens,
-                    do_sample=False,
+                    do_sample=do_sample,
+                    temperature=temperature if do_sample else None,
                     pad_token_id=self.tokenizer.pad_token_id,
                 )
-            full_text = self.tokenizer.decode(output_ids[0], skip_special_tokens=True)
-            outputs.append(full_text[len(prompt) :].strip())
+            generated_ids = output_ids[0][input_length:]
+            generated_text = self.tokenizer.decode(generated_ids, skip_special_tokens=True)
+            outputs.append(generated_text.strip())
         return outputs
 
 
 def _extract_answer_mcq(output: str, choices: dict | None) -> str:
-    """Extract answer for exact-match scoring (inlined from mcq_version evaluator)."""
+    """Extract answer letter (memory_policy_benchmark extract_letter style)."""
     import re
     output = (output or "").strip()
     if not output:
         return ""
+    n_choices = len(choices) if choices else 8
+    t = output.strip()
+    letter = None
+    if len(t) == 1 and t.isalpha():
+        letter = t.upper()
+    elif re.match(r"^[A-Za-z][\.\)\:\-\s]", t):
+        letter = t[0].upper()
+    else:
+        m = re.search(r"(?<![A-Za-z])([A-Za-z])(?![A-Za-z])", t)
+        letter = m.group(1).upper() if m else None
+    if letter and "A" <= letter <= chr(ord("A") + n_choices - 1):
+        return letter
+    if letter:
+        return letter
+    # Fallback: <ANSWER> tag or Answer: line
     m = re.search(r"<ANSWER>\s*(.*?)\s*</ANSWER>", output, re.DOTALL | re.IGNORECASE)
     if m and m.group(1).strip():
         ans = m.group(1).strip().split("\n")[0].strip()
         if len(ans) == 1 and ans.upper() in "ABCDEFGH":
             return ans.upper()
-        if choices:
-            for letter, text in (choices or {}).items():
-                if text.strip() == ans:
-                    return letter.upper()
-        return ans
     for line in output.split("\n"):
-        line = line.strip()
-        if line.lower().startswith("answer:"):
-            ans = line[7:].strip()
-            if ans and len(ans) == 1 and ans.upper() in "ABCDEFGH":
+        if line.strip().lower().startswith("answer:"):
+            ans = line.strip()[7:].strip()
+            if len(ans) == 1 and ans.upper() in "ABCDEFGH":
                 return ans.upper()
-            return ans
-    last = output.split("\n")[-1].strip()
-    if len(last) == 1 and last.upper() in "ABCDEFGH":
-        return last.upper()
-    match = re.search(r"\b([A-H])\b", last)
-    return match.group(1).upper() if match else ""
+    return ""
 
 
 def _is_correct_mcq(pred: str, gold: str, ideal: str | None, _choices: dict) -> bool:
@@ -679,41 +720,29 @@ def run_mcq_baseline_one_file(
     eval_data: list[dict],
     model_name: str,
     file_stem: str,
-    max_new_tokens: int = 256,
+    max_new_tokens: int = 8,
     batch_size: int = 16,
+    temperature: float = 0.3,
 ) -> dict:
-    """Process one eval file on Modal GPU; batch inference for speed."""
+    """Process one eval file on Modal GPU; returns raw responses only (eval done locally for traceability)."""
     baseline = MCQBaselineModel(model_name=model_name)
     all_outputs = []
     for i in range(0, len(eval_data), batch_size):
         batch = eval_data[i : i + batch_size]
-        outs = baseline.generate_batch.remote(batch, max_new_tokens=max_new_tokens)
+        outs = baseline.generate_batch.remote(
+            batch, max_new_tokens=max_new_tokens, temperature=temperature
+        )
         all_outputs.extend(outs)
-    correct = 0
     results = []
     for ex, out in zip(eval_data, all_outputs):
-        choices = ex.get("answer_choices") or {}
-        gold = (ex.get("gold_answer") or "").strip()
-        ideal = ex.get("ideal")
-        pred = _extract_answer_mcq(out, choices)
-        is_ok = _is_correct_mcq(pred, gold, ideal, choices)
-        if is_ok:
-            correct += 1
         results.append({
             "example_id": ex.get("example_id"),
             "model_output": out,
-            "gold_answer": gold,
-            "ideal": ideal,
+            "gold_answer": (ex.get("gold_answer") or "").strip(),
+            "ideal": ex.get("ideal"),
+            "answer_choices": ex.get("answer_choices") or {},
         })
-    total = len(eval_data)
-    acc = (correct / total * 100.0) if total else 0.0
-    return {
-        "file_stem": file_stem,
-        "accuracy": round(acc, 2),
-        "correct": correct,
-        "total": total,
-        "results": results,
-    }
+    return {"file_stem": file_stem, "results": results}
 
 
 # =============================================================================
@@ -1084,8 +1113,9 @@ def run_baseline_mcq_modal(
     model_name: str = "Qwen/Qwen2.5-7B",
     max_per_subtask: int = 100,
     seed: int = 42,
-    max_new_tokens: int = 256,
+    max_new_tokens: int = 8,
     batch_size: int = 16,
+    temperature: float = 0.3,
 ):
     """
     Run MCQ baseline on Modal (A100-80GB). Processes all subtasks in parallel for speed.
@@ -1107,6 +1137,30 @@ def run_baseline_mcq_modal(
             return exs
         return rng.sample(exs, max_n)
 
+    def load_subtask_all(in_path: Path) -> list:
+        """Zero-shot: combine train+eval for subtask, ignore split. Dedupe by example_id."""
+        data = []
+        seen = set()
+        stem = in_path.stem
+        train_stem = stem.replace("sft_eval", "sft_train") if "sft_eval" in stem else stem
+        for name in [train_stem, stem]:
+            if name == stem:
+                p = in_path
+            else:
+                p = in_path.parent / f"{name}.json"
+            if not p.exists():
+                continue
+            with p.open("r") as f:
+                part_data = json.load(f)
+            if not isinstance(part_data, list):
+                continue
+            for ex in part_data:
+                eid = ex.get("example_id") or ex.get("id", id(ex))
+                if eid not in seen:
+                    seen.add(eid)
+                    data.append(ex)
+        return data
+
     repo_root = Path(__file__).resolve().parent.parent
     input_paths = [repo_root / p.strip() for p in inputs.split()]
     output_path = (repo_root / output_dir).resolve()
@@ -1117,13 +1171,14 @@ def run_baseline_mcq_modal(
         if not in_path.exists():
             print(f"SKIP (not found): {in_path}")
             continue
-        with in_path.open("r") as f:
-            data = json.load(f)
-        if not isinstance(data, list):
-            print(f"SKIP (not a list): {in_path}")
+        # Zero-shot: use all questions (train+eval combined), not split
+        data = load_subtask_all(in_path)
+        if not data:
+            print(f"SKIP (no data): {in_path}")
             continue
+        # if <100 use all, if >100 sample 100 with seed 42
         eval_data = sample_examples(data, max_per_subtask, seed)
-        tasks.append((eval_data, model_name, in_path.stem, max_new_tokens, batch_size))
+        tasks.append((eval_data, model_name, in_path.stem, max_new_tokens, batch_size, temperature))
 
     if not tasks:
         print("No valid input files.")
@@ -1135,14 +1190,31 @@ def run_baseline_mcq_modal(
     model_tag = "32b" if "32" in model_name else "7b"
     total_correct, total_examples = 0, 0
 
+    print(f"Model: {model_name}")
     for r in results:
         stem = r["file_stem"]
+        # 1. Store responses JSON for traceability (before evaluator)
+        responses_file = output_path / f"responses_mcq_qwen{model_tag}_{stem}.json"
+        with responses_file.open("w") as f:
+            json.dump({"model": model_name, "file_stem": stem, "responses": r["results"]}, f, indent=2)
+        # 2. Run evaluator (extracts <ANSWER>, exact match)
+        correct = 0
+        for row in r["results"]:
+            pred = _extract_answer_mcq(row["model_output"], row.get("answer_choices"))
+            if _is_correct_mcq(pred, row["gold_answer"], row.get("ideal"), row.get("answer_choices") or {}):
+                correct += 1
+        total = len(r["results"])
+        acc = (correct / total * 100.0) if total else 0.0
+        total_correct += correct
+        total_examples += total
+        # 3. Save metrics + outputs
         out_file = output_path / f"baseline_mcq_qwen{model_tag}_{stem}.json"
         with out_file.open("w") as f:
-            json.dump({"metrics": {k: r[k] for k in ("accuracy", "correct", "total")}, "outputs": r["results"]}, f, indent=2)
-        print(f"  {stem}: {r['accuracy']:.1f}% ({r['correct']}/{r['total']})")
-        total_correct += r["correct"]
-        total_examples += r["total"]
+            json.dump({
+                "metrics": {"accuracy": round(acc, 2), "correct": correct, "total": total},
+                "outputs": r["results"],
+            }, f, indent=2)
+        print(f"  {stem}: {acc:.1f}% ({correct}/{total})")
 
     overall = (total_correct / total_examples * 100) if total_examples else 0
     print(f"\nOverall: {overall:.1f}% ({total_correct}/{total_examples})")

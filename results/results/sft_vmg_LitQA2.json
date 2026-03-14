@@ -1,0 +1,23 @@
+{
+  "variant": "SFT-Base",
+  "config": {
+    "model_name": "Qwen/Qwen2.5-7B-Instruct",
+    "batch_size": 4,
+    "num_epochs": 3,
+    "learning_rate": 2e-05
+  },
+  "metrics": {
+    "LitQA2": {
+      "accuracy": 25.0,
+      "avg_k": 1.125,
+      "selectivity": {
+        "correlation": -0.25197631533948484,
+        "p_value": 0.5471616124270275,
+        "n_samples": 8,
+        "is_valid": false,
+        "note": "Sample size too small for stable estimate (n=8, recommend >=20)"
+      },
+      "n_examples": 8
+    }
+  }
+}
