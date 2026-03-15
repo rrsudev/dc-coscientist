@@ -162,3 +162,10 @@ cython_debug/
 #.idea/
 .python-version
 config.env
+data/teacher_cache_SeqQA_claude.json
+data/sft_train_SeqQA.json
+data/sft_eval_SeqQA.json
+checkpoints/sft_SeqQA/model.safetensors
+data/teacher_cache_SeqQA_claude.json
+data/teacher_cache_SeqQA_claude.json
+/data
