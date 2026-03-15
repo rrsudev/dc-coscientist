@@ -1,0 +1,258 @@
+{
+  "checkpoint": "sft_vmg_SeqQA_qwen2.5-7b",
+  "file_stem": "sft_eval_SeqQA_vmg_global",
+  "responses": [
+    {
+      "example_id": "seqqa_0007",
+      "model_output": "CAAGATTAGGATGATA",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0013",
+      "model_output": "serine in the protein hemoglobin causes",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0018",
+      "model_output": "that are conserved in all organisms.",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0035",
+      "model_output": "serine in the protein hemoglobin causes",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0040",
+      "model_output": "GCGTACGGTGGT",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0041",
+      "model_output": "CTGTTGTTTTGTT",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0046",
+      "model_output": "GGGTTGTTTGGGG",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0049",
+      "model_output": "CGTGGGGTGGTGG",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0052",
+      "model_output": "GGTGGTGGTGGT",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0055",
+      "model_output": "GGTTTGGGCGGTT",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0060",
+      "model_output": "TCGACGTTTGGGG",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0064",
+      "model_output": "TTTCCGACGTTG",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0070",
+      "model_output": "GACGGGCGAGGGTT",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0075",
+      "model_output": "ACGTTTACGATGG",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0076",
+      "model_output": "TGGGTGTTTATG",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0079",
+      "model_output": "TGGTTGTTGTTTT",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0095",
+      "model_output": "GTTTGGTACGGTT",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0045",
+      "model_output": "GCGGGCTGTTTGG",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0054",
+      "model_output": "GTCGTTTGGGTT",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0067",
+      "model_output": "GCTTGGGGGGTTGG",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0092",
+      "model_output": "TGTTTGGCGTTGGT",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    }
+  ]
+}

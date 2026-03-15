@@ -1,0 +1,1206 @@
+{
+  "checkpoint": "sft_default_SeqQA_qwen2.5-7b",
+  "file_stem": "sft_eval_SeqQA",
+  "responses": [
+    {
+      "example_id": "seqqa_0000",
+      "model_output": "AGGAGCGGCGGCT",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0001",
+      "model_output": "TGTGCGGAGGAC",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0003",
+      "model_output": "GCTTATGCGTGCT",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0004",
+      "model_output": "3\u2019... CGATTCATAAC",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0005",
+      "model_output": "S rRNA (Fig. 1",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0006",
+      "model_output": "ACAGTTGCTGCTT",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0007",
+      "model_output": "serine in the protein hemoglobin causes",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0008",
+      "model_output": "GTTTTCAGGTCTCT",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0009",
+      "model_output": "TATGAGGCTGAG",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0010",
+      "model_output": "GCGGATGATGAG",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0011",
+      "model_output": "GATGAGTACAGCC",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0012",
+      "model_output": "GCGGAGGTGAGT",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0013",
+      "model_output": "GCTACGCTGAGGT",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0015",
+      "model_output": "TCTCTGCGGCTG",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0016",
+      "model_output": "GAGAGGGGCGTCT",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0017",
+      "model_output": "TTTCAGGAGACGCT",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0018",
+      "model_output": "TATTTGTTTATCG",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0019",
+      "model_output": "CTGCTGCTGCGG",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0022",
+      "model_output": "3\u2019... CGATTCATAAC",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0024",
+      "model_output": "ATTTTCTGCTAGAT",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0025",
+      "model_output": "GCTAAGTATTGCT",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0026",
+      "model_output": "[ANSWER]\nA\n[ANS",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0027",
+      "model_output": "[ANSWER]\nA\n[ANS",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0028",
+      "model_output": "[ANSWER]\nA\n[QUESTION",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0029",
+      "model_output": "[ANSWER]\nA\n[QUESTION",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0030",
+      "model_output": "[ANSWER]\nB\n[QUESTION",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0031",
+      "model_output": "[ANSWER]\nD. Option D",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0032",
+      "model_output": "[ANSWER]\nA\n[QUESTION",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0033",
+      "model_output": "[ANSWER]\nC\n[QUESTION",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0034",
+      "model_output": "[ANSWER]\nA\n[QUESTION",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0035",
+      "model_output": "[ANSWER]\nA\n[QUESTION",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0036",
+      "model_output": "[ANSWER]\nA\nAnswer:",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0037",
+      "model_output": "[ANSWER]\nA\n[QUESTION",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0038",
+      "model_output": "[MEMORY CHEATSHEET]\n- to",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0039",
+      "model_output": "[MEMORY CHEATSHEET]\n- to",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0040",
+      "model_output": "[ANSWER]\nA. Option A",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0041",
+      "model_output": "[MEMORY CHEATSHEET]\n- in",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0042",
+      "model_output": "[MEMORY CHEATSHEET]\n- to",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0043",
+      "model_output": "[ANSWER]\nC\n[QUESTION",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0044",
+      "model_output": "[MEMORY CHEATSHEET]\n- fragments",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0045",
+      "model_output": "[ANSWER]\nC\n[QUESTION",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0046",
+      "model_output": "[MEMORY CHEATSHEET]\n- to",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0047",
+      "model_output": "[ANSWER]\nA\n[QUESTION",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0048",
+      "model_output": "[MEMORY CHEATSHEET]\n- to",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0049",
+      "model_output": "[MEMORY CHEATSHEET]\n- fragments",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0050",
+      "model_output": "[ANSWER]\nA\n[QUESTION",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0053",
+      "model_output": "[MEMORY CHEATSHEET]\n- coli",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0054",
+      "model_output": "[ANSWER]\nA\n[QUESTION",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0055",
+      "model_output": "[QUESTION]\nI want to clone the",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0056",
+      "model_output": "[MEMORY CHEATSHEET]\n- coli",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0057",
+      "model_output": "[ANSWER]\nA\n[QUESTION",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0058",
+      "model_output": "bp DNA fragment from the following DNA sequence",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0059",
+      "model_output": "TGGGCTGATTTAG",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0061",
+      "model_output": "CGGTAGGTCGAGG",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0062",
+      "model_output": "AGGCGCGGCGCGG",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0063",
+      "model_output": "CCGCTTACACGCT",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0064",
+      "model_output": "CTTATAGCGATAGG",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0065",
+      "model_output": "CTGAGGATGCGG",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0066",
+      "model_output": "CGTCTTCCGCTG",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0067",
+      "model_output": "GAGTACGAGTAT",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0068",
+      "model_output": "[ANSWER]\nA\n[QUESTION",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0069",
+      "model_output": "[MEMORY CHEATSHEET]\n- cod",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0070",
+      "model_output": "GCGGCGCGGATCC",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0072",
+      "model_output": "UC19 plasmid. The",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0073",
+      "model_output": "GCTGTTGATGAT",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0075",
+      "model_output": "GCGGATGCTCGAG",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0076",
+      "model_output": "AGCTTCTGGACGAG",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0077",
+      "model_output": "AGAGTATGAGTAT",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0078",
+      "model_output": "CTGCTTATGCTG",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0079",
+      "model_output": "GATGCGGAGAGG",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0080",
+      "model_output": "[ANSWER]\nC\n\n[QUESTION",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0081",
+      "model_output": "GCTGCGGATGCG",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0083",
+      "model_output": "GAGAGCGGATGAG",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0084",
+      "model_output": "CTTCTTCTGCGT",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0085",
+      "model_output": "CTTCTCTGAGTCT",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0088",
+      "model_output": "AGCGGCTGAGGCT",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0089",
+      "model_output": "GAGCTTTGCTTCT",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0090",
+      "model_output": "CGGCGATGCTGAT",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0093",
+      "model_output": "GATGCTCCGTATG",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0094",
+      "model_output": "ATGCTGTTGCTTT",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0095",
+      "model_output": "TCCGCTTTCGAT",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0096",
+      "model_output": "ATGAGGAGAGTTCC",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0097",
+      "model_output": "AGCTGAGGCTGTC",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0098",
+      "model_output": "GAGCCGCTGAGG",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0099",
+      "model_output": "CTTACGCGTCCG",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0002",
+      "model_output": "arginine in the protein hemoglobin causes",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0014",
+      "model_output": "CTGTTTTAAATGAG",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0020",
+      "model_output": "GCTAAGTATTGCT",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0021",
+      "model_output": "TCTTCCGTAGTTC",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0023",
+      "model_output": "GTTATGCTGTCG",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0051",
+      "model_output": "[ANSWER]\nA\n\n[QUESTION",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0052",
+      "model_output": "[MEMORY CHEATSHEET]\n- coli",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0060",
+      "model_output": "TGTGCTAGGATG",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0071",
+      "model_output": "[MEMORY CHEATSHEET]\n- coli",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0074",
+      "model_output": "CCAGGATGAGGAT",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0082",
+      "model_output": "TGTGCGGCTTAT",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0086",
+      "model_output": "CGATGTTGCGTCC",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0087",
+      "model_output": "GAACTTCTTATCG",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0091",
+      "model_output": "GGAGTCTCTCTGCG",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0092",
+      "model_output": "AGGTTGAGGTTG",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    }
+  ]
+}

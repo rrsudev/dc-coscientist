@@ -1,0 +1,626 @@
+{
+  "checkpoint": "sft_vmg_LitQA2_qwen2.5-7b",
+  "metrics": {
+    "accuracy": 15.69,
+    "correct": 8,
+    "total": 51
+  },
+  "outputs": [
+    {
+      "example_id": "litqa2_0006",
+      "model_output": "[ANSWER]\nC\n[ANS",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "yes, no",
+        "B": "no, yes",
+        "C": "yes, yes",
+        "D": "no, no"
+      }
+    },
+    {
+      "example_id": "litqa2_0009",
+      "model_output": "[ANSWER]\nD\n[ANS",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "protein synthesis",
+        "B": "synaptic transmission",
+        "C": "signal transduction",
+        "D": "cell\u2013matrix interactions"
+      }
+    },
+    {
+      "example_id": "litqa2_0010",
+      "model_output": "[ANSWER]\nB\n[ANS",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "5.3%",
+        "B": "69.9%",
+        "C": "50.0%",
+        "D": "1%",
+        "E": "17.4%"
+      }
+    },
+    {
+      "example_id": "litqa2_0011",
+      "model_output": "[ANSWER]\nD\n[ANS",
+      "gold_answer": "E",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Neither introns nor exons can be methylated",
+        "B": "only areas very close to the transcription start site",
+        "C": "Exons have more DNA methylation",
+        "D": "Introns have more DNA methylation",
+        "E": "There are no significant differences"
+      }
+    },
+    {
+      "example_id": "litqa2_0012",
+      "model_output": "[ANSWER]\nB\n[ANS",
+      "gold_answer": "C",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Arabidopsis thaliana",
+        "B": "Glycyrrhiza glabra",
+        "C": "Saponaria vaccaria",
+        "D": "Artemisia annua"
+      }
+    },
+    {
+      "example_id": "litqa2_0018",
+      "model_output": "[MEMORY CHEATSHEET]\n- What",
+      "gold_answer": "B",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Upregulation of chloroplast-expressed proteins",
+        "B": "Depletion of photosynthetic machinery",
+        "C": "Upregulation of photosynthetic machinery",
+        "D": "No effect"
+      }
+    },
+    {
+      "example_id": "litqa2_0019",
+      "model_output": "[MEMORY CHEATSHEET]\n- In",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Yes",
+        "B": "No"
+      }
+    },
+    {
+      "example_id": "litqa2_0023",
+      "model_output": "[ANSWER]\nB\n[ANS",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "S. epidermis",
+        "B": "cultibarium acnes",
+        "C": "staphylococcus aureus"
+      }
+    },
+    {
+      "example_id": "litqa2_0024",
+      "model_output": "[ANSWER]\nC\n[ANS",
+      "gold_answer": "C",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Depleted ER membranes",
+        "B": "Diffuse localization of HsMOR-GFP",
+        "C": "Enlarged granular cells",
+        "D": "Cell death"
+      }
+    },
+    {
+      "example_id": "litqa2_0025",
+      "model_output": "[ANSWER]\nA\n[/ANS",
+      "gold_answer": "C",
+      "ideal": null,
+      "answer_choices": {
+        "A": "TM6",
+        "B": "TM7",
+        "C": "TM3",
+        "D": "TM1"
+      }
+    },
+    {
+      "example_id": "litqa2_0028",
+      "model_output": "[MEMORY CHEATSHEET]\n- What",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "increases",
+        "B": "greatly decreases",
+        "C": "decreases",
+        "D": "no change"
+      }
+    },
+    {
+      "example_id": "litqa2_0029",
+      "model_output": "[ANSWER]\nA\n[ANS",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Yes",
+        "B": "No"
+      }
+    },
+    {
+      "example_id": "litqa2_0030",
+      "model_output": "[ANSWER]\nB\n[ANS",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Yes",
+        "B": "No"
+      }
+    },
+    {
+      "example_id": "litqa2_0032",
+      "model_output": "[MEMORY CHEATSHEET]\n- What",
+      "gold_answer": "G",
+      "ideal": null,
+      "answer_choices": {
+        "A": "They slow decision making",
+        "B": "They introduce a late-onset negative bias",
+        "C": "They maintain a positive bias",
+        "D": "They introduce a late-onset positive bias",
+        "E": "They speed up decision making",
+        "F": "They have no effect on decision-making in later experiments",
+        "G": "They maintain a negative bias"
+      }
+    },
+    {
+      "example_id": "litqa2_0033",
+      "model_output": "[ANSWER]\nD\n[ANS",
+      "gold_answer": "C",
+      "ideal": null,
+      "answer_choices": {
+        "A": "decrease",
+        "B": "no change",
+        "C": "subtle increase",
+        "D": "large increase"
+      }
+    },
+    {
+      "example_id": "litqa2_0037",
+      "model_output": "[MEMORY CHEATSHEET]\n- How",
+      "gold_answer": "B",
+      "ideal": null,
+      "answer_choices": {
+        "A": "increases",
+        "B": "no change",
+        "C": "decreases"
+      }
+    },
+    {
+      "example_id": "litqa2_0040",
+      "model_output": "[MEMORY CHEATSHEET]\n- In",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "3 days",
+        "B": "28 days",
+        "C": "10 days",
+        "D": "14 days",
+        "E": "5 days"
+      }
+    },
+    {
+      "example_id": "litqa2_0047",
+      "model_output": "[MEMORY CHEATSHEET]\n- Which",
+      "gold_answer": "E",
+      "ideal": null,
+      "answer_choices": {
+        "A": "2535",
+        "B": "8613",
+        "C": "38451",
+        "D": "1792",
+        "E": "7875"
+      }
+    },
+    {
+      "example_id": "litqa2_0050",
+      "model_output": "[ANSWER]\nB\n[ANS",
+      "gold_answer": "C",
+      "ideal": null,
+      "answer_choices": {
+        "A": "74",
+        "B": "81",
+        "C": "47",
+        "D": "94"
+      }
+    },
+    {
+      "example_id": "litqa2_0053",
+      "model_output": "[ANSWER]\nB\n[ANS",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Above 40%",
+        "B": "Above 60%",
+        "C": "Above 10%",
+        "D": "Above 20%"
+      }
+    },
+    {
+      "example_id": "litqa2_0054",
+      "model_output": "[ANSWER]\nB\n[ANS",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "You need the same amount",
+        "B": "You need 10x more",
+        "C": "You need 100x more",
+        "D": "You need 10x less",
+        "E": "You need 100x less"
+      }
+    },
+    {
+      "example_id": "litqa2_0055",
+      "model_output": "[ANSWER]\nA\n[ANS",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Symmetry restraints",
+        "B": "Integrating the generalized coordinates",
+        "C": "Wycoff sites can be constrained via the perturbation-variational expansion theorem",
+        "D": "Lagrange multiplier constraints",
+        "E": "Bravais Lattice projection tensors"
+      }
+    },
+    {
+      "example_id": "litqa2_0056",
+      "model_output": "[ANSWER]\nC\n[ANS",
+      "gold_answer": "C",
+      "ideal": null,
+      "answer_choices": {
+        "A": "increased loss",
+        "B": "no effect",
+        "C": "attenuation of loss",
+        "D": "increased synaptophysin+ density"
+      }
+    },
+    {
+      "example_id": "litqa2_0057",
+      "model_output": "[MEMORY CHEATSHEET]\n- In",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "restoration",
+        "B": "attenuation of loss",
+        "C": "no effect",
+        "D": "increased loss"
+      }
+    },
+    {
+      "example_id": "litqa2_0060",
+      "model_output": "(A)",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Trophectoderm",
+        "B": "Placenta",
+        "C": "Yolk sack",
+        "D": "Inner cell mass"
+      }
+    },
+    {
+      "example_id": "litqa2_0062",
+      "model_output": "[ANSWER]\nE\n[ANS",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "CD8- / IGNF+",
+        "B": "Fibroblast/TGF\u03b2",
+        "C": "CD8+/IGNF -",
+        "D": "Eosinophils/endothelial",
+        "E": "CD8+/IGNF +",
+        "F": "CD8-/IGNF -"
+      }
+    },
+    {
+      "example_id": "litqa2_0064",
+      "model_output": "[ANSWER]\nC\n[ANS",
+      "gold_answer": "B",
+      "ideal": null,
+      "answer_choices": {
+        "A": "40 hours",
+        "B": "72 hours",
+        "C": "96 hours",
+        "D": "24 hours"
+      }
+    },
+    {
+      "example_id": "litqa2_0067",
+      "model_output": "[MEMORY CHEATSHEET]\n- Which",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "38",
+        "B": "8080",
+        "C": "104",
+        "D": "48"
+      }
+    },
+    {
+      "example_id": "litqa2_0068",
+      "model_output": "[MEMORY CHEATSHEET]\n- Which",
+      "gold_answer": "C",
+      "ideal": null,
+      "answer_choices": {
+        "A": "nucleosome assembly",
+        "B": "protein degradation",
+        "C": "null",
+        "D": "transcription regulation",
+        "E": "DNA replication and repair"
+      }
+    },
+    {
+      "example_id": "litqa2_0070",
+      "model_output": "[ANSWER]\nC\n[ANS",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "SAGA H3 acetylation",
+        "B": "TP53 signalling",
+        "C": "Fanconi Anemia complex",
+        "D": "SIN3 histone deacetylation"
+      }
+    },
+    {
+      "example_id": "litqa2_0071",
+      "model_output": "[ANSWER]\nA\n[ANS",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "accelerated astrogliogenesis and lower neurogenic potential",
+        "B": "decelerated astrogliogenesis and higher neurogenic potential",
+        "C": "decelerated astrogliogenesis and lower neurogenic potential",
+        "D": "accelerated astrogliogenesis and normal neurogenic potential",
+        "E": "accelerated astrogliogenesis and higher neurogenic potential"
+      }
+    },
+    {
+      "example_id": "litqa2_0072",
+      "model_output": "[MEMORY CHEATSHEET]\n- Which",
+      "gold_answer": "B",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Yes",
+        "B": "No"
+      }
+    },
+    {
+      "example_id": "litqa2_0075",
+      "model_output": "[MEMORY CHEATSHEET]\n- Which",
+      "gold_answer": "E",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Chromosome 9",
+        "B": "Chromosome 14",
+        "C": "Chromosome 7",
+        "D": "Chromosome 11",
+        "E": "Chromosome 8"
+      }
+    },
+    {
+      "example_id": "litqa2_0078",
+      "model_output": "[ANSWER]\nC\n[ANS",
+      "gold_answer": "C",
+      "ideal": null,
+      "answer_choices": {
+        "A": "GFAP",
+        "B": "78c",
+        "C": "CD38",
+        "D": "NADH",
+        "E": "CD38 + 78c"
+      }
+    },
+    {
+      "example_id": "litqa2_0079",
+      "model_output": "[ANSWER]\nB\n[ANS",
+      "gold_answer": "C",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Arginine catabolism",
+        "B": "Fermentation",
+        "C": "Flocculation",
+        "D": "Gluconeogenesis"
+      }
+    },
+    {
+      "example_id": "litqa2_0080",
+      "model_output": "[ANSWER]\nC\n[ANS",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Wider cilia",
+        "B": "Increased beat frequency",
+        "C": "More cilia",
+        "D": "Shorter cilia"
+      }
+    },
+    {
+      "example_id": "litqa2_0082",
+      "model_output": "[ANSWER]\nC\n[ANS",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "heart",
+        "B": "liver",
+        "C": "eye",
+        "D": "prostate"
+      }
+    },
+    {
+      "example_id": "litqa2_0083",
+      "model_output": "[MEMORY CHEATSHEET]\n- Which",
+      "gold_answer": "B",
+      "ideal": null,
+      "answer_choices": {
+        "A": "E323",
+        "B": "E467",
+        "C": "D324",
+        "D": "None, the mutation is not compensated"
+      }
+    },
+    {
+      "example_id": "litqa2_0084",
+      "model_output": "[MEMORY CHEATSHEET]\n- What",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "75%",
+        "B": "0%",
+        "C": "57%",
+        "D": "40%"
+      }
+    },
+    {
+      "example_id": "litqa2_0085",
+      "model_output": "[ANSWER]\nD\n[ANS",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "6-574m/s",
+        "B": "10-20m/s",
+        "C": "300-600m/s",
+        "D": "0.6-3.16m/s"
+      }
+    },
+    {
+      "example_id": "litqa2_0093",
+      "model_output": "[MEMORY CHEATSHEET]\n- Which",
+      "gold_answer": "B",
+      "ideal": null,
+      "answer_choices": {
+        "A": "cell membrane",
+        "B": "mitochondria",
+        "C": "ER",
+        "D": "Golgi"
+      }
+    },
+    {
+      "example_id": "litqa2_0094",
+      "model_output": "[MEMORY CHEATSHEET]\n- Which",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Disrupts binding",
+        "B": "Enhances binding",
+        "C": "No effect"
+      }
+    },
+    {
+      "example_id": "litqa2_0095",
+      "model_output": "[ANSWER]\nC\nC",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "No effect",
+        "B": "Decrease",
+        "C": "Increase"
+      }
+    },
+    {
+      "example_id": "litqa2_0022",
+      "model_output": "[MEMORY CHEATSHEET]\n- Which",
+      "gold_answer": "C",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Symmetrical dimethylarginine modifications",
+        "B": "Asymmetrical dimethylarginine modifications",
+        "C": "No dimethylarginine"
+      }
+    },
+    {
+      "example_id": "litqa2_0031",
+      "model_output": "[MEMORY CHEATSHEET]\n- Between",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "More diffuse",
+        "B": "Less diffuse",
+        "C": "About the same"
+      }
+    },
+    {
+      "example_id": "litqa2_0038",
+      "model_output": "[ANSWER]\nC\n[ANS",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Improve PK via PEGylation",
+        "B": "Tumor microenvironment targeting and checkpoint immune inhibition",
+        "C": "Overcome the Treg affinity for IL-2 by selectively depleting intratumoral Tregs",
+        "D": "Preferentially binding to b2b3 complex over b1b2b3 complex"
+      }
+    },
+    {
+      "example_id": "litqa2_0042",
+      "model_output": "[ANSWER]\nC\n[ANS",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "24",
+        "B": "34",
+        "C": "4",
+        "D": "14",
+        "E": "2",
+        "F": "15"
+      }
+    },
+    {
+      "example_id": "litqa2_0059",
+      "model_output": "[ANSWER]\nA\n[ANS",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "-3",
+        "B": "-1",
+        "C": "-7",
+        "D": "-5",
+        "E": "-2",
+        "F": "-9"
+      }
+    },
+    {
+      "example_id": "litqa2_0076",
+      "model_output": "[ANSWER]\nB\n[ANS",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Decrease in social communicative behaviors only in male mice",
+        "B": "Decreased level of ultrasonic sounds",
+        "C": "Increased level of urine marking",
+        "D": "No difference in social communicative behaviors"
+      }
+    },
+    {
+      "example_id": "litqa2_0081",
+      "model_output": "[MEMORY CHEATSHEET]\n- By",
+      "gold_answer": "B",
+      "ideal": null,
+      "answer_choices": {
+        "A": "moderately increases",
+        "B": "decreases",
+        "C": "increases",
+        "D": "no change"
+      }
+    },
+    {
+      "example_id": "litqa2_0096",
+      "model_output": "[ANSWER]\nB\n[ANS",
+      "gold_answer": "B",
+      "ideal": null,
+      "answer_choices": {
+        "A": "no effect",
+        "B": "Decrease",
+        "C": "Increase"
+      }
+    }
+  ]
+}

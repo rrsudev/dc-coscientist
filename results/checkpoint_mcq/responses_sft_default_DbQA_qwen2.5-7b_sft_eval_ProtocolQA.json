@@ -1,0 +1,1206 @@
+{
+  "checkpoint": "sft_default_DbQA_qwen2.5-7b",
+  "file_stem": "sft_eval_ProtocolQA",
+  "responses": [
+    {
+      "example_id": "protocolqa_0000",
+      "model_output": "[QUESTION]\nAfter completing the listed protocol",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0001",
+      "model_output": "[MEMORY CHEATSHEET]\n-",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0003",
+      "model_output": "[QUESTION]\nAfter completing the listed protocol",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0004",
+      "model_output": "[MEMORY CHEATSHEET]\n- Confirm",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0005",
+      "model_output": "[QUESTION]\nAfter completing the protocol as",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0006",
+      "model_output": "[QUESTION]\nAfter completing the protocol as",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0007",
+      "model_output": "C. Option C\nD.",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0008",
+      "model_output": "[QUESTION]\nAfter completing the protocol as",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0009",
+      "model_output": "Coulter, catalog no. A6",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0010",
+      "model_output": "[MEMORY CHEATSHEET]\n- a",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0011",
+      "model_output": "[MEMORY CHEATSHEET]\n- the",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0012",
+      "model_output": "reimental setup?\n[ANSWER",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0013",
+      "model_output": ". Option B\nC. Option C",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0015",
+      "model_output": "increase the number of embryoid bodies in",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0016",
+      "model_output": "?\n[ANSWER]\nA\n[",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0017",
+      "model_output": "of cDNA by PCR is described in",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0018",
+      "model_output": "by autoradiography. The length of",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0019",
+      "model_output": "[MEMORY CHEATSHEET]\n- the",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0022",
+      "model_output": "[MEMORY CHEATSHEET]\n- expensive",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0024",
+      "model_output": "[MEMORY CHEATSHEET]\n- and",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0025",
+      "model_output": "[MEMORY CHEATSHEET]\n- experiment",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0026",
+      "model_output": "[MEMORY CHEATSHEET]\n- the",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0027",
+      "model_output": "of cDNA by PCR is a two",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0028",
+      "model_output": "catalog no. 1000",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0029",
+      "model_output": "based on the size of the input DNA",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0030",
+      "model_output": "user\n[MEMORY CHEATSHEET]",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0031",
+      "model_output": "a QIAquick PCR purification column by",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0032",
+      "model_output": "[MEMORY CHEATSHEET]\n- experiment",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0033",
+      "model_output": "[MEMORY CHEATSHEET]\n- width",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0034",
+      "model_output": "D\n\n[ANSWER]\nC",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0035",
+      "model_output": "0 min at 20\u00b0C.",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0036",
+      "model_output": "[ANSWER]\nA\n[QUESTION",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0037",
+      "model_output": "[MEMORY CHEATSHEET]\n- of",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0038",
+      "model_output": "[MEMORY CHEATSHEET]\n-",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0039",
+      "model_output": ". Option B\nC. Option C",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0040",
+      "model_output": "[MEMORY CHEATSHEET]\n- is",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0041",
+      "model_output": "[MEMORY CHEATSHEET]\n- is",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0042",
+      "model_output": "[QUESTION]\nFollowing this protocol to trans",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0043",
+      "model_output": "[MEMORY CHEATSHEET]\n- a",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0044",
+      "model_output": "ase. (C) The DNA is",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0045",
+      "model_output": "user\n[MEMORY CHEATSHEET]",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0046",
+      "model_output": "? \n[ANSWER]\nA",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0047",
+      "model_output": "library fragments. 1000",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0048",
+      "model_output": "[MEMORY CHEATSHEET]\n- the",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0049",
+      "model_output": "asmid vectors used today are derived from",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0050",
+      "model_output": "[MEMORY CHEATSHEET]\n- contain",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0053",
+      "model_output": ": A\n\n[QUESTION]\nI notice",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0054",
+      "model_output": "[MEMORY CHEATSHEET]\n- Which",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0055",
+      "model_output": "to the reaction mixture last. The P",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0056",
+      "model_output": "called \u201chomologous recombination\u201d",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0057",
+      "model_output": ". Option C\nD. Option D",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0058",
+      "model_output": "RNA template, and the resulting cDNA",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0059",
+      "model_output": "[MEMORY CHEATSHEET]\n- the",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0061",
+      "model_output": "[QUESTION]\nIn later steps you notice",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0062",
+      "model_output": "[ANSWER]\nA",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0063",
+      "model_output": "Option D\n\n[ANSWER]\nC",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0064",
+      "model_output": "[MEMORY CHEATSHEET]\n- a",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0065",
+      "model_output": "in the filter. What is the most",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0066",
+      "model_output": "size of 1000 bp",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0067",
+      "model_output": "[MEMORY CHEATSHEET]\n-",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0068",
+      "model_output": "C\nD. Option D\nE",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0069",
+      "model_output": "plified cDNA. 1.",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0070",
+      "model_output": "[MEMORY CHEATSHEET]\n- con",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0072",
+      "model_output": "[MEMORY CHEATSHEET]\n- to",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0073",
+      "model_output": ". If there is residual liquid, place",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0075",
+      "model_output": "which of the following is the most likely",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0076",
+      "model_output": "[MEMORY CHEATSHEET]\n- experiment",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0077",
+      "model_output": "[QUESTION]\nWhile performing the listed protocol",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0078",
+      "model_output": ".\u201d 64. Calculate the volume",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0079",
+      "model_output": "[ANSWER]\nB\n\n[QUESTION",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0080",
+      "model_output": ". Which of the following is the most",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0081",
+      "model_output": "of the following is a likely cause of",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0083",
+      "model_output": "1991; Wang et al",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0084",
+      "model_output": "not necessary. The plasmid p",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0085",
+      "model_output": "MEMORY CHEATSHEET]\n- and",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0088",
+      "model_output": "[MEMORY CHEATSHEET]\n- SO",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0089",
+      "model_output": "the ligation reaction, and the",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0090",
+      "model_output": "[MEMORY CHEATSHEET]\n-",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0093",
+      "model_output": "[MEMORY CHEATSHEET]\n- taken",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0094",
+      "model_output": "Option D\n\n[ANSWER]\nB",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0095",
+      "model_output": "[ANSWER]\nA. Option A",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0096",
+      "model_output": "[MEMORY CHEATSHEET]\n-",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0097",
+      "model_output": "[MEMORY CHEATSHEET]\n-",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0098",
+      "model_output": "L 10 x NEB Buffer",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0099",
+      "model_output": "[ANSWER]\nA\n[QUESTION",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0002",
+      "model_output": "G or C at the 5\u2019",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0014",
+      "model_output": "the beads. iv. Remove the supern",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0020",
+      "model_output": "1.5 RNA integrity number (",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0021",
+      "model_output": "[MEMORY CHEATSHEET]\n- con",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0023",
+      "model_output": "[MEMORY CHEATSHEET]\n- and",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0051",
+      "model_output": "6-well) (Applied Biosystems",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0052",
+      "model_output": "which the two fragments of a protein are",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0060",
+      "model_output": "[MEMORY CHEATSHEET]\n- is",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0071",
+      "model_output": "[QUESTION]\nWhich of the following changes",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0074",
+      "model_output": "[MEMORY CHEATSHEET]\n-",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0082",
+      "model_output": "of the following is the most likely cause",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0086",
+      "model_output": "(Lonza) FlashGel DNA",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0087",
+      "model_output": "AGAAGACGGCATACG",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0091",
+      "model_output": ", Sato M. 20",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "protocolqa_0092",
+      "model_output": "Which of the following best describes the purpose",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    }
+  ]
+}

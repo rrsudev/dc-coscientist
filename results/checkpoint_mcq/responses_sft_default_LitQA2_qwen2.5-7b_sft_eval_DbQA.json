@@ -1,0 +1,186 @@
+{
+  "checkpoint": "sft_default_LitQA2_qwen2.5-7b",
+  "file_stem": "sft_eval_DbQA",
+  "responses": [
+    {
+      "example_id": "dbqa_0002",
+      "model_output": "71 genes, 12,",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0014",
+      "model_output": "14800000",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0020",
+      "model_output": "2 \u2014 Exploring a gene (a",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0021",
+      "model_output": "2 \u2014 Exploring a gene (a",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0023",
+      "model_output": "well as a new web query interface.",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0051",
+      "model_output": "2C3H16 +",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0052",
+      "model_output": "culus, Rattus norve",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0060",
+      "model_output": "ETTSDDPDTIRSNL",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0071",
+      "model_output": "KQKQVQVQ",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0074",
+      "model_output": "[MEMORY CHEATSHEET]\n- on",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0082",
+      "model_output": ": EXTERNAL: | STEP 1",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0086",
+      "model_output": "), all interactions with LR > 1",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0087",
+      "model_output": "a, J., and Ploeg",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0091",
+      "model_output": "ase NS5?\n\n(A) RPS",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0092",
+      "model_output": "[ANSWER]\nC\n[ANS",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    }
+  ]
+}

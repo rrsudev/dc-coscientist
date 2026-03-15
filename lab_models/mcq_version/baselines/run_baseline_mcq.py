@@ -142,7 +142,7 @@ def run_baseline(
     tokenizer,
     eval_path: str,
     output_path: Path,
-    max_new_tokens: int = 8,
+    max_new_tokens: int = 2,
     max_per_subtask: int = 100,
     seed: int = 42,
     model_name: str = "",
@@ -244,8 +244,8 @@ def main():
     parser.add_argument(
         "--max-new-tokens",
         type=int,
-        default=8,
-        help="Letter-only output (benchmark uses 8)",
+        default=2,
+        help="Letter-only output (benchmark uses 2)",
     )
     parser.add_argument(
         "--temperature",

@@ -1,0 +1,710 @@
+{
+  "checkpoint": "sft_dc_rs_ProtocolQA_qwen2.5-7b",
+  "metrics": {
+    "accuracy": 47.0,
+    "correct": 47,
+    "total": 100
+  },
+  "outputs": [
+    {
+      "example_id": "protocolqa_0000",
+      "model_output": "[ANSWER]B\n[ANS",
+      "gold_answer": "",
+      "ideal": "Use 0.85g of NaCl in step 2 to avoid PBMC lysis.",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0001",
+      "model_output": "[ANSWER]\nA\n[QUESTION",
+      "gold_answer": "",
+      "ideal": "Complete a separate centrifugation steps 9-10 one additional time before performing step 11.",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0003",
+      "model_output": "[ANSWER]C",
+      "gold_answer": "",
+      "ideal": "Between steps 9 and 10, transfer the column to a clean 1.5 mL microcentrifuge tube, which will be used to collect the purified sample in step 11. ",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0004",
+      "model_output": "[ANSWER]\nA\n\n[QUESTION",
+      "gold_answer": "",
+      "ideal": "In Step 5 only lightly cap the lid",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0005",
+      "model_output": "[ANSWER]\nD\n[QUESTION",
+      "gold_answer": "",
+      "ideal": "In step 9, wait at least 6 hours instead of 2 hours",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0006",
+      "model_output": "[ANSWER]D",
+      "gold_answer": "",
+      "ideal": "In step 82, add 1 \u03bcg/mL puromycin + 100 \u03bcg/mL Neomycin to the media for positive selection",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0007",
+      "model_output": "[ANSWER]\n[ANSWER]",
+      "gold_answer": "",
+      "ideal": "In step 40, use chloroform instead of ethanol",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0008",
+      "model_output": "[ANSWER]\nC. The selective",
+      "gold_answer": "",
+      "ideal": "In step 8, incubate the plates facing down",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0009",
+      "model_output": "Coulter, catalog no. A6",
+      "gold_answer": "",
+      "ideal": "In step 36, use 400 \u00b5L of ethanol instead of water",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0010",
+      "model_output": "[ANSWER]\nA. Repeat the",
+      "gold_answer": "",
+      "ideal": "In step 6, reduce staining to 1 minute",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0011",
+      "model_output": "[ANSWER]\nA.",
+      "gold_answer": "",
+      "ideal": "In Step 11 , plate the cells on matrigel",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0012",
+      "model_output": "reiment?\n\n[ANSWER]\nA",
+      "gold_answer": "",
+      "ideal": "Use antibiotics in the wash buffer in Step 1c",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0013",
+      "model_output": "[ANSWER]\n[ANSWER",
+      "gold_answer": "",
+      "ideal": "In the A3 step, let the tissue slow thaw inside the cryostat for 30 min at -18C.",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0015",
+      "model_output": "the beads. iv. Remove the supern",
+      "gold_answer": "",
+      "ideal": "Change elution buffer in step 14 to 4 mM desthiobiotin",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0016",
+      "model_output": "increase the number of embryoid bodies?",
+      "gold_answer": "",
+      "ideal": "in Step 3 plating 40,000 cells per well",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0017",
+      "model_output": "?\n\n[ANSWER]\nA\n\n[",
+      "gold_answer": "",
+      "ideal": "In Step 1a Thaw in a Coplin jar at 4C",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0018",
+      "model_output": "of cDNA by the polymerase chain",
+      "gold_answer": "",
+      "ideal": "In Step 7, spin at 4C instead of room temperature",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0019",
+      "model_output": "by autoradiography. The distribution of",
+      "gold_answer": "",
+      "ideal": "Dissolve the bacterial pellet in 400 uL ice cold  Cell Disruption solution.",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0022",
+      "model_output": "1.5 RNA integrity number (",
+      "gold_answer": "",
+      "ideal": "In Step 28a, add 1ul of the 10x Fragmentation buffer",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0024",
+      "model_output": "[ANSWER]\nC\n[QUESTION",
+      "gold_answer": "",
+      "ideal": "In Step A5 cut the slices at 10uM thickness",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0025",
+      "model_output": "[ANSWER]\nD\n\n[QUESTION",
+      "gold_answer": "",
+      "ideal": "In step 9, take the top, or aqueous, layer",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0026",
+      "model_output": "[ANSWER]\nD",
+      "gold_answer": "",
+      "ideal": "In step 9, take the top, or aqueous, layer",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0027",
+      "model_output": "[ANSWER]\nA\n[ANS",
+      "gold_answer": "",
+      "ideal": "Incubated the starter culture for 1 hour in step 6",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0028",
+      "model_output": "[ANSWER]\n- 10",
+      "gold_answer": "",
+      "ideal": "Decrease ECL Prime Western Blotting Detection Reagent incubation time to 5 minutes in step 22",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0029",
+      "model_output": "of cDNA by PCR 1.",
+      "gold_answer": "",
+      "ideal": "In Step 4 use 5ml of bacterial culture",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0030",
+      "model_output": "catalog no. 2000",
+      "gold_answer": "",
+      "ideal": "Drying the pellet for a maximum of 90 seconds in step 7.",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0031",
+      "model_output": "and the concentration is low. Which of",
+      "gold_answer": "",
+      "ideal": "Add 5 \u03bcL of the 10\u00d7 Fragmentation Buffer and incubate at 70C for 3.5minutes",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0032",
+      "model_output": "[ANSWER]\nA\n\n[QUESTION",
+      "gold_answer": "",
+      "ideal": "In Step 26c dry the RNA pellet for 10 minutes",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0033",
+      "model_output": "a QIAquick PCR purification column by",
+      "gold_answer": "",
+      "ideal": "In step 57, use advanced DMEM/F12 instead of H2O",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0034",
+      "model_output": "[ANSWER]\nD\n[QUESTION",
+      "gold_answer": "",
+      "ideal": "Centrifuge at 300g in step 55",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0035",
+      "model_output": "[ANSWER]C\n\n[QUESTION",
+      "gold_answer": "",
+      "ideal": "In the step 84, several viable organoids should be visible, derived from transduced cells with both plasmids containing the tet-activator (neomycin-resistant) and the gene of interest (puromycin-resistant), respectively.",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0036",
+      "model_output": "[ANSWER]\nC\n[ANS",
+      "gold_answer": "",
+      "ideal": "In Step 5 centrifuge at 300g",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0037",
+      "model_output": "0 min at room temperature. 7",
+      "gold_answer": "",
+      "ideal": "Decrease the concentration of bovine serum albumin in the primary antibody dilution in step 6 from 10% to 2%.",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0038",
+      "model_output": "[ANSWER] C\n\n[QUESTION",
+      "gold_answer": "",
+      "ideal": "Add matrigel in step 74 and step 75",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0039",
+      "model_output": "[QUESTION]\nDetection of ubiquitylation",
+      "gold_answer": "",
+      "ideal": "N-ethylmaleimide",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0040",
+      "model_output": "[ANSWER]\n[ANSWER]",
+      "gold_answer": "",
+      "ideal": "In the step 40, I must shake the tube/s vigorously for 15s.",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0041",
+      "model_output": "[ANSWER] C",
+      "gold_answer": "",
+      "ideal": "Grow cells at 37\u00b0C during all steps.",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0042",
+      "model_output": "[ANSWER]\nA\n[EX",
+      "gold_answer": "",
+      "ideal": "Pre-treat wells with Matrigel media for 1 hours, then aspirate prior to use in step 74.",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0043",
+      "model_output": "[ANSWER]\nC\n\n[QUESTION",
+      "gold_answer": "",
+      "ideal": "Transfer 5 mL into 25 mL of prewarmed BHI medium of bacterial culture in step 3",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0044",
+      "model_output": "[ANSWER]\nC",
+      "gold_answer": "",
+      "ideal": "In the step 7, the mixture of the two tubes should be incubated for 1 minute instead of 10 minutes.",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0045",
+      "model_output": "[ANSWER]\nD\n[QUESTION",
+      "gold_answer": "",
+      "ideal": "Step 6. Eosin Y pH 4.0-4.5 for one minute.",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0046",
+      "model_output": "ase. (C) The tail is",
+      "gold_answer": "",
+      "ideal": "In the step 1, DMEM should contain glutamate.",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0047",
+      "model_output": "[ANSWER]\nC\n[EX",
+      "gold_answer": "",
+      "ideal": null,
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0048",
+      "model_output": "lsy performed?\n\n[ANSWER]",
+      "gold_answer": "",
+      "ideal": "I omitted in the step 1d to pre-wet the second sterile tray with washing buffer with antibiotics",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0049",
+      "model_output": "DNA library fragments. 100",
+      "gold_answer": "",
+      "ideal": "Include a Live/Dead stain before staining for the desired marker in order to exclude dead cells during the first gating event.",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0050",
+      "model_output": "[ANSWER]\n[ANSWER]",
+      "gold_answer": "",
+      "ideal": "I did not add Y-27632 ROCK inhibitor in the Step 3 and added PBS instead.",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0053",
+      "model_output": "[MEMORY CHEATSHEET]\n-",
+      "gold_answer": "",
+      "ideal": "In the Step 8, the pH of the 0.1M boric acid should be pH 8.5 not pH 6.",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0054",
+      "model_output": "6-well) (Bio-Rad",
+      "gold_answer": "",
+      "ideal": "Add an initial step to aspirate cell media from each dish before adding TRIzol.",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0055",
+      "model_output": "which the host and the plasmid",
+      "gold_answer": "",
+      "ideal": "To completely cover the wells, I need to add 100ul of Matrigel instead of 10uL",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0056",
+      "model_output": "[ANSWER]\nA\n\n[QUESTION",
+      "gold_answer": "",
+      "ideal": "Let the tissue slow thaw inside the cryostat for 30 min at -18C ",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0057",
+      "model_output": "[ANSWER]\nA. The H",
+      "gold_answer": "",
+      "ideal": "The stain in Mayer's Hematoxylin should be at pH 2.4-2.9.",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0058",
+      "model_output": "last. The PEG reduces the viscosity",
+      "gold_answer": "",
+      "ideal": "In the step 60, after adding pre-warmed TrypLE Express I should gently pipet once or twice to mix homogeneously.",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0059",
+      "model_output": "described in the information panel Yeast Rec",
+      "gold_answer": "",
+      "ideal": "In step 1, confluency for healthy iPSCs should be around 70% - 80% max instead of 100%.v",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0061",
+      "model_output": "[ANSWER]\nA",
+      "gold_answer": "",
+      "ideal": "in Step 23 deplete the rRNA ",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0062",
+      "model_output": "RNA template, and the resulting cDNA",
+      "gold_answer": "",
+      "ideal": "In Step 39 incubate at room temperature for 5 minutes",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0063",
+      "model_output": "[ANSWER]\nA\n\n[QUESTION",
+      "gold_answer": "",
+      "ideal": "In Step 1 grow in a 37C incubator for 16 hours ",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0064",
+      "model_output": "[MEMORY CHEATSHEET]\n- of",
+      "gold_answer": "",
+      "ideal": "In step 10 and 10b, do not slow stir the solution as it cools",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0065",
+      "model_output": "[ANSWER]C\n\n[QUESTION",
+      "gold_answer": "",
+      "ideal": "In step 4, sterile filter FBS in a culture hood",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0066",
+      "model_output": "[ANSWER]\nA\n[QUESTION",
+      "gold_answer": "",
+      "ideal": "The steps 29, 34 and 48 should not be carried out at 4C. -80C is the proper temperature to preserve the tissue in the OCT blocks and -20C is the proper temperature to preserve the cryosections.",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0067",
+      "model_output": "[ANSWER]\nA\n[EX",
+      "gold_answer": "",
+      "ideal": "Step 35. Trizol needs to be added instead of PBS",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0068",
+      "model_output": "[ANSWER]D\n[QUESTION",
+      "gold_answer": "",
+      "ideal": "In Step A5 cut the slides with 10uM thickness",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0069",
+      "model_output": ". Which of the following could be the",
+      "gold_answer": "",
+      "ideal": "In Step 9 incubate for 30 minutes at 37C ",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0070",
+      "model_output": "size of 300 bp,",
+      "gold_answer": "",
+      "ideal": "In Step 10 add 200ul of DNAsel",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0072",
+      "model_output": "[ANSWER]\nD\n\n[QUESTION",
+      "gold_answer": "",
+      "ideal": "In Step 1, use 5g instead of 50g of uric acid crystals",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0073",
+      "model_output": "[MEMORY CHEATSHEET]\n- and",
+      "gold_answer": "",
+      "ideal": "Step 42 centrifuge at 10,000g instead of 100g.",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0075",
+      "model_output": "[ANSWER] D",
+      "gold_answer": "",
+      "ideal": "in Step 3B, when incubating at 37C, use a temperature-set humidity chamber",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0076",
+      "model_output": "[MEMORY CHEATSHEET]\n- cle",
+      "gold_answer": "",
+      "ideal": "Change step 11 elution fraction volumes to 0.5-1 mL",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0077",
+      "model_output": "[ANSWER]\nA\n\n[QUESTION",
+      "gold_answer": "",
+      "ideal": "Incubate the plate at 4C instead of 37C in step 51",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0078",
+      "model_output": ". If there is any liquid, repeat",
+      "gold_answer": "",
+      "ideal": "Only dry the pellet for 10 min during step 17",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0079",
+      "model_output": "[ANSWER]\nD\n[EX",
+      "gold_answer": "",
+      "ideal": "Instead of step 23, add 500 \u03bcL/tube or 150 \u03bcL/well of cold FACS washing buffer",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0080",
+      "model_output": "a student notices that the Qubit",
+      "gold_answer": "",
+      "ideal": "Pre-coat the plate with Matrigel media at 37\u00b0C for 1 hour, then aspirate prior to use in step 4.",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0081",
+      "model_output": "[ANSWER]\nB\n\n[QUESTION",
+      "gold_answer": "",
+      "ideal": "In step 20, incubate sample in the blocking buffer for 10 min at 4\u00b0C",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0083",
+      "model_output": "[ANSWER]\nC\n[QUESTION",
+      "gold_answer": "",
+      "ideal": "In step 19, incubate at 16 \u00b0C",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0084",
+      "model_output": "_1000\u201d in the",
+      "gold_answer": "",
+      "ideal": "Incubate the cells for 5 minutes in step 4.",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0085",
+      "model_output": "[ANSWER]\nA\n[QUESTION",
+      "gold_answer": "",
+      "ideal": "Supplement DMEM with 2-6 mM L-glutamine in step 1.",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0088",
+      "model_output": "of the following is the most likely cause",
+      "gold_answer": "",
+      "ideal": "Aspirate media form cells immediately prior to performing step 1 to increase TRIzol exposure.",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0089",
+      "model_output": "1992; Wang et al",
+      "gold_answer": "",
+      "ideal": "Heat shock for no more than 45 seconds in step 3.",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0090",
+      "model_output": "not required. In these plasmids",
+      "gold_answer": "",
+      "ideal": "In step 4, place cells on ice, not at room temperature.",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0093",
+      "model_output": "(Lonza) FlashGel DNA",
+      "gold_answer": "",
+      "ideal": "Decrease the amount of uric acid crystals used to 5g in step 1.",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0094",
+      "model_output": "AGAAGACGGCATACG",
+      "gold_answer": "",
+      "ideal": "Increase the incubation time to 30 min at 37\u00b0C in step 9.",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0095",
+      "model_output": "[MEMORY CHEATSHEET]\n- SO",
+      "gold_answer": "",
+      "ideal": "In Step 10 streak the colonies on RL-C and blood agar",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0096",
+      "model_output": "ligation reactions, but the 5",
+      "gold_answer": "",
+      "ideal": "in Step A2b preserve in 2-methylbutane ",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0097",
+      "model_output": "[ANSWER]\nA\n\n[QUESTION",
+      "gold_answer": "",
+      "ideal": " In step 2  Incubate for 16 hours instead of 24 hours  ",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0098",
+      "model_output": ", Sato M. 20",
+      "gold_answer": "",
+      "ideal": "In Step A2b immerse the tissue in 2-methylbutane",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0099",
+      "model_output": "[MEMORY CHEATSHEET]\n- and",
+      "gold_answer": "",
+      "ideal": "Dry the pellet for 5-10 minutes in step 6.",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0002",
+      "model_output": "G or C residue at the 3",
+      "gold_answer": "",
+      "ideal": "Apply lipofectamine mixture dropwise and evenly across the wells in step 8.",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0014",
+      "model_output": "the beads. iv. Remove the supern",
+      "gold_answer": "",
+      "ideal": "Change elution buffer in step 14 to 4 mM desthiobiotin",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0020",
+      "model_output": "[ANSWER]\nA\n[ANS",
+      "gold_answer": "",
+      "ideal": "In step 25d, perform T4 ligation at room temperature",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0021",
+      "model_output": "[ANSWER]\nB\n[QUESTION",
+      "gold_answer": "",
+      "ideal": "in Step 4 use 5ml of bacterial culture instead of 1ml",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0023",
+      "model_output": "[ANSWER]\nA\n[QUESTION",
+      "gold_answer": "",
+      "ideal": "In Step 41 stain  the stem cells with SOX2",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0051",
+      "model_output": "[ANSWER]\nA\n[QUESTION",
+      "gold_answer": "",
+      "ideal": "The mTesR formulation has an error, there should be 100ml of 5X supplement added to 400ml mTeSR base medium instead of 50ml to 450ml.",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0052",
+      "model_output": "asmids used in this book are derivatives",
+      "gold_answer": "",
+      "ideal": "At step 51, dissolve Matrigel at 4C in order to prevent gelation before collecting organoids. ",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0060",
+      "model_output": "of the cDNA population can be achieved",
+      "gold_answer": "",
+      "ideal": "In Step 18 resuspend the RNA with H20 only",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0071",
+      "model_output": "[ANSWER]\nC\n\n[QUESTION",
+      "gold_answer": "",
+      "ideal": "In Step 10 do not slow stir the crystals as it cools ",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0074",
+      "model_output": "plified cDNA. Purify the",
+      "gold_answer": "",
+      "ideal": "In Step 7 spin at 4C not at room temperature",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0082",
+      "model_output": "[MEMORY CHEATSHEET]\n- Chapter",
+      "gold_answer": "",
+      "ideal": "Replace Nestin in step 21 with CD45 stain",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0086",
+      "model_output": ". Which of the following could be a",
+      "gold_answer": "",
+      "ideal": "Use 50 \u00b5L of water in step 18.",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0087",
+      "model_output": "of the following is most likely the cause",
+      "gold_answer": "",
+      "ideal": "Aspirate media form cells immediately prior to performing step 1 to increase TRIzol exposure.",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0091",
+      "model_output": "MEMORY CHEATSHEET]\n- and",
+      "gold_answer": "",
+      "ideal": "Increase cell disruption time to 30s in step 10.",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "protocolqa_0092",
+      "model_output": "\u00b0C. Remove the tubes from the c",
+      "gold_answer": "",
+      "ideal": "The pellet should be dried for 30 minutes in step 6.",
+      "answer_choices": {}
+    }
+  ]
+}

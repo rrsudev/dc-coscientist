@@ -4,7 +4,7 @@
   "responses": [
     {
       "example_id": "cloningscenarios_0000",
-      "model_output": "CRISPR Visualization Tools CRISPR",
+      "model_output": "DNA Using",
       "gold_answer": "B",
       "ideal": null,
       "answer_choices": {
@@ -16,7 +16,7 @@
     },
     {
       "example_id": "cloningscenarios_0001",
-      "model_output": "GTTGTTGTTGTT",
+      "model_output": "CGTT",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -28,7 +28,7 @@
     },
     {
       "example_id": "cloningscenarios_0002",
-      "model_output": "ATATGCTTCTTAT",
+      "model_output": "TTT",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -40,7 +40,7 @@
     },
     {
       "example_id": "cloningscenarios_0003",
-      "model_output": "CTGCGGCGGCGG",
+      "model_output": "AGTT",
       "gold_answer": "B",
       "ideal": null,
       "answer_choices": {
@@ -52,7 +52,7 @@
     },
     {
       "example_id": "cloningscenarios_0004",
-      "model_output": "GCTGCTGCTGCT",
+      "model_output": "GCT",
       "gold_answer": "B",
       "ideal": null,
       "answer_choices": {
@@ -64,7 +64,7 @@
     },
     {
       "example_id": "cloningscenarios_0005",
-      "model_output": "GTTTTTGTGTTTT",
+      "model_output": "GCT",
       "gold_answer": "D",
       "ideal": null,
       "answer_choices": {
@@ -76,7 +76,7 @@
     },
     {
       "example_id": "cloningscenarios_0006",
-      "model_output": "GCGGCGGCGGCG",
+      "model_output": "GGCG",
       "gold_answer": "B",
       "ideal": null,
       "answer_choices": {
@@ -90,7 +90,7 @@
     },
     {
       "example_id": "cloningscenarios_0008",
-      "model_output": "GAGTCTGAGGAG",
+      "model_output": "AGAT",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -105,7 +105,7 @@
     },
     {
       "example_id": "cloningscenarios_0009",
-      "model_output": "GCTGCTGCTGCT",
+      "model_output": "GCT",
       "gold_answer": "D",
       "ideal": null,
       "answer_choices": {
@@ -121,7 +121,7 @@
     },
     {
       "example_id": "cloningscenarios_0011",
-      "model_output": "GAGCAGGCTGAG",
+      "model_output": "AGCT",
       "gold_answer": "C",
       "ideal": null,
       "answer_choices": {
@@ -133,7 +133,7 @@
     },
     {
       "example_id": "cloningscenarios_0012",
-      "model_output": "GCTGCTGCTGCT",
+      "model_output": "TGTT",
       "gold_answer": "D",
       "ideal": null,
       "answer_choices": {
@@ -145,7 +145,7 @@
     },
     {
       "example_id": "cloningscenarios_0013",
-      "model_output": "CTGCTGCTGCTG",
+      "model_output": "GCT",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -158,7 +158,7 @@
     },
     {
       "example_id": "cloningscenarios_0015",
-      "model_output": "CGGCGCTGCGGCG",
+      "model_output": "GCG",
       "gold_answer": "C",
       "ideal": null,
       "answer_choices": {
@@ -170,7 +170,7 @@
     },
     {
       "example_id": "cloningscenarios_0016",
-      "model_output": ", or 3. . Select transform",
+      "model_output": "a positive",
       "gold_answer": "B",
       "ideal": null,
       "answer_choices": {
@@ -182,7 +182,7 @@
     },
     {
       "example_id": "cloningscenarios_0017",
-      "model_output": "GCTGGCTGCTGGCG",
+      "model_output": "AGCG",
       "gold_answer": "B",
       "ideal": null,
       "answer_choices": {
@@ -194,7 +194,7 @@
     },
     {
       "example_id": "cloningscenarios_0018",
-      "model_output": "0-498. Amann",
+      "model_output": "Bevan",
       "gold_answer": "B",
       "ideal": null,
       "answer_choices": {
@@ -206,7 +206,7 @@
     },
     {
       "example_id": "cloningscenarios_0019",
-      "model_output": "AGGCGGCGGCGG",
+      "model_output": "GCT",
       "gold_answer": "B",
       "ideal": null,
       "answer_choices": {
@@ -218,7 +218,7 @@
     },
     {
       "example_id": "cloningscenarios_0020",
-      "model_output": "equally between daughter cells at cell division.",
+      "model_output": "often maintained",
       "gold_answer": "C",
       "ideal": null,
       "answer_choices": {
@@ -230,7 +230,7 @@
     },
     {
       "example_id": "cloningscenarios_0021",
-      "model_output": "each with a different antibiotic resistance gene.",
+      "model_output": ", p",
       "gold_answer": "C",
       "ideal": null,
       "answer_choices": {
@@ -242,7 +242,7 @@
     },
     {
       "example_id": "cloningscenarios_0022",
-      "model_output": "). The maximum size of DNA that can",
+      "model_output": ", the",
       "gold_answer": "C",
       "ideal": null,
       "answer_choices": {
@@ -254,7 +254,7 @@
     },
     {
       "example_id": "cloningscenarios_0023",
-      "model_output": "CGGCGGCGGCGG",
+      "model_output": "AGG",
       "gold_answer": "C",
       "ideal": null,
       "answer_choices": {
@@ -266,7 +266,7 @@
     },
     {
       "example_id": "cloningscenarios_0024",
-      "model_output": "GATCCGTCGACCT",
+      "model_output": "and p",
       "gold_answer": "E",
       "ideal": null,
       "answer_choices": {
@@ -279,7 +279,7 @@
     },
     {
       "example_id": "cloningscenarios_0025",
-      "model_output": ") to describe genetic elements that could be",
+      "model_output": "element that",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -294,7 +294,7 @@
     },
     {
       "example_id": "cloningscenarios_0026",
-      "model_output": "1189-11",
+      "model_output": "42",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -306,7 +306,7 @@
     },
     {
       "example_id": "cloningscenarios_0027",
-      "model_output": "single-strand break in the DNA,",
+      "model_output": "DNA,",
       "gold_answer": "D",
       "ideal": null,
       "answer_choices": {
@@ -318,7 +318,7 @@
     },
     {
       "example_id": "cloningscenarios_0029",
-      "model_output": "ases. Biochem J 22",
+      "model_output": ". J",
       "gold_answer": "C",
       "ideal": null,
       "answer_choices": {
@@ -330,7 +330,7 @@
     },
     {
       "example_id": "cloningscenarios_0030",
-      "model_output": "coli with plasmid DNA: elect",
+      "model_output": ": transformation",
       "gold_answer": "C",
       "ideal": null,
       "answer_choices": {
@@ -342,7 +342,7 @@
     },
     {
       "example_id": "cloningscenarios_0031",
-      "model_output": "TCTTCTGAGGAG",
+      "model_output": "AGG",
       "gold_answer": "C",
       "ideal": null,
       "answer_choices": {
@@ -354,7 +354,7 @@
     },
     {
       "example_id": "cloningscenarios_0007",
-      "model_output": "to clone DNA fragments into expression vectors.",
+      "model_output": "recombination",
       "gold_answer": "E",
       "ideal": null,
       "answer_choices": {
@@ -368,7 +368,7 @@
     },
     {
       "example_id": "cloningscenarios_0010",
-      "model_output": "clone to another expression vector in a single",
+      "model_output": "a single",
       "gold_answer": "F",
       "ideal": null,
       "answer_choices": {
@@ -382,7 +382,7 @@
     },
     {
       "example_id": "cloningscenarios_0014",
-      "model_output": "TCTCGGCGGCGG",
+      "model_output": "TTG",
       "gold_answer": "D",
       "ideal": null,
       "answer_choices": {
@@ -394,7 +394,7 @@
     },
     {
       "example_id": "cloningscenarios_0028",
-      "model_output": "GAGGATCTTCTT",
+      "model_output": "ATG",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -406,7 +406,7 @@
     },
     {
       "example_id": "cloningscenarios_0032",
-      "model_output": "igation-independent cloning (LIC) is",
+      "model_output": ") is",
       "gold_answer": "F",
       "ideal": null,
       "answer_choices": {

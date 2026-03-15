@@ -1,0 +1,1210 @@
+{
+  "checkpoint": "sft_default_DbQA_qwen2.5-7b",
+  "metrics": {
+    "accuracy": 7.0,
+    "correct": 7,
+    "total": 100
+  },
+  "outputs": [
+    {
+      "example_id": "dbqa_0000",
+      "model_output": "46,897 triples and",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0001",
+      "model_output": "00,706 triples,",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0003",
+      "model_output": "retrieve information on genes and variants associated to",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0004",
+      "model_output": "retrieve information on genes and variants associated to",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0005",
+      "model_output": "retrieve data from DisGeNET and to",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0006",
+      "model_output": "N. Publ. DSI DPI",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0007",
+      "model_output": ": Gene Symbol Gene Name Gene ID Gene",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0008",
+      "model_output": "name Newborn screening URL flags the presence",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0009",
+      "model_output": "name Newborn screening URL flags the presence",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0010",
+      "model_output": ". The complete database is also available as",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0011",
+      "model_output": "10000000",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0012",
+      "model_output": "2 \u2014 Exploring a transcript (a",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0013",
+      "model_output": "10000000",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0015",
+      "model_output": "). VEGA-Havana \u2014 the V",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0016",
+      "model_output": "). VEGA-Havana - VEGA",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0017",
+      "model_output": "10000000",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0018",
+      "model_output": "2 \u2014 Exploring a transcript (a",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0019",
+      "model_output": "2 \u2014 Exploring a transcript (a",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0022",
+      "model_output": "2 \u2014 Exploring a gene (a",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0024",
+      "model_output": ",F., Kretzmer,H.,",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0025",
+      "model_output": "well as presentation of new web query interfaces",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0026",
+      "model_output": "well as presentation of target ontology analysis.",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0027",
+      "model_output": "well as presentation of new database features such",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0028",
+      "model_output": "well as presentation of new database features such",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0029",
+      "model_output": "well as presentation of new database features for",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0030",
+      "model_output": "Sets The GSEA web application provides access",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0031",
+      "model_output": "contained in the gene set file, the",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0032",
+      "model_output": "ID Field Description sequence ID chromosome chromosome number",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0033",
+      "model_output": "ic_series_name phenotype_description phenotype_source phenotype",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0034",
+      "model_output": "limited use for interpretation. False discovery rate",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0035",
+      "model_output": "by gene set size. Number of genes",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0036",
+      "model_output": "registered trademarks of the Johns Hopkins University.",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0037",
+      "model_output": "00163914",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0038",
+      "model_output": "The gene set file is saved to your",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0039",
+      "model_output": "Cyc database are in gmx format",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0040",
+      "model_output": "[MEMORY CHEATSHEET]\n- phenotype",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0041",
+      "model_output": "[MEMORY CHEATSHEET]\n- phenotype",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0042",
+      "model_output": "variant effect predictor. Genome Biol.,",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0043",
+      "model_output": "variant effect predictor. Genome Biol.,",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0044",
+      "model_output": "ic_series_name phenotype_id phenotype_name phenotype",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0045",
+      "model_output": "RNA seed, target site, and target",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0046",
+      "model_output": "Gene Sets The Molecular Signature Database (MS",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0047",
+      "model_output": "145 rs104",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0048",
+      "model_output": "MSigDB version 7.0",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0049",
+      "model_output": "1, AADT439",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0050",
+      "model_output": "cells (lung, colon, breast,",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0053",
+      "model_output": "00000000",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0054",
+      "model_output": "- nary of cell types, which",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0055",
+      "model_output": "010, RHO], R",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0056",
+      "model_output": "0012, 10",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0057",
+      "model_output": "QVQGKQVQ",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0058",
+      "model_output": "LLGKLLKQGQ",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0059",
+      "model_output": "QKQGKQGK",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0061",
+      "model_output": "LQGKQKQK",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0062",
+      "model_output": "KKNKKNKKNKKN",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0063",
+      "model_output": "PKKPLKRLRQG",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0064",
+      "model_output": "QGQGQGQG",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0065",
+      "model_output": "GQGQGQGQ",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0066",
+      "model_output": "VQGSLGQGSG",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0067",
+      "model_output": "GQGQGQGQ",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0068",
+      "model_output": "LLGQVQVQV",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0069",
+      "model_output": "GKQGQGQG",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0070",
+      "model_output": "KQKQGAGGQ",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0072",
+      "model_output": "GQGQGQGQ",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0073",
+      "model_output": "QVAGGAGAGGAG",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0075",
+      "model_output": "[MEMORY CHEATSHEET]\n- on",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0076",
+      "model_output": "[MEMORY CHEATSHEET]\n- on",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0077",
+      "model_output": "[MEMORY CHEATSHEET]\n- on",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0078",
+      "model_output": "[QUESTION]\nAccording to ClinVar,",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0079",
+      "model_output": "[QUESTION]\nAccording to ClinVar,",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0080",
+      "model_output": "[QUESTION]\nAccording to ClinVar,",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0081",
+      "model_output": "[QUESTION]\nAccording to ClinVar,",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0083",
+      "model_output": ": EXTERNAL: | STEP 1",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0084",
+      "model_output": "Cellular response to IL-6 | Positive",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0085",
+      "model_output": "webserver enables the user to query for",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0088",
+      "model_output": "each well were lysed in 1",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0089",
+      "model_output": "virus (CHIKV) protein",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0090",
+      "model_output": "virus (CHIKV) NS1",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0093",
+      "model_output": "C. Option C\nD. Option",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0094",
+      "model_output": "[MEMORY CHEATSHEET]\n- to",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0095",
+      "model_output": "[ANSWER]\nTo answer this question",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0096",
+      "model_output": "[MEMORY CHEATSHEET]\n- results",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0097",
+      "model_output": "[MEMORY CHEATSHEET]\n- results",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0098",
+      "model_output": "[MEMORY CHEATSHEET]\n- results",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0099",
+      "model_output": "2011 Y2H",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0002",
+      "model_output": "27,093 triples,",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0014",
+      "model_output": "40000000",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0020",
+      "model_output": "2 \u2014 Exploring a gene (a",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0021",
+      "model_output": "2 \u2014 Exploring a transcript (a",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0023",
+      "model_output": "well as presentation of new database features such",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0051",
+      "model_output": "\u2014_\u2014_\u2014_\u2014_",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0052",
+      "model_output": "culus, Rattus norve",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0060",
+      "model_output": "ETTSDDPDTIRSNL",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0071",
+      "model_output": "QFQVETQGQ",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0074",
+      "model_output": "[MEMORY CHEATSHEET]\n- on",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0082",
+      "model_output": ": EXTERNAL: | STEP 1",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0086",
+      "model_output": "), 11,696",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0087",
+      "model_output": "a, J., and Seshag",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0091",
+      "model_output": "ase NS5 (DENV2-",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "dbqa_0092",
+      "model_output": "[MEMORY CHEATSHEET]\n- results",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    }
+  ]
+}

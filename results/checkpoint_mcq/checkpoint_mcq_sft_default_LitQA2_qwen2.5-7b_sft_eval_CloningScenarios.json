@@ -1,0 +1,77 @@
+{
+  "checkpoint": "sft_default_LitQA2_qwen2.5-7b",
+  "metrics": {
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 5
+  },
+  "outputs": [
+    {
+      "example_id": "cloningscenarios_0007",
+      "model_output": "To date, the most efficient cloning methods",
+      "gold_answer": "E",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Gateway cloning",
+        "B": "Golden Gate cloning",
+        "C": "Restriction cloning",
+        "D": "USER cloning",
+        "E": "Gibson cloning",
+        "F": "It is not possible to achieve this goal"
+      }
+    },
+    {
+      "example_id": "cloningscenarios_0010",
+      "model_output": "can be cloned into a vector in a",
+      "gold_answer": "F",
+      "ideal": null,
+      "answer_choices": {
+        "A": "120",
+        "B": "363",
+        "C": "213",
+        "D": "119",
+        "E": "212",
+        "F": "364"
+      }
+    },
+    {
+      "example_id": "cloningscenarios_0014",
+      "model_output": "CGATCCGCGTCCCT",
+      "gold_answer": "D",
+      "ideal": null,
+      "answer_choices": {
+        "A": "AanI and BstEII",
+        "B": "AanI and NcoI",
+        "C": "AanI and PacI",
+        "D": "PacI and BstEII"
+      }
+    },
+    {
+      "example_id": "cloningscenarios_0028",
+      "model_output": "GCTGAGGCTGCT",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "White",
+        "B": "Green",
+        "C": "Either white or green",
+        "D": "No way to tell"
+      }
+    },
+    {
+      "example_id": "cloningscenarios_0032",
+      "model_output": "Methods The techniques described above are the most",
+      "gold_answer": "F",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Cut plasmid 37825 with HindIII and Nco1 and purify the long fragment. PCR plasmid 131001 with primers CATCATTTTGGCAAAGAATTGGATCCATGGTGAGCAAGG and ATCGATAAGCTTGATATCGAATTCTCACTTGTACAGCTCGTCCATG and purify the resulting band. Perform Gibson assembly with the two fragments.",
+        "B": "Cut plasmid 37825 with HindIII and BamHI and purify the long fragment. PCR plasmid 131001 with primers CATCATTTTGGCAAAGAATTGGATCCATGGTGAGCAAGG and ATCGATAAGCTTGATATCGAATTCTCACTTGTACAGCTCGTCCATG and purify the resulting band. Perform Gibson assembly with the two fragments.",
+        "C": "Cut plasmid 37825 with EcoRI and BamHI and purify the long fragment. PCR plasmid 131001 with primers CATCATTTTGGCAAAGAATTGGATCCATGGTGAGCAAGG and ATCGATAAGCTTGATATCGAATTCTCACTTGTACAGCTCGTCCATG and purify the resulting band. Perform Gibson assembly with the two fragments.",
+        "D": "Cut plasmid 37825 with EcoRI and Nco1 and purify the long fragment. PCR plasmid 131001 with primers CATCATTTTGGCAAAGAATTGGATCCGCCACCATGGTGAGCAAGG and ATCGATAAGCTTGATATCGAATTCTCACTTGTACAGCTCGTCCATG and purify the resulting band. Perform Gibson assembly with the two fragments.",
+        "E": "Cut plasmid 37825 with HindIII and BamHI and purify the long fragment. PCR plasmid 131001 with primers CATCATTTTGGCAAAGAATTGGATCCGCCACCATGGTGAGCAAGG and ATCGATAAGCTTGATATCGAATTCTCACTTGTACAGCTCGTCCATG and purify the resulting band. Perform Gibson assembly with the two fragments.",
+        "F": "Cut plasmid 37825 with EcoRI and BamHI and purify the long fragment. PCR plasmid 131001 with primers CATCATTTTGGCAAAGAATTGGATCCGCCACCATGGTGAGCAAGG and ATCGATAAGCTTGATATCGAATTCTCACTTGTACAGCTCGTCCATG and purify the resulting band. Perform Gibson assembly with the two fragments.",
+        "G": "Cut plasmid 37825 with EcoRI and HindIII and purify the long fragment. PCR plasmid 131001 with primers CATCATTTTGGCAAAGAATTGGATCCGCCACCATGGTGAGCAAGG and ATCGATAAGCTTGATATCGAATTCTCACTTGTACAGCTCGTCCATG and purify the resulting band. Perform Gibson assembly with the two fragments."
+      }
+    }
+  ]
+}

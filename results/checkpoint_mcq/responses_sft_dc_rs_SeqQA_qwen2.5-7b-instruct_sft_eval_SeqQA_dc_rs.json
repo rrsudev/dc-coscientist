@@ -1,0 +1,706 @@
+{
+  "checkpoint": "sft_dc_rs_SeqQA_qwen2.5-7b-instruct",
+  "file_stem": "sft_eval_SeqQA_dc_rs",
+  "responses": [
+    {
+      "example_id": "seqqa_0000",
+      "model_output": "GCTTCTCTAGGGG",
+      "gold_answer": "",
+      "ideal": "His",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0001",
+      "model_output": "1 of the trp leader sequence",
+      "gold_answer": "",
+      "ideal": "Cysteine",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0003",
+      "model_output": "AGGAGTCTTCACT",
+      "gold_answer": "",
+      "ideal": "Threonine",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0004",
+      "model_output": "1 of the ORF in the",
+      "gold_answer": "",
+      "ideal": "Valine",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0005",
+      "model_output": "exon. The tiling array data are",
+      "gold_answer": "",
+      "ideal": "Serine",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0006",
+      "model_output": "GAGGGCGTGGGAG",
+      "gold_answer": "",
+      "ideal": "Ala",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0007",
+      "model_output": "CAAGATTAGGATGATA",
+      "gold_answer": "",
+      "ideal": "Asparagine",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0008",
+      "model_output": "GTTGCTGCTGAG",
+      "gold_answer": "",
+      "ideal": "Cysteine",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0009",
+      "model_output": "GAGTATAGCGGCG",
+      "gold_answer": "",
+      "ideal": "R",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0010",
+      "model_output": "serine in the protein hemoglobin caused",
+      "gold_answer": "",
+      "ideal": "Aspartic acid",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0011",
+      "model_output": "GAGTCTGAGCTAG",
+      "gold_answer": "",
+      "ideal": "T",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0012",
+      "model_output": "that are conserved among species. These",
+      "gold_answer": "",
+      "ideal": "V",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0013",
+      "model_output": "serine in the protein hemoglobin caused",
+      "gold_answer": "",
+      "ideal": "N",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0015",
+      "model_output": "AGTTTGTGAGGAG",
+      "gold_answer": "",
+      "ideal": "Cysteine",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0016",
+      "model_output": "S rRNA (Fig. 1",
+      "gold_answer": "",
+      "ideal": "Proline",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0017",
+      "model_output": "serine in the protein phosphofr",
+      "gold_answer": "",
+      "ideal": "Serine",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0018",
+      "model_output": "that are conserved among species. These",
+      "gold_answer": "",
+      "ideal": "Valine",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0019",
+      "model_output": "TTAGAGTCTAGCGG",
+      "gold_answer": "",
+      "ideal": "Gly",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0022",
+      "model_output": "1 of the trp leader sequence",
+      "gold_answer": "",
+      "ideal": "Histidine",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0024",
+      "model_output": "3\u2019... CGATTCATAAC",
+      "gold_answer": "",
+      "ideal": "I",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0025",
+      "model_output": "3\u2019... CGATTCATAAC",
+      "gold_answer": "",
+      "ideal": "Leu",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0026",
+      "model_output": "3\u2019... CGATTCATAAC",
+      "gold_answer": "",
+      "ideal": "Serine",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0027",
+      "model_output": "serine in the protein hemoglobin caused",
+      "gold_answer": "",
+      "ideal": "Thr",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0028",
+      "model_output": "AGTCTTGGTCTGG",
+      "gold_answer": "",
+      "ideal": "Ala",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0029",
+      "model_output": "S rRNA (Fig. 1",
+      "gold_answer": "",
+      "ideal": "R",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0030",
+      "model_output": "GCGAGTGGGCGG",
+      "gold_answer": "",
+      "ideal": "C",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0031",
+      "model_output": "TTGCGTGGGCGG",
+      "gold_answer": "",
+      "ideal": "I",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0032",
+      "model_output": "3\u2019... CGATTCATAAC",
+      "gold_answer": "",
+      "ideal": "Val",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0033",
+      "model_output": "GAGGAGAGTGGG",
+      "gold_answer": "",
+      "ideal": "D",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0034",
+      "model_output": "TCTGAGCGAGGCG",
+      "gold_answer": "",
+      "ideal": "Tyrosine",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0035",
+      "model_output": "serine in the protein hemoglobin caused",
+      "gold_answer": "",
+      "ideal": "K",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0036",
+      "model_output": "AGAGCGTGGCGGAG",
+      "gold_answer": "",
+      "ideal": "Valine",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0037",
+      "model_output": "CTTCTGAGTGGT",
+      "gold_answer": "",
+      "ideal": "R",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0038",
+      "model_output": "serine in the protein hemoglobin caused",
+      "gold_answer": "",
+      "ideal": "Alanine",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0039",
+      "model_output": "serine in the protein hemoglobin caused",
+      "gold_answer": "",
+      "ideal": "H",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0040",
+      "model_output": "GAGTGGTGGGAG",
+      "gold_answer": "",
+      "ideal": "MDHVISGNQNLCVVTTSSMKTPGLAHPTNVGRVMGYTGLGHARIDTFTFGVQAKRLPACS*",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0041",
+      "model_output": "ATAGCTGAGGAGCT",
+      "gold_answer": "",
+      "ideal": "MCEAIDDSGTLSELLQGARKRLWDNSGQSHWCLHMVQVPLVRATQLINKELDIVLTGG*",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0042",
+      "model_output": "CTGTTGAGAGTGG",
+      "gold_answer": "",
+      "ideal": "MSFRLDFKEAVGHVWGTHVLFCYLILLPWAKRLYHLLRDVTPDYRTTIEPPVFSSLVKAVSSE*",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0043",
+      "model_output": "AGCTAGTGGTCTG",
+      "gold_answer": "",
+      "ideal": "MTTRLLYQTGSLTAYMLDRLRSLKSSDKFTI*",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0044",
+      "model_output": "AGGAGGAGGAGAG",
+      "gold_answer": "",
+      "ideal": "MRWFVQFKTNMRVCNISVRSAVRLFAPRTSYHVRSASFTYNPPKLAL*",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0045",
+      "model_output": "GTTTCTAGAGGAG",
+      "gold_answer": "",
+      "ideal": "MCVRFLGMKSSLFGSVIVVTIRPTTMEIW*",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0046",
+      "model_output": "GTTGAGTCTGTT",
+      "gold_answer": "",
+      "ideal": "MWATRLRENVAYTCDTYACLQLTISDPCPKQAGIVTRCLVYPAFVDIKSGVS*",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0047",
+      "model_output": "TGGGAGGAGAGG",
+      "gold_answer": "",
+      "ideal": "MRDDVGFSNVRLLVSDFTGLTIPACAVEPFRHPSYATYSIKRQGTIRDIFAREKNHKMQFESFPRSE*",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0048",
+      "model_output": "TGGAGGTTGCGT",
+      "gold_answer": "",
+      "ideal": "MSWWVPQAHQIVRHRLMPAHCSWYNRWTAGLTSPYIVLADTRCRELSVLKDRKEQRFVETTTRGGAGIQ*",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0049",
+      "model_output": "GAGGAGGAGAGAG",
+      "gold_answer": "",
+      "ideal": "MFVVTRPPYMIPVFCEASRRSGGFHS*",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0050",
+      "model_output": "GAGGAGAGTTCTG",
+      "gold_answer": "",
+      "ideal": "MIDGVAYCALPPRKLLPVMKAYLMGARAPNISVAYAGACADWTHQRSPNVAPTSVNMRDASDRPSLLLPTLRNGDSIHFCVARGQTFTAVDGQSII*",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0053",
+      "model_output": "CGCGCGCGCGCGCGCG",
+      "gold_answer": "",
+      "ideal": "MLKLRWLVDRLSLKEYVSTGNNSSDSGSVGLGALSRRGGRQQY*",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0054",
+      "model_output": "GTTGCGGAGAGG",
+      "gold_answer": "",
+      "ideal": "MRMHNEEMSYSWGPLTIPARLCELQVSAMTGDYECKLAFAGALQHKEPTQLITQRTERISRSVCPLTLY*",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0055",
+      "model_output": "GCTCTGCGGCGT",
+      "gold_answer": "",
+      "ideal": "MPLVNFSHECVASTHRMSKSRRCWIHCFSFLANKEFALLLQRCSAGESRMRSVGFALRGPSDNLLYNLRWVPMTP*",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0056",
+      "model_output": "CTGCTGGGAGGAG",
+      "gold_answer": "",
+      "ideal": "MSMISTTLRVRIKGLSERTGADRFLFTIQQCRSFRPPNALWFRSEQKSLLNLPISATSASSRSDPTMRGAARLGSSWRI*",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0057",
+      "model_output": "GAGTCTGTTCTCT",
+      "gold_answer": "",
+      "ideal": "MIYGRVLTELHPVVFEGKARHPNVNSCVAGLVTSKPVMAPGTLGSRAHRHSDGAWLTDLHLSTSVTSRRLLGLLPLLDRR*",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0058",
+      "model_output": "CGGCGGCGGAGG",
+      "gold_answer": "",
+      "ideal": "MAVAYTKGSLAAATTSHRRAATEFPIIDTSWLFYSTTVSTQQGELERSVIRMAPSVVLTRMSLRFC*",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0059",
+      "model_output": "GGCGGCGGAGGTT",
+      "gold_answer": "",
+      "ideal": "MTWARFKVLVHRGPNATDCREVRCSGIMPASRSLPYRPLETKVPMSELIGRIEQ*",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0061",
+      "model_output": "AGTCGCGTCTCTCT",
+      "gold_answer": "",
+      "ideal": "MNRIDLLRNQRIGEMPMVHRLIVSLYLRARSSIPYSSHRRSGGRYSSVITPHAWRFSYSITQPLTLILETIIRHSLVLSTAEAERALATAEKREWGTTPWSTFRRRRLLR*",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0062",
+      "model_output": "AGTATGAGTTGCG",
+      "gold_answer": "",
+      "ideal": "MVRCRYVSGKIMSEKRRPRRCYFPSSVSCCCRNTLMCRDSMDMKEPSMKNLTHRRTGRSGPA*",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0063",
+      "model_output": "AGGCGAGTTGCTGG",
+      "gold_answer": "",
+      "ideal": "MKLRQHLTFFAPDSLERYNSRVNGTPRSSSCFSYTQWDRPQYSVGAPPRSICKGASYKHTPDGKSLMCVCRRWHHVYSVNRWALVVVAVDIVAV*",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0064",
+      "model_output": "AGGCTGCGGCGG",
+      "gold_answer": "",
+      "ideal": "MYNARVIDQLVTQCSQDNCRTSVASMPVTTRFYITIQRRIWQLNADMRVDEMPHFSMCGNSINPAYLVNFYLKTRRNLCLRSSVRGLERRTHMWNGSYISPLTRCNRPASASIDLCTFQPYSASKAQEATDRHPL*",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0065",
+      "model_output": "AGGCGTGGGCGT",
+      "gold_answer": "",
+      "ideal": "MSGRVHHIVADKKFLGGLSYSVVMLENVVALVGRSGGVALVQTTLLCRRPDLGFHVWTQTRHKRQTELGANPEVRVCQMQKGPNRHDQPHHYS*",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0066",
+      "model_output": "GCGTGGGCTTCT",
+      "gold_answer": "",
+      "ideal": "MQHYTGENITRCSSLLNSNLVLVPFRPKALLRSSSKHYPRSGNLLMHPYRIVRSVRNCWGPLPTVILRTAPGGTRVVAYRNHTVQVDEV*",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0067",
+      "model_output": "GCTGCGGCGTCT",
+      "gold_answer": "",
+      "ideal": "MTNSQNEQSHHGIKHNPRSCVLLTRWARRPSEIES*",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0068",
+      "model_output": "AGCGTCTTTGCGG",
+      "gold_answer": "",
+      "ideal": "MSRTYADNNTTSKSYGRLLDATRRGSRYRLWDLGMAVEGHEAAGHGRRFCPSTGFRIITLSPSRVVHPSISHIF*",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0069",
+      "model_output": "AGGAGGAGGAGG",
+      "gold_answer": "",
+      "ideal": "MLHPLGKPFYEAYYYRSLGVSQFLRACPGPTSEPSHRLSRQYCRRPKKCV*",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0070",
+      "model_output": "GTTAGCGTTTGGAG",
+      "gold_answer": "",
+      "ideal": "MLLTGKNLILVSTAPYLYRRYTFRWRHYSTRQQSRRHVMANNQ*",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0072",
+      "model_output": "GGAGGAGGAGGAG",
+      "gold_answer": "",
+      "ideal": "MRALIDFLVGTDAWLTGVERSSSNCGGCVWREGRGCRGKRPGLPPSPYILRRR*",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0073",
+      "model_output": "GCGTTTGGAGTCC",
+      "gold_answer": "",
+      "ideal": "MISRHPSEVLYLSAVRMLRRHIRAQRGNACRPHRRLSKRAPNKRFCSFITREVRSRMTNTKPP*",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0075",
+      "model_output": "AGTTGTTTCTAGGG",
+      "gold_answer": "",
+      "ideal": "MARRHNCLDSANWSLVEISKYLGGTPRKTRYPIINLSVILSNDHAMTT*",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0076",
+      "model_output": "GAGGCTGAGCGAG",
+      "gold_answer": "",
+      "ideal": "MDVLNLMMIDITLSVRLLVKFSEPFTPILLIISVLDSPFRPYYEITHILMPMLPISCCVEHQSGGSCSRESGGLSLRTLLIDWGEKQGAMDVLYDLINNRRISPRWYPSNRFAVLCLIRTSPKQFNGWLTFLDSSLARC*",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0077",
+      "model_output": "TGGTCTTCTGAG",
+      "gold_answer": "",
+      "ideal": "MGIDFPRVELLNTPFDRGCRIGSVPNEARAASEHRMWTRTGSIPNGTNRQIVCP*",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0078",
+      "model_output": "AGGAGCAGGCTT",
+      "gold_answer": "",
+      "ideal": "MLQLYAVRSQVVHCRLPFLRTSTRRPGVRHQPYAPEDNSVWSVMQRVEF*",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0079",
+      "model_output": "GAGGCGGAGTCT",
+      "gold_answer": "",
+      "ideal": "MLYDPPTSSRPIDRLNTPKAVREPGSFQVYRLFTETVTGRENRNIDTKSRRHREDRIKPHSSRHSGYKRLSG*",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0080",
+      "model_output": "AGGAGGAGGCGAG",
+      "gold_answer": "",
+      "ideal": "32",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0081",
+      "model_output": "TTAGTCCGTTGCG",
+      "gold_answer": "",
+      "ideal": "9",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0083",
+      "model_output": "GGAGTTGCGTGGG",
+      "gold_answer": "",
+      "ideal": "9",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0084",
+      "model_output": "CTCTTGGGAGGTT",
+      "gold_answer": "",
+      "ideal": "8",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0085",
+      "model_output": "GCTAAGTATTGCT",
+      "gold_answer": "",
+      "ideal": "6",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0088",
+      "model_output": "GCGTCTGTTGAG",
+      "gold_answer": "",
+      "ideal": "18",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0089",
+      "model_output": "TCTGAGGCGGCG",
+      "gold_answer": "",
+      "ideal": "2",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0090",
+      "model_output": "AGTGGTTTGCCTT",
+      "gold_answer": "",
+      "ideal": "18",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0093",
+      "model_output": "AGTCTGCTAGTGC",
+      "gold_answer": "",
+      "ideal": "6",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0094",
+      "model_output": "CGTCTGTTGCGG",
+      "gold_answer": "",
+      "ideal": "15",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0095",
+      "model_output": "GAGGAGAGGAGAG",
+      "gold_answer": "",
+      "ideal": "3",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0096",
+      "model_output": "AGCTAGCTGCGGCT",
+      "gold_answer": "",
+      "ideal": "17",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0097",
+      "model_output": "exon. (Black arrows) Exons",
+      "gold_answer": "",
+      "ideal": "5",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0098",
+      "model_output": "exon. (Black arrows) Exons",
+      "gold_answer": "",
+      "ideal": "7",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0099",
+      "model_output": "TGGGCTGCTGAG",
+      "gold_answer": "",
+      "ideal": "3",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0002",
+      "model_output": "CGTCCGCGGCGG",
+      "gold_answer": "",
+      "ideal": "Serine",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0014",
+      "model_output": "GCGTATTTGCGT",
+      "gold_answer": "",
+      "ideal": "T",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0020",
+      "model_output": "S rRNA. The complementarity between",
+      "gold_answer": "",
+      "ideal": "Arginine",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0021",
+      "model_output": "serine in the protein hemoglobin caused",
+      "gold_answer": "",
+      "ideal": "R",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0023",
+      "model_output": "GCTGAGTTGATGG",
+      "gold_answer": "",
+      "ideal": "R",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0051",
+      "model_output": "AGGAGGAGGGAGG",
+      "gold_answer": "",
+      "ideal": "MKTQSMGRYRPGILRGTSLAPTPRRRGSQGNVMALQRSSSLSITRRANRVLSRTNLNKFHEFKKAQTALFDE*",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0052",
+      "model_output": "TTGAGTCTTCTCG",
+      "gold_answer": "",
+      "ideal": "MSFTSGFVYLVHRGRFRAPLCGFEYLGSARVWQTNRIVDRFLVMRCGSCIADPLPPFGTTF*",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0060",
+      "model_output": "AGGCTGAGTCTG",
+      "gold_answer": "",
+      "ideal": "MTSLKVTLCGVGTHPVVSSAPVSVRSNTHLLTCCIWRPHSALKKSHHDK*",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0071",
+      "model_output": "GGAGGAGGAGGAG",
+      "gold_answer": "",
+      "ideal": "MWPFCGVCLSPPARPGLLTWPFWSLPEWSSRSHLS*",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0074",
+      "model_output": "TGGGCTTCTGGT",
+      "gold_answer": "",
+      "ideal": "MRAPTISHPKPLKCYGTNRLATHKIQSDSPALRKRKRSLPWSGHAATPIRMNPLRLPLGLHGALVCFKQEQTPGTKGAT*",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0082",
+      "model_output": "GAGGCTCTGCGTT",
+      "gold_answer": "",
+      "ideal": "2",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0086",
+      "model_output": "GCTAAGTATTGCT",
+      "gold_answer": "",
+      "ideal": "12",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0087",
+      "model_output": "AGGAGGAGGAGG",
+      "gold_answer": "",
+      "ideal": "20",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0091",
+      "model_output": "TCTGCGGCTAGG",
+      "gold_answer": "",
+      "ideal": "2",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "seqqa_0092",
+      "model_output": "GAGGAGTCTTTG",
+      "gold_answer": "",
+      "ideal": "5",
+      "answer_choices": {}
+    }
+  ]
+}

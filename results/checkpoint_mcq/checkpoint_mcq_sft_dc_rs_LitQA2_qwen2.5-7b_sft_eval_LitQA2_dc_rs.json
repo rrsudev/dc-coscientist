@@ -1,0 +1,710 @@
+{
+  "checkpoint": "sft_dc_rs_LitQA2_qwen2.5-7b",
+  "metrics": {
+    "accuracy": 37.0,
+    "correct": 37,
+    "total": 100
+  },
+  "outputs": [
+    {
+      "example_id": "litqa2_0000",
+      "model_output": "[ANSWER]\n(A)",
+      "gold_answer": "",
+      "ideal": "ciproflaxin",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0001",
+      "model_output": "(A) 2\n(B)",
+      "gold_answer": "",
+      "ideal": "2.7 fold",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0003",
+      "model_output": "[ANSWER]\n(A)\n(A)",
+      "gold_answer": "",
+      "ideal": "12,300",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0004",
+      "model_output": "(A) 10%\n(B)",
+      "gold_answer": "",
+      "ideal": "80%",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0005",
+      "model_output": "[ANSWER]\n(A) 1",
+      "gold_answer": "",
+      "ideal": "10%",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0006",
+      "model_output": "(A) Yes\n(B) No",
+      "gold_answer": "",
+      "ideal": "yes, no",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0007",
+      "model_output": "[ANSWER]\n(A)\n[ANS",
+      "gold_answer": "",
+      "ideal": "Asn326",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0008",
+      "model_output": "(A) 12:00",
+      "gold_answer": "",
+      "ideal": "evening",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0009",
+      "model_output": "[ANSWER]\n(A) null",
+      "gold_answer": "",
+      "ideal": "cell\u2013matrix interactions",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0010",
+      "model_output": "[ANSWER]\n(A) 2",
+      "gold_answer": "",
+      "ideal": "5.3%",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0011",
+      "model_output": "[ANSWER]\n(A)\n[ANS",
+      "gold_answer": "",
+      "ideal": "There are no significant differences",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0012",
+      "model_output": "(A) Arabidopsis thaliana",
+      "gold_answer": "",
+      "ideal": "Saponaria vaccaria",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0013",
+      "model_output": "(A) 1.3-fold",
+      "gold_answer": "",
+      "ideal": "5x",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0015",
+      "model_output": "[ANSWER]\n(A) 1",
+      "gold_answer": "",
+      "ideal": "7.7x",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0016",
+      "model_output": "(A) 121-1",
+      "gold_answer": "",
+      "ideal": "residues 344\u2013360",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0017",
+      "model_output": "[ANSWER]\n(A)\n(A)",
+      "gold_answer": "",
+      "ideal": "aa 31-40",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0018",
+      "model_output": "(A) Increased expression\n(B) Reduced",
+      "gold_answer": "",
+      "ideal": "Depletion of photosynthetic machinery",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0019",
+      "model_output": "(A) Yes\n(B) No",
+      "gold_answer": "",
+      "ideal": "Yes",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0022",
+      "model_output": "[ANSWER]\nC\n[ANS",
+      "gold_answer": "",
+      "ideal": "No dimethylarginine",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0024",
+      "model_output": "[ANSWER]\n(A)\n(A)",
+      "gold_answer": "",
+      "ideal": "Enlarged granular cells",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0025",
+      "model_output": "(A) \u03b11-driven dimerization",
+      "gold_answer": "",
+      "ideal": "TM3",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0026",
+      "model_output": "[ANSWER]\nD\n[ANS",
+      "gold_answer": "",
+      "ideal": "gp02",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0027",
+      "model_output": "[ANSWER]\n(A)\n(A)",
+      "gold_answer": "",
+      "ideal": "1300 anstrom^2",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0028",
+      "model_output": "[ANSWER]\n(A)\n(A)",
+      "gold_answer": "",
+      "ideal": "increases",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0029",
+      "model_output": "[ANSWER]\nB\n[ANS",
+      "gold_answer": "",
+      "ideal": "Yes",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0030",
+      "model_output": "[ANSWER]\n(A)",
+      "gold_answer": "",
+      "ideal": "Yes",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0031",
+      "model_output": "(A) 5x\n(B)",
+      "gold_answer": "",
+      "ideal": "More diffuse",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0032",
+      "model_output": "(A)",
+      "gold_answer": "",
+      "ideal": "They maintain a negative bias",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0033",
+      "model_output": "[ANSWER]\n(A)\n[ANS",
+      "gold_answer": "",
+      "ideal": "subtle increase",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0034",
+      "model_output": "[ANSWER]\nA\n[ANS",
+      "gold_answer": "",
+      "ideal": "Gene expression decreases as P. falciparum ages for both males and females with aging.",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0035",
+      "model_output": "(A) upregulation\n(B)",
+      "gold_answer": "",
+      "ideal": "strong increase",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0036",
+      "model_output": "[ANSWER]\n(A) no change",
+      "gold_answer": "",
+      "ideal": "Increases dephosphorylation",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0037",
+      "model_output": "[ANSWER]\nB\n[ANS",
+      "gold_answer": "",
+      "ideal": "no change",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0038",
+      "model_output": "(A)",
+      "gold_answer": "",
+      "ideal": "Preferentially binding to b2b3 complex over b1b2b3 complex",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0039",
+      "model_output": "(A) 10\n(B)",
+      "gold_answer": "",
+      "ideal": "72",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0040",
+      "model_output": "[ANSWER]\n(A) 3",
+      "gold_answer": "",
+      "ideal": "14 days",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0041",
+      "model_output": "[ANSWER]\n(A)\n[ANS",
+      "gold_answer": "",
+      "ideal": "2",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0042",
+      "model_output": "[ANSWER]\n(A)\n(A)",
+      "gold_answer": "",
+      "ideal": "14",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0043",
+      "model_output": "[ANSWER]\n(A)\n(A)",
+      "gold_answer": "",
+      "ideal": "1",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0044",
+      "model_output": "[ANSWER]\nB\n[ANS",
+      "gold_answer": "",
+      "ideal": "3601",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0045",
+      "model_output": "[ANSWER]\n(C)\n(C)",
+      "gold_answer": "",
+      "ideal": "18164",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0046",
+      "model_output": "[ANSWER]\n(A)\n(A)",
+      "gold_answer": "",
+      "ideal": "5765",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0047",
+      "model_output": "(A) 1\n(B)",
+      "gold_answer": "",
+      "ideal": "7875",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0048",
+      "model_output": "[ANSWER]\n(A)\n(A)",
+      "gold_answer": "",
+      "ideal": "80",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0049",
+      "model_output": "(A) 10-fold\n(B",
+      "gold_answer": "",
+      "ideal": "5-fold",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0050",
+      "model_output": "[ANSWER]\n(A)\n(A)",
+      "gold_answer": "",
+      "ideal": "47",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0053",
+      "model_output": "[ANSWER]\nC\n[ANS",
+      "gold_answer": "",
+      "ideal": "Above 40%",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0054",
+      "model_output": "[ANSWER]\n(A)\n(A)",
+      "gold_answer": "",
+      "ideal": "You need 10x less",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0055",
+      "model_output": "[ANSWER]\n(A)\n(A)",
+      "gold_answer": "",
+      "ideal": "Lagrange multiplier constraints",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0056",
+      "model_output": "[ANSWER]\n(A) restoration",
+      "gold_answer": "",
+      "ideal": "attenuation of loss",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0057",
+      "model_output": "(A) attenuation of loss\n(B)",
+      "gold_answer": "",
+      "ideal": "restoration",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0058",
+      "model_output": "(A) MYB44\n(B",
+      "gold_answer": "",
+      "ideal": "PBE1",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0059",
+      "model_output": "[ANSWER]\n(A)\n[ANS",
+      "gold_answer": "",
+      "ideal": "-3",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0061",
+      "model_output": "[ANSWER]\nB\n[ANS",
+      "gold_answer": "",
+      "ideal": "3-4 days",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0062",
+      "model_output": "(A) Immunosuppressive\n(B",
+      "gold_answer": "",
+      "ideal": "CD8- / IGNF+",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0063",
+      "model_output": "[ANSWER]\n(A) 2",
+      "gold_answer": "",
+      "ideal": "30%",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0064",
+      "model_output": "(A) 3-4 days",
+      "gold_answer": "",
+      "ideal": "72 hours",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0065",
+      "model_output": "(A) GalNAc\n(B)",
+      "gold_answer": "",
+      "ideal": "Neu5Ac",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0066",
+      "model_output": "[ANSWER]\n(A)\n[ANS",
+      "gold_answer": "",
+      "ideal": "symmetric sampling of the SDE/ODE (analytical conditioning)",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0067",
+      "model_output": "(A) 10\n(B)",
+      "gold_answer": "",
+      "ideal": "48",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0068",
+      "model_output": "[ANSWER]\n(A)\n(A)",
+      "gold_answer": "",
+      "ideal": "null",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0069",
+      "model_output": "[ANSWER]\n(A)\n[ANS",
+      "gold_answer": "",
+      "ideal": "col4a5",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0070",
+      "model_output": "(A)",
+      "gold_answer": "",
+      "ideal": "SIN3 histone deacetylation",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0072",
+      "model_output": "(A)",
+      "gold_answer": "",
+      "ideal": "No",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0073",
+      "model_output": "(A)",
+      "gold_answer": "",
+      "ideal": "AAGAG lncRNA",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0075",
+      "model_output": "[ANSWER]\nD\n[ANS",
+      "gold_answer": "",
+      "ideal": "Chromosome 8",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0076",
+      "model_output": "(A)",
+      "gold_answer": "",
+      "ideal": "No difference in social communicative behaviors",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0077",
+      "model_output": "(A)",
+      "gold_answer": "",
+      "ideal": "70",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0078",
+      "model_output": "(A) GFAP\n(B) Nest",
+      "gold_answer": "",
+      "ideal": "CD38",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0079",
+      "model_output": "(A) Glycosyltransferases",
+      "gold_answer": "",
+      "ideal": "Flocculation",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0080",
+      "model_output": "[ANSWER]\n(A) short c",
+      "gold_answer": "",
+      "ideal": "Shorter cilia",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0081",
+      "model_output": "(A) Increases\n(B) Decreases",
+      "gold_answer": "",
+      "ideal": "decreases",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0083",
+      "model_output": "(A) E152\n(B",
+      "gold_answer": "",
+      "ideal": "E467",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0084",
+      "model_output": "(A)",
+      "gold_answer": "",
+      "ideal": "75%",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0085",
+      "model_output": "(A) 100-2",
+      "gold_answer": "",
+      "ideal": "0.6-3.16m/s",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0088",
+      "model_output": "[ANSWER]\nB\n[ANS",
+      "gold_answer": "",
+      "ideal": "Hs \u03b17",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0089",
+      "model_output": "[ANSWER]\nB\n[ANS",
+      "gold_answer": "",
+      "ideal": "ACKR1",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0090",
+      "model_output": "(A) 10-fold\n(B",
+      "gold_answer": "",
+      "ideal": "0.09-0.24",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0093",
+      "model_output": "(A) cytoplasmic volume",
+      "gold_answer": "",
+      "ideal": "mitochondria",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0094",
+      "model_output": "[ANSWER]\nB\n[ANS",
+      "gold_answer": "",
+      "ideal": "Disrupts binding",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0095",
+      "model_output": "(A)",
+      "gold_answer": "",
+      "ideal": "No effect",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0096",
+      "model_output": "(A) Increases\n(B) Decreases",
+      "gold_answer": "",
+      "ideal": "Decrease",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0097",
+      "model_output": "(A)",
+      "gold_answer": "",
+      "ideal": "Increased expression",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0098",
+      "model_output": "(A) Increased expression\n(B) Reduced",
+      "gold_answer": "",
+      "ideal": "no effect",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0099",
+      "model_output": "[ANSWER]\nB\n[ANS",
+      "gold_answer": "",
+      "ideal": "Increased expression",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0002",
+      "model_output": "[ANSWER]\n(A)\n[ANS",
+      "gold_answer": "",
+      "ideal": "61% of gene loci",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0014",
+      "model_output": "[ANSWER]\n(A)\n(A)",
+      "gold_answer": "",
+      "ideal": "100",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0020",
+      "model_output": "[ANSWER]\n(A)\n[ANS",
+      "gold_answer": "",
+      "ideal": "Yes",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0021",
+      "model_output": "(A)",
+      "gold_answer": "",
+      "ideal": "coding strand",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0023",
+      "model_output": "(A)",
+      "gold_answer": "",
+      "ideal": "S. epidermis",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0051",
+      "model_output": "[ANSWER]\n(A) 2",
+      "gold_answer": "",
+      "ideal": "0.23-0.9",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0052",
+      "model_output": "[ANSWER]\n(A)\n(A)",
+      "gold_answer": "",
+      "ideal": "43.6",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0060",
+      "model_output": "(A)",
+      "gold_answer": "",
+      "ideal": "Inner cell mass",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0071",
+      "model_output": "(A)",
+      "gold_answer": "",
+      "ideal": "accelerated astrogliogenesis and normal neurogenic potential",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0074",
+      "model_output": "[ANSWER]\n(A)\n(A)",
+      "gold_answer": "",
+      "ideal": "VGlut2",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0082",
+      "model_output": "(A) Lung\n(B) Liver",
+      "gold_answer": "",
+      "ideal": "heart",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0086",
+      "model_output": "[ANSWER]\n(A)\n[ANS",
+      "gold_answer": "",
+      "ideal": "mp",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0087",
+      "model_output": "[ANSWER]\nB\n[ANS",
+      "gold_answer": "",
+      "ideal": "no",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0091",
+      "model_output": "(A)",
+      "gold_answer": "",
+      "ideal": "E2",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "litqa2_0092",
+      "model_output": "[ANSWER]\n(A) p5",
+      "gold_answer": "",
+      "ideal": "CXCL17",
+      "answer_choices": {}
+    }
+  ]
+}

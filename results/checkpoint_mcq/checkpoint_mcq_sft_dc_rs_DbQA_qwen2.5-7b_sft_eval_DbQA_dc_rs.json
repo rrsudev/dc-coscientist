@@ -1,0 +1,710 @@
+{
+  "checkpoint": "sft_dc_rs_DbQA_qwen2.5-7b",
+  "metrics": {
+    "accuracy": 8.0,
+    "correct": 8,
+    "total": 100
+  },
+  "outputs": [
+    {
+      "example_id": "dbqa_0000",
+      "model_output": "94,080 triples,",
+      "gold_answer": "",
+      "ideal": "ARMC9",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0001",
+      "model_output": "50,128 triples,",
+      "gold_answer": "",
+      "ideal": "ARMC9",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0003",
+      "model_output": "14,493 triples and",
+      "gold_answer": "",
+      "ideal": "ARMC9",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0004",
+      "model_output": "08,889 triples,",
+      "gold_answer": "",
+      "ideal": "ARMC9",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0005",
+      "model_output": "31,649 triples (",
+      "gold_answer": "",
+      "ideal": "ARMC9",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0006",
+      "model_output": "31,000 triples,",
+      "gold_answer": "",
+      "ideal": "ARMC9",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0007",
+      "model_output": "easily retrieve and manipulate DisGeNET data",
+      "gold_answer": "",
+      "ideal": "CANX",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0008",
+      "model_output": "easily retrieve data from DisGeNET and",
+      "gold_answer": "",
+      "ideal": "CANX",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0009",
+      "model_output": "easily retrieve and analyze DisGeNET data",
+      "gold_answer": "",
+      "ideal": "CANX",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0010",
+      "model_output": "easily retrieve the DisGeNET RDF dataset",
+      "gold_answer": "",
+      "ideal": "CANX",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0011",
+      "model_output": "easily interact with DisGeNET-RDF",
+      "gold_answer": "",
+      "ideal": "CANX",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0012",
+      "model_output": "so see_also_exists see_also",
+      "gold_answer": "",
+      "ideal": "IL10",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0013",
+      "model_output": "so see_also_exists see_also",
+      "gold_answer": "",
+      "ideal": "IL10",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0015",
+      "model_output": "so see_also_exists see_also",
+      "gold_answer": "",
+      "ideal": "IL10",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0016",
+      "model_output": "so see_also_exists see_also",
+      "gold_answer": "",
+      "ideal": "IL10",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0017",
+      "model_output": "N. Publ. Disease Name type",
+      "gold_answer": "",
+      "ideal": "BRD2",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0018",
+      "model_output": "N. Publications Disease Name type N.",
+      "gold_answer": "",
+      "ideal": "BRD2",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0019",
+      "model_output": ": Gene Name Gene Symbol Gene Type Gene",
+      "gold_answer": "",
+      "ideal": "PAX6",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0022",
+      "model_output": ": 1000 2",
+      "gold_answer": "",
+      "ideal": "PAX6",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0024",
+      "model_output": "name Newborn screening URL flags the presence",
+      "gold_answer": "",
+      "ideal": "MMP2",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0025",
+      "model_output": "name Newborn screening URL flags the presence",
+      "gold_answer": "",
+      "ideal": "MMP2",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0026",
+      "model_output": "name Newborn screening URL flags the presence",
+      "gold_answer": "",
+      "ideal": "MMP2",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0027",
+      "model_output": "name Newborn screening URL flags the presence",
+      "gold_answer": "",
+      "ideal": "MMP2",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0028",
+      "model_output": "name Newborn screening URL flags the presence",
+      "gold_answer": "",
+      "ideal": "MMP2",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0029",
+      "model_output": "name Newborn screening url flags the presence",
+      "gold_answer": "",
+      "ideal": "MMP2",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0030",
+      "model_output": "name Newborn screening URL flags the presence",
+      "gold_answer": "",
+      "ideal": "MMP2",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0031",
+      "model_output": "name Newborn screening URL flags the presence",
+      "gold_answer": "",
+      "ideal": "MMP2",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0032",
+      "model_output": "name Newborn screening url flags the presence",
+      "gold_answer": "",
+      "ideal": "MMP2",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0033",
+      "model_output": "name Newborn screening URL flags the presence",
+      "gold_answer": "",
+      "ideal": "MMP2",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0034",
+      "model_output": ". The DisGeNET data- base",
+      "gold_answer": "",
+      "ideal": "UBR1",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0035",
+      "model_output": "(http://www.disgenet.",
+      "gold_answer": "",
+      "ideal": "UBR1",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0036",
+      "model_output": ". The DisGeNET RDF database is",
+      "gold_answer": "",
+      "ideal": "UBR1",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0037",
+      "model_output": ". The DisGeNET web- interface",
+      "gold_answer": "",
+      "ideal": "UBR1",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0038",
+      "model_output": ". The DisGeNET web- interface",
+      "gold_answer": "",
+      "ideal": "UBR1",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0039",
+      "model_output": ". The database is also available for download",
+      "gold_answer": "",
+      "ideal": "UBR1",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0040",
+      "model_output": "2 \u2014 Exploring a region (a",
+      "gold_answer": "",
+      "ideal": "RNU6-673P",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0041",
+      "model_output": "10000000",
+      "gold_answer": "",
+      "ideal": "CIR1P3",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0042",
+      "model_output": "40000000",
+      "gold_answer": "",
+      "ideal": "OR9Q1",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0043",
+      "model_output": "10000000",
+      "gold_answer": "",
+      "ideal": "VPS11-DT",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0044",
+      "model_output": "10000000",
+      "gold_answer": "",
+      "ideal": "DCP1B",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0045",
+      "model_output": "2 \u2014 Exploring a region (a",
+      "gold_answer": "",
+      "ideal": "RNA5SP368",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0046",
+      "model_output": "10000000",
+      "gold_answer": "",
+      "ideal": "EEF1AKMT1",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0047",
+      "model_output": "10000000",
+      "gold_answer": "",
+      "ideal": "SLC25A5P4",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0048",
+      "model_output": "10000000",
+      "gold_answer": "",
+      "ideal": "LINC00454",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0049",
+      "model_output": "a) Click on \u2018Human\u2019 in",
+      "gold_answer": "",
+      "ideal": "FKBP1BP1",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0050",
+      "model_output": "10000000",
+      "gold_answer": "",
+      "ideal": "COMMD4P1",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0053",
+      "model_output": "e) 3. 4.",
+      "gold_answer": "",
+      "ideal": "SMG6",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0054",
+      "model_output": "e) 2007 E",
+      "gold_answer": "",
+      "ideal": "RN7SL404P",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0055",
+      "model_output": "2 \u2014 Exploring a region (a",
+      "gold_answer": "",
+      "ideal": "HLX",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0056",
+      "model_output": "10000000",
+      "gold_answer": "",
+      "ideal": "CSTL1",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0057",
+      "model_output": "10000000",
+      "gold_answer": "",
+      "ideal": "LOC124906195",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0058",
+      "model_output": "10000000",
+      "gold_answer": "",
+      "ideal": "RPL22P11",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0059",
+      "model_output": "2 \u2014 Exploring a region (a",
+      "gold_answer": "",
+      "ideal": "MTND3P9",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0061",
+      "model_output": "10000000",
+      "gold_answer": "",
+      "ideal": "RNU7-19P",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0062",
+      "model_output": "2 \u2014 Exploring a region (a",
+      "gold_answer": "",
+      "ideal": "H3P11",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0063",
+      "model_output": "10000000",
+      "gold_answer": "",
+      "ideal": "RN7SL4P",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0064",
+      "model_output": "10000000",
+      "gold_answer": "",
+      "ideal": "LINC01986",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0065",
+      "model_output": "2 \u2014 Exploring a region (a",
+      "gold_answer": "",
+      "ideal": "GRID2",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0066",
+      "model_output": "2 \u2014 Exploring a region (a",
+      "gold_answer": "",
+      "ideal": "OSTC",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0067",
+      "model_output": "2 \u2014 Exploring a region (a",
+      "gold_answer": "",
+      "ideal": "LINC02516",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0068",
+      "model_output": "10000000",
+      "gold_answer": "",
+      "ideal": "CERT1",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0069",
+      "model_output": "). VEGA-HAVANA - The",
+      "gold_answer": "",
+      "ideal": "ENSG00000225096",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0070",
+      "model_output": "). VEGA-HAVANA - The",
+      "gold_answer": "",
+      "ideal": "RNU1-64P",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0072",
+      "model_output": "10000000",
+      "gold_answer": "",
+      "ideal": "POLR2J4",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0073",
+      "model_output": "2 \u2014 Exploring a region (a",
+      "gold_answer": "",
+      "ideal": "ARPC1B",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0075",
+      "model_output": "10000000",
+      "gold_answer": "",
+      "ideal": "RBPMS",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0076",
+      "model_output": "2 \u2014 Exploring a region (a",
+      "gold_answer": "",
+      "ideal": "RN7SL763P",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0077",
+      "model_output": "2 \u2014 Exploring a region (a",
+      "gold_answer": "",
+      "ideal": "IFT74-AS1",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0078",
+      "model_output": "2 \u2014 Exploring a region (a",
+      "gold_answer": "",
+      "ideal": "RN7SL5P",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0079",
+      "model_output": "2 \u2014 Exploring a region (a",
+      "gold_answer": "",
+      "ideal": "MAMDC2",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0080",
+      "model_output": ",F., Schuster,M., Bader",
+      "gold_answer": "",
+      "ideal": "RANBP2",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0081",
+      "model_output": ",F., Schwalie,P.C.,",
+      "gold_answer": "",
+      "ideal": "HECTD1",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0083",
+      "model_output": "well as presentation of new database features such",
+      "gold_answer": "",
+      "ideal": "PJA2",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0084",
+      "model_output": ",F., Schwanhausser,B.,",
+      "gold_answer": "",
+      "ideal": "MAFF",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0085",
+      "model_output": ",F., Lohmann,J., K",
+      "gold_answer": "",
+      "ideal": "PRICKLE2",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0088",
+      "model_output": "well as presentation of new database features such",
+      "gold_answer": "",
+      "ideal": "PNISR",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0089",
+      "model_output": ",F., Schwalb,B., F",
+      "gold_answer": "",
+      "ideal": "CYRIB",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0090",
+      "model_output": "well as presentation of new database features such",
+      "gold_answer": "",
+      "ideal": "EDEM3",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0093",
+      "model_output": "well as presentation of new web query interfaces",
+      "gold_answer": "",
+      "ideal": "CELF2",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0094",
+      "model_output": ",F., Kretzmer,H.,",
+      "gold_answer": "",
+      "ideal": "FCGR1A",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0095",
+      "model_output": "well as presentation of new database features.",
+      "gold_answer": "",
+      "ideal": "SMAD9",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0096",
+      "model_output": ",F., Kretzmer,H.,",
+      "gold_answer": "",
+      "ideal": "SH3TC2",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0097",
+      "model_output": ",F., Stadler,M. and",
+      "gold_answer": "",
+      "ideal": "TAF1C",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0098",
+      "model_output": "well as presentation of new database features such",
+      "gold_answer": "",
+      "ideal": "XKR9",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0099",
+      "model_output": ",F., Schwanhausser,B.,",
+      "gold_answer": "",
+      "ideal": "ZNF22-AS1",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0002",
+      "model_output": "20,410 triples,",
+      "gold_answer": "",
+      "ideal": "ARMC9",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0014",
+      "model_output": "so see_also_exists see_also",
+      "gold_answer": "",
+      "ideal": "IL10",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0020",
+      "model_output": ": Gene Symbol Gene Name Gene Type Gene",
+      "gold_answer": "",
+      "ideal": "PAX6",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0021",
+      "model_output": "table (1000) Gene",
+      "gold_answer": "",
+      "ideal": "PAX6",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0023",
+      "model_output": ": 1000 Gene ID",
+      "gold_answer": "",
+      "ideal": "PAX6",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0051",
+      "model_output": "10000000",
+      "gold_answer": "",
+      "ideal": "PRSS54",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0052",
+      "model_output": "10000000",
+      "gold_answer": "",
+      "ideal": "NUTF2",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0060",
+      "model_output": "10000000",
+      "gold_answer": "",
+      "ideal": "MYO3B-AS1",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0071",
+      "model_output": "4 Go to the Ensembl homepage",
+      "gold_answer": "",
+      "ideal": "RN7SL617P",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0074",
+      "model_output": "2 \u2014 Exploring a region (a",
+      "gold_answer": "",
+      "ideal": "TRBV5-4",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0082",
+      "model_output": "well as presentation of new web query interfaces",
+      "gold_answer": "",
+      "ideal": "KANSL1L",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0086",
+      "model_output": "well as presentation of new database features such",
+      "gold_answer": "",
+      "ideal": "XYLT1",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0087",
+      "model_output": "well as presentation of new database features such",
+      "gold_answer": "",
+      "ideal": "SPICE1",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0091",
+      "model_output": ",F., Schwanhausser,B.,",
+      "gold_answer": "",
+      "ideal": "SERTAD3",
+      "answer_choices": {}
+    },
+    {
+      "example_id": "dbqa_0092",
+      "model_output": ",F., Hentze,M.W.",
+      "gold_answer": "",
+      "ideal": "CDC25A",
+      "answer_choices": {}
+    }
+  ]
+}

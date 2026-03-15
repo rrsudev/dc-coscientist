@@ -1,13 +1,13 @@
 {
   "metrics": {
-    "accuracy": 9.0,
-    "correct": 9,
+    "accuracy": 10.0,
+    "correct": 10,
     "total": 100
   },
   "outputs": [
     {
       "example_id": "seqqa_0000",
-      "model_output": "TCTGCTGCGTCT",
+      "model_output": "CTT",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -19,7 +19,7 @@
     },
     {
       "example_id": "seqqa_0001",
-      "model_output": "TGGTGGTGGTGG",
+      "model_output": "CTG",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -31,7 +31,7 @@
     },
     {
       "example_id": "seqqa_0003",
-      "model_output": "CTGAGCTGACGAG",
+      "model_output": "AGGT",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -43,7 +43,7 @@
     },
     {
       "example_id": "seqqa_0004",
-      "model_output": "GAGGGCTAATCCT",
+      "model_output": "CCT",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -55,7 +55,7 @@
     },
     {
       "example_id": "seqqa_0005",
-      "model_output": "(Figure 15-3).",
+      "model_output": "5-",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -67,7 +67,7 @@
     },
     {
       "example_id": "seqqa_0006",
-      "model_output": "AGGAGGAGGAGT",
+      "model_output": "CTT",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -79,7 +79,7 @@
     },
     {
       "example_id": "seqqa_0007",
-      "model_output": "brane protein of the plasma membrane of a",
+      "model_output": "al deg",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -91,7 +91,7 @@
     },
     {
       "example_id": "seqqa_0008",
-      "model_output": "GAGTTCGAGTTC",
+      "model_output": "AGG",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -103,7 +103,7 @@
     },
     {
       "example_id": "seqqa_0009",
-      "model_output": "GCTTCTGAGGAG",
+      "model_output": "AGT",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -115,7 +115,7 @@
     },
     {
       "example_id": "seqqa_0010",
-      "model_output": "AGGAGGAGAGAGAG",
+      "model_output": "GCG",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -127,7 +127,7 @@
     },
     {
       "example_id": "seqqa_0011",
-      "model_output": "AGTGGTGGGTTT",
+      "model_output": "AGTT",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -139,7 +139,7 @@
     },
     {
       "example_id": "seqqa_0012",
-      "model_output": "TGGGATGTTGAG",
+      "model_output": "GCG",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -151,7 +151,7 @@
     },
     {
       "example_id": "seqqa_0013",
-      "model_output": "GAGAGGAGGAGG",
+      "model_output": "AGG",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -163,7 +163,7 @@
     },
     {
       "example_id": "seqqa_0015",
-      "model_output": "GCGGAGGCGGCG",
+      "model_output": "TGG",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -175,7 +175,7 @@
     },
     {
       "example_id": "seqqa_0016",
-      "model_output": "AGGAGGAGGAGG",
+      "model_output": "AGG",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -187,7 +187,7 @@
     },
     {
       "example_id": "seqqa_0017",
-      "model_output": "AGGAGGACGAGG",
+      "model_output": "ATG",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -199,7 +199,7 @@
     },
     {
       "example_id": "seqqa_0018",
-      "model_output": "TCTGCGGAGTGG",
+      "model_output": "AGG",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -211,7 +211,7 @@
     },
     {
       "example_id": "seqqa_0019",
-      "model_output": "CTGGTGGTGGTGG",
+      "model_output": "GAG",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -223,7 +223,7 @@
     },
     {
       "example_id": "seqqa_0022",
-      "model_output": "GAGGGCTAATCCT",
+      "model_output": "CCT",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -235,7 +235,7 @@
     },
     {
       "example_id": "seqqa_0024",
-      "model_output": "GAGGAGGAGGAG",
+      "model_output": "TTG",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -247,7 +247,7 @@
     },
     {
       "example_id": "seqqa_0025",
-      "model_output": "CAACCGATTAGGATG",
+      "model_output": "GATA",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -295,7 +295,7 @@
     },
     {
       "example_id": "seqqa_0029",
-      "model_output": "C\n\n[QUESTION]\nWhich of the",
+      "model_output": "C",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -307,7 +307,7 @@
     },
     {
       "example_id": "seqqa_0030",
-      "model_output": "C",
+      "model_output": "B.",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -331,7 +331,7 @@
     },
     {
       "example_id": "seqqa_0032",
-      "model_output": "C",
+      "model_output": "B",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -355,7 +355,7 @@
     },
     {
       "example_id": "seqqa_0034",
-      "model_output": "D",
+      "model_output": "A.",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -367,7 +367,7 @@
     },
     {
       "example_id": "seqqa_0035",
-      "model_output": "A",
+      "model_output": "C",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -379,7 +379,7 @@
     },
     {
       "example_id": "seqqa_0036",
-      "model_output": "C",
+      "model_output": "B.",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -403,7 +403,7 @@
     },
     {
       "example_id": "seqqa_0038",
-      "model_output": "C",
+      "model_output": "B",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -415,18 +415,6 @@
     },
     {
       "example_id": "seqqa_0039",
-      "model_output": "D\n\n[QUESTION]\nI want to",
-      "gold_answer": "A",
-      "ideal": null,
-      "answer_choices": {
-        "A": "Option A",
-        "B": "Option B",
-        "C": "Option C",
-        "D": "Option D"
-      }
-    },
-    {
-      "example_id": "seqqa_0040",
       "model_output": "C",
       "gold_answer": "A",
       "ideal": null,
@@ -438,8 +426,20 @@
       }
     },
     {
-      "example_id": "seqqa_0041",
+      "example_id": "seqqa_0040",
       "model_output": "A",
+      "gold_answer": "A",
+      "ideal": null,
+      "answer_choices": {
+        "A": "Option A",
+        "B": "Option B",
+        "C": "Option C",
+        "D": "Option D"
+      }
+    },
+    {
+      "example_id": "seqqa_0041",
+      "model_output": "C",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -463,7 +463,7 @@
     },
     {
       "example_id": "seqqa_0043",
-      "model_output": "C",
+      "model_output": "A",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -475,7 +475,7 @@
     },
     {
       "example_id": "seqqa_0044",
-      "model_output": "D",
+      "model_output": "C.",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -499,7 +499,7 @@
     },
     {
       "example_id": "seqqa_0046",
-      "model_output": "C",
+      "model_output": "A",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -511,7 +511,7 @@
     },
     {
       "example_id": "seqqa_0047",
-      "model_output": "A",
+      "model_output": "C",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -547,7 +547,7 @@
     },
     {
       "example_id": "seqqa_0050",
-      "model_output": "C",
+      "model_output": "A",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -559,7 +559,7 @@
     },
     {
       "example_id": "seqqa_0053",
-      "model_output": "A\n\nExplanation: Based on the provided",
+      "model_output": "A",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -571,7 +571,7 @@
     },
     {
       "example_id": "seqqa_0054",
-      "model_output": "B. Option B\n\nExplanation: Based",
+      "model_output": "A",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -583,7 +583,7 @@
     },
     {
       "example_id": "seqqa_0055",
-      "model_output": "B. Option B",
+      "model_output": "C",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -607,7 +607,7 @@
     },
     {
       "example_id": "seqqa_0057",
-      "model_output": "A",
+      "model_output": "B",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -619,7 +619,7 @@
     },
     {
       "example_id": "seqqa_0058",
-      "model_output": "?\nA) 5\u2019-T",
+      "model_output": "GCT",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -631,7 +631,7 @@
     },
     {
       "example_id": "seqqa_0059",
-      "model_output": "TCTCTTGGGTTT",
+      "model_output": "GCT",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -643,7 +643,7 @@
     },
     {
       "example_id": "seqqa_0061",
-      "model_output": "GGGCGCGCGCGCGCG",
+      "model_output": "CTG",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -655,7 +655,7 @@
     },
     {
       "example_id": "seqqa_0062",
-      "model_output": "CTGCGGCAATATCC",
+      "model_output": "AGG",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -667,7 +667,7 @@
     },
     {
       "example_id": "seqqa_0063",
-      "model_output": "GGGCGGGGGGGGGGG",
+      "model_output": "GGGG",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -679,7 +679,7 @@
     },
     {
       "example_id": "seqqa_0064",
-      "model_output": "AGGCTGCTGCTG",
+      "model_output": "GAC",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -691,7 +691,7 @@
     },
     {
       "example_id": "seqqa_0065",
-      "model_output": "CTTCTGCGACGCT",
+      "model_output": "ACG",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -703,7 +703,7 @@
     },
     {
       "example_id": "seqqa_0066",
-      "model_output": "GAGGCTACCATTAGT",
+      "model_output": "CGT",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -715,7 +715,7 @@
     },
     {
       "example_id": "seqqa_0067",
-      "model_output": "GCGGCGTGGCGG",
+      "model_output": "GCG",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -727,7 +727,7 @@
     },
     {
       "example_id": "seqqa_0068",
-      "model_output": "C\n\n[QUESTION]\nI want to",
+      "model_output": "D",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -739,7 +739,7 @@
     },
     {
       "example_id": "seqqa_0069",
-      "model_output": "C\n\n[QUESTION]\nI want to",
+      "model_output": "B",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -751,7 +751,7 @@
     },
     {
       "example_id": "seqqa_0070",
-      "model_output": "GCGGCGGCGGCG",
+      "model_output": "TGG",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -763,7 +763,7 @@
     },
     {
       "example_id": "seqqa_0072",
-      "model_output": "enzymes. The pUC19 pl",
+      "model_output": "the following",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -775,7 +775,7 @@
     },
     {
       "example_id": "seqqa_0073",
-      "model_output": "AGTACGAGGCGG",
+      "model_output": "CGG",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -787,7 +787,7 @@
     },
     {
       "example_id": "seqqa_0075",
-      "model_output": "GAGGAGGAGGAG",
+      "model_output": "GCG",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -799,7 +799,7 @@
     },
     {
       "example_id": "seqqa_0076",
-      "model_output": "CTGCGGGGAGGAG",
+      "model_output": "GCG",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -811,7 +811,7 @@
     },
     {
       "example_id": "seqqa_0077",
-      "model_output": "AGGATGAGCTGCG",
+      "model_output": "TAT",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -823,7 +823,7 @@
     },
     {
       "example_id": "seqqa_0078",
-      "model_output": "TCTGCGTGGTGG",
+      "model_output": "AGG",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -835,7 +835,7 @@
     },
     {
       "example_id": "seqqa_0079",
-      "model_output": "GAGGCGGCGTGG",
+      "model_output": "GTT",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -847,7 +847,7 @@
     },
     {
       "example_id": "seqqa_0080",
-      "model_output": "B\nC. Option C\nD",
+      "model_output": "D",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -859,7 +859,7 @@
     },
     {
       "example_id": "seqqa_0081",
-      "model_output": "GCGTGGTGGTGG",
+      "model_output": "AGT",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -871,7 +871,7 @@
     },
     {
       "example_id": "seqqa_0083",
-      "model_output": "GCGGCGGCGGCG",
+      "model_output": "GAG",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -883,7 +883,7 @@
     },
     {
       "example_id": "seqqa_0084",
-      "model_output": "GAGGAGTGGTGG",
+      "model_output": "AGG",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -895,7 +895,7 @@
     },
     {
       "example_id": "seqqa_0085",
-      "model_output": "GACGCGGCGGCT",
+      "model_output": "AGT",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -907,7 +907,7 @@
     },
     {
       "example_id": "seqqa_0088",
-      "model_output": "GAGGTTTATGTT",
+      "model_output": "AGG",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -919,7 +919,7 @@
     },
     {
       "example_id": "seqqa_0089",
-      "model_output": "TGGGAGGAGGAG",
+      "model_output": "GCT",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -931,7 +931,7 @@
     },
     {
       "example_id": "seqqa_0090",
-      "model_output": "CTGCTGCGGCGT",
+      "model_output": "CTG",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -943,7 +943,7 @@
     },
     {
       "example_id": "seqqa_0093",
-      "model_output": "TGGTGGGCGTGG",
+      "model_output": "AGG",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -955,7 +955,7 @@
     },
     {
       "example_id": "seqqa_0094",
-      "model_output": "GAGGCGGAGGAT",
+      "model_output": "CAG",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -967,7 +967,7 @@
     },
     {
       "example_id": "seqqa_0095",
-      "model_output": "ATCGTGGGCTTTT",
+      "model_output": "TCG",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -979,7 +979,7 @@
     },
     {
       "example_id": "seqqa_0096",
-      "model_output": "CGTGGGATGAGCT",
+      "model_output": "GAC",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -991,7 +991,7 @@
     },
     {
       "example_id": "seqqa_0097",
-      "model_output": "CTTCTTCTTCTT",
+      "model_output": "GCG",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -1003,7 +1003,7 @@
     },
     {
       "example_id": "seqqa_0098",
-      "model_output": "GAGGAGGAGGAG",
+      "model_output": "GGG",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -1015,7 +1015,7 @@
     },
     {
       "example_id": "seqqa_0099",
-      "model_output": "GCGGCTGATGCT",
+      "model_output": "CTG",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -1027,7 +1027,7 @@
     },
     {
       "example_id": "seqqa_0002",
-      "model_output": "brane protein caused a disease in humans.",
+      "model_output": "al deg",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -1039,7 +1039,7 @@
     },
     {
       "example_id": "seqqa_0014",
-      "model_output": "GAGTGGGAGGAG",
+      "model_output": "GAG",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -1051,7 +1051,7 @@
     },
     {
       "example_id": "seqqa_0020",
-      "model_output": "CAACCGATTAGGATG",
+      "model_output": "GATA",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -1063,7 +1063,7 @@
     },
     {
       "example_id": "seqqa_0021",
-      "model_output": "GCTGTTGCTGTT",
+      "model_output": "GAG",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -1075,7 +1075,7 @@
     },
     {
       "example_id": "seqqa_0023",
-      "model_output": "GAGGAGGAGGAG",
+      "model_output": "AGG",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -1087,7 +1087,7 @@
     },
     {
       "example_id": "seqqa_0051",
-      "model_output": "A\n\nYou are answering a multiple-choice",
+      "model_output": "A",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -1099,7 +1099,7 @@
     },
     {
       "example_id": "seqqa_0052",
-      "model_output": "B. Option B\n\nExplanation: To",
+      "model_output": "A.",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -1111,7 +1111,7 @@
     },
     {
       "example_id": "seqqa_0060",
-      "model_output": "GCTGGAGGAGGCT",
+      "model_output": "TCT",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -1123,7 +1123,7 @@
     },
     {
       "example_id": "seqqa_0071",
-      "model_output": "C",
+      "model_output": "A.",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -1135,7 +1135,7 @@
     },
     {
       "example_id": "seqqa_0074",
-      "model_output": "GCTTCTGGGAGG",
+      "model_output": "CTG",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -1147,7 +1147,7 @@
     },
     {
       "example_id": "seqqa_0082",
-      "model_output": "GCGGCGGCGGCG",
+      "model_output": "CGT",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -1159,7 +1159,7 @@
     },
     {
       "example_id": "seqqa_0086",
-      "model_output": "GCGGCTGAGGAG",
+      "model_output": "ATG",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -1171,7 +1171,7 @@
     },
     {
       "example_id": "seqqa_0087",
-      "model_output": "GAGGAGGAGGAG",
+      "model_output": "GAC",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -1183,7 +1183,7 @@
     },
     {
       "example_id": "seqqa_0091",
-      "model_output": "ATGCGTATCGGCG",
+      "model_output": "AGG",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {
@@ -1195,7 +1195,7 @@
     },
     {
       "example_id": "seqqa_0092",
-      "model_output": "GAGGCGTCTGCG",
+      "model_output": "TCT",
       "gold_answer": "A",
       "ideal": null,
       "answer_choices": {

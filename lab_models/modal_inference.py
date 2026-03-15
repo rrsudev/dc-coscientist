@@ -572,6 +572,20 @@ def _build_mcq_plain_prompt(example: dict) -> str:
     return f"{system}\n\n{user}"
 
 
+def _build_mcq_messages_curriculum(example: dict, curriculum_text: str) -> tuple[str, str]:
+    """Same as _build_mcq_messages but prepends [TASK CURRICULUM] block when curriculum_text is non-empty."""
+    system, user_content = _build_mcq_messages(example)
+    if curriculum_text:
+        user_content = f"[TASK CURRICULUM]\n{curriculum_text}\n\n[QUESTION]\n{user_content}"
+    return system, user_content
+
+
+def _build_mcq_plain_prompt_curriculum(example: dict, curriculum_text: str) -> str:
+    """Plain prompt with curriculum (for base models)."""
+    system, user = _build_mcq_messages_curriculum(example, curriculum_text)
+    return f"{system}\n\n{user}"
+
+
 @app.cls(
     image=image,
     gpu=BASELINE_GPU,
@@ -617,10 +631,11 @@ class MCQBaselineModel:
     def generate_batch(
         self,
         examples: list[dict],
-        max_new_tokens: int = 8,
+        max_new_tokens: int = 2,
         temperature: float = 0.3,
+        curriculum_text: str = "",
     ) -> list[str]:
-        """Generate answers (letter-only, benchmark style). Base models use plain prompt to avoid echo."""
+        """Generate answers (letter-only, benchmark style). If curriculum_text is set, prepend to prompt."""
         import torch
 
         use_chat_template = "Instruct" in (self.model_name or "")
@@ -628,7 +643,11 @@ class MCQBaselineModel:
         outputs = []
         for ex in examples:
             if use_chat_template:
-                system, user = _build_mcq_messages(ex)
+                system, user = (
+                    _build_mcq_messages_curriculum(ex, curriculum_text)
+                    if curriculum_text
+                    else _build_mcq_messages(ex)
+                )
                 messages = [
                     {"role": "system", "content": system},
                     {"role": "user", "content": user},
@@ -639,7 +658,11 @@ class MCQBaselineModel:
                     add_generation_prompt=True,
                 )
             else:
-                prompt = _build_mcq_plain_prompt(ex)
+                prompt = (
+                    _build_mcq_plain_prompt_curriculum(ex, curriculum_text)
+                    if curriculum_text
+                    else _build_mcq_plain_prompt(ex)
+                )
             inputs = self.tokenizer(
                 prompt,
                 return_tensors="pt",
@@ -720,7 +743,7 @@ def run_mcq_baseline_one_file(
     eval_data: list[dict],
     model_name: str,
     file_stem: str,
-    max_new_tokens: int = 8,
+    max_new_tokens: int = 2,
     batch_size: int = 16,
     temperature: float = 0.3,
 ) -> dict:
@@ -743,6 +766,167 @@ def run_mcq_baseline_one_file(
             "answer_choices": ex.get("answer_choices") or {},
         })
     return {"file_stem": file_stem, "results": results}
+
+
+@app.function(
+    image=image,
+    gpu=BASELINE_GPU,
+    timeout=3600,
+    volumes={"/cache": model_cache},
+    secrets=[modal.Secret.from_dotenv()],
+)
+def run_mcq_baseline_curriculum_one_file(
+    eval_data: list[dict],
+    model_name: str,
+    file_stem: str,
+    curriculum_text: str,
+    max_new_tokens: int = 2,
+    batch_size: int = 16,
+    temperature: float = 0.3,
+) -> dict:
+    """Process one eval file with task curriculum in prompt (7B MCQ baseline variant)."""
+    baseline = MCQBaselineModel(model_name=model_name)
+    all_outputs = []
+    for i in range(0, len(eval_data), batch_size):
+        batch = eval_data[i : i + batch_size]
+        outs = baseline.generate_batch.remote(
+            batch,
+            max_new_tokens=max_new_tokens,
+            temperature=temperature,
+            curriculum_text=curriculum_text or "",
+        )
+        all_outputs.extend(outs)
+    results = []
+    for ex, out in zip(eval_data, all_outputs):
+        results.append({
+            "example_id": ex.get("example_id"),
+            "model_output": out,
+            "gold_answer": (ex.get("gold_answer") or "").strip(),
+            "ideal": ex.get("ideal"),
+            "answer_choices": ex.get("answer_choices") or {},
+        })
+    return {"file_stem": file_stem, "results": results}
+
+
+# =============================================================================
+# SFT Checkpoint Evaluation - Load from Modal volume (no download)
+# =============================================================================
+
+@app.cls(
+    image=image,
+    gpu=STUDENT_GPU,
+    timeout=3600,
+    volumes={"/output": training_output},
+    secrets=[modal.Secret.from_dotenv()],
+)
+class SFTCheckpointModel:
+    """Load SFT checkpoint from Modal volume and run MCQ inference (letter-only)."""
+
+    def __init__(self, checkpoint_name: str):
+        """checkpoint_name: e.g. sft_default_LitQA2_qwen2.5-7b (path under /output in volume)."""
+        self.checkpoint_name = checkpoint_name
+        self.model_path = f"/output/{checkpoint_name}"
+
+    @modal.enter()
+    def load_model(self):
+        import os
+        import torch
+        from transformers import AutoModelForCausalLM, AutoTokenizer
+
+        print(f"Loading SFT checkpoint from {self.model_path}...")
+        self.tokenizer = AutoTokenizer.from_pretrained(
+            self.model_path,
+            local_files_only=True,
+        )
+        if self.tokenizer.pad_token is None:
+            self.tokenizer.pad_token = self.tokenizer.eos_token
+        self.model = AutoModelForCausalLM.from_pretrained(
+            self.model_path,
+            torch_dtype=torch.bfloat16,
+            device_map="auto",
+            local_files_only=True,
+        )
+        self.model.eval()
+        print("SFT checkpoint loaded!")
+
+    @modal.method()
+    def generate_batch(
+        self,
+        examples: list[dict],
+        max_new_tokens: int = 8,
+        temperature: float = 0.3,
+    ) -> list[str]:
+        """Generate letter-only answers using chat template (Instruct-style)."""
+        import torch
+
+        do_sample = temperature > 0
+        outputs = []
+        for ex in examples:
+            system, user = _build_mcq_messages(ex)
+            messages = [
+                {"role": "system", "content": system},
+                {"role": "user", "content": user},
+            ]
+            prompt = self.tokenizer.apply_chat_template(
+                messages,
+                tokenize=False,
+                add_generation_prompt=True,
+            )
+            inputs = self.tokenizer(
+                prompt,
+                return_tensors="pt",
+                truncation=True,
+                max_length=2048 - max_new_tokens,
+            ).to(self.model.device)
+            input_length = inputs["input_ids"].shape[1]
+            with torch.no_grad():
+                output_ids = self.model.generate(
+                    **inputs,
+                    max_new_tokens=max_new_tokens,
+                    do_sample=do_sample,
+                    temperature=temperature if do_sample else None,
+                    pad_token_id=self.tokenizer.pad_token_id,
+                )
+            generated_ids = output_ids[0][input_length:]
+            generated_text = self.tokenizer.decode(generated_ids, skip_special_tokens=True)
+            outputs.append(generated_text.strip())
+        return outputs
+
+
+@app.function(
+    image=image,
+    gpu=STUDENT_GPU,
+    timeout=3600,
+    volumes={"/output": training_output},
+    secrets=[modal.Secret.from_dotenv()],
+)
+def run_sft_checkpoint_mcq_one_file(
+    eval_data: list[dict],
+    checkpoint_name: str,
+    file_stem: str,
+    max_new_tokens: int = 8,
+    batch_size: int = 16,
+    temperature: float = 0.3,
+) -> dict:
+    """Evaluate SFT checkpoint on one eval file. Checkpoint loaded from Modal volume."""
+    model = SFTCheckpointModel(checkpoint_name=checkpoint_name)
+    all_outputs = []
+    for i in range(0, len(eval_data), batch_size):
+        batch = eval_data[i : i + batch_size]
+        outs = model.generate_batch.remote(
+            batch, max_new_tokens=max_new_tokens, temperature=temperature
+        )
+        all_outputs.extend(outs)
+    results = []
+    for ex, out in zip(eval_data, all_outputs):
+        results.append({
+            "example_id": ex.get("example_id"),
+            "model_output": out,
+            "gold_answer": (ex.get("gold_answer") or "").strip(),
+            "ideal": ex.get("ideal"),
+            "answer_choices": ex.get("answer_choices") or {},
+        })
+    return {"file_stem": file_stem, "checkpoint_name": checkpoint_name, "results": results}
 
 
 # =============================================================================
@@ -1113,7 +1297,7 @@ def run_baseline_mcq_modal(
     model_name: str = "Qwen/Qwen2.5-7B",
     max_per_subtask: int = 100,
     seed: int = 42,
-    max_new_tokens: int = 8,
+    max_new_tokens: int = 2,
     batch_size: int = 16,
     temperature: float = 0.3,
 ):
@@ -1215,6 +1399,264 @@ def run_baseline_mcq_modal(
                 "outputs": r["results"],
             }, f, indent=2)
         print(f"  {stem}: {acc:.1f}% ({correct}/{total})")
+
+    overall = (total_correct / total_examples * 100) if total_examples else 0
+    print(f"\nOverall: {overall:.1f}% ({total_correct}/{total_examples})")
+    print(f"Outputs: {output_path}")
+
+
+def _task_from_stem(stem: str) -> str:
+    """Infer LAB-Bench task name from eval file stem (e.g. sft_eval_LitQA2 -> LitQA2)."""
+    s = stem.replace("sft_eval_", "").replace("_dc_rs", "").replace("_vmg_global", "")
+    return s.strip("_") or stem
+
+
+def _load_curriculum_for_task(repo_root: Path, task: str, max_chars: int = 14_000) -> str:
+    """Load curriculum text from embeddings/curriculum_{task}.csv (concat 'text' column)."""
+    import pandas as pd
+    csv_path = repo_root / "embeddings" / f"curriculum_{task}.csv"
+    if not csv_path.exists():
+        return ""
+    try:
+        df = pd.read_csv(csv_path)
+        if "text" not in df.columns:
+            return ""
+        full = "\n\n".join(df["text"].astype(str).dropna().tolist())
+        if max_chars and len(full) > max_chars:
+            full = full[:max_chars] + "\n\n[... curriculum truncated ...]"
+        return full.strip()
+    except Exception:
+        return ""
+
+
+@app.local_entrypoint()
+def run_baseline_mcq_curriculum_modal(
+    inputs: str = "data/sft_eval_LitQA2.json data/sft_eval_DbQA.json data/sft_eval_ProtocolQA.json data/sft_eval_SeqQA.json data/sft_eval_CloningScenarios.json",
+    output_dir: str = "results/baseline_mcq_curriculum_7b",
+    model_name: str = "Qwen/Qwen2.5-7B",
+    max_per_subtask: int = 100,
+    seed: int = 42,
+    max_new_tokens: int = 2,
+    batch_size: int = 16,
+    temperature: float = 0.3,
+    max_curriculum_chars: int = 14_000,
+):
+    """
+    Run MCQ baseline with task curriculum in prompt (7B, LAB-Bench). Same logic as run_baseline_mcq_modal
+    but prepends task curriculum from embeddings/curriculum_{Task}.csv to each question.
+
+    Usage (from repo root):
+        modal run lab_models/modal_inference.py::run_baseline_mcq_curriculum_modal
+    """
+    import json
+    import random
+    from pathlib import Path
+
+    def sample_examples(exs, max_n, rng_seed):
+        rng = random.Random(rng_seed)
+        if len(exs) <= max_n:
+            return exs
+        return rng.sample(exs, max_n)
+
+    def load_subtask_all(in_path: Path) -> list:
+        data = []
+        seen = set()
+        stem = in_path.stem
+        train_stem = stem.replace("sft_eval", "sft_train") if "sft_eval" in stem else stem
+        for name in [train_stem, stem]:
+            if name == stem:
+                p = in_path
+            else:
+                p = in_path.parent / f"{name}.json"
+            if not p.exists():
+                continue
+            with p.open("r") as f:
+                part_data = json.load(f)
+            if not isinstance(part_data, list):
+                continue
+            for ex in part_data:
+                eid = ex.get("example_id") or ex.get("id", id(ex))
+                if eid not in seen:
+                    seen.add(eid)
+                    data.append(ex)
+        return data
+
+    repo_root = Path(__file__).resolve().parent.parent
+    input_paths = [repo_root / p.strip() for p in inputs.split()]
+    output_path = (repo_root / output_dir).resolve()
+    output_path.mkdir(parents=True, exist_ok=True)
+
+    tasks = []
+    for in_path in input_paths:
+        if not in_path.exists():
+            print(f"SKIP (not found): {in_path}")
+            continue
+        data = load_subtask_all(in_path)
+        if not data:
+            print(f"SKIP (no data): {in_path}")
+            continue
+        eval_data = sample_examples(data, max_per_subtask, seed)
+        task = _task_from_stem(in_path.stem)
+        curriculum_text = _load_curriculum_for_task(repo_root, task, max_curriculum_chars)
+        if curriculum_text:
+            print(f"  Curriculum for {task}: {len(curriculum_text)} chars")
+        tasks.append((eval_data, model_name, in_path.stem, curriculum_text, max_new_tokens, batch_size, temperature))
+
+    if not tasks:
+        print("No valid input files.")
+        return
+
+    print(f"Running MCQ baseline + curriculum on Modal: {len(tasks)} files in parallel...")
+    results = list(run_mcq_baseline_curriculum_one_file.starmap(tasks))
+
+    model_tag = "32b" if "32" in model_name else "7b"
+    total_correct, total_examples = 0, 0
+
+    print(f"Model: {model_name}")
+    for r in results:
+        stem = r["file_stem"]
+        responses_file = output_path / f"responses_mcq_curriculum_qwen{model_tag}_{stem}.json"
+        with responses_file.open("w") as f:
+            json.dump({"model": model_name, "file_stem": stem, "responses": r["results"]}, f, indent=2)
+        correct = 0
+        for row in r["results"]:
+            pred = _extract_answer_mcq(row["model_output"], row.get("answer_choices"))
+            if _is_correct_mcq(pred, row["gold_answer"], row.get("ideal"), row.get("answer_choices") or {}):
+                correct += 1
+        total = len(r["results"])
+        acc = (correct / total * 100.0) if total else 0.0
+        total_correct += correct
+        total_examples += total
+        out_file = output_path / f"baseline_mcq_curriculum_qwen{model_tag}_{stem}.json"
+        with out_file.open("w") as f:
+            json.dump({
+                "metrics": {"accuracy": round(acc, 2), "correct": correct, "total": total},
+                "outputs": r["results"],
+            }, f, indent=2)
+        print(f"  {stem}: {acc:.1f}% ({correct}/{total})")
+
+    overall = (total_correct / total_examples * 100) if total_examples else 0
+    print(f"\nOverall: {overall:.1f}% ({total_correct}/{total_examples})")
+    print(f"Outputs: {output_path}")
+
+
+DEFAULT_CHECKPOINTS = [
+    "sft_default_LitQA2_qwen2.5-7b",
+    "sft_default_DbQA_qwen2.5-7b",
+    "sft_default_ProtocolQA_qwen2.5-7b",
+    "sft_default_SeqQA_qwen2.5-7b",
+    "sft_default_CloningScenarios_qwen2.5-7b",
+]
+
+
+@app.local_entrypoint()
+def run_sft_checkpoint_mcq_modal(
+    checkpoint: str = "sft_default_LitQA2_qwen2.5-7b",
+    inputs: str = "data/sft_eval_LitQA2.json data/sft_eval_DbQA.json data/sft_eval_ProtocolQA.json data/sft_eval_SeqQA.json data/sft_eval_CloningScenarios.json",
+    output_dir: str = "results/checkpoint_mcq",
+    max_per_subtask: int = 100,
+    seed: int = 42,
+    temperature: float = 0.3,
+    batch_size: int = 16,
+):
+    """
+    Evaluate an SFT checkpoint on Modal (no download). Checkpoint loaded from sft-training-output volume.
+
+    Usage (from repo root):
+        # Single checkpoint
+        modal run lab_models/modal_inference.py::run_sft_checkpoint_mcq_modal --checkpoint sft_default_LitQA2_qwen2.5-7b
+
+        # All 5 default checkpoints (LitQA2, DbQA, ProtocolQA, SeqQA, CloningScenarios)
+        modal run lab_models/modal_inference.py::run_sft_checkpoint_mcq_modal --checkpoint all
+
+        modal run lab_models/modal_inference.py::run_sft_checkpoint_mcq_modal \\
+          --checkpoint sft_dc_rs_SeqQA_qwen2.5-7b \\
+          --inputs "data/sft_eval_SeqQA_dc_rs.json data/sft_eval_DbQA_dc_rs.json"
+    """
+    import json
+    import random
+    from pathlib import Path
+
+    def sample_examples(exs, max_n, rng_seed):
+        rng = random.Random(rng_seed)
+        if len(exs) <= max_n:
+            return exs
+        return rng.sample(exs, max_n)
+
+    def load_subtask_all(in_path: Path) -> list:
+        """Combine train+eval for subtask, dedupe. Full set if <100, else sample 100 with seed."""
+        data, seen = [], set()
+        stem = in_path.stem
+        train_stem = stem.replace("sft_eval", "sft_train") if "sft_eval" in stem else stem
+        for name in [train_stem, stem]:
+            p = in_path.parent / f"{name}.json" if name != stem else in_path
+            if not p.exists():
+                continue
+            with p.open("r") as f:
+                part = json.load(f)
+            if not isinstance(part, list):
+                continue
+            for ex in part:
+                eid = ex.get("example_id") or ex.get("id", id(ex))
+                if eid not in seen:
+                    seen.add(eid)
+                    data.append(ex)
+        return data
+
+    checkpoints_to_run = DEFAULT_CHECKPOINTS if checkpoint == "all" else [checkpoint]
+
+    repo_root = Path(__file__).resolve().parent.parent
+    input_paths = [repo_root / p.strip() for p in inputs.split()]
+    output_path = (repo_root / output_dir).resolve()
+    output_path.mkdir(parents=True, exist_ok=True)
+
+    tasks = []
+    for ckpt in checkpoints_to_run:
+        for in_path in input_paths:
+            if not in_path.exists():
+                print(f"SKIP (not found): {in_path}")
+                continue
+            data = load_subtask_all(in_path)
+            if not data:
+                print(f"SKIP (no data): {in_path}")
+                continue
+            eval_data = sample_examples(data, max_per_subtask, seed)
+            tasks.append((eval_data, ckpt, in_path.stem, 8, batch_size, temperature))
+
+    if not tasks:
+        print("No valid input files.")
+        return
+
+    n_ckpts = len(checkpoints_to_run)
+    n_files = len([p for p in input_paths if p.exists()])
+    print(f"Evaluating {n_ckpts} checkpoint(s) on Modal ({len(tasks)} tasks)...")
+    results = list(run_sft_checkpoint_mcq_one_file.starmap(tasks))
+
+    total_correct, total_examples = 0, 0
+    for r in results:
+        ckpt_name = r["checkpoint_name"]
+        ckpt_slug = ckpt_name.replace("/", "_")
+        stem = r["file_stem"]
+        responses_file = output_path / f"responses_{ckpt_slug}_{stem}.json"
+        with responses_file.open("w") as f:
+            json.dump({"checkpoint": ckpt_name, "file_stem": stem, "responses": r["results"]}, f, indent=2)
+        correct = 0
+        for row in r["results"]:
+            pred = _extract_answer_mcq(row["model_output"], row.get("answer_choices"))
+            if _is_correct_mcq(pred, row["gold_answer"], row.get("ideal"), row.get("answer_choices") or {}):
+                correct += 1
+        total = len(r["results"])
+        acc = (correct / total * 100.0) if total else 0.0
+        total_correct += correct
+        total_examples += total
+        out_file = output_path / f"checkpoint_mcq_{ckpt_slug}_{stem}.json"
+        with out_file.open("w") as f:
+            json.dump({
+                "checkpoint": ckpt_name,
+                "metrics": {"accuracy": round(acc, 2), "correct": correct, "total": total},
+                "outputs": r["results"],
+            }, f, indent=2)
+        print(f"  {ckpt_slug} / {stem}: {acc:.1f}% ({correct}/{total})")
 
     overall = (total_correct / total_examples * 100) if total_examples else 0
     print(f"\nOverall: {overall:.1f}% ({total_correct}/{total_examples})")
